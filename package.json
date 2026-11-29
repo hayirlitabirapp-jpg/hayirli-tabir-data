@@ -1,8 +1,1 @@
-﻿{
-  "name": "hayirli-tabir-data",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "echo Data server ready"
-  }
-}
+{"name":"hayirli-tabir-data","version":"1.0.0","private":true,"scripts":{"build":"echo Data server ready"}}
