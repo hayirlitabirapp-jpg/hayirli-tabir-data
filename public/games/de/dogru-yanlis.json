@@ -3106,5 +3106,17 @@
     "dogruMu": false,
     "aciklama": "Ein authentischer Hadith besagt, dass derjenige keinen vollkommenen Glauben hat, der satt schläft, während sein Nachbar hungert.",
     "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der islamische Hidschri-Kalender beginnt mit dem Jahr der Auswanderung (Hidschra) von Mekka nach Medina.",
+    "dogruMu": true,
+    "aciklama": "Kalif Umar (ra) legte das Jahr 622 n. Chr. als Beginn des Hidschri-Kalenders fest.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Die Sure Al-Ichlas besteht aus zehn Versen.",
+    "dogruMu": false,
+    "aciklama": "Die Sure Al-Ichlas besteht aus vier kurzen Versen über die Einheit Allahs.",
+    "kategori": "Koran"
   }
 ]

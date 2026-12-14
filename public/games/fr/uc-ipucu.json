@@ -4588,5 +4588,125 @@
       "Il consigna ses observations dans sa célèbre relation de voyage 'Rihla'."
     ],
     "kategori": "Histoire Islamique"
+  },
+  {
+    "cevap": "Pacte d'Al-Houdaybiya",
+    "siklar": [
+      "Bataille de Badr",
+      "Bataille d'Ouhoud",
+      "Pacte d'Al-Houdaybiya",
+      "Conquête de La Mecque"
+    ],
+    "ipuclari": [
+      "Il fut signé en l'an 6 de l'Hégire entre les musulmans et les Quraysh.",
+      "Le Coran qualifie son issue de 'victoire éclatante' dans la sourate Al-Fath.",
+      "Souhayl ibn Amr représenta les Quraysh lors des négociations."
+    ],
+    "kategori": "Sira"
+  },
+  {
+    "cevap": "Bilal ibn Rabah (ra)",
+    "siklar": [
+      "Zayd ibn Haritha (ra)",
+      "Bilal ibn Rabah (ra)",
+      "Salman al-Farsi (ra)",
+      "Sa'd ibn Abi Waqqas (ra)"
+    ],
+    "ipuclari": [
+      "Il endura de sévères persécutions à La Mecque en répétant 'Ahad, Ahad'.",
+      "Il fut désigné comme le tout premier muezzin de l'islam.",
+      "Il lança l'Adhan depuis le toit de la Kaaba le jour de la conquête de La Mecque."
+    ],
+    "kategori": "Compagnons"
+  },
+  {
+    "cevap": "Sourate Al-Ghashiyah",
+    "siklar": [
+      "Sourate Al-A'la",
+      "Sourate Al-Ghashiyah",
+      "Sourate Al-Fajr",
+      "Sourate Al-Balad"
+    ],
+    "ipuclari": [
+      "C'est la 88e sourate du Coran, révélée à La Mecque.",
+      "Son nom désigne le Jour du Jugement qui enveloppera toute chose.",
+      "Elle invite à méditer sur la création des chameaux, du ciel, des montagnes et de la terre."
+    ],
+    "kategori": "Coran"
+  },
+  {
+    "cevap": "Sourate Al-Infitar",
+    "siklar": [
+      "Sourate At-Takwir",
+      "Sourate Al-Infitar",
+      "Sourate Al-Inshiqaq",
+      "Sourate Al-Mutaffifin"
+    ],
+    "ipuclari": [
+      "C'est la 82e sourate du Coran et elle compte 19 versets.",
+      "Son nom signifie « La Rupture » du ciel.",
+      "Elle rappelle aux hommes la présence des nobles anges scribes (Kiraman Katibin)."
+    ],
+    "kategori": "Coran"
+  },
+  {
+    "cevap": "Hanzala ibn Abi Amir (ra)",
+    "siklar": [
+      "Hanzala ibn Abi Amir (ra)",
+      "Sa'd ibn Mu'adh (ra)",
+      "Usayd ibn Hudayr (ra)",
+      "Oubada ibn as-Samit (ra)"
+    ],
+    "ipuclari": [
+      "Jeune compagnon médinois, il partit directement de sa nuit de noces vers la bataille d'Ouhoud.",
+      "Il tomba en martyr à Ouhoud en combattant avec courage.",
+      "Il fut surnommé « Ghasil al-Mala'ikah » car les anges effectuèrent son lavage funéraire."
+    ],
+    "kategori": "Compagnons"
+  },
+  {
+    "cevap": "Abou Doujana (ra)",
+    "siklar": [
+      "Abou Doujana (ra)",
+      "Al-Bara ibn Malik (ra)",
+      "Houbab ibn al-Moundhir (ra)",
+      "Nou'aym ibn Mas'oud (ra)"
+    ],
+    "ipuclari": [
+      "Compagnon ansari célèbre pour sa bravoure et son bandeau rouge.",
+      "À Ouhoud, il reçut l'épée du Prophète (paix sur lui) en promettant d'en honorer le droit.",
+      "Il protégea le Prophète (paix sur lui) des flèches avec son propre dos."
+    ],
+    "kategori": "Compagnons"
+  },
+  {
+    "cevap": "Bataille de Hounayn",
+    "siklar": [
+      "Bataille de Hounayn",
+      "Expédition de Tabouk",
+      "Bataille de Mou'tah",
+      "Conquête de Khaybar"
+    ],
+    "ipuclari": [
+      "Elle eut lieu en l'an 8 de l'Hégire, peu après la conquête de La Mecque.",
+      "Elle se déroula dans une vallée entre La Mecque et Taïf contre les tribus Hawazin et Thaqif.",
+      "Elle est mentionnée explicitement dans la sourate At-Tawbah."
+    ],
+    "kategori": "Sîra"
+  },
+  {
+    "cevap": "Expédition de Tabouk",
+    "siklar": [
+      "Expédition de Tabouk",
+      "Bataille de Badr",
+      "Bataille du Fossé",
+      "Bataille d'Ouhoud"
+    ],
+    "ipuclari": [
+      "Elle eut lieu en l'an 9 de l'Hégire sous une chaleur estivale intense.",
+      "L'armée partie vers le nord fut appelée « Jaysh al-Ousrah » (l'Armée de la difficulté).",
+      "Ce fut la dernière expédition militaire dirigée personnellement par le Prophète (paix sur lui)."
+    ],
+    "kategori": "Sîra"
   }
 ]

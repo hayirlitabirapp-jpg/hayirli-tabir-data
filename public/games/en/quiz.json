@@ -20074,5 +20074,161 @@
     "dogru": 2,
     "kategori": "Fiqh",
     "zorluk": "hard"
+  },
+  {
+    "soru": "Which surah of the Qur'an is known as the 'Heart of the Qur'an' in classical Islamic tradition?",
+    "siklar": [
+      "Surah Yasin",
+      "Surah Al-Mulk",
+      "Surah Al-Kahf",
+      "Surah Al-Waqi'ah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses does Surah Al-Fatihah contain?",
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Prophet built the Ark by Allah's command to survive the great flood?",
+    "siklar": [
+      "Prophet Hud (as)",
+      "Prophet Nuh (as)",
+      "Prophet Salih (as)",
+      "Prophet Lut (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the name of the white cloth worn by male pilgrims during Ihram?",
+    "siklar": [
+      "Qamis",
+      "Izar and Rida",
+      "Jubbah",
+      "Kufi"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prayer is performed upon entering a mosque before sitting down?",
+    "siklar": [
+      "Tahiyyat al-Masjid",
+      "Salat al-Istikharah",
+      "Salat al-Duha",
+      "Salat al-Kusuf"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Hijri month does the Day of Ashura fall?",
+    "siklar": [
+      "Safar",
+      "Muharram",
+      "Rajab",
+      "Sha'ban"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first person to compile the hadiths of Sahih al-Bukhari?",
+    "siklar": [
+      "Imam Muslim",
+      "Imam Ahmad ibn Hanbal",
+      "Imam Muhammad ibn Ismail al-Bukhari",
+      "Imam at-Tirmidhi"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the name of the camel ridden by Prophet Muhammad (pbuh) during the Hijrah?",
+    "siklar": [
+      "Al-Buraq",
+      "Al-Qaswa",
+      "Al-Adba",
+      "Duldul"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which companion was given the title 'Dhu an-Nurayn' (Possessor of Two Lights)?",
+    "siklar": [
+      "Uthman ibn Affan (ra)",
+      "Ali ibn Abi Talib (ra)",
+      "Umar ibn al-Khattab (ra)",
+      "Abu Bakr as-Siddiq (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many takbirs are pronounced in the Islamic funeral prayer (Salat al-Janazah)?",
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which surah in the Qur'an does not begin with 'Bismillahirrahmanirrahim'?",
+    "siklar": [
+      "Surah Al-Anfal",
+      "Surah At-Tawbah",
+      "Surah Yunus",
+      "Surah Hud"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which battle did the Muslim archers leave their post on the mountain pass?",
+    "siklar": [
+      "Battle of Badr",
+      "Battle of Uhud",
+      "Battle of the Trench",
+      "Battle of Khaybar"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which city is home to Masjid al-Aqsa, the first Qiblah of Muslims?",
+    "siklar": [
+      "Makkah",
+      "Madinah",
+      "Jerusalem",
+      "Damascus"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
   }
 ]

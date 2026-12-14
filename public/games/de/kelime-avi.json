@@ -735,5 +735,27 @@
       "BIRUNI",
       "IBNSINA"
     ]
+  },
+  {
+    "tema": "Hadsch-Riten",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "ARAFAT",
+      "MINA",
+      "MARWA"
+    ],
+    "id": "t71"
+  },
+  {
+    "tema": "Islamische Monate",
+    "kelimeler": [
+      "MUHARRAM",
+      "RADSCHAB",
+      "SCHABAN",
+      "RAMADAN",
+      "SCHAWWAL"
+    ],
+    "id": "t72"
   }
 ]

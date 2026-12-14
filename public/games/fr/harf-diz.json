@@ -1686,5 +1686,21 @@
   {
     "kelime": "RIBAT",
     "ipucu": "Centre historique de savoir et d'hospitalité"
+  },
+  {
+    "kelime": "TALBIYA",
+    "ipucu": "Invocation récitée par les pèlerins commençant par 'Labbayk Allahoumma labbayk'"
+  },
+  {
+    "kelime": "TAHARA",
+    "ipucu": "Pureté rituelle requise pour accomplir la prière"
+  },
+  {
+    "kelime": "CHAWWAL",
+    "ipucu": "Mois lunaire qui suit immédiatement le Ramadan"
+  },
+  {
+    "kelime": "MOUHARRAM",
+    "ipucu": "Premier mois du calendrier islamique hégirien"
   }
 ]

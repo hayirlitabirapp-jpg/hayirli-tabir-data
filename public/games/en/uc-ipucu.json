@@ -4588,5 +4588,125 @@
       "Recorded his extensive observations across the Muslim world in his famous 'Rihla'."
     ],
     "kategori": "Islamic History"
+  },
+  {
+    "cevap": "Cave of Hira",
+    "siklar": [
+      "Cave of Thawr",
+      "Cave of Hira",
+      "Mount Uhud",
+      "Valley of Mina"
+    ],
+    "ipuclari": [
+      "It is located on Jabal al-Noor near Makkah.",
+      "The Prophet (pbuh) used to retreat here for contemplation before prophethood.",
+      "The first five verses of Surah Al-Alaq were revealed here."
+    ],
+    "kategori": "Places"
+  },
+  {
+    "cevap": "Bilal ibn Rabah (ra)",
+    "siklar": [
+      "Zayd ibn Harithah (ra)",
+      "Bilal ibn Rabah (ra)",
+      "Salman al-Farsi (ra)",
+      "Sa'd ibn Abi Waqqas (ra)"
+    ],
+    "ipuclari": [
+      "He endured severe persecution in Makkah while repeating 'Ahad, Ahad'.",
+      "He was appointed as the very first Muezzin of Islam.",
+      "He called the Adhan from atop the Ka'bah on the day of the Conquest of Makkah."
+    ],
+    "kategori": "Companions"
+  },
+  {
+    "cevap": "Surah Al-Ghashiyah",
+    "siklar": [
+      "Surah Al-A'la",
+      "Surah Al-Ghashiyah",
+      "Surah Al-Fajr",
+      "Surah Al-Balad"
+    ],
+    "ipuclari": [
+      "It is the 88th surah of the Qur'an, revealed in Makkah.",
+      "Its name refers to the overwhelming Day of Judgment.",
+      "It asks people to reflect on how camels, the sky, mountains, and the earth were created."
+    ],
+    "kategori": "Quran"
+  },
+  {
+    "cevap": "Surah Al-Infitar",
+    "siklar": [
+      "Surah At-Takwir",
+      "Surah Al-Infitar",
+      "Surah Al-Inshiqaq",
+      "Surah Al-Mutaffifin"
+    ],
+    "ipuclari": [
+      "It is the 82nd surah of the Qur'an and consists of 19 verses.",
+      "Its name means 'The Splitting Asunder' of the sky.",
+      "It reminds mankind of the noble recording angels (Kiraman Katibin)."
+    ],
+    "kategori": "Quran"
+  },
+  {
+    "cevap": "Hanzala ibn Abi Amir (ra)",
+    "siklar": [
+      "Hanzala ibn Abi Amir (ra)",
+      "Sa'd ibn Mu'adh (ra)",
+      "Usayd ibn Hudayr (ra)",
+      "Ubadah ibn al-Samit (ra)"
+    ],
+    "ipuclari": [
+      "He was a young Madinan companion who went straight from his wedding night to the Battle of Uhud.",
+      "He was martyred at Uhud while fighting bravely.",
+      "He is known as 'Ghasil al-Mala'ikah' because the angels washed him."
+    ],
+    "kategori": "Companions"
+  },
+  {
+    "cevap": "Abu Dujana (ra)",
+    "siklar": [
+      "Abu Dujana (ra)",
+      "Al-Bara ibn Malik (ra)",
+      "Hubab ibn al-Mundhir (ra)",
+      "Nu'aym ibn Mas'ud (ra)"
+    ],
+    "ipuclari": [
+      "He was an Ansari companion famous for his courage and red headband.",
+      "At Uhud, he took the Prophet's (pbuh) sword after promising to fulfill its right.",
+      "He shielded the Prophet (pbuh) with his own back against incoming arrows."
+    ],
+    "kategori": "Companions"
+  },
+  {
+    "cevap": "Kaffarah (Expiation)",
+    "siklar": [
+      "Kaffarah (Expiation)",
+      "Fidyah",
+      "Nisab",
+      "Ushr"
+    ],
+    "ipuclari": [
+      "It is a prescribed religious atonement in Islamic jurisprudence.",
+      "It applies to breaking an oath or deliberately invalidating a Ramadan fast without excuse.",
+      "Depending on the case, it involves fasting, feeding the poor, or freeing a captive."
+    ],
+    "kategori": "Fiqh"
+  },
+  {
+    "cevap": "Muraqabah (Self-Vigilance)",
+    "siklar": [
+      "Muraqabah (Self-Vigilance)",
+      "Ghibah",
+      "Riya",
+      "Hasad"
+    ],
+    "ipuclari": [
+      "It is a core spiritual discipline in Islamic ethics.",
+      "It means constant awareness that Allah is watching one's heart and deeds.",
+      "It nurtures sincerity (ikhlas) and guards against hidden sins."
+    ],
+    "kategori": "Concepts"
   }
 ]

@@ -2032,5 +2032,45 @@
       "Éviter les choses douteuses par piété",
       "Consulter les savants en cas d'incertitude"
     ]
+  },
+  {
+    "baslik": "Bienséance en entrant à la mosquée",
+    "aciklama": "Ordonnez les étapes recommandées en entrant dans une mosquée.",
+    "adimlar": [
+      "Être en état d'ablution (Woudou)",
+      "Entrer du pied droit",
+      "Réciter l'invocation d'entrée à la mosquée",
+      "Prier deux rak'ahs de salutation (Tahiyyat al-Masjid)"
+    ]
+  },
+  {
+    "baslik": "Chronologie du Prophète Youssouf (as)",
+    "aciklama": "Classez dans l'ordre les grands moments de la vie de Youssouf (as).",
+    "adimlar": [
+      "Voir en rêve onze étoiles, le soleil et la lune",
+      "Être jeté dans le puits par ses frères",
+      "Rester patient dans la prison en Égypte",
+      "Devenir intendant d'Égypte et retrouver sa famille"
+    ]
+  },
+  {
+    "baslik": "Les cinq prières quotidiennes",
+    "aciklama": "Classez les cinq prières obligatoires de l'aube à la nuit.",
+    "adimlar": [
+      "Fajr (prière de l'aube)",
+      "Dhuhr (prière de la mi-journée)",
+      "Asr (prière de l'après-midi)",
+      "Maghrib et Isha (prières du coucher du soleil et de la nuit)"
+    ]
+  },
+  {
+    "baslik": "Grands jalons de la période médinoise",
+    "aciklama": "Ordonnez ces événements clés après l'Hégire.",
+    "adimlar": [
+      "Construction de la Mosquée du Prophète",
+      "Bataille de Badr",
+      "Pacte d'Al-Houdaybiya",
+      "Conquête pacifique de La Mecque"
+    ]
   }
 ]

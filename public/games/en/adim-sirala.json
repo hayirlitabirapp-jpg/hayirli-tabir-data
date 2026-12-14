@@ -2032,5 +2032,45 @@
       "Avoiding doubtful matters out of piety (Taqwa)",
       "Consulting knowledgeable scholars when unsure"
     ]
+  },
+  {
+    "baslik": "Etiquette of Entering a Mosque",
+    "aciklama": "Order the recommended steps when entering and greeting the mosque.",
+    "adimlar": [
+      "Purify oneself with ablution",
+      "Step in with the right foot",
+      "Recite the mosque entrance supplication",
+      "Pray two rak'ahs of Tahiyyat al-Masjid"
+    ]
+  },
+  {
+    "baslik": "Chronology of Prophet Yusuf (as)",
+    "aciklama": "Arrange the major events in the life of Prophet Yusuf (as) in order.",
+    "adimlar": [
+      "Seeing the dream of eleven stars, the sun, and the moon",
+      "Being cast into the well by his brothers",
+      "Remaining patient in prison in Egypt",
+      "Becoming treasurer of Egypt and reuniting with his family"
+    ]
+  },
+  {
+    "baslik": "Pillars of Hajj in Sequence",
+    "aciklama": "Order the essential stages of performing Hajj.",
+    "adimlar": [
+      "Entering Ihram at the Miqat",
+      "Standing at Arafat on the 9th of Dhul-Hijjah",
+      "Spending the night at Muzdalifah",
+      "Performing Tawaf al-Ifadah at the Ka'bah"
+    ]
+  },
+  {
+    "baslik": "Steps of Wudu (Ablution)",
+    "aciklama": "Order the sequence of washing limbs during Wudu.",
+    "adimlar": [
+      "Washing the hands and rinsing the mouth and nose",
+      "Washing the entire face",
+      "Washing both arms up to the elbows",
+      "Wiping the head and washing both feet up to the ankles"
+    ]
   }
 ]

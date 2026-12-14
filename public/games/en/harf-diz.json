@@ -1690,5 +1690,17 @@
   {
     "kelime": "RIBAT",
     "ipucu": "Historic Islamic center for learning and hospitality"
+  },
+  {
+    "kelime": "TALBIYAH",
+    "ipucu": "Chant recited by pilgrims starting with 'Labbayk Allahumma labbayk'"
+  },
+  {
+    "kelime": "TAHARA",
+    "ipucu": "Ritual purity required for valid prayer in Islam"
+  },
+  {
+    "kelime": "MUADDHIN",
+    "ipucu": "Person who calls the Adhan from the mosque"
   }
 ]

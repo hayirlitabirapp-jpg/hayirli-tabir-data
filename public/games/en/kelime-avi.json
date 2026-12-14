@@ -746,5 +746,16 @@
       "BIRUNI",
       "IBNSINA"
     ]
+  },
+  {
+    "tema": "Islamic Months",
+    "kelimeler": [
+      "MUHARRAM",
+      "RAJAB",
+      "SHABAN",
+      "RAMADAN",
+      "SHAWWAL"
+    ],
+    "id": "t71"
   }
 ]

@@ -746,5 +746,16 @@
       "BIROUNI",
       "IBNSINA"
     ]
+  },
+  {
+    "tema": "Mois Islamiques",
+    "kelimeler": [
+      "MOUHARRAM",
+      "RAJAB",
+      "CHAABANE",
+      "RAMADAN",
+      "CHAWWAL"
+    ],
+    "id": "t71"
   }
 ]

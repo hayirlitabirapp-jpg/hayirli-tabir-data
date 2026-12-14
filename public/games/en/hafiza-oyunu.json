@@ -2033,5 +2033,50 @@
     "id": "443",
     "kavram": "SHAWWAL",
     "ikon": "🎉"
+  },
+  {
+    "kavram": "TAHARA",
+    "ikon": "💧",
+    "id": "444"
+  },
+  {
+    "kavram": "IQRA",
+    "ikon": "📖",
+    "id": "445"
+  },
+  {
+    "kavram": "SAFA & MARWA",
+    "ikon": "⛰️",
+    "id": "446"
+  },
+  {
+    "kavram": "SHAWL",
+    "ikon": "🌙",
+    "id": "447"
+  },
+  {
+    "kavram": "SHA'BAN",
+    "ikon": "🕯️",
+    "id": "448"
+  },
+  {
+    "kavram": "REJEB",
+    "ikon": "✨",
+    "id": "449"
+  },
+  {
+    "kavram": "DHUL-HIJJAH",
+    "ikon": "🕋",
+    "id": "450"
+  },
+  {
+    "kavram": "QIBLA",
+    "ikon": "🧭",
+    "id": "451"
+  },
+  {
+    "kavram": "FAJR",
+    "ikon": "🌅",
+    "id": "452"
   }
 ]

@@ -20122,5 +20122,113 @@
     "dogru": 2,
     "kategori": "Fiqh",
     "zorluk": "difficile"
+  },
+  {
+    "soru": "Combien de versets compte la sourate Al-Fatiha ?",
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Coran",
+    "zorluk": "facile"
+  },
+  {
+    "soru": "Quel prophète construisit l'Arche sur ordre d'Allah avant le déluge ?",
+    "siklar": [
+      "Prophète Houd (as)",
+      "Prophète Nouh (as)",
+      "Prophète Salih (as)",
+      "Prophète Lout (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Coran",
+    "zorluk": "facile"
+  },
+  {
+    "soru": "Quelle prière accomplit-on en entrant à la mosquée avant de s'asseoir ?",
+    "siklar": [
+      "Tahiyyat al-Masjid",
+      "Salat al-Istikhara",
+      "Salat ad-Douha",
+      "Salat al-Kousouf"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "facile"
+  },
+  {
+    "soru": "Dans quel mois hégirien se situe le jour d'Achoura ?",
+    "siklar": [
+      "Safar",
+      "Mouharram",
+      "Rajab",
+      "Chaabane"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "facile"
+  },
+  {
+    "soru": "Quel était le nom de la chamelle du Prophète Mohammed (psl) lors de l'Hégire ?",
+    "siklar": [
+      "Al-Buraq",
+      "Al-Qaswa",
+      "Al-Adba",
+      "Douldoul"
+    ],
+    "dogru": 1,
+    "kategori": "Sîra",
+    "zorluk": "moyen"
+  },
+  {
+    "soru": "Quel compagnon fut surnommé 'Dhou an-Nourayn' (le possesseur des deux lumières) ?",
+    "siklar": [
+      "Othman ibn Affan (ra)",
+      "Ali ibn Abi Talib (ra)",
+      "Omar ibn al-Khattab (ra)",
+      "Abou Bakr as-Siddiq (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Histoire",
+    "zorluk": "moyen"
+  },
+  {
+    "soru": "Combien de takbirs prononce-t-on lors de la prière funéraire (Salat al-Janaza) ?",
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "moyen"
+  },
+  {
+    "soru": "Quelle sourate du Coran ne commence pas par la Basmala ?",
+    "siklar": [
+      "Sourate Al-Anfal",
+      "Sourate At-Tawbah",
+      "Sourate Younous",
+      "Sourate Houd"
+    ],
+    "dogru": 1,
+    "kategori": "Coran",
+    "zorluk": "facile"
+  },
+  {
+    "soru": "Lors de quelle bataille les archers musulmans quittèrent-ils prématurément leur position ?",
+    "siklar": [
+      "Bataille de Badr",
+      "Bataille d'Ouhoud",
+      "Bataille du Fossé",
+      "Expédition de Khaybar"
+    ],
+    "dogru": 1,
+    "kategori": "Sîra",
+    "zorluk": "facile"
   }
 ]

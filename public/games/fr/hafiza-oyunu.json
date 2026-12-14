@@ -2038,5 +2038,45 @@
     "id": "443",
     "kavram": "CHAWWAL",
     "ikon": "🎉"
+  },
+  {
+    "kavram": "TAHARA",
+    "ikon": "💧",
+    "id": "444"
+  },
+  {
+    "kavram": "IQRA",
+    "ikon": "📖",
+    "id": "445"
+  },
+  {
+    "kavram": "SAFA & MARWA",
+    "ikon": "⛰️",
+    "id": "446"
+  },
+  {
+    "kavram": "CHAABANE",
+    "ikon": "🕯️",
+    "id": "447"
+  },
+  {
+    "kavram": "RAJAB",
+    "ikon": "✨",
+    "id": "448"
+  },
+  {
+    "kavram": "DHOUL-HIJJA",
+    "ikon": "🕋",
+    "id": "449"
+  },
+  {
+    "kavram": "FAJR",
+    "ikon": "🌅",
+    "id": "450"
+  },
+  {
+    "kavram": "MAGHRIB",
+    "ikon": "🌇",
+    "id": "451"
   }
 ]

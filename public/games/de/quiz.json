@@ -20110,5 +20110,125 @@
     "dogru": 2,
     "kategori": "Fiqh",
     "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie viele Verse umfasst die Sure Al-Fatiha?",
+    "siklar": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet baute auf Befehl Allahs die Arche vor der großen Flut?",
+    "siklar": [
+      "Prophet Hud (as)",
+      "Prophet Nuh (as)",
+      "Prophet Salih (as)",
+      "Prophet Lut (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Gebet wird beim Betreten einer Moschee vor dem Hinsetzen verrichtet?",
+    "siklar": [
+      "Tahiyyatul-Masjid",
+      "Istichara-Gebet",
+      "Duha-Gebet",
+      "Kusuf-Gebet"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Monat des Hidschri-Kalenders liegt der Tag von Aschura?",
+    "siklar": [
+      "Safar",
+      "Muharram",
+      "Radschab",
+      "Schaban"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß die Kamelstute des Propheten Muhammad (s) während der Hidschra?",
+    "siklar": [
+      "Al-Buraq",
+      "Al-Qaswa",
+      "Al-Adba",
+      "Duldul"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gefährte trug den Beinamen 'Dhun-Nurain' (Besitzer zweier Lichter)?",
+    "siklar": [
+      "Uthman ibn Affan (ra)",
+      "Ali ibn Abi Talib (ra)",
+      "Umar ibn al-Chattab (ra)",
+      "Abu Bakr as-Siddiq (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Mit wie vielen Takbirs wird das islamische Totengebet (Dschanaza) verrichtet?",
+    "siklar": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure im Koran beginnt nicht mit der Basmala?",
+    "siklar": [
+      "Sure Al-Anfal",
+      "Sure At-Tauba",
+      "Sure Yunus",
+      "Sure Hud"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Schlacht verließen die Bogenschützen vorzeitig ihren Posten auf dem Hügel?",
+    "siklar": [
+      "Schlacht von Badr",
+      "Schlacht von Uhud",
+      "Grabenschlacht",
+      "Zug nach Chaibar"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Stadt befindet sich die Al-Aqsa-Moschee, die erste Gebetsrichtung der Muslime?",
+    "siklar": [
+      "Mekka",
+      "Medina",
+      "Jerusalem",
+      "Damaskus"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
   }
 ]

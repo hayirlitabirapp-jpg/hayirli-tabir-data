@@ -3106,5 +3106,17 @@
     "dogruMu": false,
     "aciklama": "Authentic hadith states that one who eats their fill while knowing their neighbor is hungry does not have complete faith.",
     "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Hijri calendar begins with the year of the Prophet's migration (Hijrah) from Makkah to Madinah.",
+    "dogruMu": true,
+    "aciklama": "Caliph Umar (ra) instituted the Hijri calendar taking 622 CE as its starting point.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Surah Al-Ikhlas consists of ten verses.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Ikhlas consists of four concise verses affirming Allah's absolute oneness.",
+    "kategori": "Quran"
   }
 ]

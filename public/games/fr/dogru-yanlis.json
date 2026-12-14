@@ -3106,5 +3106,17 @@
     "dogruMu": false,
     "aciklama": "Un hadith authentique affirme que n'a pas une foi complète celui qui dort rassasié alors que son voisin a faim.",
     "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le calendrier hégirien commence l'année de l'émigration (Hégire) de La Mecque vers Médine.",
+    "dogruMu": true,
+    "aciklama": "Le calife Omar (ra) a établi l'an 622 comme point de départ du calendrier hégirien.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La sourate Al-Ikhlas compte dix versets.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Ikhlas compte quatre versets consacrés à l'unicité d'Allah.",
+    "kategori": "Coran"
   }
 ]

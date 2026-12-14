@@ -2052,5 +2052,25 @@
       "Zweifelhaftes aus Gottesfurcht meiden",
       "Bei Unklarheit Gelehrte befragen"
     ]
+  },
+  {
+    "baslik": "Etikette beim Betreten der Moschee",
+    "aciklama": "Ordne die empfohlenen Schritte beim Betreten einer Moschee.",
+    "adimlar": [
+      "Sich mit Wudu reinigen",
+      "Mit dem rechten Fuß eintreten",
+      "Das Bittgebet beim Betreten sprechen",
+      "Zwei Rakaat Tahiyyatul-Masjid beten"
+    ]
+  },
+  {
+    "baslik": "Chronologie des Propheten Yusuf (as)",
+    "aciklama": "Bringe die Ereignisse im Leben des Propheten Yusuf (as) in die richtige Reihenfolge.",
+    "adimlar": [
+      "Der Traum von elf Sternen, Sonne und Mond",
+      "Von seinen Brüdern in den Brunnen geworfen werden",
+      "Geduldig im Gefängnis in Ägypten ausharren",
+      "Schatzmeister Ägyptens werden und die Familie wiedersehen"
+    ]
   }
 ]
