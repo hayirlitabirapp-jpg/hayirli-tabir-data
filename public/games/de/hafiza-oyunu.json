@@ -1,0 +1,752 @@
+[
+  {
+    "id": "79",
+    "kavram": "GAST",
+    "ikon": "☕"
+  },
+  {
+    "id": "100",
+    "kavram": "MINARETT",
+    "ikon": "🗼"
+  },
+  {
+    "id": "52",
+    "kavram": "MIHRAB",
+    "ikon": "🧭"
+  },
+  {
+    "id": "154",
+    "kavram": "EIFER",
+    "ikon": "💪"
+  },
+  {
+    "id": "73",
+    "kavram": "STANDHAFTIGKEIT",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "11",
+    "kavram": "ANVERTRAUTES",
+    "ikon": "🔑"
+  },
+  {
+    "id": "180",
+    "kavram": "SELIMIYE",
+    "ikon": "🕌"
+  },
+  {
+    "id": "155",
+    "kavram": "HINGABE",
+    "ikon": "🤲"
+  },
+  {
+    "id": "144",
+    "kavram": "DUHA-GEBET",
+    "ikon": "☀️"
+  },
+  {
+    "id": "34",
+    "kavram": "REZITATION",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "140",
+    "kavram": "EBRU-KUNST",
+    "ikon": "🎨"
+  },
+  {
+    "id": "156",
+    "kavram": "BERATUNG",
+    "ikon": "👥"
+  },
+  {
+    "id": "51",
+    "kavram": "WASCHBRUNNEN",
+    "ikon": "⛲"
+  },
+  {
+    "id": "126",
+    "kavram": "QURBAN",
+    "ikon": "🐑"
+  },
+  {
+    "id": "137",
+    "kavram": "RECHTLEITUNG",
+    "ikon": "🔦"
+  },
+  {
+    "id": "46",
+    "kavram": "ASCHURA",
+    "ikon": "🥣"
+  },
+  {
+    "id": "48",
+    "kavram": "MUSHAF",
+    "ikon": "📗"
+  },
+  {
+    "id": "99",
+    "kavram": "ADHAN",
+    "ikon": "📢"
+  },
+  {
+    "id": "96",
+    "kavram": "NIEDERWERFUNG",
+    "ikon": "🕋"
+  },
+  {
+    "id": "14",
+    "kavram": "TREUE",
+    "ikon": "🤝"
+  },
+  {
+    "id": "15",
+    "kavram": "DEMUT",
+    "ikon": "🕌"
+  },
+  {
+    "id": "109",
+    "kavram": "I'TIKAF",
+    "ikon": "🕯️"
+  },
+  {
+    "id": "177",
+    "kavram": "BADR",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "64",
+    "kavram": "NACHDENKEN",
+    "ikon": "🌌"
+  },
+  {
+    "id": "136",
+    "kavram": "VERKÜNDIGUNG",
+    "ikon": "📣"
+  },
+  {
+    "id": "25",
+    "kavram": "KORAN",
+    "ikon": "📖"
+  },
+  {
+    "id": "131",
+    "kavram": "ZUFRIEDENHEIT",
+    "ikon": "😌"
+  },
+  {
+    "id": "39",
+    "kavram": "QADR",
+    "ikon": "💫"
+  },
+  {
+    "id": "152",
+    "kavram": "HERZENSFRIEDEN",
+    "ikon": "💖"
+  },
+  {
+    "id": "110",
+    "kavram": "FITRA",
+    "ikon": "🧺"
+  },
+  {
+    "id": "1",
+    "kavram": "REUE",
+    "ikon": "🤲"
+  },
+  {
+    "id": "55",
+    "kavram": "SALAWAT",
+    "ikon": "💫"
+  },
+  {
+    "id": "50",
+    "kavram": "KUPPEL",
+    "ikon": "🕌"
+  },
+  {
+    "id": "128",
+    "kavram": "BASMALA",
+    "ikon": "✍️"
+  },
+  {
+    "id": "157",
+    "kavram": "SORGFALT",
+    "ikon": "🛠️"
+  },
+  {
+    "id": "97",
+    "kavram": "WUDU",
+    "ikon": "💦"
+  },
+  {
+    "id": "84",
+    "kavram": "WAQF-STIFTUNG",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "122",
+    "kavram": "ARAFAT",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "147",
+    "kavram": "ISTICHARA",
+    "ikon": "🧭"
+  },
+  {
+    "id": "38",
+    "kavram": "MIRADSCH",
+    "ikon": "🌌"
+  },
+  {
+    "id": "32",
+    "kavram": "FRIEDEN",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "45",
+    "kavram": "MAWLID",
+    "ikon": "🌹"
+  },
+  {
+    "id": "162",
+    "kavram": "HOFFNUNG",
+    "ikon": "🌈"
+  },
+  {
+    "id": "60",
+    "kavram": "GENÜGSAMKEIT",
+    "ikon": "🌾"
+  },
+  {
+    "id": "78",
+    "kavram": "NACHBARSCHAFT",
+    "ikon": "🏘️"
+  },
+  {
+    "id": "30",
+    "kavram": "VERGEBUNG",
+    "ikon": "☁️"
+  },
+  {
+    "id": "56",
+    "kavram": "TAKBIR",
+    "ikon": "☝️"
+  },
+  {
+    "id": "80",
+    "kavram": "WAISENRECHT",
+    "ikon": "🤲"
+  },
+  {
+    "id": "49",
+    "kavram": "KORANSTÄNDER",
+    "ikon": "🪵"
+  },
+  {
+    "id": "111",
+    "kavram": "NACHT DER BESTIMMUNG",
+    "ikon": "🌠"
+  },
+  {
+    "id": "146",
+    "kavram": "ISCHRAQ",
+    "ikon": "🌅"
+  },
+  {
+    "id": "85",
+    "kavram": "SPENDEN",
+    "ikon": "🪙"
+  },
+  {
+    "id": "135",
+    "kavram": "SCHARFSINN",
+    "ikon": "💡"
+  },
+  {
+    "id": "42",
+    "kavram": "QIBLA",
+    "ikon": "🧭"
+  },
+  {
+    "id": "127",
+    "kavram": "FESTTAG",
+    "ikon": "🎉"
+  },
+  {
+    "id": "98",
+    "kavram": "MISWAK",
+    "ikon": "🪥"
+  },
+  {
+    "id": "40",
+    "kavram": "HIDSCHRA",
+    "ikon": "🐪"
+  },
+  {
+    "id": "36",
+    "kavram": "IFTAR",
+    "ikon": "🌴"
+  },
+  {
+    "id": "167",
+    "kavram": "FROHE BOTSCHAFT",
+    "ikon": "✨"
+  },
+  {
+    "id": "121",
+    "kavram": "ZAMZAM",
+    "ikon": "💧"
+  },
+  {
+    "id": "29",
+    "kavram": "BESCHEIDENHEIT",
+    "ikon": "🌱"
+  },
+  {
+    "id": "72",
+    "kavram": "TOLERANZ",
+    "ikon": "🤝"
+  },
+  {
+    "id": "170",
+    "kavram": "KAUTHAR",
+    "ikon": "🌊"
+  },
+  {
+    "id": "41",
+    "kavram": "RAWDA",
+    "ikon": "🌺"
+  },
+  {
+    "id": "178",
+    "kavram": "HUDAYBIYA",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "53",
+    "kavram": "MINBAR",
+    "ikon": "🪜"
+  },
+  {
+    "id": "54",
+    "kavram": "KANDIL-NACHT",
+    "ikon": "🏮"
+  },
+  {
+    "id": "94",
+    "kavram": "QIYAM",
+    "ikon": "🧍"
+  },
+  {
+    "id": "125",
+    "kavram": "IHRAM",
+    "ikon": "🏳️"
+  },
+  {
+    "id": "142",
+    "kavram": "KALLIGRAFIE",
+    "ikon": "✒️"
+  },
+  {
+    "id": "35",
+    "kavram": "ILMIHAL",
+    "ikon": "📚"
+  },
+  {
+    "id": "172",
+    "kavram": "EUPHRAT",
+    "ikon": "🌊"
+  },
+  {
+    "id": "26",
+    "kavram": "SUNNA",
+    "ikon": "🌟"
+  },
+  {
+    "id": "95",
+    "kavram": "RUKU",
+    "ikon": "🙇"
+  },
+  {
+    "id": "139",
+    "kavram": "ERKENNTNIS",
+    "ikon": "🦉"
+  },
+  {
+    "id": "24",
+    "kavram": "HADSCH",
+    "ikon": "⛺"
+  },
+  {
+    "id": "86",
+    "kavram": "DHIKR",
+    "ikon": "📿"
+  },
+  {
+    "id": "163",
+    "kavram": "GUTE VERMUTUNG",
+    "ikon": "💭"
+  },
+  {
+    "id": "141",
+    "kavram": "BUCHMALEREI",
+    "ikon": "🖌️"
+  },
+  {
+    "id": "160",
+    "kavram": "LOYALITÄT",
+    "ikon": "🔑"
+  },
+  {
+    "id": "89",
+    "kavram": "MUKABELE",
+    "ikon": "🕌"
+  },
+  {
+    "id": "23",
+    "kavram": "ZAKAT",
+    "ikon": "🎁"
+  },
+  {
+    "id": "57",
+    "kavram": "TASBIH",
+    "ikon": "📿"
+  },
+  {
+    "id": "62",
+    "kavram": "BARMHERZIGKEIT",
+    "ikon": "🌧️"
+  },
+  {
+    "id": "75",
+    "kavram": "LÄCHELN",
+    "ikon": "😊"
+  },
+  {
+    "id": "28",
+    "kavram": "GROSSZÜGIGKEIT",
+    "ikon": "🌊"
+  },
+  {
+    "id": "47",
+    "kavram": "TADSCHWID",
+    "ikon": "📖"
+  },
+  {
+    "id": "104",
+    "kavram": "MAHYA",
+    "ikon": "✨"
+  },
+  {
+    "id": "3",
+    "kavram": "GEDULD",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "9",
+    "kavram": "GERECHTIGKEIT",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "168",
+    "kavram": "AUFRICHTIGE REUE",
+    "ikon": "💧"
+  },
+  {
+    "id": "88",
+    "kavram": "CHATM",
+    "ikon": "📖"
+  },
+  {
+    "id": "6",
+    "kavram": "GOTTESVERTRAUEN",
+    "ikon": "🧭"
+  },
+  {
+    "id": "81",
+    "kavram": "RECHT DER MENSCHEN",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "171",
+    "kavram": "PARADIES",
+    "ikon": "🌴"
+  },
+  {
+    "id": "12",
+    "kavram": "WEISHEIT",
+    "ikon": "📜"
+  },
+  {
+    "id": "119",
+    "kavram": "MUHADSCHIR",
+    "ikon": "🧳"
+  },
+  {
+    "id": "179",
+    "kavram": "EROBERN",
+    "ikon": "🚩"
+  },
+  {
+    "id": "74",
+    "kavram": "GUTES WORT",
+    "ikon": "💬"
+  },
+  {
+    "id": "120",
+    "kavram": "KAABA",
+    "ikon": "🕋"
+  },
+  {
+    "id": "83",
+    "kavram": "SPARSAMKEIT",
+    "ikon": "💧"
+  },
+  {
+    "id": "118",
+    "kavram": "ANSAR",
+    "ikon": "🤗"
+  },
+  {
+    "id": "175",
+    "kavram": "HÖHLE HIRA",
+    "ikon": "🏔️"
+  },
+  {
+    "id": "19",
+    "kavram": "SADAQA",
+    "ikon": "🪙"
+  },
+  {
+    "id": "174",
+    "kavram": "QUBA",
+    "ikon": "🕌"
+  },
+  {
+    "id": "77",
+    "kavram": "VERWANDTSCHAFTSPFLEGE",
+    "ikon": "🏡"
+  },
+  {
+    "id": "13",
+    "kavram": "LIEBE",
+    "ikon": "❤️"
+  },
+  {
+    "id": "2",
+    "kavram": "DANKBARKEIT",
+    "ikon": "🌿"
+  },
+  {
+    "id": "165",
+    "kavram": "EHRLICHKEIT",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "7",
+    "kavram": "AUFRICHTIGKEIT",
+    "ikon": "💎"
+  },
+  {
+    "id": "66",
+    "kavram": "FROHE KUNDE",
+    "ikon": "🌟"
+  },
+  {
+    "id": "150",
+    "kavram": "WOHLBEFINDEN",
+    "ikon": "💚"
+  },
+  {
+    "id": "181",
+    "kavram": "SÜLEYMANIYE",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "158",
+    "kavram": "HÖFLICHKEIT",
+    "ikon": "🌷"
+  },
+  {
+    "id": "16",
+    "kavram": "SEGEN",
+    "ikon": "🌾"
+  },
+  {
+    "id": "151",
+    "kavram": "GELASSENHEIT",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "169",
+    "kavram": "WAAGE",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "27",
+    "kavram": "ANSTAND",
+    "ikon": "🪷"
+  },
+  {
+    "id": "65",
+    "kavram": "ISTIGHFAR",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "108",
+    "kavram": "TARAWIH",
+    "ikon": "🏮"
+  },
+  {
+    "id": "21",
+    "kavram": "GEBET",
+    "ikon": "🕋"
+  },
+  {
+    "id": "58",
+    "kavram": "FÜRSPRACHE",
+    "ikon": "🤍"
+  },
+  {
+    "id": "176",
+    "kavram": "HÖHLE THAWR",
+    "ikon": "🕳️"
+  },
+  {
+    "id": "124",
+    "kavram": "TAWAF",
+    "ikon": "🔄"
+  },
+  {
+    "id": "138",
+    "kavram": "WISSEN",
+    "ikon": "📚"
+  },
+  {
+    "id": "164",
+    "kavram": "OPFERBEREITSCHAFT",
+    "ikon": "❤️"
+  },
+  {
+    "id": "37",
+    "kavram": "SUHUR",
+    "ikon": "🕯️"
+  },
+  {
+    "id": "92",
+    "kavram": "HIFZ",
+    "ikon": "💎"
+  },
+  {
+    "id": "61",
+    "kavram": "BRÜDERLICHKEIT",
+    "ikon": "🤝"
+  },
+  {
+    "id": "4",
+    "kavram": "GOTTESFURCHT",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "43",
+    "kavram": "BARAT-NACHT",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "5",
+    "kavram": "IHSAN",
+    "ikon": "✨"
+  },
+  {
+    "id": "8",
+    "kavram": "SCHAMGEFÜHL",
+    "ikon": "🌸"
+  },
+  {
+    "id": "22",
+    "kavram": "FASTEN",
+    "ikon": "🌅"
+  },
+  {
+    "id": "18",
+    "kavram": "FRIEDENSGRUSS",
+    "ikon": "🌙"
+  },
+  {
+    "id": "10",
+    "kavram": "MITGEFÜHL",
+    "ikon": "💚"
+  },
+  {
+    "id": "129",
+    "kavram": "LOBPREIS",
+    "ikon": "🙌"
+  },
+  {
+    "id": "133",
+    "kavram": "WAHRHAFTIGKEIT",
+    "ikon": "💎"
+  },
+  {
+    "id": "68",
+    "kavram": "KEUSCHHEIT",
+    "ikon": "🤍"
+  },
+  {
+    "id": "143",
+    "kavram": "MORGENGRAUEN",
+    "ikon": "🌄"
+  },
+  {
+    "id": "145",
+    "kavram": "TAHADSCHUD",
+    "ikon": "🌃"
+  },
+  {
+    "id": "153",
+    "kavram": "ABSICHT",
+    "ikon": "🎯"
+  },
+  {
+    "id": "134",
+    "kavram": "REINHEIT",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "44",
+    "kavram": "RAGHAIB",
+    "ikon": "🌟"
+  },
+  {
+    "id": "17",
+    "kavram": "GASTFREUNDSCHAFT",
+    "ikon": "🍵"
+  },
+  {
+    "id": "123",
+    "kavram": "SA'Y",
+    "ikon": "🚶"
+  },
+  {
+    "id": "82",
+    "kavram": "HALAL-UNTERHALT",
+    "ikon": "🍞"
+  },
+  {
+    "id": "33",
+    "kavram": "MORGENFRÜHE",
+    "ikon": "🌠"
+  },
+  {
+    "id": "20",
+    "kavram": "BITTGEBET",
+    "ikon": "📿"
+  },
+  {
+    "id": "91",
+    "kavram": "TAFSIR",
+    "ikon": "📜"
+  }
+]

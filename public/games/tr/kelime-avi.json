@@ -1,0 +1,761 @@
+[
+  {
+    "id": "t69",
+    "tema": "Aile ve Edep",
+    "kelimeler": [
+      "NİKAH",
+      "SILARAHİM",
+      "KOMŞU",
+      "MİSAFİR",
+      "SELAM"
+    ]
+  },
+  {
+    "id": "t37",
+    "tema": "Abdest ve Temizlik",
+    "kelimeler": [
+      "ABDEST",
+      "GUSÜL",
+      "TEYEMMÜM",
+      "MESH",
+      "TAHARET"
+    ]
+  },
+  {
+    "id": "t5",
+    "tema": "Dua ve Zikir",
+    "kelimeler": [
+      "RABBİ",
+      "HAMD",
+      "TEKBİR",
+      "SALAT",
+      "AMİN"
+    ]
+  },
+  {
+    "id": "t46",
+    "tema": "Namaz Çeşitleri",
+    "kelimeler": [
+      "TERAVİH",
+      "VİTİR",
+      "KUŞLUK",
+      "TEHECCÜD",
+      "BAYRAM"
+    ]
+  },
+  {
+    "id": "t47",
+    "tema": "Kur'an Kavramları",
+    "kelimeler": [
+      "MUSHAF",
+      "HATİM",
+      "MEAL",
+      "TEFSİR",
+      "TECVİD"
+    ]
+  },
+  {
+    "id": "t21",
+    "tema": "Peygamber Şehirleri",
+    "kelimeler": [
+      "MEKKE",
+      "MEDİNE",
+      "KUDÜS",
+      "ŞAM",
+      "TAİF"
+    ]
+  },
+  {
+    "id": "t57",
+    "tema": "Siyer Gazveleri",
+    "kelimeler": [
+      "BEDİR",
+      "UHUD",
+      "HENDEK",
+      "HAYBER",
+      "TEBÜK"
+    ]
+  },
+  {
+    "id": "t64",
+    "tema": "Fıkıh Hükümleri",
+    "kelimeler": [
+      "FARZ",
+      "VACİP",
+      "SÜNNET",
+      "HELAL",
+      "HARAM"
+    ]
+  },
+  {
+    "id": "t44",
+    "tema": "Cami Mimarisi",
+    "kelimeler": [
+      "MİHRAP",
+      "MİNBER",
+      "MİNARE",
+      "KUBBE",
+      "ŞEREFE"
+    ]
+  },
+  {
+    "id": "t48",
+    "tema": "Hicret ve Medine",
+    "kelimeler": [
+      "HİCRET",
+      "ENSAR",
+      "MUHACİR",
+      "SUFFE",
+      "KUBA"
+    ]
+  },
+  {
+    "id": "t42",
+    "tema": "İslam Sanatları",
+    "kelimeler": [
+      "HAT",
+      "EBRU",
+      "TEZHİP",
+      "ÇİNİ",
+      "MİNYATÜR"
+    ]
+  },
+  {
+    "id": "t50",
+    "tema": "İman Esasları",
+    "kelimeler": [
+      "ALLAH",
+      "MELEK",
+      "KİTAP",
+      "AHİRET",
+      "KADER"
+    ]
+  },
+  {
+    "id": "t13",
+    "tema": "Sahabe İsimleri",
+    "kelimeler": [
+      "ÖMER",
+      "ALİ",
+      "OSMAN",
+      "BİLAL",
+      "HAMZA"
+    ]
+  },
+  {
+    "id": "t35",
+    "tema": "Tasavvuf Kavramları",
+    "kelimeler": [
+      "İHSAN",
+      "ZİKİR",
+      "TEFEKKÜR",
+      "HUŞÜ",
+      "RIZA"
+    ]
+  },
+  {
+    "id": "t61",
+    "tema": "Kudüs ve Haremeyn",
+    "kelimeler": [
+      "KABE",
+      "RAVZA",
+      "AKSA",
+      "HİRA",
+      "SEVR"
+    ]
+  },
+  {
+    "id": "t14",
+    "tema": "Hicri Aylar",
+    "kelimeler": [
+      "RECEP",
+      "ŞABAN",
+      "RAMAZAN",
+      "ŞEVVAL",
+      "MUHARREM"
+    ]
+  },
+  {
+    "id": "t36",
+    "tema": "Ramazan Gelenekleri",
+    "kelimeler": [
+      "TERAVİH",
+      "MUKABELE",
+      "FİTRE",
+      "ORUÇ",
+      "MAHYA"
+    ]
+  },
+  {
+    "id": "t3",
+    "tema": "Sure Adları",
+    "kelimeler": [
+      "YASİN",
+      "RAHMAN",
+      "MÜLK",
+      "NAS",
+      "FELAK"
+    ]
+  },
+  {
+    "id": "t52",
+    "tema": "Anadolu İrfanı",
+    "kelimeler": [
+      "MEVLANA",
+      "YUNUS",
+      "EDEBALİ",
+      "YESEVİ",
+      "AKŞEMS"
+    ]
+  },
+  {
+    "id": "t51",
+    "tema": "Büyük Alimler",
+    "kelimeler": [
+      "GAZALİ",
+      "FARABİ",
+      "BİRUNİ",
+      "HARİZMİ",
+      "CEZERİ"
+    ]
+  },
+  {
+    "id": "t41",
+    "tema": "Peygamber Sıfatları",
+    "kelimeler": [
+      "SIDK",
+      "EMANET",
+      "İSMET",
+      "FETANET",
+      "TEBLİĞ"
+    ]
+  },
+  {
+    "id": "t26",
+    "tema": "Kur'an Sureleri III",
+    "kelimeler": [
+      "FATİHA",
+      "BAKARA",
+      "TEVBE",
+      "YUNUS",
+      "YUSUF"
+    ]
+  },
+  {
+    "id": "t68",
+    "tema": "Zikir ve Tesbih",
+    "kelimeler": [
+      "HAMD",
+      "TEKBİR",
+      "TESBİH",
+      "TEHLİL",
+      "SALAT"
+    ]
+  },
+  {
+    "id": "t63",
+    "tema": "Dini Kaynaklar",
+    "kelimeler": [
+      "KURAN",
+      "SÜNNET",
+      "HADİS",
+      "İCMA",
+      "KIYAS"
+    ]
+  },
+  {
+    "id": "t62",
+    "tema": "Mimar Sinan Eserleri",
+    "kelimeler": [
+      "SELİMİYE",
+      "ŞEHZADE",
+      "MİHRİMAH",
+      "RÜSTEM",
+      "SÜLEYMAN"
+    ]
+  },
+  {
+    "id": "t56",
+    "tema": "Ramazan Geleneği",
+    "kelimeler": [
+      "MAHYA",
+      "MUKABELE",
+      "FİTRE",
+      "İMSAK",
+      "SAHUR"
+    ]
+  },
+  {
+    "id": "t28",
+    "tema": "Peygamberler III",
+    "kelimeler": [
+      "İSMAİL",
+      "İSHAK",
+      "YAKUP",
+      "HARUN",
+      "ZEKERİYA"
+    ]
+  },
+  {
+    "id": "t27",
+    "tema": "Peygamberler II",
+    "kelimeler": [
+      "ADEM",
+      "NUH",
+      "EYYÜB",
+      "SÜLEYMAN",
+      "YUNUS"
+    ]
+  },
+  {
+    "id": "t40",
+    "tema": "Ahiret Kavramları",
+    "kelimeler": [
+      "CENNET",
+      "MİZAN",
+      "SIRAT",
+      "ŞEFAAT",
+      "HESAP"
+    ]
+  },
+  {
+    "id": "t65",
+    "tema": "Dua Vakitleri",
+    "kelimeler": [
+      "SEHER",
+      "CUMA",
+      "İFTAR",
+      "YAĞMUR",
+      "AREFE"
+    ]
+  },
+  {
+    "id": "t24",
+    "tema": "Kandil Geceleri",
+    "kelimeler": [
+      "REGAİB",
+      "MİRAÇ",
+      "BERAT",
+      "KADİR",
+      "MEVLİD"
+    ]
+  },
+  {
+    "id": "t59",
+    "tema": "Kalbin Halleri",
+    "kelimeler": [
+      "HUŞU",
+      "İHLAS",
+      "TAKVA",
+      "TEVEKKÜL",
+      "ŞÜKÜR"
+    ]
+  },
+  {
+    "id": "t60",
+    "tema": "Gönül Zenginliği",
+    "kelimeler": [
+      "KANAAT",
+      "SABIR",
+      "CÖMERT",
+      "İHSAN",
+      "SEVGİ"
+    ]
+  },
+  {
+    "id": "t33",
+    "tema": "Mezhep İmamları",
+    "kelimeler": [
+      "HANEFİ",
+      "MALİKİ",
+      "ŞAFİİ",
+      "HANBEL",
+      "MATURİDİ"
+    ]
+  },
+  {
+    "id": "t9",
+    "tema": "Mekke ve Medine",
+    "kelimeler": [
+      "KABE",
+      "HİRA",
+      "ARAFAT",
+      "SEVR",
+      "KUBA"
+    ]
+  },
+  {
+    "id": "t55",
+    "tema": "Sure İsimleri 3",
+    "kelimeler": [
+      "KEHF",
+      "YUSUF",
+      "MERYEM",
+      "LOKMAN",
+      "FETİH"
+    ]
+  },
+  {
+    "id": "t10",
+    "tema": "Güzel Ahlak",
+    "kelimeler": [
+      "EDEP",
+      "VEFA",
+      "HAYA",
+      "TEVAZU",
+      "İFFET"
+    ]
+  },
+  {
+    "id": "t1",
+    "tema": "Namaz Vakitleri",
+    "kelimeler": [
+      "SABAH",
+      "ÖĞLE",
+      "İKİNDİ",
+      "AKŞAM",
+      "YATSI"
+    ]
+  },
+  {
+    "id": "t11",
+    "tema": "Namaz Rükünleri",
+    "kelimeler": [
+      "KIYAM",
+      "KIRAAT",
+      "RÜKÜ",
+      "SECDE",
+      "TEKBİR"
+    ]
+  },
+  {
+    "id": "t7",
+    "tema": "Mübarek Geceler",
+    "kelimeler": [
+      "KADİR",
+      "MİRAÇ",
+      "BERAT",
+      "REGAİB",
+      "MEVLİD"
+    ]
+  },
+  {
+    "id": "t30",
+    "tema": "İbadet Vakitleri",
+    "kelimeler": [
+      "İMSAK",
+      "İFTAR",
+      "SAHUR",
+      "SEHER",
+      "KUŞLUK"
+    ]
+  },
+  {
+    "id": "t31",
+    "tema": "Dört Büyük Kitap",
+    "kelimeler": [
+      "KURAN",
+      "TEVRAT",
+      "ZEBUR",
+      "İNCİL",
+      "SUHUF"
+    ]
+  },
+  {
+    "id": "t12",
+    "tema": "Kur’an İlimleri",
+    "kelimeler": [
+      "TEFSİR",
+      "TECVİD",
+      "HAFIZ",
+      "SURE",
+      "AYET"
+    ]
+  },
+  {
+    "id": "t20",
+    "tema": "Sünnet Hayat",
+    "kelimeler": [
+      "SELAM",
+      "BESMELE",
+      "MİSVAK",
+      "DUA",
+      "ŞÜKÜR"
+    ]
+  },
+  {
+    "id": "t2",
+    "tema": "Peygamberler",
+    "kelimeler": [
+      "İBRAHİM",
+      "MUSA",
+      "İSA",
+      "YUSUF",
+      "DAVUD"
+    ]
+  },
+  {
+    "id": "t8",
+    "tema": "Ramazan İklimi",
+    "kelimeler": [
+      "SAHUR",
+      "İFTAR",
+      "TERAVİH",
+      "FİTRE",
+      "ORUÇ"
+    ]
+  },
+  {
+    "id": "t18",
+    "tema": "İlahi Kitaplar",
+    "kelimeler": [
+      "KURAN",
+      "TEVRAT",
+      "ZEBUR",
+      "İNCİL",
+      "VAHİY"
+    ]
+  },
+  {
+    "id": "t19",
+    "tema": "Peygamberler 2",
+    "kelimeler": [
+      "NUH",
+      "EYYÜB",
+      "YUNUS",
+      "SÜLEYMAN",
+      "YAKUP"
+    ]
+  },
+  {
+    "id": "t22",
+    "tema": "Cami Bölümleri",
+    "kelimeler": [
+      "MİHRAP",
+      "MİNBER",
+      "KUBBE",
+      "MİNARE",
+      "AVLUSU"
+    ]
+  },
+  {
+    "id": "t43",
+    "tema": "Hac İbadetleri",
+    "kelimeler": [
+      "İHRAM",
+      "TAVAF",
+      "SAY",
+      "VAKFE",
+      "ZEMZEM"
+    ]
+  },
+  {
+    "id": "t23",
+    "tema": "Hac Terimleri",
+    "kelimeler": [
+      "İHRAM",
+      "TAVAF",
+      "VAKFE",
+      "ARAFAT",
+      "MİNA"
+    ]
+  },
+  {
+    "id": "t67",
+    "tema": "Zekât ve Yardım",
+    "kelimeler": [
+      "ZEKAT",
+      "SADAKA",
+      "İNFAK",
+      "ÖŞÜR",
+      "VAKIF"
+    ]
+  },
+  {
+    "id": "t32",
+    "tema": "Siyer Savaşları",
+    "kelimeler": [
+      "BEDİR",
+      "UHUD",
+      "HENDEK",
+      "HAYBER",
+      "HUNEYN"
+    ]
+  },
+  {
+    "id": "t25",
+    "tema": "Kur'an Sureleri II",
+    "kelimeler": [
+      "KADİR",
+      "İHLAS",
+      "KEVSER",
+      "TEBBET",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t39",
+    "tema": "Aile ve Toplum",
+    "kelimeler": [
+      "SEVGİ",
+      "SAYGI",
+      "KOMŞU",
+      "MİSAFİR",
+      "EMANET"
+    ]
+  },
+  {
+    "id": "t54",
+    "tema": "Sure İsimleri 2",
+    "kelimeler": [
+      "FATİHA",
+      "BAKARA",
+      "İHLAS",
+      "KEVSER",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t49",
+    "tema": "Dört Büyük Halife",
+    "kelimeler": [
+      "EBUBEKİR",
+      "ÖMER",
+      "OSMAN",
+      "ALİ",
+      "HALİFE"
+    ]
+  },
+  {
+    "id": "t17",
+    "tema": "Dört Büyük Melek",
+    "kelimeler": [
+      "CEBRAİL",
+      "MİKAİL",
+      "İSRAFİL",
+      "AZRAİL",
+      "MELEK"
+    ]
+  },
+  {
+    "id": "t66",
+    "tema": "Peygamber Dostları",
+    "kelimeler": [
+      "HAMZA",
+      "BİLAL",
+      "SELMAN",
+      "MUAZ",
+      "HALİD"
+    ]
+  },
+  {
+    "id": "t16",
+    "tema": "İyilik ve Yardım",
+    "kelimeler": [
+      "SADAKA",
+      "İNFAK",
+      "ZEKAT",
+      "İKRAM",
+      "HAYIR"
+    ]
+  },
+  {
+    "id": "t58",
+    "tema": "Kıssa Peygamberleri",
+    "kelimeler": [
+      "ADEM",
+      "İDRİS",
+      "HUD",
+      "SALİH",
+      "ŞUAYB"
+    ]
+  },
+  {
+    "id": "t15",
+    "tema": "Mescid Bölümleri",
+    "kelimeler": [
+      "MİHRAP",
+      "MİNBER",
+      "MİNARE",
+      "KUBBE",
+      "AVLU"
+    ]
+  },
+  {
+    "id": "t45",
+    "tema": "Güzel Ahlak 2",
+    "kelimeler": [
+      "TEVAZU",
+      "İFFET",
+      "ADALET",
+      "MERHAMET",
+      "VEFA"
+    ]
+  },
+  {
+    "id": "t6",
+    "tema": "İslam’ın Şartları",
+    "kelimeler": [
+      "NAMAZ",
+      "ORUÇ",
+      "ZEKAT",
+      "HAC",
+      "ŞEHADET"
+    ]
+  },
+  {
+    "id": "t29",
+    "tema": "Güzel Ahlak II",
+    "kelimeler": [
+      "TEVAZU",
+      "VEFA",
+      "CÖMERT",
+      "ADALET",
+      "HAYA"
+    ]
+  },
+  {
+    "id": "t70",
+    "tema": "Kıyamet ve Ahiret",
+    "kelimeler": [
+      "MİZAN",
+      "SIRAT",
+      "HAŞİR",
+      "CENNET",
+      "KEVSER"
+    ]
+  },
+  {
+    "id": "t38",
+    "tema": "Zikir İfadeleri",
+    "kelimeler": [
+      "BESMELE",
+      "HAMD",
+      "TEKBİR",
+      "TEHLİL",
+      "SALAVAT"
+    ]
+  },
+  {
+    "id": "t4",
+    "tema": "İslami Kavramlar",
+    "kelimeler": [
+      "TAKVA",
+      "İMAN",
+      "İHSAN",
+      "SABIR",
+      "ŞÜKÜR"
+    ]
+  },
+  {
+    "id": "t34",
+    "tema": "İslam Bilginleri",
+    "kelimeler": [
+      "BUHARİ",
+      "MÜSLİM",
+      "GAZALİ",
+      "BİRUNİ",
+      "İBNSİNA"
+    ]
+  }
+]

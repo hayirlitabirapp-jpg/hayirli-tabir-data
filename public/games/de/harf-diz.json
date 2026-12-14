@@ -1,0 +1,762 @@
+[
+  {
+    "kelime": "MISWAK",
+    "ipucu": "Traditionelles Zahnholz, das der Prophet (s) sorgfältig nutzte"
+  },
+  {
+    "kelime": "EBRU",
+    "ipucu": "Traditionelle islamische Marmorierkunst auf Wasser"
+  },
+  {
+    "kelime": "IDSCHAZA",
+    "ipucu": "Befähigungsnachweis oder Lehrbefugnis in Wissenschaft oder Kunst"
+  },
+  {
+    "kelime": "QUNUT",
+    "ipucu": "Bittgebet in der dritten Rak'a des Witr-Gebets"
+  },
+  {
+    "kelime": "TABUK",
+    "ipucu": "Der letzte Feldzug unter Führung des Propheten (s)"
+  },
+  {
+    "kelime": "UMRA",
+    "ipucu": "Freiwillige Pilgerfahrt zur Kaaba zu jeder Jahreszeit"
+  },
+  {
+    "kelime": "ISMAIL",
+    "ipucu": "Prophet, der mit seinem Vater Ibrahim die Kaaba errichtete"
+  },
+  {
+    "kelime": "IHRAM",
+    "ipucu": "Nahtloses Pilgergewand ab dem Miqat bei Hadsch und Umra"
+  },
+  {
+    "kelime": "DSCHAMAA",
+    "ipucu": "Gemeinschaft, die zusammen das Gebet verrichtet"
+  },
+  {
+    "kelime": "DUHA",
+    "ipucu": "Freiwilliges Dankgebet am Vormittag nach Sonnenaufgang"
+  },
+  {
+    "kelime": "MIKAIL",
+    "ipucu": "Großer Engel für Naturvorgänge und Verteilung der Versorgung"
+  },
+  {
+    "kelime": "AMIN",
+    "ipucu": "Wort am Ende des Bittgebets mit der Bedeutung ‚Erhöre es‘"
+  },
+  {
+    "kelime": "ABSCHIED",
+    "ipucu": "Letzte Hadsch und Predigt des Propheten im Jahr 632"
+  },
+  {
+    "kelime": "KALAM",
+    "ipucu": "Islamische Disziplin der Glaubenslehre und Theologie"
+  },
+  {
+    "kelime": "MUEZZIN",
+    "ipucu": "Person, die den Gebetsruf Adhan und Iqama spricht"
+  },
+  {
+    "kelime": "TAZHIB",
+    "ipucu": "Kunst der Buch- und Tafelverzierung mit Blattgold"
+  },
+  {
+    "kelime": "SADAQA",
+    "ipucu": "Freiwillige Spende um Allahs willen"
+  },
+  {
+    "kelime": "MUQADDIMA",
+    "ipucu": "Berühmtes Werk Ibn Chalduns über Geschichte und Gesellschaft"
+  },
+  {
+    "kelime": "MUSHAF",
+    "ipucu": "Gebundene schriftliche Ausgabe des Edlen Korans"
+  },
+  {
+    "kelime": "SCHUKR",
+    "ipucu": "Dankbarkeit gegenüber Allah für Seine Gaben"
+  },
+  {
+    "kelime": "ISRAFIL",
+    "ipucu": "Großer Engel, der die Posaune zur Auferstehung bläst"
+  },
+  {
+    "kelime": "DAWUD",
+    "ipucu": "Prophet, dem der Zabur gegeben wurde und dem Eisen weich wurde"
+  },
+  {
+    "kelime": "THAWR",
+    "ipucu": "Höhle, in der der Prophet und Abu Bakr bei der Hidschra Schutz fanden"
+  },
+  {
+    "kelime": "SABIL",
+    "ipucu": "Wohltätiger Trinkbrunnen mit kostenlosem Wasser für Passanten"
+  },
+  {
+    "kelime": "MUMIN",
+    "ipucu": "Aufrichtig Glaubender und vertrauenswürdiger Mensch"
+  },
+  {
+    "kelime": "MUQABALA",
+    "ipucu": "Ramadan-Tradition des gemeinsamen Koranlesens und Mitlesens"
+  },
+  {
+    "kelime": "RAHMA",
+    "ipucu": "Allahs grenzenlose Barmherzigkeit gegenüber aller Schöpfung"
+  },
+  {
+    "kelime": "MEDINA",
+    "ipucu": "Ziel der Hidschra, Stadt des Propheten"
+  },
+  {
+    "kelime": "WUQUF",
+    "ipucu": "Verweilen in Arafat als Pflichtteil der Hadsch"
+  },
+  {
+    "kelime": "SAFAR",
+    "ipucu": "Reisezustand, bei dem 4-Rak'at-Fard-Gebete auf 2 gekürzt werden"
+  },
+  {
+    "kelime": "ISTIGHFAR",
+    "ipucu": "Bitte an Allah um Vergebung der Sünden"
+  },
+  {
+    "kelime": "ARAFAT",
+    "ipucu": "Gesegnete Ebene des Wuquf während der Hadsch"
+  },
+  {
+    "kelime": "DHIKR",
+    "ipucu": "Gedenken Allahs mit Herz und Zunge"
+  },
+  {
+    "kelime": "MUZDALIFA",
+    "ipucu": "Ort zwischen Arafat und Mina für den Aufenthalt der Pilger"
+  },
+  {
+    "kelime": "SUNNA",
+    "ipucu": "Weg, Lehre und Vorbild des Propheten Muhammad (s)"
+  },
+  {
+    "kelime": "PROPHET",
+    "ipucu": "Von Allah erwählter Gesandter zur Rechtleitung der Menschen"
+  },
+  {
+    "kelime": "HUDAYBIYA",
+    "ipucu": "Friedensvertrag von 628, der die Verbreitung des Islams förderte"
+  },
+  {
+    "kelime": "UHUD",
+    "ipucu": "Schlacht mit dem Bogenschützenhügel und dem Märtyrertod Hamzas"
+  },
+  {
+    "kelime": "SALAT",
+    "ipucu": "Fünfmal tägliches Pflichtgebet"
+  },
+  {
+    "kelime": "KAHF",
+    "ipucu": "Sure der Höhlengefährten, besonders für freitags empfohlen"
+  },
+  {
+    "kelime": "NISAB",
+    "ipucu": "Mindestvermögensgrenze für die Zakat-Pflicht"
+  },
+  {
+    "kelime": "CHAYBAR",
+    "ipucu": "Festung, bei deren Eroberung Ali großen Mut zeigte"
+  },
+  {
+    "kelime": "TAHADSCHUD",
+    "ipucu": "Freiwilliges Nachtgebet nach dem Aufwachen"
+  },
+  {
+    "kelime": "MAWLID",
+    "ipucu": "Nacht zum Gedenken an die Geburt des Propheten (s)"
+  },
+  {
+    "kelime": "TAHIYYAT",
+    "ipucu": "Gruß- und Bekenntnisgebet im Sitzen des Gebets"
+  },
+  {
+    "kelime": "ANSAR",
+    "ipucu": "Muslime von Medina, die die Muhadschirun aufnahmen"
+  },
+  {
+    "kelime": "QADAR",
+    "ipucu": "Allahs ewiges Wissen und Vorherbestimmung aller Dinge"
+  },
+  {
+    "kelime": "SCHAWT",
+    "ipucu": "Eine einzelne der sieben Umrundungen um die Kaaba"
+  },
+  {
+    "kelime": "SCHURA",
+    "ipucu": "Beratung mit Sachkundigen vor wichtigen Entscheidungen"
+  },
+  {
+    "kelime": "SABR",
+    "ipucu": "Geduld und Standhaftigkeit in Prüfungen"
+  },
+  {
+    "kelime": "HADSCH",
+    "ipucu": "Pilgerfahrt nach Mekka im Monat Dhul-Hiddscha"
+  },
+  {
+    "kelime": "BASMALA",
+    "ipucu": "Ausspruch ‚Bismillah‘ zu Beginn jeder guten Tat"
+  },
+  {
+    "kelime": "IMSAK",
+    "ipucu": "Morgendämmerung als Beginn des täglichen Fastens"
+  },
+  {
+    "kelime": "THAWAB",
+    "ipucu": "Geistlicher Lohn bei Allah für gute Taten"
+  },
+  {
+    "kelime": "DSCHUZ",
+    "ipucu": "Einer der 30 gleich großen Abschnitte des Edlen Korans"
+  },
+  {
+    "kelime": "WAZ",
+    "ipucu": "Religiöse und moralische Ermahnung an die Gemeinde"
+  },
+  {
+    "kelime": "RUKU",
+    "ipucu": "Verbeugung im Gebet mit den Händen auf den Knien"
+  },
+  {
+    "kelime": "WUDU",
+    "ipucu": "Geistliche und körperliche Gebetswaschung"
+  },
+  {
+    "kelime": "WAHY",
+    "ipucu": "Göttliche Offenbarung an die Propheten"
+  },
+  {
+    "kelime": "MIRADSCH",
+    "ipucu": "Wundersame Himmelfahrt des Propheten (s)"
+  },
+  {
+    "kelime": "HIDAYA",
+    "ipucu": "Rechtleitung durch Allah zum wahren Weg"
+  },
+  {
+    "kelime": "CHANDAQ",
+    "ipucu": "Grabenschlacht auf Vorschlag von Salman al-Farisi"
+  },
+  {
+    "kelime": "HAMD",
+    "ipucu": "Bekenntnis, dass alles Lob und Dank allein Allah gebührt"
+  },
+  {
+    "kelime": "GHUSL",
+    "ipucu": "Ganzkörperwaschung zur rituellen Reinheit"
+  },
+  {
+    "kelime": "FALAQ",
+    "ipucu": "Schutzsure, die Zuflucht beim Herrn des Morgengrauens sucht"
+  },
+  {
+    "kelime": "CHUSCHU",
+    "ipucu": "Tiefe Ehrfurcht und Sammlung des Herzens im Gebet"
+  },
+  {
+    "kelime": "IMAN",
+    "ipucu": "Aufrichtiger Glaube an Allah, Seine Einheit und Offenbarung"
+  },
+  {
+    "kelime": "DSCHIBRIL",
+    "ipucu": "Großer Engel der Offenbarungsübermittlung"
+  },
+  {
+    "kelime": "SULAYMAN",
+    "ipucu": "Prophet, der die Sprache der Vögel und Ameisen verstand"
+  },
+  {
+    "kelime": "HUSNUZAN",
+    "ipucu": "Gute Annahme und wohlwollendes Denken über andere"
+  },
+  {
+    "kelime": "MUSA",
+    "ipucu": "Meistgenannter Prophet im Koran mit dem Titel Kalimullah"
+  },
+  {
+    "kelime": "IHSAN",
+    "ipucu": "Vortrefflichkeit im Gottesdienst, als sähe man Allah"
+  },
+  {
+    "kelime": "WAQF",
+    "ipucu": "Dauerhafte wohltätige Stiftung um Allahs willen"
+  },
+  {
+    "kelime": "QURBAN",
+    "ipucu": "Opfertier im Monat Dhul-Hiddscha um Allahs willen"
+  },
+  {
+    "kelime": "ADHAN",
+    "ipucu": "Gebetsruf zum Eintritt der Gebetszeit"
+  },
+  {
+    "kelime": "IQAMA",
+    "ipucu": "Zweiter Ruf unmittelbar vor Beginn des Pflichtgebets"
+  },
+  {
+    "kelime": "MAAL",
+    "ipucu": "Sinngemäße Übertragung der Koranbedeutung in eine andere Sprache"
+  },
+  {
+    "kelime": "QIBLA",
+    "ipucu": "Gebetsrichtung hin zur Kaaba"
+  },
+  {
+    "kelime": "YASIN",
+    "ipucu": "Sure, die in Hadithen als ‚Herz des Korans‘ bezeichnet wird"
+  },
+  {
+    "kelime": "RAHLE",
+    "ipucu": "Klappbarer Holzständer zum Lesen des Korans"
+  },
+  {
+    "kelime": "MAHYA",
+    "ipucu": "Leuchtschrift zwischen zwei Minaretten im Ramadan"
+  },
+  {
+    "kelime": "ISRAF",
+    "ipucu": "Verbotene Verschwendung von Gaben ohne Maß"
+  },
+  {
+    "kelime": "USCHR",
+    "ipucu": "Zakat-Abgabe auf landwirtschaftliche Erträge"
+  },
+  {
+    "kelime": "IMAM",
+    "ipucu": "Vorbeter, der die Gemeinde im Gebet leitet"
+  },
+  {
+    "kelime": "TAQWA",
+    "ipucu": "Gottesbewusstsein zum Schutz vor Verbotenem"
+  },
+  {
+    "kelime": "MINBAR",
+    "ipucu": "Stufenkanzel für die Freitags- und Festtagspredigt"
+  },
+  {
+    "kelime": "BARAT",
+    "ipucu": "Nacht der Vergebung am 15. Scha'ban"
+  },
+  {
+    "kelime": "DUA",
+    "ipucu": "Aufrichtiges Bittgebet des Dieners zu seinem Herrn"
+  },
+  {
+    "kelime": "HIDSCHRA",
+    "ipucu": "Gesegnete Auswanderung von Mekka nach Medina"
+  },
+  {
+    "kelime": "ASCHURA",
+    "ipucu": "10. Tag des Muharram und die traditionelle Speise"
+  },
+  {
+    "kelime": "SAHW",
+    "ipucu": "Niederwerfung zur Korrektur eines Versehens im Gebet"
+  },
+  {
+    "kelime": "QISSA",
+    "ipucu": "Wahre Prophetengeschichte im Koran als Lehre"
+  },
+  {
+    "kelime": "SALAWAT",
+    "ipucu": "Segens- und Friedensgruß für den Propheten (s)"
+  },
+  {
+    "kelime": "ZAKARIYYA",
+    "ipucu": "Vater des Propheten Yahya und Vormund Maryams"
+  },
+  {
+    "kelime": "LAECHELN",
+    "ipucu": "Freundlicher Ausdruck, der im Hadith als Sadaqa gilt"
+  },
+  {
+    "kelime": "FITRA",
+    "ipucu": "Pflichtspende im Ramadan vor dem Festgebet"
+  },
+  {
+    "kelime": "ADAB",
+    "ipucu": "Gutes Benehmen, Feingefühl und Höflichkeit"
+  },
+  {
+    "kelime": "VERBEUGUNG",
+    "ipucu": "Gebetshaltung mit den Händen auf den Knien"
+  },
+  {
+    "kelime": "CHATM",
+    "ipucu": "Vollständiges Durchlesen des Edlen Korans"
+  },
+  {
+    "kelime": "RAGHAIB",
+    "ipucu": "Gesegnete Nacht zu Beginn der Drei Heiligen Monate"
+  },
+  {
+    "kelime": "QIYAM",
+    "ipucu": "Aufrechtes Stehen im Gebet"
+  },
+  {
+    "kelime": "HAFIZ",
+    "ipucu": "Mensch, der den gesamten Edlen Koran auswendig kennt"
+  },
+  {
+    "kelime": "FIQH",
+    "ipucu": "Islamische Rechtswissenschaft für Gottesdienst und Alltag"
+  },
+  {
+    "kelime": "GNADE",
+    "ipucu": "Barmherzigkeit und Mitgefühl gegenüber allen Geschöpfen"
+  },
+  {
+    "kelime": "ARAFA",
+    "ipucu": "Tag vor dem Fest (9. Dhul-Hiddscha / letzter Ramadantag)"
+  },
+  {
+    "kelime": "ZAMZAM",
+    "ipucu": "Gesegnete Quelle neben der Kaaba für Hadschar und Isma'il"
+  },
+  {
+    "kelime": "TAYAMMUM",
+    "ipucu": "Trockenreinigung mit reiner Erde bei Wassermangel"
+  },
+  {
+    "kelime": "ISTICHARA",
+    "ipucu": "Gebet zur Bitte um Allahs Führung bei einer Entscheidung"
+  },
+  {
+    "kelime": "SUDSCHUD",
+    "ipucu": "Niederwerfung mit der Stirn auf dem Boden als größte Nähe zu Allah"
+  },
+  {
+    "kelime": "MINARETT",
+    "ipucu": "Hoher Turm einer Moschee für den Gebetsruf"
+  },
+  {
+    "kelime": "SCHADIRWAN",
+    "ipucu": "Waschbrunnen mit vielen Hähnen im Moscheehof"
+  },
+  {
+    "kelime": "MOSCHEE",
+    "ipucu": "Gotteshaus für das gemeinsame Gebet"
+  },
+  {
+    "kelime": "KUPPEL",
+    "ipucu": "Halbkugelförmiges Dach über einer Moschee"
+  },
+  {
+    "kelime": "SALAM",
+    "ipucu": "Friedensgruß unter Gläubigen"
+  },
+  {
+    "kelime": "QUBA",
+    "ipucu": "Erste auf Gottesfurcht gegründete Moschee der Geschichte"
+  },
+  {
+    "kelime": "ICHLAS",
+    "ipucu": "Aufrichtigkeit im Gottesdienst und Name der 112. Sure"
+  },
+  {
+    "kelime": "SCHEREFE",
+    "ipucu": "Balkon am Minarett für den Gebetsruf"
+  },
+  {
+    "kelime": "SILA",
+    "ipucu": "Pflege und Besuch der Verwandtschaftsbande"
+  },
+  {
+    "kelime": "HAYA",
+    "ipucu": "Schamhaftigkeit und feiner Zweig des Glaubens"
+  },
+  {
+    "kelime": "ADALA",
+    "ipucu": "Gerechtigkeit, Maß und Ausgewogenheit"
+  },
+  {
+    "kelime": "YUSUF",
+    "ipucu": "Prophet und Sure, genannt ‚die schönste der Geschichten‘"
+  },
+  {
+    "kelime": "MUHADSCHIR",
+    "ipucu": "Gefährte, der für seinen Glauben von Mekka nach Medina auswanderte"
+  },
+  {
+    "kelime": "TREUE",
+    "ipucu": "Verlässlichkeit gegenüber Versprechen und Freundschaft"
+  },
+  {
+    "kelime": "SCHAFAA",
+    "ipucu": "Fürsprache im Jenseits um Vergebung"
+  },
+  {
+    "kelime": "TAWAF",
+    "ipucu": "Siebenmalige Umrundung der Kaaba"
+  },
+  {
+    "kelime": "ACHIRA",
+    "ipucu": "Ewiges Leben nach dem Diesseits"
+  },
+  {
+    "kelime": "QADR",
+    "ipucu": "Nacht der Bestimmung, besser als tausend Monate"
+  },
+  {
+    "kelime": "QIYAS",
+    "ipucu": "Analogieschluss im islamischen Recht (Fiqh)"
+  },
+  {
+    "kelime": "MULK",
+    "ipucu": "30-Verse-Sure, empfohlen für jede Nacht vor dem Schlafen"
+  },
+  {
+    "kelime": "TASCHRIQ",
+    "ipucu": "Takbire nach Pflichtgebeten an den Opferfesttagen"
+  },
+  {
+    "kelime": "KORAN",
+    "ipucu": "Die letzte göttliche Offenbarungsschrift"
+  },
+  {
+    "kelime": "MEKKA",
+    "ipucu": "Gesegnete Stadt, in der die Kaaba steht"
+  },
+  {
+    "kelime": "HIKMA",
+    "ipucu": "Weisheit und tiefes Verständnis der Dinge"
+  },
+  {
+    "kelime": "SIRA",
+    "ipucu": "Wissenschaft über das Leben des Propheten (s)"
+  },
+  {
+    "kelime": "ZAKAT",
+    "ipucu": "Pflichtabgabe vom Vermögen an Bedürftige"
+  },
+  {
+    "kelime": "MIHRAB",
+    "ipucu": "Gebetsnische, die die Qibla anzeigt"
+  },
+  {
+    "kelime": "QIRAA",
+    "ipucu": "Regelgerechte, schöne Rezitation des Korans"
+  },
+  {
+    "kelime": "GROSSMUT",
+    "ipucu": "Tugend des freudigen Teilens mit anderen"
+  },
+  {
+    "kelime": "SAHIH",
+    "ipucu": "Authentischer Hadith mit verlässlicher Überliefererkette"
+  },
+  {
+    "kelime": "IFTAR",
+    "ipucu": "Fastenbrechen beim Abendgebet"
+  },
+  {
+    "kelime": "RAWDA",
+    "ipucu": "Paradiesgarten zwischen Prophetengrab und Minbar"
+  },
+  {
+    "kelime": "AQSA",
+    "ipucu": "Gesegnete Moschee in Jerusalem, unsere erste Qibla"
+  },
+  {
+    "kelime": "BARAKA",
+    "ipucu": "Göttlicher Segen, der Gutes mehrt und erhält"
+  },
+  {
+    "kelime": "HIRA",
+    "ipucu": "Höhle auf dem Berg Nur, Ort der ersten Offenbarung"
+  },
+  {
+    "kelime": "MAGHFIRA",
+    "ipucu": "Allahs Vergebung und Bedeckung der Sünden"
+  },
+  {
+    "kelime": "AQIQA",
+    "ipucu": "Dankopfer anlässlich der Geburt eines Kindes"
+  },
+  {
+    "kelime": "FASTEN",
+    "ipucu": "Pflichtgottesdienst im Monat Ramadan"
+  },
+  {
+    "kelime": "FITR",
+    "ipucu": "Pflichtspende vor dem Ramadan-Festgebet"
+  },
+  {
+    "kelime": "TAKBIR",
+    "ipucu": "Ausruf ‚Allahu Akbar‘ zur Verherrlichung Allahs"
+  },
+  {
+    "kelime": "JERUSALEM",
+    "ipucu": "Stadt der Al-Aqsa-Moschee, unserer ersten Qibla"
+  },
+  {
+    "kelime": "ISCHRAQ",
+    "ipucu": "Freiwilliges Gebet etwa 30 Minuten nach Sonnenaufgang"
+  },
+  {
+    "kelime": "YUNUS",
+    "ipucu": "Prophet, der durch sein Bittgebet im Fischbauch gerettet wurde"
+  },
+  {
+    "kelime": "FATWA",
+    "ipucu": "Religiöses Rechtsgutachten eines Gelehrten"
+  },
+  {
+    "kelime": "SUFFA",
+    "ipucu": "Lernbereich der mittellosen Gefährten in der Prophetenmoschee"
+  },
+  {
+    "kelime": "SAHABA",
+    "ipucu": "Gefährten, die den Propheten sahen und an ihn glaubten"
+  },
+  {
+    "kelime": "SAHUR",
+    "ipucu": "Mahlzeit vor der Morgendämmerung vor Beginn des Fastens"
+  },
+  {
+    "kelime": "ISLAM",
+    "ipucu": "Religion des Friedens und der Hingabe an Allah"
+  },
+  {
+    "kelime": "TAFSIR",
+    "ipucu": "Wissenschaft der Koranauslegung"
+  },
+  {
+    "kelime": "FIRASA",
+    "ipucu": "Feiner Scharfsinn und geistige Einsicht"
+  },
+  {
+    "kelime": "KAABA",
+    "ipucu": "Heiliges Haus, zu dem sich Muslime im Gebet wenden"
+  },
+  {
+    "kelime": "TASBIH",
+    "ipucu": "Lobpreisung Allahs mit der Gebetskette"
+  },
+  {
+    "kelime": "HADITH",
+    "ipucu": "Überlieferte Aussprüche des Propheten (s)"
+  },
+  {
+    "kelime": "TAWAKKUL",
+    "ipucu": "Mittel ergreifen und das Ergebnis Allah anvertrauen"
+  },
+  {
+    "kelime": "CHUTBA",
+    "ipucu": "Predigt des Imams am Freitag oder an Festtagen"
+  },
+  {
+    "kelime": "FIDYA",
+    "ipucu": "Ersatzleistung für Fastenunfähige durch Alter oder Krankheit"
+  },
+  {
+    "kelime": "AYYUB",
+    "ipucu": "Prophet als Sinnbild der Geduld in schwerer Prüfung"
+  },
+  {
+    "kelime": "ENGEL",
+    "ipucu": "Aus Licht erschaffenes, gehorsames Wesen"
+  },
+  {
+    "kelime": "AYA",
+    "ipucu": "Einzelner Vers einer Koransure"
+  },
+  {
+    "kelime": "DSCHANNA",
+    "ipucu": "Paradies als ewiger Lohn für die Gläubigen"
+  },
+  {
+    "kelime": "FATIHA",
+    "ipucu": "Erste Sure des Edlen Korans"
+  },
+  {
+    "kelime": "TAWBA",
+    "ipucu": "Aufrichtige Reue und Umkehr von Sünden"
+  },
+  {
+    "kelime": "IDSCHMA",
+    "ipucu": "Konsens der islamischen Gelehrten in einer Rechtsfrage"
+  },
+  {
+    "kelime": "MINA",
+    "ipucu": "Tal für das Werfen der Kieselsteine und das Opfer"
+  },
+  {
+    "kelime": "KAUTHAR",
+    "ipucu": "Kürzeste Sure des Korans und Fluss im Paradies"
+  },
+  {
+    "kelime": "TILAWA",
+    "ipucu": "Ehrfurchtsvolle und korrekte Koranrezitation"
+  },
+  {
+    "kelime": "AMANA",
+    "ipucu": "Anvertrautes Gut oder Verantwortung"
+  },
+  {
+    "kelime": "BADR",
+    "ipucu": "Erster großer Sieg der Muslime im Jahr 624"
+  },
+  {
+    "kelime": "TARAWIH",
+    "ipucu": "Besonderes Sunna-Nachtgebet im Ramadan"
+  },
+  {
+    "kelime": "MASNAWI",
+    "ipucu": "Berühmtes Weisheitswerk von Mevlana Rumi"
+  },
+  {
+    "kelime": "AZRAIL",
+    "ipucu": "Großer Engel, der die Seelen beim Tod entgegennimmt"
+  },
+  {
+    "kelime": "TAWADU",
+    "ipucu": "Bescheidenheit und Freiheit von Hochmut"
+  },
+  {
+    "kelime": "NIYYA",
+    "ipucu": "Aufrichtige innere Absicht um Allahs willen"
+  },
+  {
+    "kelime": "BUSCHRA",
+    "ipucu": "Frohe Botschaft, die Hoffnung und Freude schenkt"
+  },
+  {
+    "kelime": "INFAQ",
+    "ipucu": "Spenden aus dem Vermögen auf dem Weg Allahs"
+  },
+  {
+    "kelime": "SURE",
+    "ipucu": "Jedes der 114 Kapitel des Edlen Korans"
+  },
+  {
+    "kelime": "IBRAHIM",
+    "ipucu": "Prophet namens Chalilullah, Erbauer der Kaaba"
+  },
+  {
+    "kelime": "GHIBA",
+    "ipucu": "Verbotene üble Nachrede hinter jemandes Rücken"
+  },
+  {
+    "kelime": "TADSCHWID",
+    "ipucu": "Kunst der richtigen Aussprache der Koranbuchstaben"
+  },
+  {
+    "kelime": "BASIRA",
+    "ipucu": "Tiefe innere Einsicht und Erkenntnis der Wahrheit"
+  },
+  {
+    "kelime": "QANAA",
+    "ipucu": "Genügsamkeit und Dankbarkeit mit erlaubter Versorgung"
+  }
+]

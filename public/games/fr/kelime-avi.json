@@ -1,0 +1,750 @@
+[
+  {
+    "id": "t69",
+    "tema": "Famille & Politesse",
+    "kelimeler": [
+      "NIKAH",
+      "SILA",
+      "VOISIN",
+      "INVITE",
+      "SALAM"
+    ]
+  },
+  {
+    "id": "t37",
+    "tema": "Ablutions & Pureté",
+    "kelimeler": [
+      "WOUDOU",
+      "GHOUSL",
+      "TAYAMMOUM",
+      "MASAH",
+      "TAHARA"
+    ]
+  },
+  {
+    "id": "t5",
+    "tema": "Invocation & Dhikr",
+    "kelimeler": [
+      "RABBI",
+      "HAMD",
+      "TAKBIR",
+      "SALAT",
+      "AMINE"
+    ]
+  },
+  {
+    "id": "t46",
+    "tema": "Types de Prières",
+    "kelimeler": [
+      "TARAWIH",
+      "WITR",
+      "DOUHA",
+      "TAHAJJOUD",
+      "AID"
+    ]
+  },
+  {
+    "id": "t47",
+    "tema": "Notions du Coran",
+    "kelimeler": [
+      "MOUSHAF",
+      "KHATM",
+      "MAAL",
+      "TAFSIR",
+      "TAJWID"
+    ]
+  },
+  {
+    "id": "t21",
+    "tema": "Villes Prophétiques",
+    "kelimeler": [
+      "MECQUE",
+      "MEDINE",
+      "QOUDS",
+      "DAMAS",
+      "TAIF"
+    ]
+  },
+  {
+    "id": "t57",
+    "tema": "Expéditions Sîra",
+    "kelimeler": [
+      "BADR",
+      "OUHOUD",
+      "KHANDAQ",
+      "KHAYBAR",
+      "TABOUK"
+    ]
+  },
+  {
+    "id": "t64",
+    "tema": "Règles du Fiqh",
+    "kelimeler": [
+      "FARD",
+      "WAJIB",
+      "SOUNNA",
+      "HALAL",
+      "HARAM"
+    ]
+  },
+  {
+    "id": "t44",
+    "tema": "Architecture Mosquée",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "MINARET",
+      "COUPOLE",
+      "BALCON"
+    ]
+  },
+  {
+    "id": "t48",
+    "tema": "Hégire & Médine",
+    "kelimeler": [
+      "HEGIRE",
+      "ANSAR",
+      "MOUHAJIR",
+      "SOUFFA",
+      "QOUBA"
+    ]
+  },
+  {
+    "id": "t42",
+    "tema": "Arts Islamiques",
+    "kelimeler": [
+      "HAT",
+      "EBRU",
+      "TAZHIB",
+      "FAIENCE",
+      "MINIATURE"
+    ]
+  },
+  {
+    "id": "t50",
+    "tema": "Piliers de la Foi",
+    "kelimeler": [
+      "ALLAH",
+      "ANGE",
+      "LIVRE",
+      "AKHIRA",
+      "QADAR"
+    ]
+  },
+  {
+    "id": "t13",
+    "tema": "Noms des Compagnons",
+    "kelimeler": [
+      "OMAR",
+      "ALI",
+      "OTHMAN",
+      "BILAL",
+      "HAMZA"
+    ]
+  },
+  {
+    "id": "t35",
+    "tema": "Notions Spirituelles",
+    "kelimeler": [
+      "IHSAN",
+      "DHIKR",
+      "TAFAKKOUR",
+      "KHOUCHOU",
+      "RIDA"
+    ]
+  },
+  {
+    "id": "t61",
+    "tema": "Qouds & Haramayn",
+    "kelimeler": [
+      "KAABA",
+      "RAWDA",
+      "AQSA",
+      "HIRA",
+      "THAWR"
+    ]
+  },
+  {
+    "id": "t14",
+    "tema": "Mois Hégiriens",
+    "kelimeler": [
+      "RAJAB",
+      "CHABAN",
+      "RAMADAN",
+      "CHAWWAL",
+      "MOUHARRAM"
+    ]
+  },
+  {
+    "id": "t36",
+    "tema": "Traditions Ramadan",
+    "kelimeler": [
+      "TARAWIH",
+      "MOUQABALA",
+      "FITRA",
+      "JEUNE",
+      "MAHYA"
+    ]
+  },
+  {
+    "id": "t3",
+    "tema": "Noms de Sourates",
+    "kelimeler": [
+      "YASIN",
+      "RAHMAN",
+      "MOULK",
+      "NAS",
+      "FALAQ"
+    ]
+  },
+  {
+    "id": "t52",
+    "tema": "Sagesse Anatolienne",
+    "kelimeler": [
+      "MAWLANA",
+      "YOUNOUS",
+      "EDEBALI",
+      "YESEVI",
+      "AKSEMS"
+    ]
+  },
+  {
+    "id": "t51",
+    "tema": "Grands Savants",
+    "kelimeler": [
+      "GHAZALI",
+      "FARABI",
+      "BIROUNI",
+      "KHWARIZMI",
+      "JAZARI"
+    ]
+  },
+  {
+    "id": "t41",
+    "tema": "Attributs Prophétiques",
+    "kelimeler": [
+      "SIDQ",
+      "AMANA",
+      "ISMA",
+      "FATANA",
+      "TABLIGH"
+    ]
+  },
+  {
+    "id": "t26",
+    "tema": "Sourates du Coran III",
+    "kelimeler": [
+      "FATIHA",
+      "BAQARA",
+      "TAWBA",
+      "YOUNOUS",
+      "YOUSSOUF"
+    ]
+  },
+  {
+    "id": "t68",
+    "tema": "Dhikr & Tasbih",
+    "kelimeler": [
+      "HAMD",
+      "TAKBIR",
+      "TASBIH",
+      "TAHLIL",
+      "SALAT"
+    ]
+  },
+  {
+    "id": "t63",
+    "tema": "Sources Religieuses",
+    "kelimeler": [
+      "CORAN",
+      "SOUNNA",
+      "HADITH",
+      "IJMA",
+      "QIYAS"
+    ]
+  },
+  {
+    "id": "t62",
+    "tema": "Œuvres de Sinan",
+    "kelimeler": [
+      "SELIMIYE",
+      "CHAHZADE",
+      "MIHRIMAH",
+      "RUSTEM",
+      "SOULAYMAN"
+    ]
+  },
+  {
+    "id": "t56",
+    "tema": "Coutumes Ramadan",
+    "kelimeler": [
+      "MAHYA",
+      "MOUQABALA",
+      "FITRA",
+      "IMSAK",
+      "SAHOUR"
+    ]
+  },
+  {
+    "id": "t28",
+    "tema": "Prophètes III",
+    "kelimeler": [
+      "ISMAIL",
+      "ISHAQ",
+      "YAQOUB",
+      "HAROUN",
+      "ZAKARIYYA"
+    ]
+  },
+  {
+    "id": "t27",
+    "tema": "Prophètes II",
+    "kelimeler": [
+      "ADAM",
+      "NOUH",
+      "AYYOUB",
+      "SOULAYMAN",
+      "YOUNOUS"
+    ]
+  },
+  {
+    "id": "t40",
+    "tema": "Notions de l'Au-delà",
+    "kelimeler": [
+      "JANNA",
+      "MIZAN",
+      "SIRAT",
+      "CHAFAAT",
+      "HISAB"
+    ]
+  },
+  {
+    "id": "t65",
+    "tema": "Moments de Doua",
+    "kelimeler": [
+      "SAHAR",
+      "VENDREDI",
+      "IFTAR",
+      "PLUIE",
+      "ARAFA"
+    ]
+  },
+  {
+    "id": "t24",
+    "tema": "Nuits Bénies",
+    "kelimeler": [
+      "RAGHAIB",
+      "MIRAJ",
+      "BARAT",
+      "QADR",
+      "MAWLID"
+    ]
+  },
+  {
+    "id": "t59",
+    "tema": "États du Cœur",
+    "kelimeler": [
+      "KHOUCHOU",
+      "IKHLAS",
+      "TAQWA",
+      "TAWAKKOUL",
+      "CHOUKR"
+    ]
+  },
+  {
+    "id": "t60",
+    "tema": "Richesse du Cœur",
+    "kelimeler": [
+      "QANAA",
+      "SABR",
+      "GENEREUX",
+      "IHSAN",
+      "AMOUR"
+    ]
+  },
+  {
+    "id": "t33",
+    "tema": "Imams des Écoles",
+    "kelimeler": [
+      "HANAFI",
+      "MALIKI",
+      "CHAFII",
+      "HANBAL",
+      "MATOURIDI"
+    ]
+  },
+  {
+    "id": "t9",
+    "tema": "La Mecque & Médine",
+    "kelimeler": [
+      "KAABA",
+      "HIRA",
+      "ARAFAT",
+      "THAWR",
+      "QOUBA"
+    ]
+  },
+  {
+    "id": "t55",
+    "tema": "Noms de Sourates 3",
+    "kelimeler": [
+      "KAHF",
+      "YOUSSOUF",
+      "MARYAM",
+      "LOUQMAN",
+      "FATH"
+    ]
+  },
+  {
+    "id": "t10",
+    "tema": "Noblesse Morale",
+    "kelimeler": [
+      "ADAB",
+      "LOYAUTE",
+      "HAYA",
+      "HUMILITE",
+      "IFFA"
+    ]
+  },
+  {
+    "id": "t1",
+    "tema": "Heures de Prière",
+    "kelimeler": [
+      "FAJR",
+      "DHOUHR",
+      "ASR",
+      "MAGHRIB",
+      "ISHA"
+    ]
+  },
+  {
+    "id": "t11",
+    "tema": "Piliers de la Prière",
+    "kelimeler": [
+      "QIYAM",
+      "QIRAA",
+      "ROUKOU",
+      "SOUJOUD",
+      "TAKBIR"
+    ]
+  },
+  {
+    "id": "t30",
+    "tema": "Temps d'Adoration",
+    "kelimeler": [
+      "IMSAK",
+      "IFTAR",
+      "SAHOUR",
+      "SAHAR",
+      "DOUHA"
+    ]
+  },
+  {
+    "id": "t31",
+    "tema": "Quatre Grands Livres",
+    "kelimeler": [
+      "CORAN",
+      "TORAH",
+      "ZABOUR",
+      "INJIL",
+      "SOUHOUF"
+    ]
+  },
+  {
+    "id": "t12",
+    "tema": "Sciences du Coran",
+    "kelimeler": [
+      "TAFSIR",
+      "TAJWID",
+      "HAFIZ",
+      "SOURATE",
+      "AYA"
+    ]
+  },
+  {
+    "id": "t20",
+    "tema": "Vie selon la Sounna",
+    "kelimeler": [
+      "SALAM",
+      "BASMALA",
+      "MISWAK",
+      "DOUA",
+      "CHOUKR"
+    ]
+  },
+  {
+    "id": "t2",
+    "tema": "Prophètes",
+    "kelimeler": [
+      "IBRAHIM",
+      "MOUSSA",
+      "ISSA",
+      "YOUSSOUF",
+      "DAOUD"
+    ]
+  },
+  {
+    "id": "t8",
+    "tema": "Esprit du Ramadan",
+    "kelimeler": [
+      "SAHOUR",
+      "IFTAR",
+      "TARAWIH",
+      "FITRA",
+      "JEUNE"
+    ]
+  },
+  {
+    "id": "t18",
+    "tema": "Livres Divins",
+    "kelimeler": [
+      "CORAN",
+      "TORAH",
+      "ZABOUR",
+      "INJIL",
+      "WAHY"
+    ]
+  },
+  {
+    "id": "t19",
+    "tema": "Prophètes 2",
+    "kelimeler": [
+      "NOUH",
+      "AYYOUB",
+      "YOUNOUS",
+      "SOULAYMAN",
+      "YAQOUB"
+    ]
+  },
+  {
+    "id": "t22",
+    "tema": "Parties de Mosquée",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "COUPOLE",
+      "MINARET",
+      "COUR"
+    ]
+  },
+  {
+    "id": "t43",
+    "tema": "Rites du Hajj",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "SAY",
+      "WOUQOUF",
+      "ZAMZAM"
+    ]
+  },
+  {
+    "id": "t23",
+    "tema": "Termes du Hajj",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "WOUQOUF",
+      "ARAFAT",
+      "MINA"
+    ]
+  },
+  {
+    "id": "t67",
+    "tema": "Zakat & Entraide",
+    "kelimeler": [
+      "ZAKAT",
+      "SADAQA",
+      "INFAQ",
+      "OUCHR",
+      "WAQF"
+    ]
+  },
+  {
+    "id": "t32",
+    "tema": "Batailles de la Sîra",
+    "kelimeler": [
+      "BADR",
+      "OUHOUD",
+      "KHANDAQ",
+      "KHAYBAR",
+      "HOUNAYN"
+    ]
+  },
+  {
+    "id": "t25",
+    "tema": "Sourates du Coran II",
+    "kelimeler": [
+      "QADR",
+      "IKHLAS",
+      "KAWTHAR",
+      "MASAD",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t39",
+    "tema": "Famille & Société",
+    "kelimeler": [
+      "AMOUR",
+      "RESPECT",
+      "VOISIN",
+      "INVITE",
+      "AMANA"
+    ]
+  },
+  {
+    "id": "t54",
+    "tema": "Noms de Sourates 2",
+    "kelimeler": [
+      "FATIHA",
+      "BAQARA",
+      "IKHLAS",
+      "KAWTHAR",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t49",
+    "tema": "Quatre Califes",
+    "kelimeler": [
+      "ABOUBAKR",
+      "OMAR",
+      "OTHMAN",
+      "ALI",
+      "CALIFE"
+    ]
+  },
+  {
+    "id": "t17",
+    "tema": "Quatre Archanges",
+    "kelimeler": [
+      "JIBRIL",
+      "MIKAIL",
+      "ISRAFIL",
+      "AZRAIL",
+      "ANGE"
+    ]
+  },
+  {
+    "id": "t66",
+    "tema": "Amis du Prophète",
+    "kelimeler": [
+      "HAMZA",
+      "BILAL",
+      "SALMAN",
+      "MOUADH",
+      "KHALID"
+    ]
+  },
+  {
+    "id": "t16",
+    "tema": "Bonté & Aumône",
+    "kelimeler": [
+      "SADAQA",
+      "INFAQ",
+      "ZAKAT",
+      "IKRAM",
+      "BIEN"
+    ]
+  },
+  {
+    "id": "t58",
+    "tema": "Prophètes des Récits",
+    "kelimeler": [
+      "ADAM",
+      "IDRIS",
+      "HOUD",
+      "SALIH",
+      "CHOUAYB"
+    ]
+  },
+  {
+    "id": "t15",
+    "tema": "Sections du Masjid",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "MINARET",
+      "COUPOLE",
+      "PARVIS"
+    ]
+  },
+  {
+    "id": "t45",
+    "tema": "Noblesse Morale 2",
+    "kelimeler": [
+      "HUMILITE",
+      "IFFA",
+      "JUSTICE",
+      "CLEMENCE",
+      "LOYAUTE"
+    ]
+  },
+  {
+    "id": "t6",
+    "tema": "Piliers de l'Islam",
+    "kelimeler": [
+      "SALAT",
+      "JEUNE",
+      "ZAKAT",
+      "HAJJ",
+      "CHAHADA"
+    ]
+  },
+  {
+    "id": "t29",
+    "tema": "Noblesse Morale II",
+    "kelimeler": [
+      "HUMILITE",
+      "LOYAUTE",
+      "GENEREUX",
+      "JUSTICE",
+      "HAYA"
+    ]
+  },
+  {
+    "id": "t70",
+    "tema": "Résurrection",
+    "kelimeler": [
+      "MIZAN",
+      "SIRAT",
+      "HACHR",
+      "JANNA",
+      "KAWTHAR"
+    ]
+  },
+  {
+    "id": "t38",
+    "tema": "Formules de Dhikr",
+    "kelimeler": [
+      "BASMALA",
+      "HAMD",
+      "TAKBIR",
+      "TAHLIL",
+      "SALAWAT"
+    ]
+  },
+  {
+    "id": "t4",
+    "tema": "Notions Islamiques",
+    "kelimeler": [
+      "TAQWA",
+      "IMAN",
+      "IHSAN",
+      "SABR",
+      "CHOUKR"
+    ]
+  },
+  {
+    "id": "t34",
+    "tema": "Savants Musulmans",
+    "kelimeler": [
+      "BOUKHARI",
+      "MOUSLIM",
+      "GHAZALI",
+      "BIROUNI",
+      "IBNSINA"
+    ]
+  }
+]

@@ -1,0 +1,7274 @@
+[
+  {
+    "soru": "Kur'an-ı Kerim yaklaşık kaç yılda indirilmiştir?",
+    "siklar": [
+      "10 yıl",
+      "23 yıl",
+      "30 yıl",
+      "15 yıl"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hacda Arafat vakfesi hangi gün yapılır?",
+    "siklar": [
+      "Zilhicce 8",
+      "Zilhicce 11",
+      "Zilhicce 9",
+      "Zilhicce 10"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Dört büyük halifenin dönemine İslam tarihinde ne ad verilir?",
+    "siklar": [
+      "Hulefâ-yi Râşidîn (Raşid Halifeler) Dönemi",
+      "Asr-ı Saadet öncesi",
+      "Abbasiler Dönemi",
+      "Emeviler Dönemi"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Muhammed (s.a.v.) hangi yılda doğmuştur?",
+    "siklar": [
+      "571",
+      "572",
+      "570",
+      "573"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yemen'e vali/kadı olarak gönderilirken Peygamberimizin 'Neyle hükmedeceksin?' diye sorduğu sahabi kimdir?",
+    "siklar": [
+      "Ebû Mûsâ el-Eş'arî",
+      "Ali b. Ebî Talib",
+      "Zeyd b. Sabit",
+      "Muâz b. Cebel"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Cuma namazı vaktinde alışverişin bırakılıp namaza koşulmasını emreden ayet hangi surededir?",
+    "siklar": [
+      "Talâk",
+      "Cum'a",
+      "Tegâbün",
+      "Münâfikûn"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Güneş doğup bir miktar yükseldikten sonra öğle vaktine kadar kılınan şükür namazı hangisidir?",
+    "siklar": [
+      "Cenaze",
+      "Vitir",
+      "Kuşluk (Duhâ)",
+      "Teravih"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Şems' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Bulut",
+      "Ay",
+      "Güneş",
+      "Yıldız"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da \"Yâsîn\" suresi kaçıncı suredir?",
+    "siklar": [
+      "36",
+      "33",
+      "30",
+      "39"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Ey nefislerine karşı aşırı giden kullarım, Allah'ın rahmetinden ümit kesmeyin' ayeti hangi surededir?",
+    "siklar": [
+      "Fussilet",
+      "Mü'min",
+      "Şûrâ",
+      "Zümer (53)"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) nesli hangi kızı üzerinden devam etmiştir?",
+    "siklar": [
+      "Hz. Ümmü Gülsüm",
+      "Hz. Rukıyye",
+      "Hz. Fâtıma",
+      "Hz. Zeyneb"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da adı geçen 'İram' şehri hangi kavimle anılır?",
+    "siklar": [
+      "Semûd",
+      "Medyen",
+      "Âd",
+      "Lût"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Habeşistan'a ilk hicret hangi yılda gerçekleşmiştir?",
+    "siklar": [
+      "610",
+      "615",
+      "620",
+      "622"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Dinimizde yapılıp yapılmaması konusunda iki şık arasında kalındığında hayırlısını istemek için kılınan namaz hangisidir?",
+    "siklar": [
+      "Teheccüd",
+      "Evvâbîn",
+      "İstihare",
+      "İşrak"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in en uzun suresi olan Bakara kaç ayettir?",
+    "siklar": [
+      "300",
+      "286",
+      "255",
+      "200"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Bakara suresi kaç ayetten oluşur?",
+    "siklar": [
+      "286",
+      "200",
+      "255",
+      "300"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Sığır veya deve cinsi kurbanlık en fazla kaç kişi ortaklığıyla kesilebilir?",
+    "siklar": [
+      "5",
+      "7",
+      "3",
+      "10"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam'da bir kimsenin kendi malını Allah rızası için toplumun yararına kalıcı olarak bağışlamasına dayanan kurum nedir?",
+    "siklar": [
+      "Borsa",
+      "Şirket",
+      "Vakıf",
+      "Ticarethane"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan orucunu kasten (mazeretsiz olarak) bozmanın cezası olarak bilinen 60 gün oruç tutmaya ne ad verilir?",
+    "siklar": [
+      "Kefaret",
+      "Kaza",
+      "Fidye",
+      "İtikaf"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hüvallahüllezi diye başlayan ayetler hangi surenin sonundadır?",
+    "siklar": [
+      "Haşr",
+      "Fetih",
+      "Mülk",
+      "Vakıa"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de toplam kaç ayet-i kerime vardır (Kûfe/genel kabul)?",
+    "siklar": [
+      "5500",
+      "6000",
+      "6236",
+      "6666"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) 8 yaşındayken hangi yakını vefat etmiştir?",
+    "siklar": [
+      "Dedesi Abdülmuttalib",
+      "Hz. Hamza",
+      "Amcası Ebû Talib",
+      "Hz. Hatice"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hudeybiye Antlaşması hangi yıl imzalanmıştır?",
+    "siklar": [
+      "624",
+      "630",
+      "626",
+      "628"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Uhud Gazvesi hangi yıl olmuştur?",
+    "siklar": [
+      "626",
+      "625",
+      "624",
+      "627"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Malazgirt Zaferi ile Anadolu'nun kapılarını Türklere açan Büyük Selçuklu Sultanı kimdir?",
+    "siklar": [
+      "Melikşah",
+      "Tuğrul Bey",
+      "Alparslan",
+      "Kılıçarslan"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Güzel söz sadakadır' hadis-i şerifi hangi temel hadis kaynağında yer alır?",
+    "siklar": [
+      "Mesnevî",
+      "İhya",
+      "Sahîh-i Buhârî",
+      "Muvatta"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Dört Halife döneminin son halifesi kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ebû Bekir",
+      "Hz. Ömer"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Emevî Devleti’nin başkenti neresiydi?",
+    "siklar": [
+      "Şam",
+      "Kudüs",
+      "Kahire",
+      "Bağdat"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Medine'de Yahudiler ve diğer topluluklarla yaptığı ilk toplumsal sözleşmeye ne denir?",
+    "siklar": [
+      "Medine Vesikası (Sözleşmesi)",
+      "Akabe",
+      "Veda Hutbesi",
+      "Hudeybiye"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Sadaka-i câriye (kesintisiz devam eden sadaka) kapsamına aşağıdakilerden hangisi girer?",
+    "siklar": [
+      "Bayramlaşmak",
+      "Sadece bir günlük yemek",
+      "Okul, çeşme, hastane yaptırmak veya faydalı ilim/evlat bırakmak",
+      "Tek seferlik selam"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Ey iman edenler!' hitabı yerine genellikle 'Ey insanlar!' hitabı hangi dönem surelerinde daha sık görülür?",
+    "siklar": [
+      "Medeni surelerde",
+      "Sadece kısa surelerde",
+      "Sadece son cüzde",
+      "Mekki surelerde"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da adı geçen ilk peygamber kimdir?",
+    "siklar": [
+      "Hz. Nuh",
+      "Hz. İdris",
+      "Hz. Adem",
+      "Hz. İbrahim"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Lokman Suresi'nde Hz. Lokman'ın oğluna verdiği öğütlerde aşağıdakilerden hangisi yer alır?",
+    "siklar": [
+      "Ticaret yapmamak",
+      "Kibirle yürümemek",
+      "Yalnız yaşamak",
+      "Hızlı koşmak"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Ebubekir'in (r.a.) halifelik süresi yaklaşık ne kadar sürmüştür?",
+    "siklar": [
+      "10 yıl",
+      "2 yıl 3 ay",
+      "5 yıl",
+      "12 yıl"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da adı geçen tek kadın kimdir?",
+    "siklar": [
+      "Hz. Meryem",
+      "Hz. Hatice",
+      "Hz. Havva",
+      "Hz. Asiye"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine'de Mescid-i Nebevî'nin yanında ilim öğrenen fakir sahabeler için ayrılan bölüme ne ad verilir?",
+    "siklar": [
+      "Mihrap",
+      "Revak",
+      "Suffe",
+      "Minber"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Asr' suresinin adının anlamı nedir?",
+    "siklar": [
+      "Deniz",
+      "Zaman / Çağ / İkindi vakti",
+      "Güneş",
+      "Gece"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in farklı kıraat ihtilaflarını önlemek için çoğaltılıp önemli merkezlere gönderilmesi hangi halife döneminde gerçekleşti?",
+    "siklar": [
+      "Hz. Ömer",
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ebubekir"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sahabe arasında en çok hadis rivayet eden (Müksirûn’un başında gelen) sahabi kimdir?",
+    "siklar": [
+      "Hz. Osman",
+      "Ebû Hüreyre",
+      "Hz. Ebû Bekir",
+      "Hz. Ömer"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Beş vakit namaz hangi olay sırasında farz kılınmıştır?",
+    "siklar": [
+      "Hicret",
+      "Bedir",
+      "Miraç",
+      "Hudeybiye"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Oruca başlama vaktine ne ad verilir?",
+    "siklar": [
+      "Zeval",
+      "İmsak",
+      "İftar",
+      "Asr"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Öğle namazı toplam kaç rekâttır?",
+    "siklar": [
+      "10",
+      "8",
+      "4",
+      "12"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da adı geçen tek kadın kimdir?",
+    "siklar": [
+      "Hz. Hatice",
+      "Hz. Fâtıma",
+      "Hz. Meryem",
+      "Hz. Âişe"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Habeşistan'a hicret eden Müslümanları koruyan adil kralın (Necâşî) adı nedir?",
+    "siklar": [
+      "Mukavkıs",
+      "Ashame",
+      "Kisrâ",
+      "Heraklius"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Osmanlı döneminin en büyük denizcilerinden olup 'Kitâb-ı Bahriye' adlı eseri ve dünya haritasıyla tanınan bilgin kimdir?",
+    "siklar": [
+      "Turgut Reis",
+      "Seydi Ali Reis",
+      "Barbaros Hayreddin Paşa",
+      "Pîrî Reis"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Camiye girildiğinde henüz oturmadan kılınan iki rekatlık selamlama namazına ne denir?",
+    "siklar": [
+      "Tahiyyetü'l-mescid",
+      "İstihare",
+      "Hacet",
+      "Evvâbîn"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim yaklaşık kaç yılda parça parça indirilmiştir?",
+    "siklar": [
+      "30",
+      "10",
+      "15",
+      "23"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'i kitap haline getiren komisyonun başkanı olan vahiy katibi sahabi kimdir?",
+    "siklar": [
+      "Ubey b. Ka'b",
+      "Muâz b. Cebel",
+      "Zeyd b. Sâbit",
+      "Abdullah b. Mes'ûd"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Anadolu'nun en eski camilerinden biri olan Divriği Ulu Camii ve Darüşşifası hangi ilimizdedir?",
+    "siklar": [
+      "Kars",
+      "Diyarbakır",
+      "Sivas",
+      "Mardin"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kendisine Zebur adlı ilahi kitap verilen peygamber kimdir?",
+    "siklar": [
+      "Hz. Süleyman",
+      "Hz. Davud",
+      "Hz. Musa",
+      "Hz. İsa"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Emanete ihanet etmemek, sözünde durmak ve yalan söylememek hangi temel sıfatın gereğidir?",
+    "siklar": [
+      "Sıdk ve Emanet",
+      "Cimrilik",
+      "Acelecilik",
+      "Öfke"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) hangi şehirde vefat etmiştir?",
+    "siklar": [
+      "Mekke",
+      "Taif",
+      "Kudüs",
+      "Medine"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Rabbim, ilmimi artır' duasının yer aldığı sure hangisidir?",
+    "siklar": [
+      "Enbiyâ",
+      "Hac",
+      "Tâhâ (114)",
+      "Mü'minûn"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Anadolu'da 'Sevelim, sevilelim, dünya kimseye kalmaz' sözüyle tanınan büyük mutasavvıf şair kimdir?",
+    "siklar": [
+      "Fuzûlî",
+      "Yunus Emre",
+      "Karacaoğlan",
+      "Bâkî"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mevlid Kandili Hicri takvimde hangi ayda idrak edilir?",
+    "siklar": [
+      "Şaban",
+      "Muharrem",
+      "Rebiülevvel",
+      "Recep"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Abbâsî Devleti’nin başkenti olarak kurulan şehir hangisidir?",
+    "siklar": [
+      "Kahire",
+      "Bağdat",
+      "İstanbul",
+      "Şam"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimiz'in (s.a.v.) annesinin adı nedir?",
+    "siklar": [
+      "Fâtıma",
+      "Halime",
+      "Hatice",
+      "Âmine"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Güneş doğup yükseldikten sonra öğle vaktine kadar kılınan nafile namaz hangisidir?",
+    "siklar": [
+      "Teheccüd",
+      "Teravih",
+      "Duhâ (Kuşluk)",
+      "Evvâbîn"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Osmanlı Devleti'nde ilk şeyhülislam olarak kabul edilen alim kimdir?",
+    "siklar": [
+      "İbn Kemal",
+      "Molla Fenârî",
+      "Ebussuud Efendi",
+      "Zembilli Ali Efendi"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Namazda ayakta durmaya ne ad verilir?",
+    "siklar": [
+      "Rükû",
+      "Secde",
+      "Kıyam",
+      "Kıraat"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Mekke'nin fethinden hemen sonra karşılaştığı ve İslam ordusunun zaferiyle sonuçlanan savaş hangisidir?",
+    "siklar": [
+      "Huneyn",
+      "Uhud",
+      "Bedir",
+      "Hendek"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hz. İbrahim’in (a.s.) peygamber olan iki oğlu kimlerdir?",
+    "siklar": [
+      "Musa ve Harun",
+      "Davud ve Süleyman",
+      "İsmail ve İshak",
+      "Yakup ve Yusuf"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'İhlâs' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Sabır",
+      "Samimiyet ve arınmış tevhid inancı",
+      "Bolluk",
+      "Korku"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Nâs' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Yıldızlar",
+      "Melekler",
+      "Cinler",
+      "İnsanlar"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mekke'nin fethi hangi yılda gerçekleşmiştir?",
+    "siklar": [
+      "628",
+      "631",
+      "630",
+      "629"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fıkıhta \"tahâret\" ne demektir?",
+    "siklar": [
+      "Dua",
+      "Namaz",
+      "Oruç",
+      "Temizlik"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hanefî mezhebinin kurucusu olan Büyük İmam (İmam-ı Âzam) kimdir?",
+    "siklar": [
+      "İmam Şâfiî",
+      "Ahmed b. Hanbel",
+      "Ebû Hanîfe (Nu'man b. Sâbit)",
+      "İmam Mâlik"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hayatta iken cennetle müjdelenen 10 sahabiye ne ad verilir?",
+    "siklar": [
+      "Ashab-ı Suffe",
+      "Aşere-i Mübeşşere",
+      "Bedir Ashabı",
+      "Muhacirler"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. İsa’ya (a.s.) indirilen ilahi kitap hangisidir?",
+    "siklar": [
+      "Tevrat",
+      "Zebur",
+      "Suhuf",
+      "İncil"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hicret esnasında Peygamberimize ve Hz. Ebubekir'e süt ikram eden meşhur çoban hanım kimdir?",
+    "siklar": [
+      "Hz. Halime",
+      "Hz. Esma",
+      "Ümmü Eymen",
+      "Ümmü Ma'bed"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Optik biliminin öncüsü sayılan ve 'Kitâbü'l-Menâzır' eserini yazan İslam bilgini kimdir?",
+    "siklar": [
+      "İbnü'l-Heysem",
+      "Râzî",
+      "Cabir b. Hayyan",
+      "Kindî"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kur'an'da 'Biz insanı en güzel biçimde (ahsen-i takvîm) yarattık' ayeti hangi surededir?",
+    "siklar": [
+      "Kıyamet",
+      "Tîn",
+      "İnfitâr",
+      "Alak"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sosyal ve tarih felsefesi alanındaki 'Mukaddime' adlı meşhur eserin yazarı kimdir?",
+    "siklar": [
+      "İbn Battûta",
+      "Mes'ûdî",
+      "Taberî",
+      "İbn Haldûn"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Fıtır sadakası (Fitre) kimlere verilmesi vacip olan bir mali ibadettir?",
+    "siklar": [
+      "Temel ihtiyaçları dışında nisap miktarı mala sahip her Müslümana",
+      "Sadece hafızlara",
+      "Sadece hacılara",
+      "Sadece tüccarlara"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Kevser' kelimesi Kur'an'da ve hadislerde neyi ifade eder?",
+    "siklar": [
+      "Bir rüzgar",
+      "Bir dağ",
+      "Bir yıldız",
+      "Cennette bir ırmak ve çok hayır"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mekke'den Medine'ye hicret yolunda Peygamber Efendimizi yakalamak için takip eden fakat atının ayakları kuma saplanınca tövbe edip dönen kişi kimdir?",
+    "siklar": [
+      "Sürâka b. Mâlik",
+      "Ebû Cehil",
+      "Utbe b. Rebîa",
+      "Ümeyye b. Halef"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Endülüs'te (Kurtuba) inşa edilen ve İslam mimarisinin şaheserlerinden sayılan saray hangisidir?",
+    "siklar": [
+      "Topkapı Sarayı",
+      "Bağdat Sarayı",
+      "Emevîye",
+      "Elhamra Sarayı"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de bir cüz yaklaşık kaç sayfadır?",
+    "siklar": [
+      "20",
+      "30",
+      "10",
+      "15"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İstanbul’u fetheden Osmanlı padişahı kimdir?",
+    "siklar": [
+      "Yavuz Sultan Selim",
+      "II. Murad",
+      "Kanunî Sultan Süleyman",
+      "Fatih Sultan Mehmed"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kâbe’nin güneydoğu köşesinde bulunan ve tavafın başlangıç noktasını gösteren mübarek taş hangisidir?",
+    "siklar": [
+      "Merve Tepesi",
+      "Makam-ı İbrahim",
+      "Hacerü’l-Esved",
+      "Safa Tepesi"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan ayında yatsı namazından sonra kılınan sünnet namaz hangisidir?",
+    "siklar": [
+      "Duhâ",
+      "Teravih",
+      "Teheccüd",
+      "Evvâbîn"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da Hz. Süleyman'a (a.s.) Sebe melikesi Belkıs hakkında haber getiren kuş hangisidir?",
+    "siklar": [
+      "Güvercin",
+      "Kartal",
+      "Bülbül",
+      "Hüdhüd"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İmanın şartları kaç tanedir?",
+    "siklar": [
+      "7",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) kaç yaşındayken annesi Hz. Âmine vefat etmiştir?",
+    "siklar": [
+      "12",
+      "10",
+      "6",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Namazda Fâtiha suresinin ardından söylenen ve 'Rabbimiz, duamızı kabul buyur' anlamına gelen söz nedir?",
+    "siklar": [
+      "Elhamdülillah",
+      "Sübhânallah",
+      "Âmin",
+      "Allâhü ekber"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da \"Zünnûn\" (balık sahibi) lakabıyla anılan peygamber kimdir?",
+    "siklar": [
+      "Hz. Yusuf",
+      "Hz. Eyyûb",
+      "Hz. İlyas",
+      "Hz. Yunus"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hz. Muhammed’e (s.a.v.) ilk vahiy nerede geldi?",
+    "siklar": [
+      "Kâbe",
+      "Hira Mağarası",
+      "Sevr Mağarası",
+      "Medine"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fatih Sultan Mehmed tarafından İstanbul'da kurulan dönemin en yüksek bilim ve eğitim külliyesinin adı nedir?",
+    "siklar": [
+      "Sahn-ı Semân Medreseleri",
+      "Beytü'l-Hikme",
+      "Darülfünun",
+      "Nizamiye Medresesi"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Nûr Suresi kaçıncı suredir?",
+    "siklar": [
+      "24",
+      "28",
+      "30",
+      "20"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Cebir ilminin kurucusu olarak bilinen ve 'el-Kitâbü'l-Muhtasar fî Hisâbi'l-Cebr ve'l-Mukâbele'yi yazan alim kimdir?",
+    "siklar": [
+      "el-Hârizmî",
+      "Ali Kuşçu",
+      "Uluğ Bey",
+      "İbn Haldûn"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Babası Zekeriyya (a.s.) gibi peygamber olan ve çocukken kendisine hikmet verilen peygamber kimdir?",
+    "siklar": [
+      "Hz. İsmail",
+      "Hz. Yahya",
+      "Hz. İsa",
+      "Hz. Yusuf"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Guslün (boy abdestinin) farzları kaç tanedir?",
+    "siklar": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Endülüs'teki ünlü Elhamra Sarayı bugün hangi ülkededir?",
+    "siklar": [
+      "Portekiz",
+      "İspanya",
+      "İtalya",
+      "Fas"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hacda ihrama girmek için sınırları belirlenmiş yerlere ne ad verilir?",
+    "siklar": [
+      "Merve",
+      "Mîkat",
+      "Müzdelife",
+      "Mina"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Uhud Savaşı'nda okçuların görev yerini terk etmesi üzerine şehit düşen 'Allah'ın Aslanı' lakaplı sahabi kimdir?",
+    "siklar": [
+      "Hz. Hamza",
+      "Halid b. Velid",
+      "Sa'd b. Ebî Vakkâs",
+      "Hz. Ali"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Nûr' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Karanlık",
+      "Su",
+      "Işık / Aydınlık",
+      "Rüzgar"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Zilhicce ayının 9. gününe ne ad verilir?",
+    "siklar": [
+      "Aşure",
+      "Terviye",
+      "Bayram",
+      "Arefe"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Rabbimiz, bize dünyada da iyilik ver, ahirette de iyilik ver...' duası hangi surede yer alır?",
+    "siklar": [
+      "Kevser (2)",
+      "Bakara (201)",
+      "Fâtiha (5)",
+      "İhlas (1)"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İlk Cuma namazı nerede kılınmıştır?",
+    "siklar": [
+      "Mescid-i Nebevî",
+      "Rânûnâ Vadisi",
+      "Mekke",
+      "Kuba"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Hendek Gazvesi’nde hendek kazma fikri hangi sahabiye aittir?",
+    "siklar": [
+      "Selmân-ı Fârisî",
+      "Hz. Ali",
+      "Hz. Hamza",
+      "Hz. Ömer"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) dedesinin vefatından sonra kimin himayesinde büyümüştür?",
+    "siklar": [
+      "Hz. Abbas",
+      "Hz. Hamza",
+      "Ebû Leheb",
+      "Ebû Talib"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. İbrahim (a.s.) ile oğlu Hz. İsmail'in (a.s.) birlikte temellerini yükselttiği kutsal yapı hangisidir?",
+    "siklar": [
+      "Kuba Mescidi",
+      "Kâbe",
+      "Mescid-i Nebevî",
+      "Mescid-i Aksâ"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hac ibadeti hangi hicri ayda yapılır?",
+    "siklar": [
+      "Zilhicce",
+      "Recep",
+      "Muharrem",
+      "Şaban"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Hak Dini Kur'an Dili' adlı Türkçe tefsirin müellifi kimdir?",
+    "siklar": [
+      "Ömer Nasuhi Bilmen",
+      "Elmalılı Muhammed Hamdi Yazır",
+      "Mehmet Akif Ersoy",
+      "Ahmet Hamdi Akseki"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Çalışana ücretini teri kurumadan veriniz' hadisi neyi korur?",
+    "siklar": [
+      "Emeğin ve işçinin hakkını",
+      "Mirasçıyı",
+      "Misafiri",
+      "Vergiyi"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamberimizin amcası ve \"Şehitlerin Efendisi\" lakaplı sahabi kimdir?",
+    "siklar": [
+      "Ebû Ubeyde",
+      "Hz. Hamza",
+      "Ebû Tâlib",
+      "Hz. Abbas"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Malazgirt Zaferi hangi yıl kazanılmıştır?",
+    "siklar": [
+      "1091",
+      "1081",
+      "1061",
+      "1071"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine’de inşa edilen ve temeli takva üzerine atılan ilk mescit hangisidir?",
+    "siklar": [
+      "Mescid-i Nebevî",
+      "Mescid-i Gamâme",
+      "Mescid-i Kıbleteyn",
+      "Kuba Mescidi"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de hangi sure 'Kur'an'ın kalbi' olarak anılır?",
+    "siklar": [
+      "Yâsîn",
+      "Mülk",
+      "Fâtiha",
+      "Rahmân"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "619 yılı Siyer'de neden 'Hüzün Yılı' olarak adlandırılır?",
+    "siklar": [
+      "Hz. Hatice ve Ebû Tâlib vefat ettiği için",
+      "Bedir Savaşı olduğu için",
+      "Hicret yapıldığı için",
+      "Kıtlık yaşandığı için"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda Fâtiha suresinden sonra okunan kısa sure veya ayetlere ne ad verilir?",
+    "siklar": [
+      "Zamm-ı sure",
+      "Tesbihat",
+      "Kunut",
+      "Kıyam"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Peygamber’e (s.a.v.) ilk inanan çocuk sahabi kimdir?",
+    "siklar": [
+      "Enes b. Mâlik",
+      "Zeyd b. Sâbit",
+      "Abdullah b. Abbâs",
+      "Hz. Ali"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Allah'ın yardımı ve fetih geldiğinde...' diye başlayan ve veda işareti taşıyan sure hangisidir?",
+    "siklar": [
+      "Nasr",
+      "Cum'a",
+      "Fetih",
+      "Saf"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İstanbul'un fethinden sonra Bursa'daki Ulu Cami gibi Anadolu'da erken Osmanlı mimarisinin en bilinen örneklerinden biri olan 'Yeşil Türbe' ve 'Yeşil Cami' hangi şehirdedir?",
+    "siklar": [
+      "Konya",
+      "Edirne",
+      "Bursa",
+      "Kayseri"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'ın üçte birine denk olduğu hadislerde bildirilen sure hangisidir?",
+    "siklar": [
+      "Kevser",
+      "Nas",
+      "Fatiha",
+      "İhlas"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fâtiha Suresi kaç ayetten oluşur?",
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İstanbul'da Fatih Sultan Mehmed döneminde astronomi ve matematik dersleri veren ünlü bilgin kimdir?",
+    "siklar": [
+      "Pîrî Reis",
+      "Ali Kuşçu",
+      "Lagâri Hasan",
+      "Takiyüddin"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in son suresi hangisidir?",
+    "siklar": [
+      "Nas",
+      "Tebbet",
+      "Felak",
+      "İhlas"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yatsı namazının sünnet ve farz toplamı (vitir hariç) kaç rekâttır?",
+    "siklar": [
+      "12",
+      "10",
+      "13",
+      "8"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Abbasi halifesi Harun Reşid ve Me'mun dönemleri İslam tarihinin hangi yönüyle öne çıkar?",
+    "siklar": [
+      "Bilim, tercüme, tıp ve felsefede altın çağ olmasıyla",
+      "Sadece deniz savaşlarıyla",
+      "İstanbul'un fethiyle",
+      "Haçlı seferleriyle"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kudüs'ü Haçlı işgalinden kurtaran (1187 Hıttîn Savaşı) komutan kimdir?",
+    "siklar": [
+      "Sultan Baybars",
+      "Alparslan",
+      "Nureddin Zengi",
+      "Selahaddin Eyyûbî"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) 'Mümin, elinden ve dilinden diğer Müslümanların güvende olduğu kimsedir' hadisi neyi tanımlar?",
+    "siklar": [
+      "Savaş stratejisini",
+      "Yolculuk adabını",
+      "Ticaret hukukunu",
+      "Güvenilir ve zararsız mümin karakterini"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Cuma gününün önemiyle ilgili olarak hutbeden önce ve sonra sünnet olarak yapılan dua ve salavat neyi ifade eder?",
+    "siklar": [
+      "Salavat getirmek ve dua icabet saatini gözetmek",
+      "Seyahat etmek",
+      "Oruç tutmak",
+      "Uyku"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine'de Mescid-i Nebevî'nin yanında ilim öğrenen ve kalan fakir sahabelere ne ad verilirdi?",
+    "siklar": [
+      "Ensar",
+      "Muhacir",
+      "Havariler",
+      "Ashab-ı Suffe"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazın içindeki (rükün) farzları kaç tanedir?",
+    "siklar": [
+      "8",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Firavun'un sarayında yaşamasına rağmen imanını koruyan ve Kur'an'da müminlere örnek gösterilen hanım kimdir?",
+    "siklar": [
+      "Hz. Meryem",
+      "Hz. Asiye",
+      "Hz. Bilkıs",
+      "Hz. Havva"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Nahl suresi adını hangi hayvandan alır?",
+    "siklar": [
+      "Örümcek",
+      "Deve",
+      "Bal arısı",
+      "Karınca"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam tarihinde 'Kutsal Toprakların Hizmetkârı' anlamında 'Hâdimü'l-Harameyn' unvanını ilk kullanan Osmanlı padişahı kimdir?",
+    "siklar": [
+      "Yavuz Sultan Selim",
+      "II. Bayezid",
+      "Fatih Sultan Mehmed",
+      "Kanuni Sultan Süleyman"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kâbe etrafında yedi kez dönmeye ne ad verilir?",
+    "siklar": [
+      "Tavaf",
+      "Sa'y",
+      "Vakfe",
+      "İhram"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Cemaatle kılınan namazda imama ilk rekatta yetişemeyip sonradan katılan kişiye fıkıhta ne ad verilir?",
+    "siklar": [
+      "Müdrik",
+      "Mesbûk",
+      "Lâhik",
+      "Mukîm"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Namazda rükûdan doğrulurken söylenen 'Semiallâhü limen hamideh' ifadesinin anlamı nedir?",
+    "siklar": [
+      "Allah kendisine hamd edeni işitir",
+      "Allah en büyüktür",
+      "Rabbim beni bağışla",
+      "Selam üzerinize olsun"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kurban kesme ibadeti Zilhicce ayının hangi günlerinde yapılır (Hanefi mezhebine göre)?",
+    "siklar": [
+      "10, 11 ve 12. günleri",
+      "Sadece 10. günü",
+      "11, 12 ve 13. günleri",
+      "9 ve 10. günleri"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Müezzinin ezan okumasından sonra cami içinde namaza başlamadan hemen önce okuduğu çağrıya ne denir?",
+    "siklar": [
+      "Tesbihat",
+      "Kamet",
+      "Sala",
+      "Tekbir"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da gökyüzünün ve yerin nuru benzetmesinin geçtiği sure hangisidir?",
+    "siklar": [
+      "Şems",
+      "Leyl",
+      "Nûr",
+      "Fecr"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Aşere-i Mübeşşere (cennetle müjdelenen 10 sahabi) arasında yer almayan hangisidir?",
+    "siklar": [
+      "Abdurrahman b. Avf",
+      "Hz. Ebubekir",
+      "Sa'd b. Ebî Vakkâs",
+      "Bilâl-i Habeşî"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam'ın dört büyük hak fıkıh mezhebi hangileridir?",
+    "siklar": [
+      "Şâfiî, Mâtürîdî, Mevlevî, Yesevî",
+      "Hanefî, Şâfiî, Mâlikî, Hanbelî",
+      "Mâlikî, Hanbelî, Eş'arî, Nakşî",
+      "Hanefî, Eş'arî, Mâtürîdî, Zâhirî"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Terzilik ve yazı yazma mesleğinin piri olarak kabul edilen peygamber kimdir?",
+    "siklar": [
+      "Hz. Lut",
+      "Hz. İdris",
+      "Hz. Salih",
+      "Hz. Hud"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mülk Suresi Kur'an'ın kaçıncı suresidir?",
+    "siklar": [
+      "55",
+      "97",
+      "67",
+      "78"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Ezanın sözlerini rüyasında görüp Peygamber Efendimize anlatan ve onun onayıyla Bilâl-i Habeşî'ye öğreten sahabi kimdir?",
+    "siklar": [
+      "Ebû Hüreyre",
+      "Enes b. Mâlik",
+      "Ammâr b. Yâsir",
+      "Abdullah b. Zeyd"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kur'an'da 'Muhakkak biz sana Kevser'i verdik; öyleyse Rabbin için namaz kıl ve kurban kes' buyruğu hangi surededir?",
+    "siklar": [
+      "Kureyş",
+      "Mâûn",
+      "Fil",
+      "Kevser"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yapılmasıyla sevap kazanılan, terk edilmesiyle günah olmayan fakat dinen güzel görülen davranışlara ne denir?",
+    "siklar": [
+      "Mekruh",
+      "Müstehap",
+      "Vacip",
+      "Haram"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kudüs, hangi halife döneminde fethedilmiştir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ebû Bekir"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Allah'ın Aslanı' ve 'İlim şehrinin kapısı' olarak anılan dördüncü halife kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ömer",
+      "Hz. Ebubekir"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Abdestin farzları kaç tanedir?",
+    "siklar": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kudüs hangi halife döneminde barış yoluyla fethedilmiştir?",
+    "siklar": [
+      "Hz. Osman",
+      "Hz. Ebubekir",
+      "Hz. Ali",
+      "Hz. Ömer"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mekkeli Muhacirler ile Medineli Ensar arasındaki kardeşlik ilanına ne ad verilir?",
+    "siklar": [
+      "Bey'at",
+      "Muâhât",
+      "Şûrâ",
+      "Hicret"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Hanefî mezhebinin kurucu imamı Ebû Hanîfe'nin asıl adı nedir?",
+    "siklar": [
+      "Nu'mân b. Sâbit",
+      "Muhammed b. İdrîs",
+      "Mâlik b. Enes",
+      "Ahmed b. Hanbel"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) 25 yaşındayken kiminle evlenmiştir?",
+    "siklar": [
+      "Hz. Sevde (r.anhâ)",
+      "Hz. Hafsa (r.anhâ)",
+      "Hz. Hatice (r.anhâ)",
+      "Hz. Âişe (r.anhâ)"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Ömer (r.a.) döneminde devlet gelirlerinin ve asker kayıtlarının düzenli tutulması için kurulan teşkilata ne ad verilir?",
+    "siklar": [
+      "Dîvân Teşkilatı",
+      "Tımar Sistemi",
+      "Yeniçeri Ocağı",
+      "Medrese"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hicri takvimde başlangıç olarak hangi olay kabul edilmiştir?",
+    "siklar": [
+      "Bedir savaşı",
+      "Mekke'nin fethi",
+      "İlk vahiy",
+      "Mekke'den Medine'ye hicret"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Hucurât' suresi ağırlıklı olarak hangi konuları işler?",
+    "siklar": [
+      "Deniz ticareti",
+      "Savaş ganimetleri",
+      "Toplumsal ahlak, zan ve kardeşlik hukuku",
+      "Miras hesapları"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Miraç Kandili hangi mübarek ayda idrak edilir?",
+    "siklar": [
+      "Şaban",
+      "Recep",
+      "Ramazan",
+      "Şevval"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an ayetlerini açıklayan ve yorumlayan ilim dalı hangisidir?",
+    "siklar": [
+      "Tefsir",
+      "Hadis",
+      "Akaid",
+      "Siyer"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Allah hiç kimseye gücünün yeteceğinden fazlasını yüklemez' ayeti hangi surenin son ayetidir?",
+    "siklar": [
+      "Bakara",
+      "Nisâ",
+      "Mâide",
+      "Âl-i İmrân"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Musa’ya (a.s.) indirilen ilahi kitap hangisidir?",
+    "siklar": [
+      "Tevrat",
+      "Zebur",
+      "İncil",
+      "Kur’an"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) babasının adı nedir?",
+    "siklar": [
+      "Ebû Talib",
+      "Abdullah",
+      "Abdülmuttalib",
+      "Hamza"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Şüphesiz sen yüce bir ahlak üzeresin' ayeti hangi surededir?",
+    "siklar": [
+      "Duhâ",
+      "Müzzemmil",
+      "Müddessir",
+      "Kalem"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Lokman (a.s.)'ın oğluna verdiği öğütler hangi surede yer alır?",
+    "siklar": [
+      "Ahzab",
+      "İsra",
+      "Lokman",
+      "Secde"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan orucunu tuttuktan sonra Şevval ayında 6 gün daha oruç tutan kimsenin yılın tamamını oruçlu geçirmiş gibi olacağı hangi hadis kitabında geçer?",
+    "siklar": [
+      "Buhârî",
+      "Sahîh-i Müslim",
+      "Muvatta",
+      "Riyâzü's-Sâlihîn"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Fâtiha' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Kalkan",
+      "Açılış / Başlangıç",
+      "Son",
+      "Nur"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz' hadisi neyi öğütler?",
+    "siklar": [
+      "Yemek adabını",
+      "Yolculuk hızını",
+      "Ticarette pazarlığı",
+      "İletişim ve rehberlikte yumuşaklık ve ümit vermeyi"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hızır (a.s.) ile Hz. Musa'nın (a.s.) yolculuğu hangi surede geçer?",
+    "siklar": [
+      "Şuara",
+      "Kehf",
+      "Taha",
+      "Kasas"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimiz'in (s.a.v.) babasının adı nedir?",
+    "siklar": [
+      "Abdullah",
+      "Ebû Tâlib",
+      "Hâşim",
+      "Abdülmuttalib"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Sizin en hayırlınız/değerliniz Allah katında en takvalı olanınızdır' ayeti hangi surededir?",
+    "siklar": [
+      "Hucurât (13)",
+      "Bakara",
+      "Nisâ",
+      "Mâide"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Safa ile Merve tepeleri arasında 7 kez gidip gelmeye ne ad verilir?",
+    "siklar": [
+      "Vakfe",
+      "Sa'y",
+      "İhram",
+      "Tavaf"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de adı geçen tek sahabe kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Zeyd b. Hârise",
+      "Hz. Ebû Bekir"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamberimizin (s.a.v.) eşlerine Kur'an'da hangi saygı unvanı verilmiştir?",
+    "siklar": [
+      "Medine Sultanları",
+      "Müminlerin Anneleri",
+      "Ensar Hanımları",
+      "Suffe Hocaları"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ehl-i Sünnet'in iki büyük itikad (inanç) imamı kimlerdir?",
+    "siklar": [
+      "Buhârî ve Müslim",
+      "İmam Gazâlî ve İbn Sînâ",
+      "İmam Mâtürîdî ve İmam Eş'arî",
+      "Mevlânâ ve Yunus Emre"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir' hadisi hangi eserde yer alır?",
+    "siklar": [
+      "Hepsi (Buhârî başta olmak üzere)",
+      "İbn Mâce",
+      "Tirmizî",
+      "Sahîh-i Buhârî"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Zemzem suyunun fışkırması hangi anne ve çocuğunun kıssasıyla ilgilidir?",
+    "siklar": [
+      "Hz. Sâre ve Hz. İshak",
+      "Hz. Hâcer ve Hz. İsmail",
+      "Hz. Meryem ve Hz. İsa",
+      "Hz. Âmine ve Hz. Muhammed"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'ı baştan sona ezberleyen kimseye ne denir?",
+    "siklar": [
+      "Muhaddis",
+      "Hafız",
+      "Müfessir",
+      "Fakih"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Felak' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Sabah aydınlığı / Şafak",
+      "Yaratan",
+      "İnsanlar",
+      "Gece karanlığı"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Medine'de Mescid-i Nebevî'nin yapılacağı arsa kimlerden satın alınmıştır?",
+    "siklar": [
+      "Sehl ve Süheyl adlı iki yetim kardeşten",
+      "Ebû Sufyan'dan",
+      "Necâşî'den",
+      "Kisra'dan"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Demirin elinde yumuşadığı ve dağların, kuşların kendisiyle birlikte tesbih ettiği peygamber kimdir?",
+    "siklar": [
+      "Hz. Zülküfl",
+      "Hz. Süleyman",
+      "Hz. Elyesa",
+      "Hz. Davud"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İki kişinin arasını bozmak amacıyla birinden diğerine söz taşımaya ne ad verilir?",
+    "siklar": [
+      "İrşad",
+      "Tebliğ",
+      "Nemîme (Kovuculuk)",
+      "Şura"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Dünyanın çapını ve enlem-boylam ölçümlerini büyük bir hassasiyetle hesaplayan 'el-Kanûnü'l-Mes'ûdî' yazarı İslam alimi kimdir?",
+    "siklar": [
+      "Gazâlî",
+      "İbn Haldûn",
+      "el-Bîrûnî",
+      "Taberî"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Veda Hutbesi'ni irad ettiği Veda Haccı hangi yılda gerçekleşmiştir?",
+    "siklar": [
+      "630",
+      "633",
+      "632",
+      "631"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Müşavere / İstişare' (işleri danışarak yapmak) ilkesini adını veren sure hangisidir?",
+    "siklar": [
+      "Câsiye",
+      "Şûrâ",
+      "Ahkâf",
+      "Fussilet"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fıtır sadakası (fitre) en geç ne zaman verilmelidir?",
+    "siklar": [
+      "Şaban ayında",
+      "Ramazan Bayramı namazından önce",
+      "Kurban Bayramı’nda",
+      "Muharrem ayında"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İsra suresi ilk ayetinde hangi iki mescit arasındaki gece yolculuğundan söz edilir?",
+    "siklar": [
+      "Mescid-i Nebevî ve Mescid-i Aksâ",
+      "Mescid-i Harâm ve Mescid-i Aksâ",
+      "Kuba ve Mescid-i Nebevî",
+      "Kâbe ve Kuba"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Müslümanların kıblesi olan Kâbe'nin bulunduğu Mescid-i Harâm hangi şehirdedir?",
+    "siklar": [
+      "Mekke",
+      "Tâif",
+      "Cidde",
+      "Medine"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sahur yemeğinin sünnet hükmü nedir?",
+    "siklar": [
+      "Haramdır",
+      "Farzdır",
+      "Bereketli bir sünnettir",
+      "Mekruhtur"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz'in (s.a.v.) kabri Mescid-i Nebevî içinde hangi isimle anılan alanda bulunur?",
+    "siklar": [
+      "Makam-ı İbrahim",
+      "Hacerü'l-Esved",
+      "Ravza-i Mutahhara / Hücre-i Saâdet",
+      "Altınoluk"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) Mekke'nin fethi günü Kâbe'de hangi sureyi / ayetleri okuyarak genel af ilan etmiştir?",
+    "siklar": [
+      "Hz. Yusuf'un kardeşlerine söylediği 'Bugün size kınama yoktur' ayetini",
+      "Fil suresini",
+      "Kureyş suresini",
+      "Tebbet suresini"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mekanik ve sibernetiğin öncüsü sayılan, otomatik su saatleri ve robotik düzenekler tasarlayan Artuklu dönemi bilgini kimdir?",
+    "siklar": [
+      "Pîrî Reis",
+      "Ali Kuşçu",
+      "Mimar Sinan",
+      "el-Cezerî"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in kalbi olarak anılan sure hangisidir?",
+    "siklar": [
+      "Vakıa",
+      "Yasin",
+      "Mülk",
+      "Rahman"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamberimizin Medine’ye hicret arkadaşı kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Ebû Bekir",
+      "Hz. Ömer",
+      "Hz. Osman"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Emeviler döneminde Şam'da inşa edilen İslam tarihinin en eski anıtsal camilerinden biri hangisidir?",
+    "siklar": [
+      "Süleymaniye Camii",
+      "Selimiye Camii",
+      "Sultanahmet Camii",
+      "Emeviyye Camii (Şam Ulu Camii)"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kadir Suresi'nde hangi gecenin bin aydan hayırlı olduğu bildirilir?",
+    "siklar": [
+      "Kadir Gecesi",
+      "Berat Gecesi",
+      "Regaib Gecesi",
+      "Miraç Gecesi"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sabah namazının kaç rekâtı farz, kaç rekâtı sünnettir?",
+    "siklar": [
+      "4 farz",
+      "2 sünnet, 2 farz",
+      "4 sünnet, 2 farz",
+      "2 sünnet, 4 farz"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam tarihinde 'Muallim-i Sânî' (İkinci Öğretmen) unvanıyla tanınan ünlü filozof ve müzik/mantık bilgini kimdir?",
+    "siklar": [
+      "Fârâbî",
+      "İbn Rüşd",
+      "İbn Sînâ",
+      "Kindî"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kendisine İncil adlı ilahi kitap verilen peygamber kimdir?",
+    "siklar": [
+      "Hz. Zekeriyya",
+      "Hz. Yahya",
+      "Hz. İlyas",
+      "Hz. İsa"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kavmi arasında 950 yıl davet görevini sürdürdüğü Kur'an'da bildirilen peygamber kimdir?",
+    "siklar": [
+      "Hz. Hud",
+      "Hz. Lut",
+      "Hz. Salih",
+      "Hz. Nuh"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Medine'ye hicreti hangi miladi yılda gerçekleşmiştir?",
+    "siklar": [
+      "624",
+      "610",
+      "632",
+      "622"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da Hz. Nuh’un gemisinin oturduğu yer olarak hangi dağ geçer?",
+    "siklar": [
+      "Tur Dağı",
+      "Cûdî Dağı",
+      "Hira Dağı",
+      "Sina Dağı"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) torunu Hz. Hüseyin'in şehit edildiği acı olay hangi yerde yaşanmıştır?",
+    "siklar": [
+      "Kerbelâ",
+      "Mekke",
+      "Medine",
+      "Kûfe"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Osmanlı Devleti'nde ilk kez Edirne'de yapılan Selimiye Camii kimin eseridir?",
+    "siklar": [
+      "Mimar Sinan",
+      "Mimar Kemaleddin",
+      "Sedefkâr Mehmed Ağa",
+      "Mimar Hayreddin"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mevlid Kandili'nde okunan meşhur Vesîletü'n-Necât (Mevlid) eserinin yazarı kimdir?",
+    "siklar": [
+      "Mevlânâ",
+      "Süleyman Çelebi",
+      "Fuzûlî",
+      "Yunus Emre"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Tıp alanında 'el-Kânûn fi't-Tıb' eserini yazan ünlü İslam alimi kimdir?",
+    "siklar": [
+      "İbn Sînâ",
+      "el-Hârizmî",
+      "el-Bîrûnî",
+      "Fârâbî"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da \"Muavvizeteyn\" (iki koruyucu sure) olarak bilinen sureler hangileridir?",
+    "siklar": [
+      "Fâtiha ve Bakara",
+      "İhlâs ve Kevser",
+      "Felak ve Nâs",
+      "Asr ve Kadir"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) vefat yılı hangi miladi yıldır?",
+    "siklar": [
+      "632",
+      "630",
+      "622",
+      "634"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mimar Sinan'ın 'Kalfalık eserim' dediği İstanbul'daki cami hangisidir?",
+    "siklar": [
+      "Şehzade Camii",
+      "Süleymaniye Camii",
+      "Selimiye Camii",
+      "Rüstem Paşa Camii"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Namazın dışındaki (hazırlık) farzları kaç tanedir?",
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) 'Biriniz bir kötülük gördüğünde onu eliyle düzeltsin, gücü yetmezse diliyle, ona da gücü yetmezse kalbiyle buğzetsin' hadisi neyi öğretir?",
+    "siklar": [
+      "Abdest almayı",
+      "Oruç tutmayı",
+      "İyiliği emredip kötülükten sakındırmada ölçüyü",
+      "Hac yapmayı"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Osmanlı Devleti kaç yılında kurulmuştur?",
+    "siklar": [
+      "1300",
+      "1299",
+      "1301",
+      "1288"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin süt annesi kimdir?",
+    "siklar": [
+      "Ümmü Eymen",
+      "Halîme-i Sa’diyye",
+      "Âmine",
+      "Sümeyye"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Berat Kandili hangi ayın 15. gecesidir?",
+    "siklar": [
+      "Muharrem",
+      "Ramazan",
+      "Şaban",
+      "Recep"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Muharrem ayının 10. gününe ne ad verilir?",
+    "siklar": [
+      "Regaib",
+      "Aşure Günü",
+      "Arefe",
+      "Mevlid"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Muhammed’in (s.a.v.) doğum yeri neresidir?",
+    "siklar": [
+      "Kudüs",
+      "Medine",
+      "Mekke",
+      "Taif"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kerahet vakti ne demektir?",
+    "siklar": [
+      "Sahur vakti",
+      "Yatsı vakti",
+      "İmsak vakti",
+      "Nafile namaz kılmanın mekruh olduğu vakitler (güneşin doğuşu, tepe noktası ve batışı)"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sabah ezanında diğer vakitlerden farklı olarak okunan 'Essalâtü hayrun mine'n-nevm' cümlesinin anlamı nedir?",
+    "siklar": [
+      "Namaz uykudan hayırlıdır",
+      "Namaza koşun",
+      "Kurtuluşa koşun",
+      "Allah en büyüktür"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İlk insan ve ilk peygamber kimdir?",
+    "siklar": [
+      "Hz. Nuh",
+      "Hz. Adem",
+      "Hz. Şit",
+      "Hz. İdris"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mescid-i Aksâ hangi şehirde yer alır?",
+    "siklar": [
+      "Mekke",
+      "Medine",
+      "Şam",
+      "Kudüs"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda Kur'an'dan ayet okumaya ne ad verilir?",
+    "siklar": [
+      "Ka'de",
+      "Rükû",
+      "Kıraat",
+      "Kıyam"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Ömer'in (r.a.) halifelik süresi yaklaşık ne kadar sürmüştür?",
+    "siklar": [
+      "2 yıl",
+      "4 yıl",
+      "20 yıl",
+      "10 yıl"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Büyük Selçuklu Devleti'nin ünlü veziri ve Nizâmiye Medreselerinin kurucusu kimdir?",
+    "siklar": [
+      "Nizâmülmülk",
+      "Yusuf Has Hâcib",
+      "İmam Gazâlî",
+      "Kaşgarlı Mahmud"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam'da hadis ilmiyle uğraşan alimlere ne ad verilir?",
+    "siklar": [
+      "Mütekellim",
+      "Fakih",
+      "Muhaddis",
+      "Müfessir"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İlk vahiy hangi gece ve ayda gelmeye başlamıştır?",
+    "siklar": [
+      "Ramazan - Kadir Gecesi",
+      "Recep - Miraç",
+      "Şaban - Berat",
+      "Muharrem - Aşure"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) 'Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir' hadisi hangi eserde geçer?",
+    "siklar": [
+      "Mevlevîlik",
+      "Divan",
+      "Fetava",
+      "Tirmizî ve Ebû Dâvûd"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Biz seni ancak âlemlere rahmet olarak gönderdik' ayeti hangi surededir?",
+    "siklar": [
+      "Kalem",
+      "Fetih",
+      "Ahzâb",
+      "Enbiyâ"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Dinen zengin sayılma ölçüsü olan temel ihtiyaçlar dışındaki asgari mal miktarına ne denir?",
+    "siklar": [
+      "Mülk",
+      "Sadaka",
+      "Nisap",
+      "Zekât"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ayetel Kürsi Bakara Suresi'nin kaçıncı ayetidir?",
+    "siklar": [
+      "155",
+      "255",
+      "201",
+      "286"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'ı güzel ve kurallarına uygun okumayı öğreten ilim dalı hangisidir?",
+    "siklar": [
+      "Tefsir",
+      "Kelam",
+      "Fıkıh",
+      "Tecvid"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Muavvizeteyn (koruyucu iki sure) olarak bilinen sureler hangileridir?",
+    "siklar": [
+      "Felak ve Nas",
+      "Fatiha ve Bakara",
+      "Asr ve Fil",
+      "İhlas ve Kevser"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'i baştan sona bir kez okuyup bitirmeye ne ad verilir?",
+    "siklar": [
+      "Hatim",
+      "Tilavet",
+      "Kıraat",
+      "Mukabele"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fil Suresi'nde Kâbe'yi yıkmak isteyen orduya karşı gönderilen kuşlar hangisidir?",
+    "siklar": [
+      "Turna",
+      "Güvercin",
+      "Hüdhüd",
+      "Ebâbil"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Selçuklu veziri Nizamülmülk tarafından kurulan meşhur eğitim kurumlarının adı nedir?",
+    "siklar": [
+      "Sahn-ı Seman",
+      "Enderun",
+      "Dârü'l-Hadis",
+      "Nizamiye Medreseleri"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Vitir namazı kaç rekâttır?",
+    "siklar": [
+      "1",
+      "5",
+      "2",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Rıdvan Biatı hangi olay sırasında bir ağacın altında yapılmıştır?",
+    "siklar": [
+      "Hudeybiye yolculuğu sırasında",
+      "Veda Haccı'nda",
+      "Tebük seferinde",
+      "Bedir öncesinde"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Osmanlı'da ilk yükseköğretim kurumu (medrese) hangi padişah döneminde ve nerede açılmıştır?",
+    "siklar": [
+      "Orhan Gazi — İznik",
+      "Fatih — İstanbul",
+      "Kanuni — Edirne",
+      "Yavuz — Mısır"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'ın ilk suresi olan Fâtiha'nın anlamı nedir?",
+    "siklar": [
+      "Son / Kapanış",
+      "Açan / Başlangıç",
+      "Nur / Işık",
+      "Rahmet"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Andolsun kuşluk vaktine' diye başlayan sure hangisidir?",
+    "siklar": [
+      "Duhâ",
+      "Fecr",
+      "Şems",
+      "Asr"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'İnsanların en hayırlısı, insanlara en faydalı olanıdır' hadisi neyi ölçüt alır?",
+    "siklar": [
+      "Yaşı",
+      "Şöhreti",
+      "Zenginliği",
+      "Topluma faydayı"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’ın en uzun suresi hangisidir?",
+    "siklar": [
+      "Bakara",
+      "En’âm",
+      "Nisâ",
+      "Âl-i İmrân"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İsra ve Miraç mucizesi hangi gecede anılır?",
+    "siklar": [
+      "Berat Gecesi",
+      "Kadir Gecesi",
+      "Regaib Gecesi",
+      "Miraç Gecesi"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam'ın ilk yıllarında Mekke'de İslam'ı kabul ettiği için işkence görüp şehit edilen ilk sahabi ailesi kimlerdir?",
+    "siklar": [
+      "Osman ailesi",
+      "Ebû Bekir ailesi",
+      "Ömer ailesi",
+      "Yâsir ailesi (Hz. Sümeyye ve Yâsir)"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fatih Sultan Mehmed'in hocası ve İstanbul'un manevi fatihi olarak anılan alim kimdir?",
+    "siklar": [
+      "Molla Fenârî",
+      "Kâtip Çelebi",
+      "Akşemseddin",
+      "Ebüssuûd Efendi"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Davud’a (a.s.) indirilen ilahi kitap hangisidir?",
+    "siklar": [
+      "Suhuf",
+      "Tevrat",
+      "Zebur",
+      "İncil"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'İnsan için ancak kendi çalıştığının karşılığı vardır' ayeti hangi surededir?",
+    "siklar": [
+      "Hadîd",
+      "Vakıa",
+      "Kamer",
+      "Necm"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Cenaze namazının hükmü nedir?",
+    "siklar": [
+      "Müstehap",
+      "Farz-ı kifaye",
+      "Sünnet-i müekkede",
+      "Farz-ı ayn"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mekke hangi yılda fethedilmiştir?",
+    "siklar": [
+      "628",
+      "630",
+      "632",
+      "627"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de 27. sure olan ve içinde Süleyman (a.s.) ile karınca kıssasının geçtiği sure hangisidir?",
+    "siklar": [
+      "Neml (Karınca)",
+      "Ankebût (Örümcek)",
+      "Fil",
+      "Nahl (Arı)"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Minarelerde müezzinin ezan okumak için çıktığı balkon şeklindeki bölüme ne ad verilir?",
+    "siklar": [
+      "Külah",
+      "Alem",
+      "Şerefe",
+      "Mihrap"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Anadolu'nun Türkleşip İslamlaşmasında büyük rol oynayan 'Divan-ı Hikmet' eserinin sahibi mutasavvıf kimdir?",
+    "siklar": [
+      "Hoca Ahmed Yesevî",
+      "Yunus Emre",
+      "Hacı Bayram-ı Velî",
+      "Mevlânâ"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hz. Süleyman (a.s.) Allah’ın izniyle hangi varlıkların dilini anlıyordu?",
+    "siklar": [
+      "Kuşların ve karıncaların",
+      "Sadece balıkların",
+      "Sadece meleklerin",
+      "Sadece insanların"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Fecr' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Gece",
+      "Günbatımı",
+      "Tan yerinin ağarması / Şafak",
+      "Öğle sıcağı"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin sevdiği sebze yemeklerinden biri neydi?",
+    "siklar": [
+      "Domates",
+      "Kabak",
+      "Patates",
+      "Mısır"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Hz. Salih'in (a.s.) gönderildiği ve kayaları oyarak evler yapan kavim hangisidir?",
+    "siklar": [
+      "Eyke",
+      "Sebe",
+      "Semûd",
+      "Âd"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Denizin yarılması mucizesi hangi peygamber döneminde gerçekleşmiştir?",
+    "siklar": [
+      "Hz. Davud",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Nuh"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Oruçlu iken unutarak yemek veya içmek orucu bozar mı?",
+    "siklar": [
+      "Yarım gün sayılır",
+      "Evet, kaza gerekir",
+      "Hayır, hatırladığı an bırakıp oruca devam eder",
+      "Evet, kefaret gerekir"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) peygamberlik öncesi en yakın arkadaşı ve ilk yetişkin erkek Müslüman kimdir?",
+    "siklar": [
+      "Hz. Hamza",
+      "Hz. Ebubekir",
+      "Hz. Osman",
+      "Hz. Ömer"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kâbe'nin içinde veya yakınında Hz. İbrahim'in (a.s.) Kâbe'yi inşa ederken üzerine bastığı taşın bulunduğu yere ne ad verilir?",
+    "siklar": [
+      "Safa",
+      "Hacerü'l-Esved",
+      "Makam-ı İbrahim",
+      "Merve"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hacda Arafat'ta beklemeye ne ad verilir?",
+    "siklar": [
+      "Tavaf",
+      "Sa'y",
+      "İhram",
+      "Vakfe"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İnsanın Allah'ı görüyormuş gibi ibadet etmesi (O'nu görmesek de O'nun bizi gördüğü bilinciyle yaşaması) kavramına ne denir?",
+    "siklar": [
+      "İhsan",
+      "Buhl",
+      "Hased",
+      "İsraf"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Hicri 9. yılına tarihte neden 'Senetü'l-Vüfûd (Heyetler Yılı)' denir?",
+    "siklar": [
+      "İlk hac yapıldığı için",
+      "Arap yarımadasının dört bir yanından kabile heyetlerinin İslam'ı kabul etmek için Medine'ye gelmesi sebebiyle",
+      "Büyük bir kuraklık yaşandığı için",
+      "Mekke fethedildiği için"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Cenaze namazı kaç tekbirle kılınır?",
+    "siklar": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Büyük Selçuklu Devleti’nin ilk sultanı kimdir?",
+    "siklar": [
+      "Sultan Sencer",
+      "Melikşah",
+      "Tuğrul Bey",
+      "Alparslan"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Adaletiyle tanınan ve 'el-Fârûk' (hak ile batılı ayıran) lakabıyla anılan halife kimdir?",
+    "siklar": [
+      "Hz. Ömer",
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ebubekir"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da Hz. Süleyman'a Sebe ülkesinden haber getiren kuş hangisidir?",
+    "siklar": [
+      "Karga",
+      "Ebâbil",
+      "Hüdhüd",
+      "Bülbül"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda \"Sübhâneke\" duası ne zaman okunur?",
+    "siklar": [
+      "Rükûdan sonra",
+      "İlk rekâtta (ve ikindi/yatsı sünnetinin 3. rekâtında)",
+      "Her rekâtta",
+      "Son oturuşta"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Ahsenü'l-Kasas (kıssaların en güzeli) olarak anılan sure hangisidir?",
+    "siklar": [
+      "Meryem",
+      "Kehf",
+      "Yusuf",
+      "Kasas"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Mekke'de halk arasında bilinen en meşhur lakabı neydi?",
+    "siklar": [
+      "el-Hakîm",
+      "el-Kerîm",
+      "el-Fârûk",
+      "el-Emîn"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan ayında oruç tutacak kişinin gece kalkıp yediği bereketli öğüne ne denir?",
+    "siklar": [
+      "Sahur",
+      "İftar",
+      "İmsak",
+      "Kuşluk"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Safa ile Merve tepeleri arasında yedi kez gidip gelme ibadetine ne ad verilir?",
+    "siklar": [
+      "Sa’y",
+      "Vakfe",
+      "Tavaf",
+      "İhram"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İlk kıblemiz neresiydi?",
+    "siklar": [
+      "Mescid-i Nebevî",
+      "Kâbe",
+      "Mescid-i Aksâ",
+      "Kuba Mescidi"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İlk İslam devleti (Medine Vesikası ile) hangi şehirde kurulmuştur?",
+    "siklar": [
+      "Mekke",
+      "Kudüs",
+      "Medine",
+      "Şam"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Ey iman edenler, sabır ve namazla yardım dileyin' ayetinin geçtiği Bakara suresindeki bir diğer hitap olan 'Bakara' kelimesinin anlamı nedir?",
+    "siklar": [
+      "At",
+      "İnek / Sığır",
+      "Koyun",
+      "Deve"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da adı geçen ve demiri işleyip zırh yapan peygamber kimdir?",
+    "siklar": [
+      "Hz. Davud",
+      "Hz. İdris",
+      "Hz. Zekeriyya",
+      "Hz. Nuh"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hicret esnasında Peygamberimiz ve Hz. Ebû Bekir'in gizlendiği mağara hangisidir?",
+    "siklar": [
+      "Kehf Mağarası",
+      "Hira Mağarası",
+      "Tur Dağı",
+      "Sevr Mağarası"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Cenaze namazı nasıl kılınır?",
+    "siklar": [
+      "Oturarak",
+      "Rükûlu ve secdeli",
+      "Sadece 2 secdeyle",
+      "Rükûsuz ve secdesiz, ayakta 4 tekbirle"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in en kısa suresi olan Kevser kaç ayettir?",
+    "siklar": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hicretten kaç yıl sonra Mekke fethedildi?",
+    "siklar": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Bir karar konusunda Allah'tan hayırlısını dilemek için 2 rekât namaz kılıp dua etmeye ne denir?",
+    "siklar": [
+      "İstihare",
+      "İtikaf",
+      "İmsak",
+      "İstiğfar"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Kâbe hakemliği sırasında siyah taşı (Hacerü'l-Esved) yerine nasıl koydurmuştur?",
+    "siklar": [
+      "Ertesi güne bırakarak",
+      "Kura çekerek",
+      "Tek başına taşıyarak",
+      "Bir örtü üzerine koyup tüm kabile reislerine tutturarak"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hicret gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmeyi üstlenen sahabi kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ömer",
+      "Talha b. Ubeydullah"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mevlânâ Celâleddîn-i Rûmî'nin türbesi hangi şehrimizdedir?",
+    "siklar": [
+      "Konya",
+      "Ankara",
+      "İstanbul",
+      "Bursa"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da kaç cüz vardır?",
+    "siklar": [
+      "20",
+      "30",
+      "40",
+      "25"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'İnsanların Rabbine sığınırım...' diye başlayan sure hangisidir?",
+    "siklar": [
+      "İhlâs",
+      "Nâs",
+      "Felak",
+      "Kevser"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazın içindeki farzlardan (rükünlerden) ilk sıradaki hangisidir?",
+    "siklar": [
+      "Ka'de-i Âhire",
+      "İftitah Tekbiri",
+      "Secde",
+      "Rükû"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine'ye hicret öncesinde Medineli Müslümanların Peygamberimize bağlılık sözü verdiği görüşmelere ne denir?",
+    "siklar": [
+      "Medine Vesikası",
+      "Rıdvan Biatı",
+      "Hudeybiye Antlaşması",
+      "Akabe Biatları"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de başında besmele bulunmayan tek sure hangisidir?",
+    "siklar": [
+      "Tevbe",
+      "Enfâl",
+      "Yûnus",
+      "Hûd"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sahîh-i Buhârî adlı meşhur hadis kitabının müellifi İmam Buhârî nerelidir?",
+    "siklar": [
+      "Buhara",
+      "Şam",
+      "Kahire",
+      "Bağdat"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Asr suresinde insanın ziyanda olduğu belirtildikten sonra kurtuluşa erenlerin ilk özelliği olarak ne sayılır?",
+    "siklar": [
+      "Yolculuk yapmak",
+      "Çok uyumak",
+      "Mal biriktirmek",
+      "İman etmek"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Allah'ın emir ve yasaklarına karşı duyarlılık gösterip günahtan sakınma bilincine ne denir?",
+    "siklar": [
+      "Nifak",
+      "Takva",
+      "İsraf",
+      "Fısk"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ankebût suresi adını hangi canlıdan alır?",
+    "siklar": [
+      "At",
+      "Kuş",
+      "Balık",
+      "Örümcek"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam hukukunda müçtehit alimlerin bir konu üzerinde fikir birliğine varmasına ne denir?",
+    "siklar": [
+      "Örf",
+      "İstihsan",
+      "Kıyas",
+      "İcma"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İstanbul'u fethetmek için yapılan kuşatma sırasında vefat eden ve kabri İstanbul'da bulunan sahabi kimdir?",
+    "siklar": [
+      "Sa'd b. Muâz",
+      "Ca'fer b. Ebî Talib",
+      "Mus'ab b. Umeyr",
+      "Ebû Eyyûb el-Ensârî"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Endülüs Emevî Devleti nerede kurulmuştur?",
+    "siklar": [
+      "Mısır",
+      "Irak",
+      "Suriye",
+      "İspanya"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İçinde iki kez besmele geçen Kur’an suresi hangisidir?",
+    "siklar": [
+      "Neml",
+      "Bakara",
+      "Yûsuf",
+      "Kehf"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "İslam'ın beş temel şartından ilki hangisidir?",
+    "siklar": [
+      "Kelime-i Şehadet getirmek",
+      "Namaz kılmak",
+      "Zekât vermek",
+      "Oruç tutmak"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Gece uykudan uyanılarak kılınan nafile namaz hangisidir?",
+    "siklar": [
+      "Duhâ",
+      "İşrak",
+      "Teheccüd",
+      "Tahiyyetü'l-mescid"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Cuma namazının farzı kaç rekattır?",
+    "siklar": [
+      "4 rekat",
+      "2 rekat",
+      "8 rekat",
+      "10 rekat"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’ın en kısa suresi hangisidir?",
+    "siklar": [
+      "İhlas",
+      "Fil",
+      "Kevser",
+      "Asr"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam inancına göre dört büyük ilahi kitap hangileridir?",
+    "siklar": [
+      "Suhuf, İncil, Kur’an",
+      "Zebur, İncil, Kur’an",
+      "Tevrat, İncil, Hadis",
+      "Tevrat, Zebur, İncil, Kur’an"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin annesinin adı nedir?",
+    "siklar": [
+      "Âmine",
+      "Halîme",
+      "Hatice",
+      "Fâtıma"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Anadolu'da Ahilik teşkilatının kurucusu olarak bilinen alim kimdir?",
+    "siklar": [
+      "İbn Arabî",
+      "Hacı Bektaş-ı Velî",
+      "Mevlânâ",
+      "Ahi Evran"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an’da geçen ve \"Bin aydan daha hayırlı\" olduğu bildirilen gece hangisidir?",
+    "siklar": [
+      "Berat",
+      "Regaib",
+      "Kadir Gecesi",
+      "Miraç"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Endülüs'e (İspanya) geçerek İslam medeniyetinin Avrupa'daki altın çağını başlatan komutan kimdir?",
+    "siklar": [
+      "Târık b. Ziyâd",
+      "Sultan Baybars",
+      "Selahaddin Eyyûbî",
+      "Alparslan"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hangisi dört büyük melekten biri değildir?",
+    "siklar": [
+      "Cebrâil",
+      "Mikâil",
+      "Münker",
+      "Azrâil"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hicri yılın ilk ayı hangisidir?",
+    "siklar": [
+      "Ramazan",
+      "Safer",
+      "Recep",
+      "Muharrem"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Kalpler ancak Allah'ı zikretmekle huzur bulur' ayeti hangi surededir?",
+    "siklar": [
+      "Hicr",
+      "Ra'd",
+      "Nahl",
+      "İbrâhîm"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Biz senin göğsünü açıp genişletmedik mi?' ayetiyle başlayan sure hangisidir?",
+    "siklar": [
+      "Kadir",
+      "Tîn",
+      "Duhâ",
+      "İnşirah"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Haşr Suresi'nin son üç ayetinin başlangıcı hangi ifadeyle tanınır?",
+    "siklar": [
+      "Âmenerrasûlü",
+      "Şehidallâhü",
+      "Kulhüvallâh",
+      "Hüvallâhüllezî"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Kalpler ancak Allah'ı anmakla (zikirle) huzur bulur' ayeti hangi surededir?",
+    "siklar": [
+      "Nahl",
+      "Hicr",
+      "İbrahim",
+      "Ra'd"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mushaf sıralamasında son sure hangisidir?",
+    "siklar": [
+      "İhlâs",
+      "Tebbet",
+      "Felak",
+      "Nâs"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Cuma namazı erkeklere hangi şartlar altında farz-ı ayndır?",
+    "siklar": [
+      "Sadece yolculara",
+      "Sadece imamlara",
+      "Sadece yaşlılara",
+      "Akıl baliğ, hür, mukim (yolcu olmayan) ve sağlık/güvenlik engeli bulunmayan erkeklere"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Duhâ' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Kuşluk vakti",
+      "Öğle",
+      "Gece yarısı",
+      "Akşam"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam tarihinde temeli takva üzerine atılan ilk mescit hangisidir?",
+    "siklar": [
+      "Mescid-i Kıbleteyn",
+      "Mescid-i Aksâ",
+      "Mescid-i Nebevî",
+      "Kuba Mescidi"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Balığın karnında 'Senden başka ilah yoktur, seni tenzih ederim' diye dua eden peygamber kimdir?",
+    "siklar": [
+      "Hz. Yunus",
+      "Hz. İlyas",
+      "Hz. Elyesa",
+      "Hz. Eyyûb"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamberimizin Veda Hutbesi’ni okuduğu Veda Haccı hangi yıl gerçekleşti?",
+    "siklar": [
+      "630",
+      "632",
+      "628",
+      "634"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'İki denizin birleştiği yer' (Mecmau'l-Bahreyn) ifadesi hangi peygamberin kıssasında geçer?",
+    "siklar": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Nuh"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Regaip Kandili hangi mübarek ayda yer alır?",
+    "siklar": [
+      "Şaban",
+      "Recep",
+      "Ramazan",
+      "Zilhicce"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) Veda Hutbesi'ni nerede ve hangi yılda irad etmiştir?",
+    "siklar": [
+      "Mekke/Arafat - 632",
+      "Uhud - 625",
+      "Medine - 630",
+      "Kuba - 622"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hangisi İslam’ın beş şartından biri değildir?",
+    "siklar": [
+      "Namaz",
+      "Hac",
+      "Oruç",
+      "Kurban"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Şüphesiz her zorlukla beraber bir kolaylık vardır' ayeti hangi surededir?",
+    "siklar": [
+      "Duhâ",
+      "Asr",
+      "Tîn",
+      "İnşirâh"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Ey kâfirler, ben sizin taptıklarınıza tapmam... Sizin dininiz size, benim dinim bana' mesajını veren sure hangisidir?",
+    "siklar": [
+      "İhlâs",
+      "Tebbet",
+      "Kâfirûn",
+      "Nasr"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda sehven (yanılarak) bir vacibin geciktirilmesi veya terk edilmesi durumunda ne yapılır?",
+    "siklar": [
+      "Tilavet secdesi yapılır",
+      "Şükür secdesi yapılır",
+      "Sehiv secdesi yapılır",
+      "Namaz baştan kılınır"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Secde ayeti okunduğunda veya dinlendiğinde yapılan secdeye ne ad verilir?",
+    "siklar": [
+      "Tilavet Secdesi",
+      "Tahiyyat",
+      "Şükür Secdesi",
+      "Sehiv Secdesi"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Ali (r.a.) döneminde hilafet merkezi Medine'den hangi şehre taşınmıştır?",
+    "siklar": [
+      "Kahire",
+      "Kûfe",
+      "Bağdat",
+      "Şam"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İstanbul'un fethinin ardından Eyüp Sultan Türbesi ve Camii hangi sahabenin kabri üzerine yapılmıştır?",
+    "siklar": [
+      "Bilâl-i Habeşî",
+      "Sa'd b. Ebî Vakkâs",
+      "Ebû Eyyûb el-Ensârî",
+      "Hâlid b. Velîd"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Aşağıdakilerden hangisine zekât verilebilir?",
+    "siklar": [
+      "Eşe",
+      "Anne ve babaya",
+      "İhtiyaç sahibi kardeşe",
+      "Çocuklara ve torunlara"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Abbasiler döneminde Bağdat'ta kurulan büyük ilim ve tercüme merkezinin adı nedir?",
+    "siklar": [
+      "Beytü'l-Hikme",
+      "Karaviyyîn",
+      "El-Ezher",
+      "Nizamiye Medresesi"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam tarihinde 'Halife-i Müslimin' unvanını kullanan son halife kimin dönemindedir?",
+    "siklar": [
+      "Fatımiler",
+      "Abbasiler",
+      "Osmanlı dönemi (Abdülmecid Efendi)",
+      "Emeviler"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kulun elinden gelen tüm tedbir ve çalışmayı yaptıktan sonra sonucu Allah'a bırakıp O'na güvenmesine ne ad verilir?",
+    "siklar": [
+      "Yeis",
+      "Gaflet",
+      "Tevekkül",
+      "Tembellik"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Kamer' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Yeryüzü",
+      "Gökyüzü",
+      "Ay",
+      "Güneş"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Dinimizde anne-baba, kardeş veya eş gibi yakınlara yapılan maddi yardıma ve gönül almaya ne denir?",
+    "siklar": [
+      "Gıybet",
+      "Sıla-i rahim / İnfak",
+      "İsraf",
+      "Buhl"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Kim zerre ağırlığınca bir hayır işlerse onu görür' ayeti hangi surededir?",
+    "siklar": [
+      "Tekâsür",
+      "Zilzâl",
+      "Asr",
+      "Kâria"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Oruç tutmaya başlama vaktinin sınırına ne ad verilir?",
+    "siklar": [
+      "Zeval",
+      "İşrak",
+      "İftar",
+      "İmsak"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İkindi namazı toplam kaç rekattır?",
+    "siklar": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hicri takvim hangi halife döneminde resmen başlatılmıştır?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ebû Bekir"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Süleymaniye Camii hangi padişah döneminde inşa edilmiştir?",
+    "siklar": [
+      "Yavuz Sultan Selim",
+      "II. Abdülhamid",
+      "Fatih Sultan Mehmed",
+      "Kanuni Sultan Süleyman"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İlk iman edenlerin gizlice toplandığı ve İslam'ı öğrendiği ev kime aitti?",
+    "siklar": [
+      "Hz. Osman",
+      "Hz. Ömer",
+      "Erkam b. Ebi'l-Erkam",
+      "Hz. Ebubekir"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İlk İslam donanması hangi halife döneminde kurulmuştur?",
+    "siklar": [
+      "Hz. Ömer",
+      "Hz. Osman",
+      "Hz. Ebubekir",
+      "Hz. Ali"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Sabır ve namaz ile Allah'tan yardım dileyin' ayeti hangi surededir?",
+    "siklar": [
+      "Fatiha",
+      "Asr",
+      "Kevser",
+      "Bakara"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hadis rivayetinde öne çıkan ve derin fıkıh bilgisine sahip olan Peygamberimizin eşi kimdir?",
+    "siklar": [
+      "Hz. Cüveyriye",
+      "Hz. Âişe",
+      "Hz. Meymûne",
+      "Hz. Sevde"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) annesinin adı nedir?",
+    "siklar": [
+      "Âmine",
+      "Halime",
+      "Hatice",
+      "Fatıma"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da adı geçen sahabi kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Zeyd bin Harise",
+      "Hz. Ebubekir"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Abdestin farzlarını belirten Kur'an ayeti hangi surededir?",
+    "siklar": [
+      "Mâide",
+      "Nisâ",
+      "Tevbe",
+      "Bakara"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Rahman suresinde sıkça tekrarlanan 'O halde Rabbinizin hangi nimetlerini yalanlarsınız?' ayeti kaç kez geçer?",
+    "siklar": [
+      "41",
+      "21",
+      "11",
+      "31"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kur'an'da peygamberimizin ismi olan 'Muhammed' kelimesi kaç kez geçer?",
+    "siklar": [
+      "2",
+      "10",
+      "7",
+      "4"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Hastalık veya yaşlılık sebebiyle ömrü boyunca oruç tutamayacak durumda olanların her gün için verdiği bedele ne denir?",
+    "siklar": [
+      "Öşür",
+      "Fidye",
+      "Fitre",
+      "Zekât"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Teyemmümün farzları kaç tanedir (Hanefi mezhebine göre)?",
+    "siklar": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hudeybiye Antlaşması hangi yılda imzalanmıştır?",
+    "siklar": [
+      "625",
+      "627",
+      "630",
+      "628"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Zilzâl' suresi neyi konu edinir?",
+    "siklar": [
+      "Yağmuru",
+      "Deniz yolculuğunu",
+      "Kıyamette yerin sarsılmasını",
+      "Savaşı"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimize (s.a.v.) 10 yıl boyunca hizmet eden sahabi kimdir?",
+    "siklar": [
+      "İbn Ömer",
+      "İbn Abbas",
+      "Ebû Hüreyre",
+      "Enes b. Mâlik"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de 'Tekvîr' kelimesi ne anlama gelir?",
+    "siklar": [
+      "Rüzgarın esmesi",
+      "Ayın doğması",
+      "Güneşin dürülüp ışığının sönmesi",
+      "Yağmurun yağması"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an-ı Kerim kaç sureden oluşur?",
+    "siklar": [
+      "110",
+      "114",
+      "100",
+      "120"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) 'Kişi sevdiği ile beraberdir' hadisi hangi duygu ve bağlılığı müjdeler?",
+    "siklar": [
+      "Yalnızca yolculuğu",
+      "Rekabeti",
+      "Allah ve Resûlüne duyulan samimi sevgiyi",
+      "Sadece dünya malını"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Bedir Savaşı'nın yapıldığı su kuyularının bulunduğu yer Mekke ile Medine arasındaki neresidir?",
+    "siklar": [
+      "Bedir",
+      "Huneyn",
+      "Hayber",
+      "Tebük"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) 'Allah sizin dış görünüşünüze ve mallarınıza değil, kalplerinize ve amellerinize bakar' hadisi hangi kaynaktadır?",
+    "siklar": [
+      "Sahîh-i Müslim",
+      "Risale",
+      "Muvatta",
+      "Fıkh-ı Ekber"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) kabri (Ravza-i Mutahhara) hangi şehirdedir?",
+    "siklar": [
+      "Mekke",
+      "Medine",
+      "Kudüs",
+      "Tâif"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Bakara Suresi'nin son iki ayetine halk arasında ne ad verilir?",
+    "siklar": [
+      "Âmenerrasûlü",
+      "Ayetel Kürsi",
+      "Lev Enzelnâ",
+      "Hüvallâhüllezî"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) kabri ve minberi arasındaki mübarek alana ne ad verilir?",
+    "siklar": [
+      "Hatîm",
+      "Mültezem",
+      "Makam-ı İbrahim",
+      "Ravza-i Mutahhara"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Seferilik (yolculuk) durumunda Hanefi mezhebine göre 4 rekatlık farz namazlar kaç rekat olarak kılınır?",
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) ilk vahiy geldiğinde kaç yaşındaydı?",
+    "siklar": [
+      "30",
+      "40",
+      "35",
+      "45"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’ın en uzun ayeti (Müdayene ayeti) hangi surededir?",
+    "siklar": [
+      "Âl-i İmrân",
+      "Nisâ",
+      "Bakara",
+      "Mâide"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) şairi olarak bilinen sahabi kimdir?",
+    "siklar": [
+      "Abdullah b. Revâha",
+      "Ka'b b. Mâlik",
+      "Hassân b. Sâbit",
+      "Enes b. Mâlik"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Nemrut tarafından ateşe atıldığı halde ateşin serin ve selamet olduğu peygamber kimdir?",
+    "siklar": [
+      "Hz. Musa",
+      "Hz. Lut",
+      "Hz. İbrahim",
+      "Hz. Nuh"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) dedesinin adı nedir?",
+    "siklar": [
+      "Abbas",
+      "Kusay",
+      "Abdülmuttalib",
+      "Haşim"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Arefe günü (Zilhicce 9) hacda olmayanların oruç tutmasının fazileti nedir?",
+    "siklar": [
+      "Mekruhtur",
+      "Farzdır",
+      "Geçmiş ve gelecek birer yılın küçük günahlarına kefaret olması umulur",
+      "Yasaktır"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Yüce Rabbinin adını tesbih et (Sebbihisme Rabbike'l-a'lâ)' diye başlayan sure hangisidir?",
+    "siklar": [
+      "Beled",
+      "A'lâ",
+      "Şems",
+      "Gâşiye"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine'de Muhacirlerle Ensar arasında kurulan kardeşlik bağına tarihte ne ad verilir?",
+    "siklar": [
+      "Muvâzene",
+      "Musâfaha",
+      "Muâhât (Kardeşleştirme)",
+      "Mükâtebe"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Ramazan ayında camilerin iki minaresi arasına asılan ışıklı yazılara ne ad verilir?",
+    "siklar": [
+      "Avize",
+      "Şerefe",
+      "Mahya",
+      "Kandil"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazların son oturuşunda okunan ve 'Her türlü övgü, dua ve güzel sözler Allah'adır' anlamını taşıyan dua hangisidir?",
+    "siklar": [
+      "Kunut",
+      "Ettehiyyâtü",
+      "Rabbenâ",
+      "Sübhâneke"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) hangi olaydan yaklaşık 55 gün sonra doğmuştur?",
+    "siklar": [
+      "Hilfü'l-Fudûl",
+      "Fil Vakası",
+      "Hicret",
+      "Ficar Savaşı"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Seyfullah' (Allah'ın kılıcı) unvanı verilen büyük İslam komutanı sahabi kimdir?",
+    "siklar": [
+      "Amr b. Âs",
+      "Halid b. Velid",
+      "Sa'd b. Ebî Vakkâs",
+      "Hz. Hamza"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "En çok hadis rivayet eden sahabi kimdir?",
+    "siklar": [
+      "Hz. Ebubekir",
+      "Ebû Hüreyre",
+      "Bilâl-i Habeşî",
+      "Hz. Ali"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam'da ilk iman eden kişi kimdir?",
+    "siklar": [
+      "Hz. Ebû Bekir",
+      "Hz. Hatice",
+      "Hz. Ali",
+      "Hz. Zeyd"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Halîlullah' (Allah'ın dostu) olarak anılan peygamber kimdir?",
+    "siklar": [
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Davud",
+      "Hz. İbrahim"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da adı geçen ve bir sureye isim olan tek kadın kimdir?",
+    "siklar": [
+      "Hz. Meryem",
+      "Hz. Asiye",
+      "Hz. Havva",
+      "Hz. Sâre"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mısır'ın Kahire şehrinde bulunan ve asırlardır İslami ilimlerin merkezi sayılan köklü kurum hangisidir?",
+    "siklar": [
+      "Nizamiye",
+      "Kurtuba",
+      "Sahn-ı Seman",
+      "El-Ezher"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Hatice ve Ebû Talib'in aynı yıl vefat ettiği yıla İslam tarihinde ne ad verilir?",
+    "siklar": [
+      "Fil Yılı",
+      "Heyetler Yılı",
+      "Fetih Yılı",
+      "Hüzün Yılı (Âmü'l-Hüzn)"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Bedir Savaşı Hicri kaçıncı yılda yapılmıştır?",
+    "siklar": [
+      "3",
+      "2",
+      "5",
+      "1"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam’ın doğuşundan önce Kâbe’nin içinde bulunduğu döneme ne ad verilir?",
+    "siklar": [
+      "Fetret Dönemi",
+      "Hicret Dönemi",
+      "Asr-ı Saadet",
+      "Cahiliye Dönemi"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Ey iman edenler, rükû edin, secde edin, Rabbinize kulluk edin ve hayır işleyin ki kurtuluşa eresiniz' ayeti hangi surededir?",
+    "siklar": [
+      "Bakara",
+      "Nahl",
+      "Hac (77)",
+      "Mâide"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Toprak ürünlerinden (tarımsal mahsulden) alınan zekâta ne ad verilir?",
+    "siklar": [
+      "Öşür",
+      "Hums",
+      "Fitre",
+      "Fidye"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kurban Bayramı günlerinde farz namazlardan sonra getirilen tekbirlere ne denir?",
+    "siklar": [
+      "Teşrik tekbiri",
+      "İftitah tekbiri",
+      "Zevâid tekbiri",
+      "Secde tekbiri"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Abdest aldıktan sonra okunan ve şehadet getirilen duada kişi ne diler?",
+    "siklar": [
+      "Uyku",
+      "Tevbe edenlerden ve tertemiz olanlardan kılınmayı",
+      "Yolculuk kolaylığı",
+      "Yağmur"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Bedir Gazvesi hangi yıl yapılmıştır?",
+    "siklar": [
+      "627",
+      "624",
+      "622",
+      "625"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin babasının adı nedir?",
+    "siklar": [
+      "Abbas",
+      "Abdullah",
+      "Ebû Tâlib",
+      "Abdülmuttalib"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yasin suresi kaç ayetten oluşur?",
+    "siklar": [
+      "83",
+      "103",
+      "93",
+      "73"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kur'an'da 'Ahsenü'l-Kasas' (kıssaların en güzeli) olarak nitelenen sure hangisidir?",
+    "siklar": [
+      "Meryem",
+      "Kehf",
+      "Tâhâ",
+      "Yûsuf"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) İslam'a davet için gidip taşlandığı şehir hangisidir?",
+    "siklar": [
+      "Tâif",
+      "Yemen",
+      "Tebük",
+      "Hayber"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine'ye hicretten önce İslam'ı öğretmek üzere gönderilen ilk öğretmen (muallim) sahabi kimdir?",
+    "siklar": [
+      "Mus'ab b. Umeyr",
+      "Muâz b. Cebel",
+      "Abdullah b. Mes'ûd",
+      "Zeyd b. Sabit"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an-ı Kerim’de kaç peygamberin ismi geçer?",
+    "siklar": [
+      "25",
+      "30",
+      "28",
+      "20"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Cuma namazının farzı kaç rekâttır?",
+    "siklar": [
+      "3 rekât",
+      "2 rekât",
+      "4 rekât",
+      "1 rekât"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Musa'nın (a.s.) kendisine yardımcı ve vezir kılınması için dua ettiği kardeşi kimdir?",
+    "siklar": [
+      "Hz. Yuşa",
+      "Hz. Harun",
+      "Hz. İlyas",
+      "Hz. Şuayb"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kitap sayfalarını ve levhaları altın tozu ve boyalarla süsleme sanatına ne ad verilir?",
+    "siklar": [
+      "Kat'ı",
+      "Tezhip",
+      "Çini",
+      "Hat"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Fıkıhta \"sünnet-i müekkede\" ne demektir?",
+    "siklar": [
+      "Farz",
+      "Müstehap",
+      "Vacip",
+      "Peygamberimizin devamlı yaptığı kuvvetli sünnet"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Temizlik imanın yarısıdır' hadisinde geçen temizlik (tuhûr) neyi kapsar?",
+    "siklar": [
+      "Hem maddi hem manevi temizliği",
+      "Sadece evi",
+      "Sadece kıyafeti",
+      "Sadece sokakları"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hac ibadetinde ihrama giren kişinin telbiye getirerek Kâbe'yi yedi kez dönmesine ne denir?",
+    "siklar": [
+      "Vakfe",
+      "Tavaf",
+      "Sa'y",
+      "Şavt"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da \"Rahmân\" suresi kaçıncı suredir?",
+    "siklar": [
+      "65",
+      "60",
+      "50",
+      "55"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hz. Muhammed (s.a.v.) kaç yaşında vefat etmiştir?",
+    "siklar": [
+      "63",
+      "60",
+      "70",
+      "65"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İhlas suresi kaç ayetten oluşur?",
+    "siklar": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Şüphesiz biz onu (Kur'an'ı) Kadir gecesinde indirdik' ayeti hangi surenin ilk ayetidir?",
+    "siklar": [
+      "Duhân",
+      "Kadir",
+      "Bakara",
+      "Şuara"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Türkiye Cumhuriyeti'nin ilk Diyanet İşleri Başkanı kimdir?",
+    "siklar": [
+      "Şerafettin Yaltkaya",
+      "Ömer Nasuhi Bilmen",
+      "Ahmet Hamdi Akseki",
+      "Mehmet Rıfat Börekçi"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de 30. cüze halk arasında genellikle hangi ad verilir?",
+    "siklar": [
+      "Elif Lam Mim Cüzü",
+      "Yasin Cüzü",
+      "Tebareke Cüzü",
+      "Amme Cüzü"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mekke'den Medine'ye göç eden Müslümanlara ne ad verilir?",
+    "siklar": [
+      "Ehl-i Suffe",
+      "Tâbiîn",
+      "Ensar",
+      "Muhacir"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan Bayramı ve Kurban Bayramı namazlarının Hanefi mezhebine göre hükmü nedir?",
+    "siklar": [
+      "Müstehap",
+      "Vacip",
+      "Farz",
+      "Sünnet"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam sanatında güzel yazı yazma sanatına ne ad verilir?",
+    "siklar": [
+      "Minyatür",
+      "Ebru",
+      "Hat (Hüsn-i Hat)",
+      "Tezhip"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ölen bir Müslüman adına veya hayır kurumlarına kalıcı olarak bırakılan hayır eserine ne denir?",
+    "siklar": [
+      "Zekât",
+      "Fidye",
+      "Fitre",
+      "Sadaka-i Câriye"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İkindi namazı toplam kaç rekâttır?",
+    "siklar": [
+      "6",
+      "10",
+      "8",
+      "4"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Asr Suresi'nde kurtuluşa erenlerin özelliklerinden biri değildir?",
+    "siklar": [
+      "Salih amel işlemek",
+      "Hakkı ve sabrı tavsiye etmek",
+      "Çok mal biriktirmek",
+      "İman etmek"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de 'İnfitâr' kelimesi ne anlama gelir?",
+    "siklar": [
+      "Güneşin dürülmesi",
+      "Yerin sarsılması",
+      "Denizin taşması",
+      "Göğün yarılması"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İsrâ Suresi'nde 'Rabbin yalnızca kendisine kulluk etmenizi ve anne-babaya iyilik etmenizi emretti' ayeti kaçıncı ayettir?",
+    "siklar": [
+      "17",
+      "35",
+      "23",
+      "44"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Hicret esnasında Peygamber Efendimizin yatağında yatarak emanetleri sahiplerine teslim eden sahabi kimdir?",
+    "siklar": [
+      "Hz. Osman",
+      "Hz. Talha",
+      "Hz. Ömer",
+      "Hz. Ali"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Amenerrasulü ayetleri hangi surenin son iki ayetidir?",
+    "siklar": [
+      "Âl-i İmrân",
+      "Haşr",
+      "Bakara",
+      "Nisa"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda rükûda iken okunan tesbih hangisidir?",
+    "siklar": [
+      "Sübhâne Rabbiye'l-azîm",
+      "Sübhânallâhi ve bihamdihi",
+      "Sübhâne Rabbiye'l-a'lâ",
+      "Elhamdülillah"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda Kur'an'dan ayet veya sure okumaya ne denir?",
+    "siklar": [
+      "Kıraat",
+      "Kade-i Ahire",
+      "Kıyam",
+      "Rükû"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İhlâs Suresi kaç ayetten oluşur?",
+    "siklar": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da anne ve babaya 'Öf!' bile dememeyi emreden ayet hangi surededir?",
+    "siklar": [
+      "İsrâ",
+      "Ahkâf",
+      "Ankebût",
+      "Lokmân"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kendisine Tevrat adlı ilahi kitap verilen peygamber kimdir?",
+    "siklar": [
+      "Hz. Davud",
+      "Hz. Musa",
+      "Hz. İsa",
+      "Hz. Harun"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi oruç tutulması yasak (haram) günlerdendir?",
+    "siklar": [
+      "Ramazan Bayramı'nın 1. günü",
+      "Perşembe",
+      "Şevval'in 2. günü",
+      "Pazartesi"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Öğle namazı toplam kaç rekattır?",
+    "siklar": [
+      "4",
+      "8",
+      "10",
+      "12"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Diyanet'e göre Şevval ayında 6 gün nafile oruç tutmak Ramazan'daki kaza borcunun yerine geçer mi?",
+    "siklar": [
+      "Evet",
+      "Hayır, kaza ayrı tutulmalıdır",
+      "Yarısı geçer",
+      "Sadece yaşlılarda geçer"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an-ı Kerim hangi halife döneminde iki kapak arasında mushaf haline getirildi?",
+    "siklar": [
+      "Hz. Ömer",
+      "Hz. Ebû Bekir",
+      "Hz. Osman",
+      "Hz. Ali"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mübarek 'Üç Aylar' sırasıyla hangi aylardır?",
+    "siklar": [
+      "Zilkade - Zilhicce - Muharrem",
+      "Şaban - Ramazan - Şevval",
+      "Recep - Şaban - Ramazan",
+      "Muharrem - Safer - Recep"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Altın, gümüş ve nakit paradan verilen zekât oranı yüzde kaçtır?",
+    "siklar": [
+      "%1",
+      "%10",
+      "%5",
+      "%2,5 (1/40)"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Bizans ordusuna karşı Suriye'nin fethini tamamlayan büyük savaş (Hz. Ömer dönemi) hangisidir?",
+    "siklar": [
+      "Tebük",
+      "Hayber",
+      "Huneyn",
+      "Yermük"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "'Müzzemmil' suresi Peygamberimize özellikle hangi ibadeti tavsiye ederek başlar?",
+    "siklar": [
+      "Oruç tutmayı",
+      "Haccı",
+      "Gece kalkıp namaz kılmayı (teheccüd)",
+      "Zekâtı"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Namazın sonunda Tahiyyat okuyacak kadar oturmaya ne ad verilir?",
+    "siklar": [
+      "Tadil-i Erkan",
+      "Kıyam",
+      "Ka'de-i Âhire",
+      "İftitah"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Sevr Mağarası'ndaki üç gün boyunca Peygamberimize ve babası Hz. Ebubekir'e gizlice yiyecek taşıyan ve 'Zâtü'n-Nitâkayn' (İki Kuşaklı) lakabını alan hanım sahabi kimdir?",
+    "siklar": [
+      "Hz. Esma bint Ebî Bekir",
+      "Hz. Âişe",
+      "Hz. Hafsa",
+      "Hz. Fâtıma"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İstanbul'un fethinin ardından Ayasofya'nın fethin sembolü olarak camiye çevrildiği yıl hangisidir?",
+    "siklar": [
+      "1453",
+      "1461",
+      "1451",
+      "1481"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sabrıyla örnek gösterilen ve hastalık imtihanının ardından yeniden sıhhate kavuşan peygamber kimdir?",
+    "siklar": [
+      "Hz. Lut",
+      "Hz. Eyyûb",
+      "Hz. İdris",
+      "Hz. Yunus"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an-ı Kerim’de mushaf tertibine göre kaç ayet vardır?",
+    "siklar": [
+      "4500",
+      "6236",
+      "7000",
+      "5000"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamberimiz kaç yaşında peygamber olarak görevlendirilmiştir?",
+    "siklar": [
+      "25",
+      "35",
+      "40",
+      "45"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Allah, göklerin ve yerin nurudur' diye başlayan Nur ayeti hangi surededir?",
+    "siklar": [
+      "Şems",
+      "Kadir",
+      "Nûr",
+      "Fecr"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İlk inen ayet hangi surededir?",
+    "siklar": [
+      "Fatiha",
+      "İhlas",
+      "Alak",
+      "Müddessir"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Yusuf'un (a.s.) babası olan peygamber kimdir?",
+    "siklar": [
+      "Hz. İsmail",
+      "Hz. Yakub",
+      "Hz. İshak",
+      "Hz. İbrahim"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan ayının son on gününde ibadet niyetiyle mescitte kalmaya ne ad verilir?",
+    "siklar": [
+      "İtikâf",
+      "Tavaf",
+      "İhram",
+      "Vakfe"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hayber Kalesi'nin fethinde sancağı alan ve kalenin kapısını açan kahraman sahabi kimdir?",
+    "siklar": [
+      "Hz. Ömer",
+      "Zübeyr b. Avvâm",
+      "Hz. Ali",
+      "Hz. Ebubekir"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Apaçık bir fetih' olarak nitelendirilen olay hangisidir?",
+    "siklar": [
+      "Huneyn",
+      "Hudeybiye Barışı",
+      "Bedir",
+      "Tebük"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamber Efendimizin hicret sırasında Hz. Ebû Bekir ile sığındığı mağara hangisidir?",
+    "siklar": [
+      "Sevr Mağarası",
+      "Ashâb-ı Kehf Mağarası",
+      "Tur Dağı",
+      "Hira Mağarası"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mekke’nin fethi nasıl gerçekleşmiştir?",
+    "siklar": [
+      "Büyük savaşla",
+      "Genel af ve barışla",
+      "Uzun kuşatmayla",
+      "Deniz yoluyla"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Büyük İslam İlmihali' adlı eseriyle tanınan eski Diyanet İşleri Başkanı kimdir?",
+    "siklar": [
+      "Süleyman Ateş",
+      "Ömer Nasuhi Bilmen",
+      "Elmalılı Hamdi Yazır",
+      "Rıfat Börekçi"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kevser suresi kaç ayetten oluşur?",
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medine döneminde inen surelere ne ad verilir?",
+    "siklar": [
+      "Mekki",
+      "Nebevî",
+      "Sünnî",
+      "Medeni"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Bedir Savaşı'nın ardından esir alınan müşriklerden okuma yazma bilenler nasıl serbest bırakılmıştır?",
+    "siklar": [
+      "Ücretsiz",
+      "10 Müslümana okuma yazma öğreterek",
+      "Sürgün edilerek",
+      "Mescid temizleyerek"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sasanilere karşı kazanılan ve İran kapılarını İslam'a açan büyük zafer (Hz. Ömer dönemi) hangisidir?",
+    "siklar": [
+      "Yermük",
+      "Bedir ve Uhud",
+      "Kâdisiye ve Nihâvend",
+      "Mute"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) sözleri, fiilleri ve onaylamalarına (takrirlerine) genel olarak ne ad verilir?",
+    "siklar": [
+      "Kıyas",
+      "İcma",
+      "Fetva",
+      "Sünnet"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Vitir namazının üçüncü rekatında rükûya gitmeden önce okunan dualara ne ad verilir?",
+    "siklar": [
+      "İftitah",
+      "Salli-Barik",
+      "Kunut duaları",
+      "Tesbihat"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mescid-i Nebevî’de Peygamberimizin kabri ile minberi arasındaki kısma ne ad verilir?",
+    "siklar": [
+      "Suffe",
+      "Hacerü’l-Esved",
+      "Makam-ı İbrahim",
+      "Ravza-i Mutahhara"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Namazın dışındaki şartlarından (hazırlık şartları) biri olan 'Setr-i avret' ne demektir?",
+    "siklar": [
+      "Örtülmesi gereken yerleri örtmek",
+      "Niyet etmek",
+      "Kıbleye yönelmek",
+      "Vaktin girmesi"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda kıbleye yönelmeye ne ad verilir?",
+    "siklar": [
+      "İstikbal-i Kıble",
+      "Necasetten Taharet",
+      "Hadesten Taharet",
+      "Setr-i Avret"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da adı geçen ilk beş büyük peygamber (Ülü'l-Azm) arasında yer almayan hangisidir?",
+    "siklar": [
+      "Hz. Nuh",
+      "Hz. Yusuf",
+      "Hz. İbrahim",
+      "Hz. Musa"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Uhud Savaşı'nda şehit düşen Peygamberimizin amcası kimdir?",
+    "siklar": [
+      "Hâris",
+      "Hz. Abbas",
+      "Ebû Tâlib",
+      "Hz. Hamza"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Gusül abdestinin farzları kaç tanedir?",
+    "siklar": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'İyilikle kötülük bir olmaz; sen kötülüğü en güzel olanla sav' ayeti hangi surededir?",
+    "siklar": [
+      "Duhân",
+      "Fussilet",
+      "Zuhruf",
+      "Şûrâ"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Marangozluk ve gemi yapımcılığıyla anılan peygamber kimdir?",
+    "siklar": [
+      "Hz. İsa",
+      "Hz. Yunus",
+      "Hz. Nuh",
+      "Hz. Yusuf"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim ilk kez kimin halifeliği döneminde iki kapak arasında kitap (Mushaf) haline getirildi?",
+    "siklar": [
+      "Hz. Osman",
+      "Hz. Ali",
+      "Hz. Ebubekir",
+      "Hz. Ömer"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kudüs’ü 1187 yılında Haçlılardan geri alan büyük İslam komutanı kimdir?",
+    "siklar": [
+      "Nûreddin Zengî",
+      "Baybars",
+      "Selâhaddîn-i Eyyûbî",
+      "Sultan Alparslan"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mısır'da rüya tabir etmesiyle tanınan ve hazine/maliye yöneticiliği yapan peygamber kimdir?",
+    "siklar": [
+      "Hz. Yakub",
+      "Hz. Yusuf",
+      "Hz. İshak",
+      "Hz. Musa"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kudüs'teki Mescid-i Aksâ avlusunda bulunan ve altın kubbesiyle tanınan sekizgen yapının adı nedir?",
+    "siklar": [
+      "Kuba Mescidi",
+      "Süleymaniye",
+      "Kubbetü's-Sahra",
+      "Elhamra"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Ümmetin Emini' (güvenilir kişisi) lakabıyla anılan sahabi kimdir?",
+    "siklar": [
+      "Huzeyfe b. Yemân",
+      "Halid b. Velid",
+      "Ebû Ubeyde b. Cerrâh",
+      "Ammâr b. Yâsir"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kütüb-i Sitte (altı güvenilir hadis kitabı) arasında yer alan iki en sahih eser (Sahîhayn) hangileridir?",
+    "siklar": [
+      "Ebû Dâvûd ve İbn Mâce",
+      "Muvatta ve Müsned",
+      "Buhârî ve Müslim",
+      "Tirmizî ve Nesâî"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Bir koyun veya keçi kaç kişi adına kurban edilebilir?",
+    "siklar": [
+      "3 kişi",
+      "5 kişi",
+      "7 kişi",
+      "1 kişi"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Safahat' adlı ünlü şiir kitabının ve İstiklal Marşı'nın şairi kimdir?",
+    "siklar": [
+      "Yahya Kemal",
+      "Mehmet Akif Ersoy",
+      "Necip Fazıl",
+      "Ziya Gökalp"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Günlük beş vakit namazda toplam kaç rekât farz namaz kılınır?",
+    "siklar": [
+      "25",
+      "20",
+      "17",
+      "30"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Musa’nın (a.s.) asası mucize olarak neye dönüşmüştü?",
+    "siklar": [
+      "Ateşe",
+      "Kuşa",
+      "Işığa",
+      "Yılana"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Seferi (yolcu) olan bir kişi için mestlerin üzerine meshetme süresi ne kadardır?",
+    "siklar": [
+      "7 gün",
+      "1 gün",
+      "3 gün (72 saat)",
+      "2 gün"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin 'Bizi aldatan bizden değildir' uyarısı özellikle hangi alanda dürüstlüğü vurgular?",
+    "siklar": [
+      "Sadece savaşta",
+      "Sadece sporda",
+      "Sadece uykuda",
+      "Ticaret ve insan ilişkilerinde"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an’da \"Kur’an’ın kalbi\" olarak hadislerde övülen sure hangisidir?",
+    "siklar": [
+      "Mülk",
+      "Rahmân",
+      "Kehf",
+      "Yâsîn"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi guslün farzlarından biri değildir?",
+    "siklar": [
+      "Burna su vermek",
+      "Niyet edip besmele çekmek",
+      "Ağza su vermek",
+      "Bütün bedeni yıkamak"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hacda şeytan taşlama ibadeti nerede yapılır?",
+    "siklar": [
+      "Arafat",
+      "Mina",
+      "Müzdelife",
+      "Kuba"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Seni ancak âlemlere rahmet olarak gönderdik' ayeti hangi surededir?",
+    "siklar": [
+      "Nûr",
+      "Enbiyâ",
+      "Mü'minûn",
+      "Hac"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Müslümanların ilk hicreti nereye yapılmıştır?",
+    "siklar": [
+      "Şam",
+      "Taif",
+      "Habeşistan",
+      "Medine"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Sabah namazı güneş doğmadan önceki hangi vakte kadar kılınır?",
+    "siklar": [
+      "Güneş doğana kadar",
+      "Kuşluğa kadar",
+      "Öğleye kadar",
+      "İkindiye kadar"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) gençliğinde haksızlıklara karşı kurulan hangi erdemler birliğine katılmıştır?",
+    "siklar": [
+      "Suffe",
+      "Hılfü'l-Fudûl",
+      "Dârü'n-Nedve",
+      "Akabe"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Müddessir' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Örtüsüne bürünen",
+      "Namaz kılan",
+      "Yola çıkan",
+      "Oruç tutan"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de (Mâide 5/6) bildirilen abdestin farzı kaç tanedir?",
+    "siklar": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Müminler ancak kardeştirler' ayeti hangi surede yer alır?",
+    "siklar": [
+      "Fetih",
+      "Cum'a",
+      "Saf",
+      "Hucurât"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ashab-ı Kehf kıssası hangi surede yer alır?",
+    "siklar": [
+      "İsra",
+      "Furkan",
+      "Enbiya",
+      "Kehf"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) komşu devlet hükümdarlarına (Bizans, Sasani, Mısır, Habeşistan) İslam'a davet mektuplarını hangi olaydan sonra göndermiştir?",
+    "siklar": [
+      "Hudeybiye Barışı'ndan sonra",
+      "İlk vahiy günü",
+      "Bedir'den sonra",
+      "Uhud'dan sonra"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kâbe tamiri sırasında Hacerü'l-Esved'i yerine koyma hakemliğini kim yapmıştır?",
+    "siklar": [
+      "Hz. Ebû Bekir",
+      "Abdülmuttalib",
+      "Hz. Muhammed (s.a.v.)",
+      "Varaka b. Nevfel"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin 'Cennet gençlerinin efendileri' olarak müjdelediği iki torunu kimlerdir?",
+    "siklar": [
+      "Ali ve Ömer",
+      "Abdullah ve Tayyib",
+      "Kasım ve İbrahim",
+      "Hasan ve Hüseyin"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) Mescid-i Harâm'dan Mescid-i Aksâ'ya yaptığı gece yolculuğuna ne denir?",
+    "siklar": [
+      "İsrâ",
+      "Hicret",
+      "Veda",
+      "Akabe"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Abdestte ayakları yıkama yerine mestlerin üzerine meshetmenin süresi yolcu olmayan (mukim) için ne kadardır?",
+    "siklar": [
+      "72 saat (3 gün)",
+      "24 saat (1 gün)",
+      "48 saat",
+      "12 saat"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Her canlı ölümü tadacaktır' ayeti hangi surelerde geçmektedir?",
+    "siklar": [
+      "Sadece Fatiha",
+      "Sadece Nas",
+      "Sadece Kevser",
+      "Âl-i İmrân, Enbiyâ ve Ankebût"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) gençliğinde dürüstlüğü sebebiyle hangi unvanla anılmıştır?",
+    "siklar": [
+      "Seyyidü'ş-Şühedâ",
+      "Ebü'l-Enbiyâ",
+      "Muhammedü'l-Emîn",
+      "Zünnûreyn"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin 'Cennet kadınlarının hanımefendisi' olarak övdüğü kızı kimdir?",
+    "siklar": [
+      "Hz. Zeyneb",
+      "Hz. Fâtıma",
+      "Hz. Ümmü Gülsüm",
+      "Hz. Rukıyye"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Annesi Âmine vefat edince Peygamberimizi önce kim himayesine aldı?",
+    "siklar": [
+      "Ebû Tâlib",
+      "Hz. Hamza",
+      "Hz. Abbas",
+      "Abdülmuttalib"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda yanılma durumunda selamdan önce/sonra yapılan secde hangisidir?",
+    "siklar": [
+      "Sehiv Secdesi",
+      "Şükür Secdesi",
+      "Tilavet Secdesi",
+      "Rükû"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Cuma namazında imamın minbere çıkıp cemaate hitap etmesine ne ad verilir?",
+    "siklar": [
+      "Vaaz",
+      "Hutbe",
+      "Kıraat",
+      "Kamet"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Aşure günü Muharrem ayının kaçıncı günüdür?",
+    "siklar": [
+      "27.",
+      "15.",
+      "10.",
+      "1."
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Alak' kelimesi ilk inen ayetlerde hangi anlamda geçer?",
+    "siklar": [
+      "Nehir",
+      "Aşılanmış yumurta / embriyo / tutunan şey",
+      "Yıldız",
+      "Dağ"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Her güçlükle beraber bir kolaylık vardır' ayeti hangi surede iki kez tekrarlanır?",
+    "siklar": [
+      "Tîn",
+      "Alak",
+      "İnşirah",
+      "Duhâ"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da balık karnında dua ettiği anlatılan peygamber kimdir?",
+    "siklar": [
+      "Hz. Elyesa",
+      "Hz. Eyyûb",
+      "Hz. Yûnus",
+      "Hz. İlyas"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Şüphesiz Allah adaleti, iyiliği (ihsan) ve akrabaya vermeyi emreder' ayeti hangi surededir?",
+    "siklar": [
+      "İsrâ",
+      "Meryem",
+      "Nahl (90)",
+      "Kehf"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Gıybet etmeyi ölü kardeşinin etini yemeye' benzeten sure hangisidir?",
+    "siklar": [
+      "İsrâ",
+      "Hucurât",
+      "Nisâ",
+      "Nûr"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) ilk vahiy sonrası heyecanla döndüğünde kendisini teselli eden ve 'Allah seni asla utandırmaz' diyen eşi kimdir?",
+    "siklar": [
+      "Hz. Hatice",
+      "Hz. Ümmü Seleme",
+      "Hz. Zeyneb",
+      "Hz. Âişe"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yeni doğan çocuk için Allah'a şükür niyetiyle kesilen kurbana ne ad verilir?",
+    "siklar": [
+      "Şükür kurbanı",
+      "Adak kurbanı",
+      "Akika kurbanı",
+      "Hedy kurbanı"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'De ki: O Allah birdir...' şeklinde başlayan sure hangisidir?",
+    "siklar": [
+      "Tebbet",
+      "Nasr",
+      "Kâfirûn",
+      "İhlâs"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur’an-ı Kerim’de \"Ahsenü’l-Kasas\" (kıssaların en güzeli) olarak anılan kıssa hangi peygambere aittir?",
+    "siklar": [
+      "Hz. İsa",
+      "Hz. Yusuf",
+      "Hz. Davud",
+      "Hz. Musa"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Dünyanın en eski üniversitelerinden biri kabul edilen Karaviyyîn Medresesi hangi ülkededir?",
+    "siklar": [
+      "Suriye",
+      "Mısır",
+      "Tunus",
+      "Fas"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kur’an’da adı en çok geçen peygamber kimdir?",
+    "siklar": [
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. Nuh",
+      "Hz. İsa"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an’da \"Âyetü’l-Kürsî\" hangi surededir?",
+    "siklar": [
+      "Mâide",
+      "Âl-i İmrân",
+      "Nisâ",
+      "Bakara"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Zekât nisabına ulaşan maldan genel olarak hangi oranda zekât verilir?",
+    "siklar": [
+      "%10 (1/10)",
+      "%5 (1/20)",
+      "%1 (1/100)",
+      "%2,5 (1/40)"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mimar Sinan'ın 'Çıraklık eserim' dediği İstanbul'daki cami hangisidir?",
+    "siklar": [
+      "Süleymaniye Camii",
+      "Selimiye Camii",
+      "Mihrimah Sultan Camii",
+      "Şehzade Camii"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hz. Muhammed’in (s.a.v.) ilk eşi kimdir?",
+    "siklar": [
+      "Hz. Zeynep",
+      "Hz. Hafsa",
+      "Hz. Âişe",
+      "Hz. Hatice"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hac ve umre için mikat sınırlarında niyet edilerek giyilen dikişsiz iki parça örtüye (veya bu hale) ne ad verilir?",
+    "siklar": [
+      "Tavaf",
+      "Sa'y",
+      "Cemre",
+      "İhram"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Camilerin avlusunda abdest almak için yapılan çok musluklu ve genellikle kubbeli yapıya ne ad verilir?",
+    "siklar": [
+      "Sebil",
+      "Külliyye",
+      "İmaret",
+      "Şadırvan"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İki besmele bulunan sure hangisidir?",
+    "siklar": [
+      "Tevbe",
+      "Bakara",
+      "Nisa",
+      "Neml"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Osmanlı Devleti'nin manevi kurucusu sayılan ve Osman Gazi'nin kayınpederi olan bilge kimdir?",
+    "siklar": [
+      "Molla Gürânî",
+      "Zembilli Ali Efendi",
+      "Akşemseddin",
+      "Şeyh Edebali"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Şuayb'ın (a.s.) ölçü ve tartıda dürüst olmaya çağırdığı kavim hangisidir?",
+    "siklar": [
+      "İsrailoğulları",
+      "Âd",
+      "Medyen",
+      "Semûd"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Bir kimsenin ardından hoşlanmayacağı şekilde konuşmaya ne denir ve hükmü nedir?",
+    "siklar": [
+      "Nasihat — Sevaptır",
+      "İstişare — Sünnettir",
+      "Gıybet — Haramdır",
+      "Gıpta — Güzeldir"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) 'İki günü eşit olan ziyandadır' sözüyle neyi vurgulamıştır?",
+    "siklar": [
+      "Sürekli kendini geliştirmeyi ve hayırda ilerlemeyi",
+      "Çok uyumayı",
+      "Yalnız yaşamayı",
+      "Ticaret yapmamayı"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Ca'fer b. Ebî Tâlib hangi savaşta iki kolunu kaybettikten sonra şehit düşmüş ve 'Ca'fer-i Tayyâr' lakabını almıştır?",
+    "siklar": [
+      "Bedir",
+      "Uhud",
+      "Mute",
+      "Hayber"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Safâ ile Merve tepeleri arasında yedi kez gidip gelmeye ne ad verilir?",
+    "siklar": [
+      "Vakfe",
+      "Hedy",
+      "Sa'y",
+      "Tavaf"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namaza başlarken alınan tekbire ne ad verilir?",
+    "siklar": [
+      "İftitah Tekbiri",
+      "İntikal Tekbiri",
+      "Teşrik Tekbiri",
+      "Rükû Tekbiri"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Dört halifenin sırasıyla doğru dizilişi hangisidir?",
+    "siklar": [
+      "Ebubekir - Osman - Ömer - Ali",
+      "Ömer - Ebubekir - Osman - Ali",
+      "Ebubekir - Ömer - Osman - Ali",
+      "Ebubekir - Ali - Ömer - Osman"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kıblenin Kudüs'ten Kâbe'ye çevrildiği mescit hangisidir?",
+    "siklar": [
+      "Mescid-i Kıbleteyn",
+      "Mescid-i Dırar",
+      "Mescid-i Cuma",
+      "Kuba Mescidi"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) 'Kardeşinin yüzüne tebessüm etmen senin için bir sadakadır' hadisi hangi eserde yer alır?",
+    "siklar": [
+      "Divan-ı Hikmet",
+      "Mesnevî",
+      "Siyer-i Nebi",
+      "Sünen-i Tirmizî"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Güneş tam tepe noktasında iken (zeval vakti) hangi namazın kılınması mekruhtur?",
+    "siklar": [
+      "Yatsı namazı",
+      "Teravih",
+      "Her türlü nafile namaz",
+      "Sabah namazı"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İlk vahyi değerlendirmesi için Hz. Hatice'nin Peygamberimizi götürdüğü bilge kişi kimdir?",
+    "siklar": [
+      "Rahip Bahîra",
+      "Kus b. Sâide",
+      "Zeyd b. Amr",
+      "Varaka b. Nevfel"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Teyemmüm ne zaman yapılır?",
+    "siklar": [
+      "Yalnızca gece vakti",
+      "Sadece Ramazan’da",
+      "Yalnızca yolculukta",
+      "Su bulunamadığında veya kullanılamadığında"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an ve sünnette nimetlere karşı saygısızlık ve haddi aşmak olarak yasaklanan 'ihtiyaçtan fazla gereksiz harcama'ya ne denir?",
+    "siklar": [
+      "İktisat",
+      "İhsan",
+      "İnfak",
+      "İsraf"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Medineli olup Mekke'den gelen Müslümanlara kucak açan ve yardım edenlere ne ad verilir?",
+    "siklar": [
+      "Ensar",
+      "Müellefe-i Kulûb",
+      "Kureyş",
+      "Muhacir"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) haftanın hangi iki gününde nafile oruç tutmaya özen gösterirdi?",
+    "siklar": [
+      "Salı ve Cuma",
+      "Pazartesi ve Perşembe",
+      "Cuma ve Pazar",
+      "Çarşamba ve Cumartesi"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Meryem’e Hz. İsa’yı müjdeleyen melek kimdir?",
+    "siklar": [
+      "Azrâil",
+      "Cebrâil",
+      "İsrâfil",
+      "Mikâil"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Dört Halife (Hulefâ-yi Râşidîn) döneminin ilk halifesi kimdir?",
+    "siklar": [
+      "Hz. Ömer",
+      "Hz. Ebû Bekir",
+      "Hz. Ali",
+      "Hz. Osman"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Tarihte ilk kez 'İnsan anatomisi' ve 'kan dolaşımı' (küçük kan dolaşımı) üzerine çığır açan keşfi yapan İslam hekimi kimdir?",
+    "siklar": [
+      "İbnü'n-Nefîs",
+      "Fârâbî",
+      "İbn Haldûn",
+      "el-Câhiz"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Peygamber Efendimiz (s.a.v.) ile Hz. Ebubekir'in (r.a.) hicret sırasında üç gün gizlendikleri mağara hangisidir?",
+    "siklar": [
+      "Uhud",
+      "Safa",
+      "Hira",
+      "Sevr"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Furkân' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Hak ile batılı ayıran",
+      "Yol gösteren",
+      "Şifa veren",
+      "Koruyan"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mekke'den Medine'ye hicret edildiğinde Peygamber Efendimizi evinde yedi ay misafir eden sahabi kimdir?",
+    "siklar": [
+      "Sa'd b. Ubâde",
+      "Hz. Ebubekir",
+      "Es'ad b. Zürâre",
+      "Ebû Eyyûb el-Ensârî"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mesnevî adlı eseriyle tanınan büyük mutasavvıf kimdir?",
+    "siklar": [
+      "Mevlânâ Celâleddîn-i Rûmî",
+      "Yunus Emre",
+      "Hacı Bektaş-ı Velî",
+      "Şeyh Edebali"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da sabır timsali olarak anılan ve şifa bulan peygamber kimdir?",
+    "siklar": [
+      "Hz. Şuayb",
+      "Hz. Zülkifl",
+      "Hz. Eyyûb",
+      "Hz. Lût"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Uhud Savaşı'nda Peygamberimizi korumak için kendi vücudunu siper edip eli çolak kalan Aşere-i Mübeşşere sahabisi kimdir?",
+    "siklar": [
+      "Zübeyr b. Avvâm",
+      "Talha b. Ubeydullah",
+      "Saîd b. Zeyd",
+      "Ebû Ubeyde b. Cerrâh"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Dedesi Abdülmuttalib vefat edince Peygamberimizi hangi amcası büyüttü?",
+    "siklar": [
+      "Hz. Hamza",
+      "Hz. Abbas",
+      "Ebû Tâlib",
+      "Zübeyr"
+    ],
+    "dogru": 2,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Beşikte iken konuşarak annesini temize çıkaran peygamber kimdir?",
+    "siklar": [
+      "Hz. Yahya",
+      "Hz. İsmail",
+      "Hz. İsa",
+      "Hz. Musa"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kurban Bayramı'nın 1, 2, 3 ve 4. günleri ile Ramazan Bayramı'nın 1. gününde oruç tutmanın hükmü nedir?",
+    "siklar": [
+      "Sünnettir",
+      "Tahrîmen mekruh / yasaktır",
+      "Mübahtır",
+      "Farzdır"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) katıldığı son sefer (gazve) hangisidir?",
+    "siklar": [
+      "Tebük",
+      "Hayber",
+      "Huneyn",
+      "Mute"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Akşam namazı toplam kaç rekattır?",
+    "siklar": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yoğunlaştırılmış su üzerine serpilmiş boyaların kağıda aktarılmasıyla yapılan geleneksel İslam sanatına ne denir?",
+    "siklar": [
+      "Ebru",
+      "Hat",
+      "Kakma",
+      "Tezhip"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam'da bir insanın başkasının malını, canını veya onurunu koruma sorumluluğuna genel olarak ne denir?",
+    "siklar": [
+      "Müstehap",
+      "Vakit",
+      "Kul hakkı",
+      "Nafile"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'ı güzel ve etkili okumasıyla tanınan 'Tercümânü'l-Kur'an' lakaplı sahabi kimdir?",
+    "siklar": [
+      "Ebû Eyyûb el-Ensârî",
+      "Abdullah b. Abbas",
+      "Selmân-ı Fârisî",
+      "Ebû Zerr"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Allah ile doğrudan (vasıtasız) konuştuğu için 'Kelîmullah' unvanıyla anılan peygamber kimdir?",
+    "siklar": [
+      "Hz. Musa",
+      "Hz. Nuh",
+      "Hz. Süleyman",
+      "Hz. İsa"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hacı Bektaş-ı Velî'nin dergâhı hangi ilimiz sınırları içindedir?",
+    "siklar": [
+      "Nevşehir",
+      "Konya",
+      "Sivas",
+      "Erzurum"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'daki secde ayetlerinden biri okunduğunda veya dinlendiğinde yapılan secde hangisidir?",
+    "siklar": [
+      "İftitah secdesi",
+      "Tilavet secdesi",
+      "Şükür secdesi",
+      "Sehiv secdesi"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hendek (Ahzâb) Savaşı hangi yılda yapılmıştır?",
+    "siklar": [
+      "630",
+      "625",
+      "624",
+      "627"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) süt kardeşi ve süt annesi Halime'nin yaşadığı kabile hangisiydi?",
+    "siklar": [
+      "Benî Sa'd",
+      "Evs",
+      "Benî Ümeyye",
+      "Benî Hâşim"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Yalnızca Ramazan ayına mahsus olarak yatsı namazından sonra kılınan sünnet namaz hangisidir?",
+    "siklar": [
+      "Teravih",
+      "Teheccüd",
+      "Evvâbîn",
+      "Duhâ"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin (s.a.v.) hicretten sonra Medine'de inşa ettiği ilk büyük mescit hangisidir?",
+    "siklar": [
+      "Mescid-i Cuma",
+      "Mescid-i Nebevî",
+      "Mescid-i Harâm",
+      "Mescid-i Aksâ"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Peygamber Efendimizin Hz. Fâtıma’dan olan iki torununun adı nedir?",
+    "siklar": [
+      "Hamza ve Abbas",
+      "Hasan ve Hüseyin",
+      "Abdullah ve Abdurrahman",
+      "Ömer ve Osman"
+    ],
+    "dogru": 1,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Zekât nisabı altın için kaç gramdır?",
+    "siklar": [
+      "60",
+      "80.18",
+      "100",
+      "70"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Namazda rükûdan doğrulurken söylenen cümle nedir?",
+    "siklar": [
+      "Sübhâne Rabbiye’l-azîm",
+      "Allâhü ekber",
+      "Semiallâhü limen hamideh",
+      "Sübhâne Rabbiye’l-a’lâ"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hz. Ebubekir (r.a.) döneminde yalancı peygamberlerle ve dinden dönenlerle yapılan mücadelelere ne ad verilir?",
+    "siklar": [
+      "Ridde olayları / savaşları",
+      "Cemel",
+      "Sıffîn",
+      "Kâdisiye"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam tarihinde ilk donanma hangi halife döneminde kurulmuştur?",
+    "siklar": [
+      "Hz. Ömer",
+      "Hz. Ali",
+      "Hz. Ebû Bekir",
+      "Hz. Osman"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam tarihinde \"Fetihlerin Babası\" veya \"Seyfullah\" (Allah’ın kılıcı) lakabıyla tanınan komutan sahabi kimdir?",
+    "siklar": [
+      "Amr b. Âs",
+      "Sa’d b. Ebî Vakkâs",
+      "Hâlid b. Velîd",
+      "Zeyd b. Hârise"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam tarihinde ilk hicret nereye yapılmıştır?",
+    "siklar": [
+      "Şam",
+      "Medine",
+      "Yemen",
+      "Habeşistan"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İhyâ-u Ulûmi'd-Dîn adlı meşhur eserin müellifi kimdir?",
+    "siklar": [
+      "Fârâbî",
+      "İmam Rabbânî",
+      "İbn Sînâ",
+      "İmam Gazâlî"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Yüce Rabbimizden bize bir sofra indir' duası hangi peygamberle anılır?",
+    "siklar": [
+      "Hz. İsa",
+      "Hz. İbrahim",
+      "Hz. Musa",
+      "Hz. Nuh"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an’da Ashâb-ı Kehf’in sayısı hakkında ne buyrulur?",
+    "siklar": [
+      "12 kişidir",
+      "Kesin 5 kişidir",
+      "Sayılarını en iyi Allah bilir",
+      "Kesin 7 kişidir"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Çocuklar arasından ilk iman eden sahabi kimdir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Hasan",
+      "Enes b. Mâlik",
+      "Zeyd b. Sabit"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Camilerde hatibin cuma ve bayram hutbelerini okumak için çıktığı merdivenli yüksek yere ne ad verilir?",
+    "siklar": [
+      "Son cemaat yeri",
+      "Mihrap",
+      "Şadırvan",
+      "Minber"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İbadetleri yalnızca Allah rızası için yapma, gösterişten uzak durma bilincine ne denir?",
+    "siklar": [
+      "Riyâ",
+      "İhlâs",
+      "Ucûb",
+      "Sum'a"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İçinde iki kez besmele geçen sure hangisidir?",
+    "siklar": [
+      "Kehf",
+      "Bakara",
+      "Neml",
+      "Yâsîn"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Osmanlı Devleti'nde padişah fermanlarının üzerine çekilen özel imza/mühre ne ad verilirdi?",
+    "siklar": [
+      "Berat",
+      "Ferman",
+      "Tuğra",
+      "Mühürdar"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam hukukunda kesin ve açık bir delille yapılması emredilen işlere ne denir?",
+    "siklar": [
+      "Mekruh",
+      "Farz",
+      "Mübah",
+      "Sünnet"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de toplam kaç secde ayeti (tilavet secdesi) vardır?",
+    "siklar": [
+      "12",
+      "16",
+      "10",
+      "14"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Leyl' kelimesinin anlamı nedir?",
+    "siklar": [
+      "Bahar",
+      "Gece",
+      "Gündüz",
+      "Sabah"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Osman'ın (r.a.) halifelik süresi yaklaşık ne kadar sürmüştür?",
+    "siklar": [
+      "2 yıl",
+      "12 yıl",
+      "5 yıl",
+      "25 yıl"
+    ],
+    "dogru": 1,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kadir suresinde Kadir Gecesi için ne buyrulmuştur?",
+    "siklar": [
+      "Bin aydan hayırlıdır",
+      "Bir ömürden hayırlıdır",
+      "Yüz aydan hayırlıdır",
+      "On yıldan hayırlıdır"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de toplam kaç secde ayeti vardır (Hanefî ve yaygın kabul)?",
+    "siklar": [
+      "14",
+      "20",
+      "7",
+      "10"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kıbrıs adası ilk kez hangi halife döneminde fethedilmiştir?",
+    "siklar": [
+      "Hz. Ali",
+      "Hz. Ömer",
+      "Muaviye",
+      "Hz. Osman"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "zor"
+  },
+  {
+    "soru": "Kur'an'da 'Eğer şükrederseniz elbette size (nimetimi) artırırım' buyruğu hangi surededir?",
+    "siklar": [
+      "Fâtır",
+      "Sebe",
+      "Lokmân",
+      "İbrâhîm (7)"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mekke'deki baskılar artınca Müslümanların ilk hicret ettiği ülke neresidir?",
+    "siklar": [
+      "Habeşistan",
+      "Şam",
+      "Yemen",
+      "Mısır"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Besmele ile başlamayan tek Kur’an suresi hangisidir?",
+    "siklar": [
+      "Enfâl",
+      "Nahl",
+      "Hac",
+      "Tevbe"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Yatsı namazı (vitir hariç) toplam kaç rekattır?",
+    "siklar": [
+      "13",
+      "12",
+      "10",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Dinde zorlama (ikrah) yoktur' ilkesi hangi surede yer alır?",
+    "siklar": [
+      "Ahzâb",
+      "Tevbe",
+      "Enfâl",
+      "Bakara (256)"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kurtuba Ulu Camii hangi tarihi İslam coğrafyasında inşa edilmiştir?",
+    "siklar": [
+      "Endülüs (İspanya)",
+      "Horasan",
+      "Irak",
+      "Mısır"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Ramazan ayının son on gününde ibadet ve tefekkür amacıyla camiye çekilmeye ne ad verilir?",
+    "siklar": [
+      "İhram",
+      "Vakfe",
+      "Tavaf",
+      "İtikaf"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Hz. Zekeriyya'nın (a.s.) himayesinde büyüyen ve mabette kendisine mevsim dışı rızıklar verilen saliha hanım kimdir?",
+    "siklar": [
+      "Hz. Hâcer",
+      "Hz. Meryem",
+      "Hz. Asiye",
+      "Hz. Sâre"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam’da ilk şehit kadın sahabi kimdir?",
+    "siklar": [
+      "Hz. Sümeyye",
+      "Hz. Âişe",
+      "Hz. Fâtıma",
+      "Hz. Hatice"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İki nur sahibi anlamında 'Zinnûreyn' lakabıyla anılan halife kimdir?",
+    "siklar": [
+      "Hz. Ebubekir",
+      "Hz. Ali",
+      "Hz. Osman",
+      "Hz. Ömer"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Namazda ve duada kalbin Allah'a tam bir saygı ve odaklanma ile yönelmesine ne ad verilir?",
+    "siklar": [
+      "Huşû",
+      "Kibir",
+      "Gaflet",
+      "Riyâ"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Camilerde imamın cemaate namaz kıldırdığı ve kıble yönünü gösteren girintili bölüme ne ad verilir?",
+    "siklar": [
+      "Kürsü",
+      "Minber",
+      "Mihrap",
+      "Müezzin mahfili"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Dört halifenin ilki kimdir?",
+    "siklar": [
+      "Hz. Ebubekir",
+      "Hz. Ömer",
+      "Hz. Ali",
+      "Hz. Osman"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in 29. cüzünün ilk suresi hangisidir?",
+    "siklar": [
+      "Yâsîn",
+      "Fetih",
+      "Mülk (Tebâreke)",
+      "Nebe (Amme)"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mimar Sinan'ın 'Ustalık eserim' dediği Edirne'deki cami hangisidir?",
+    "siklar": [
+      "Şehzade Camii",
+      "Üç Şerefeli Cami",
+      "Süleymaniye Camii",
+      "Selimiye Camii"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namazda secdede iken okunan tesbih hangisidir?",
+    "siklar": [
+      "Sübhâne Rabbiye'l-azîm",
+      "Allâhümme salli",
+      "Sübhâne Rabbiye'l-a'lâ",
+      "Rabbena atina"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam dünyasında ilk hastane ve ilim medreselerinin öncüsü sayılan Mescid-i Nebevî’deki eğitim halkasına ne ad verilirdi?",
+    "siklar": [
+      "Nizamiye",
+      "Beytü’l-Hikme",
+      "Suffe",
+      "Dârü’l-Erkam"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Mâûn' suresi adını son ayetindeki hangi anlamdaki kelimeden alır?",
+    "siklar": [
+      "Yolculuk",
+      "En küçük yardım / günlük eşya",
+      "Altın",
+      "Büyük saray"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kâbe etrafındaki 7 dönüşten her birine ne ad verilir?",
+    "siklar": [
+      "Sa'y",
+      "Hacer",
+      "Şavt",
+      "Rükün"
+    ],
+    "dogru": 2,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Fil vakası (Ebrehe'nin Kâbe'ye saldırısı) hangi surede anlatılır?",
+    "siklar": [
+      "Fil",
+      "Kureyş",
+      "Maun",
+      "Hümeze"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Namaza başlarken getirilen ilk tekbire ne ad verilir?",
+    "siklar": [
+      "İftitah (Tahrîme) Tekbiri",
+      "Teşrik Tekbiri",
+      "İntikal Tekbiri",
+      "Rükû Tekbiri"
+    ],
+    "dogru": 0,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "İslam’ın ilk müezzini kimdir?",
+    "siklar": [
+      "Hz. Osman",
+      "Hz. Ömer",
+      "Hz. Ali",
+      "Bilâl-i Habeşî"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Akşam namazı toplam kaç rekâttır?",
+    "siklar": [
+      "3",
+      "5",
+      "9",
+      "7"
+    ],
+    "dogru": 1,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Mekke döneminde inen surelere ne ad verilir?",
+    "siklar": [
+      "Hicri",
+      "Kudsi",
+      "Medeni",
+      "Mekki"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an'da 'Ey iman edenler, zannın birçoğundan kaçının' uyarısı hangi surededir?",
+    "siklar": [
+      "Mücâdele",
+      "Hucurât",
+      "Haşr",
+      "Mümtehine"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'in gelini (Arûsü'l-Kur'an) olarak nitelendirilen sure hangisidir?",
+    "siklar": [
+      "Yusuf",
+      "Meryem",
+      "Rahman",
+      "Nisa"
+    ],
+    "dogru": 2,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "'Ameller niyetlere göredir' hadis-i şerifi hangi meşhur sahabi tarafından rivayet edilmiştir?",
+    "siklar": [
+      "Bilâl-i Habeşî (r.a.)",
+      "Selmân-ı Fârisî (r.a.)",
+      "Hz. Osman (r.a.)",
+      "Hz. Ömer (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İslam tarihinde 'Beytü'l-Hikme' adlı ilim ve tercüme merkezi hangi şehirde kurulmuştur?",
+    "siklar": [
+      "Şam",
+      "Kurtuba",
+      "Semerkant",
+      "Bağdat"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "İlk vahiy hangi yıl ve hangi mağarada gelmiştir?",
+    "siklar": [
+      "615 - Sevr",
+      "622 - Hira",
+      "610 - Sevr",
+      "610 - Hira"
+    ],
+    "dogru": 3,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Ramazan ayında bir kişinin okuyup diğerlerinin takip etmesiyle yapılan Kur'an okumasına ne denir?",
+    "siklar": [
+      "Münacaat",
+      "Mukabele",
+      "Hatim",
+      "Tevşih"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Büyük Selçuklu döneminde yaşamış, 'Siyasetnâme' adlı eserin yazarı olan ünlü vezir kimdir?",
+    "siklar": [
+      "Köprülü Mehmed Paşa",
+      "Sokullu Mehmed Paşa",
+      "Nizamülmülk",
+      "Çandarlı Halil Paşa"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Osmanlı döneminde Hicaz'a hac mevsiminde hediyeler ve yardımlar götüren resmi alaya ne ad verilirdi?",
+    "siklar": [
+      "Yeniçeri",
+      "Mehter",
+      "Sipahi",
+      "Surre Alayı"
+    ],
+    "dogru": 3,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Hanefî mezhebine göre kurban kesmek kime vaciptir?",
+    "siklar": [
+      "Herkese farzdır",
+      "Sadece evlilere",
+      "Sadece hacılara",
+      "Nisap miktarı mala sahip olana"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "'Komşusu açken tok yatan bizden değildir' hadisi hangi değeri öne çıkarır?",
+    "siklar": [
+      "Komşuluk hakkı ve dayanışmayı",
+      "Seyahat özgürlüğünü",
+      "Mimarlığı",
+      "Sporu"
+    ],
+    "dogru": 0,
+    "kategori": "Siyer",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Anadolu'da Ahilik teşkilatının kurucusu kimdir?",
+    "siklar": [
+      "Yunus Emre",
+      "Hacı Bayram-ı Velî",
+      "Ahi Evran",
+      "Akşemseddin"
+    ],
+    "dogru": 2,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur’an-ı Kerim hangi halife döneminde çoğaltılarak merkezlere gönderildi?",
+    "siklar": [
+      "Hz. Osman",
+      "Hz. Ömer",
+      "Hz. Ebû Bekir",
+      "Hz. Ali"
+    ],
+    "dogru": 0,
+    "kategori": "İslam Tarihi",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım' ayeti hangi surededir?",
+    "siklar": [
+      "Zâriyât",
+      "Mülk",
+      "Rahmân",
+      "Yâsîn"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an-ı Kerim'de adı geçen 'Sidretü'l-Müntehâ' kavramı hangi olayla ilgilidir?",
+    "siklar": [
+      "Bedir",
+      "Hicret",
+      "Tufan",
+      "Miraç"
+    ],
+    "dogru": 3,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Mülk suresi kaç ayetten oluşur?",
+    "siklar": [
+      "30",
+      "20",
+      "50",
+      "40"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Kur'an'da 'Sabahın Rabbine sığınırım...' diye başlayan sure hangisidir?",
+    "siklar": [
+      "Nâs",
+      "Felak",
+      "İhlâs",
+      "Fâtiha"
+    ],
+    "dogru": 1,
+    "kategori": "Kuran",
+    "zorluk": "kolay"
+  },
+  {
+    "soru": "Kur'an ve sünnette hükmü açıkça yer almayan bir meselenin hükmünü, benzer bir meseleyle karşılaştırarak çıkarmaya ne denir?",
+    "siklar": [
+      "Tecvid",
+      "Tefsir",
+      "İcma",
+      "Kıyas"
+    ],
+    "dogru": 3,
+    "kategori": "Fıkıh",
+    "zorluk": "orta"
+  },
+  {
+    "soru": "Zülkarneyn kıssası hangi surede anlatılır?",
+    "siklar": [
+      "Kehf",
+      "Enbiya",
+      "Neml",
+      "Sebe"
+    ],
+    "dogru": 0,
+    "kategori": "Kuran",
+    "zorluk": "orta"
+  }
+]

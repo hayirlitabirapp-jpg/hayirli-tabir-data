@@ -1,0 +1,750 @@
+[
+  {
+    "id": "t69",
+    "tema": "Family & Etiquette",
+    "kelimeler": [
+      "NIKAH",
+      "KINSHIP",
+      "NEIGHBOR",
+      "GUEST",
+      "SALAM"
+    ]
+  },
+  {
+    "id": "t37",
+    "tema": "Ablution & Purity",
+    "kelimeler": [
+      "WUDU",
+      "GHUSL",
+      "TAYAMMUM",
+      "MASAH",
+      "TAHARAH"
+    ]
+  },
+  {
+    "id": "t5",
+    "tema": "Supplication & Dhikr",
+    "kelimeler": [
+      "RABBI",
+      "HAMD",
+      "TAKBIR",
+      "SALAT",
+      "AMEEN"
+    ]
+  },
+  {
+    "id": "t46",
+    "tema": "Types of Prayer",
+    "kelimeler": [
+      "TARAWIH",
+      "WITR",
+      "DUHA",
+      "TAHAJJUD",
+      "EID"
+    ]
+  },
+  {
+    "id": "t47",
+    "tema": "Quranic Concepts",
+    "kelimeler": [
+      "MUSHAF",
+      "KHATM",
+      "MEAL",
+      "TAFSIR",
+      "TAJWID"
+    ]
+  },
+  {
+    "id": "t21",
+    "tema": "Prophetic Cities",
+    "kelimeler": [
+      "MECCA",
+      "MEDINA",
+      "QUDS",
+      "DAMASCUS",
+      "TAIF"
+    ]
+  },
+  {
+    "id": "t57",
+    "tema": "Seerah Expeditions",
+    "kelimeler": [
+      "BADR",
+      "UHUD",
+      "KHANDAQ",
+      "KHAYBAR",
+      "TABUK"
+    ]
+  },
+  {
+    "id": "t64",
+    "tema": "Fiqh Rulings",
+    "kelimeler": [
+      "FARD",
+      "WAJIB",
+      "SUNNAH",
+      "HALAL",
+      "HARAM"
+    ]
+  },
+  {
+    "id": "t44",
+    "tema": "Mosque Architecture",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "MINARET",
+      "DOME",
+      "BALCONY"
+    ]
+  },
+  {
+    "id": "t48",
+    "tema": "Hijrah & Medina",
+    "kelimeler": [
+      "HIJRAH",
+      "ANSAR",
+      "MUHAJIR",
+      "SUFFAH",
+      "QUBA"
+    ]
+  },
+  {
+    "id": "t42",
+    "tema": "Islamic Arts",
+    "kelimeler": [
+      "HAT",
+      "EBRU",
+      "TAZHIB",
+      "TILE",
+      "MINIATURE"
+    ]
+  },
+  {
+    "id": "t50",
+    "tema": "Pillars of Faith",
+    "kelimeler": [
+      "ALLAH",
+      "ANGEL",
+      "BOOK",
+      "AKHIRAH",
+      "QADAR"
+    ]
+  },
+  {
+    "id": "t13",
+    "tema": "Companion Names",
+    "kelimeler": [
+      "UMAR",
+      "ALI",
+      "UTHMAN",
+      "BILAL",
+      "HAMZA"
+    ]
+  },
+  {
+    "id": "t35",
+    "tema": "Spiritual Concepts",
+    "kelimeler": [
+      "IHSAN",
+      "DHIKR",
+      "TAFAKKUR",
+      "KHUSHU",
+      "RIDA"
+    ]
+  },
+  {
+    "id": "t61",
+    "tema": "Quds & Haramayn",
+    "kelimeler": [
+      "KAABA",
+      "RAWDAH",
+      "AQSA",
+      "HIRA",
+      "THAWR"
+    ]
+  },
+  {
+    "id": "t14",
+    "tema": "Hijri Months",
+    "kelimeler": [
+      "RAJAB",
+      "SHABAN",
+      "RAMADAN",
+      "SHAWWAL",
+      "MUHARRAM"
+    ]
+  },
+  {
+    "id": "t36",
+    "tema": "Ramadan Traditions",
+    "kelimeler": [
+      "TARAWIH",
+      "MUQABALAH",
+      "FITRAH",
+      "FASTING",
+      "MAHYA"
+    ]
+  },
+  {
+    "id": "t3",
+    "tema": "Surah Names",
+    "kelimeler": [
+      "YASIN",
+      "RAHMAN",
+      "MULK",
+      "NAS",
+      "FALAQ"
+    ]
+  },
+  {
+    "id": "t52",
+    "tema": "Anatolian Wisdom",
+    "kelimeler": [
+      "MAWLANA",
+      "YUNUS",
+      "EDEBALI",
+      "YESEVI",
+      "AKSEMS"
+    ]
+  },
+  {
+    "id": "t51",
+    "tema": "Great Scholars",
+    "kelimeler": [
+      "GHAZALI",
+      "FARABI",
+      "BIRUNI",
+      "KHWARIZMI",
+      "JAZARI"
+    ]
+  },
+  {
+    "id": "t41",
+    "tema": "Prophetic Attributes",
+    "kelimeler": [
+      "SIDQ",
+      "AMANAH",
+      "ISMAH",
+      "FATANAH",
+      "TABLIGH"
+    ]
+  },
+  {
+    "id": "t26",
+    "tema": "Quran Surahs III",
+    "kelimeler": [
+      "FATIHAH",
+      "BAQARAH",
+      "TAWBAH",
+      "YUNUS",
+      "YUSUF"
+    ]
+  },
+  {
+    "id": "t68",
+    "tema": "Dhikr & Tasbih",
+    "kelimeler": [
+      "HAMD",
+      "TAKBIR",
+      "TASBIH",
+      "TAHLIL",
+      "SALAT"
+    ]
+  },
+  {
+    "id": "t63",
+    "tema": "Islamic Sources",
+    "kelimeler": [
+      "QURAN",
+      "SUNNAH",
+      "HADITH",
+      "IJMA",
+      "QIYAS"
+    ]
+  },
+  {
+    "id": "t62",
+    "tema": "Sinan's Masterpieces",
+    "kelimeler": [
+      "SELIMIYE",
+      "SEHZADE",
+      "MIHRIMAH",
+      "RUSTEM",
+      "SULEYMAN"
+    ]
+  },
+  {
+    "id": "t56",
+    "tema": "Ramadan Customs",
+    "kelimeler": [
+      "MAHYA",
+      "MUQABALAH",
+      "FITRAH",
+      "IMSAK",
+      "SUHOOR"
+    ]
+  },
+  {
+    "id": "t28",
+    "tema": "Prophets III",
+    "kelimeler": [
+      "ISMAIL",
+      "ISHAQ",
+      "YAQUB",
+      "HARUN",
+      "ZAKARIYYA"
+    ]
+  },
+  {
+    "id": "t27",
+    "tema": "Prophets II",
+    "kelimeler": [
+      "ADAM",
+      "NUH",
+      "AYYUB",
+      "SULAYMAN",
+      "YUNUS"
+    ]
+  },
+  {
+    "id": "t40",
+    "tema": "Hereafter Concepts",
+    "kelimeler": [
+      "JANNAH",
+      "MIZAN",
+      "SIRAT",
+      "SHAFAAT",
+      "HISAB"
+    ]
+  },
+  {
+    "id": "t65",
+    "tema": "Times of Dua",
+    "kelimeler": [
+      "SAHAR",
+      "JUMUAH",
+      "IFTAR",
+      "RAIN",
+      "ARAFAH"
+    ]
+  },
+  {
+    "id": "t24",
+    "tema": "Blessed Nights",
+    "kelimeler": [
+      "RAGHAIB",
+      "MIRAJ",
+      "BARAT",
+      "QADR",
+      "MAWLID"
+    ]
+  },
+  {
+    "id": "t59",
+    "tema": "States of Heart",
+    "kelimeler": [
+      "KHUSHU",
+      "IKHLAS",
+      "TAQWA",
+      "TAWAKKUL",
+      "SHUKR"
+    ]
+  },
+  {
+    "id": "t60",
+    "tema": "Richness of Soul",
+    "kelimeler": [
+      "QANAAH",
+      "SABR",
+      "GENEROUS",
+      "IHSAN",
+      "LOVE"
+    ]
+  },
+  {
+    "id": "t33",
+    "tema": "Imams of Schools",
+    "kelimeler": [
+      "HANAFI",
+      "MALIKI",
+      "SHAFII",
+      "HANBAL",
+      "MATURIDI"
+    ]
+  },
+  {
+    "id": "t9",
+    "tema": "Mecca & Medina",
+    "kelimeler": [
+      "KAABA",
+      "HIRA",
+      "ARAFAT",
+      "THAWR",
+      "QUBA"
+    ]
+  },
+  {
+    "id": "t55",
+    "tema": "Surah Names 3",
+    "kelimeler": [
+      "KAHF",
+      "YUSUF",
+      "MARYAM",
+      "LUQMAN",
+      "FATH"
+    ]
+  },
+  {
+    "id": "t10",
+    "tema": "Noble Character",
+    "kelimeler": [
+      "ADAB",
+      "LOYALTY",
+      "HAYA",
+      "HUMILITY",
+      "IFFAH"
+    ]
+  },
+  {
+    "id": "t1",
+    "tema": "Prayer Times",
+    "kelimeler": [
+      "FAJR",
+      "DHUHR",
+      "ASR",
+      "MAGHRIB",
+      "ISHA"
+    ]
+  },
+  {
+    "id": "t11",
+    "tema": "Pillars of Salah",
+    "kelimeler": [
+      "QIYAM",
+      "QIRAAH",
+      "RUKU",
+      "SUJUD",
+      "TAKBIR"
+    ]
+  },
+  {
+    "id": "t30",
+    "tema": "Worship Times",
+    "kelimeler": [
+      "IMSAK",
+      "IFTAR",
+      "SUHOOR",
+      "SAHAR",
+      "DUHA"
+    ]
+  },
+  {
+    "id": "t31",
+    "tema": "Four Great Books",
+    "kelimeler": [
+      "QURAN",
+      "TORAH",
+      "ZABUR",
+      "INJIL",
+      "SUHUF"
+    ]
+  },
+  {
+    "id": "t12",
+    "tema": "Quranic Sciences",
+    "kelimeler": [
+      "TAFSIR",
+      "TAJWID",
+      "HAFIZ",
+      "SURAH",
+      "AYAH"
+    ]
+  },
+  {
+    "id": "t20",
+    "tema": "Sunnah Lifestyle",
+    "kelimeler": [
+      "SALAM",
+      "BASMALAH",
+      "MISWAK",
+      "DUA",
+      "SHUKR"
+    ]
+  },
+  {
+    "id": "t2",
+    "tema": "Prophets",
+    "kelimeler": [
+      "IBRAHIM",
+      "MUSA",
+      "ISA",
+      "YUSUF",
+      "DAWUD"
+    ]
+  },
+  {
+    "id": "t8",
+    "tema": "Ramadan Spirit",
+    "kelimeler": [
+      "SUHOOR",
+      "IFTAR",
+      "TARAWIH",
+      "FITRAH",
+      "FASTING"
+    ]
+  },
+  {
+    "id": "t18",
+    "tema": "Divine Scriptures",
+    "kelimeler": [
+      "QURAN",
+      "TORAH",
+      "ZABUR",
+      "INJIL",
+      "WAHY"
+    ]
+  },
+  {
+    "id": "t19",
+    "tema": "Prophets 2",
+    "kelimeler": [
+      "NUH",
+      "AYYUB",
+      "YUNUS",
+      "SULAYMAN",
+      "YAQUB"
+    ]
+  },
+  {
+    "id": "t22",
+    "tema": "Mosque Parts",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "DOME",
+      "MINARET",
+      "COURTYARD"
+    ]
+  },
+  {
+    "id": "t43",
+    "tema": "Hajj Rituals",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "SAY",
+      "WUQUF",
+      "ZAMZAM"
+    ]
+  },
+  {
+    "id": "t23",
+    "tema": "Hajj Terms",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "WUQUF",
+      "ARAFAT",
+      "MINA"
+    ]
+  },
+  {
+    "id": "t67",
+    "tema": "Zakat & Charity",
+    "kelimeler": [
+      "ZAKAT",
+      "SADAQAH",
+      "INFAQ",
+      "USHR",
+      "WAQF"
+    ]
+  },
+  {
+    "id": "t32",
+    "tema": "Seerah Battles",
+    "kelimeler": [
+      "BADR",
+      "UHUD",
+      "KHANDAQ",
+      "KHAYBAR",
+      "HUNAYN"
+    ]
+  },
+  {
+    "id": "t25",
+    "tema": "Quran Surahs II",
+    "kelimeler": [
+      "QADR",
+      "IKHLAS",
+      "KAWTHAR",
+      "MASAD",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t39",
+    "tema": "Family & Society",
+    "kelimeler": [
+      "LOVE",
+      "RESPECT",
+      "NEIGHBOR",
+      "GUEST",
+      "AMANAH"
+    ]
+  },
+  {
+    "id": "t54",
+    "tema": "Surah Names 2",
+    "kelimeler": [
+      "FATIHAH",
+      "BAQARAH",
+      "IKHLAS",
+      "KAWTHAR",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t49",
+    "tema": "Four Right Caliphs",
+    "kelimeler": [
+      "ABUBAKR",
+      "UMAR",
+      "UTHMAN",
+      "ALI",
+      "CALIPH"
+    ]
+  },
+  {
+    "id": "t17",
+    "tema": "Four Archangels",
+    "kelimeler": [
+      "JIBRIL",
+      "MIKAIL",
+      "ISRAFIL",
+      "AZRAIL",
+      "ANGEL"
+    ]
+  },
+  {
+    "id": "t66",
+    "tema": "Prophet's Friends",
+    "kelimeler": [
+      "HAMZA",
+      "BILAL",
+      "SALMAN",
+      "MUADH",
+      "KHALID"
+    ]
+  },
+  {
+    "id": "t16",
+    "tema": "Goodness & Aid",
+    "kelimeler": [
+      "SADAQAH",
+      "INFAQ",
+      "ZAKAT",
+      "IKRAM",
+      "GOOD"
+    ]
+  },
+  {
+    "id": "t58",
+    "tema": "Prophets of Stories",
+    "kelimeler": [
+      "ADAM",
+      "IDRIS",
+      "HUD",
+      "SALIH",
+      "SHUAYB"
+    ]
+  },
+  {
+    "id": "t15",
+    "tema": "Masjid Sections",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "MINARET",
+      "DOME",
+      "YARD"
+    ]
+  },
+  {
+    "id": "t45",
+    "tema": "Good Character 2",
+    "kelimeler": [
+      "HUMILITY",
+      "IFFAH",
+      "JUSTICE",
+      "MERCY",
+      "LOYALTY"
+    ]
+  },
+  {
+    "id": "t6",
+    "tema": "Pillars of Islam",
+    "kelimeler": [
+      "SALAH",
+      "FASTING",
+      "ZAKAT",
+      "HAJJ",
+      "SHAHADAH"
+    ]
+  },
+  {
+    "id": "t29",
+    "tema": "Good Character II",
+    "kelimeler": [
+      "HUMILITY",
+      "LOYALTY",
+      "GENEROUS",
+      "JUSTICE",
+      "HAYA"
+    ]
+  },
+  {
+    "id": "t70",
+    "tema": "Resurrection",
+    "kelimeler": [
+      "MIZAN",
+      "SIRAT",
+      "HASHR",
+      "JANNAH",
+      "KAWTHAR"
+    ]
+  },
+  {
+    "id": "t38",
+    "tema": "Dhikr Phrases",
+    "kelimeler": [
+      "BASMALAH",
+      "HAMD",
+      "TAKBIR",
+      "TAHLIL",
+      "SALAWAT"
+    ]
+  },
+  {
+    "id": "t4",
+    "tema": "Islamic Concepts",
+    "kelimeler": [
+      "TAQWA",
+      "IMAN",
+      "IHSAN",
+      "SABR",
+      "SHUKR"
+    ]
+  },
+  {
+    "id": "t34",
+    "tema": "Islamic Scholars",
+    "kelimeler": [
+      "BUKHARI",
+      "MUSLIM",
+      "GHAZALI",
+      "BIRUNI",
+      "IBNSINA"
+    ]
+  }
+]

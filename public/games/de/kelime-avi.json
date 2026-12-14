@@ -1,0 +1,739 @@
+[
+  {
+    "id": "t69",
+    "tema": "Familie & Anstand",
+    "kelimeler": [
+      "NIKAH",
+      "SILA",
+      "NACHBAR",
+      "GAST",
+      "SALAM"
+    ]
+  },
+  {
+    "id": "t37",
+    "tema": "Waschung & Reinheit",
+    "kelimeler": [
+      "WUDU",
+      "GHUSL",
+      "TAYAMMUM",
+      "MASAH",
+      "TAHARA"
+    ]
+  },
+  {
+    "id": "t5",
+    "tema": "Bittgebet & Dhikr",
+    "kelimeler": [
+      "RABBI",
+      "HAMD",
+      "TAKBIR",
+      "SALAT",
+      "AMIN"
+    ]
+  },
+  {
+    "id": "t46",
+    "tema": "Gebetsarten",
+    "kelimeler": [
+      "TARAWIH",
+      "WITR",
+      "DUHA",
+      "TAHADSCHUD",
+      "FEST"
+    ]
+  },
+  {
+    "id": "t47",
+    "tema": "Koran-Begriffe",
+    "kelimeler": [
+      "MUSHAF",
+      "CHATM",
+      "MAAL",
+      "TAFSIR",
+      "TADSCHWID"
+    ]
+  },
+  {
+    "id": "t21",
+    "tema": "Prophetenstädte",
+    "kelimeler": [
+      "MEKKA",
+      "MEDINA",
+      "QUDS",
+      "DAMASKUS",
+      "TAIF"
+    ]
+  },
+  {
+    "id": "t57",
+    "tema": "Sira-Züge",
+    "kelimeler": [
+      "BADR",
+      "UHUD",
+      "CHANDAQ",
+      "CHAYBAR",
+      "TABUK"
+    ]
+  },
+  {
+    "id": "t64",
+    "tema": "Fiqh-Urteile",
+    "kelimeler": [
+      "FARD",
+      "WADSCHIB",
+      "SUNNA",
+      "HALAL",
+      "HARAM"
+    ]
+  },
+  {
+    "id": "t44",
+    "tema": "Moscheearchitektur",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "MINARETT",
+      "KUPPEL",
+      "SCHEREFE"
+    ]
+  },
+  {
+    "id": "t48",
+    "tema": "Hidschra & Medina",
+    "kelimeler": [
+      "HIDSCHRA",
+      "ANSAR",
+      "MUHADSCHIR",
+      "SUFFA",
+      "QUBA"
+    ]
+  },
+  {
+    "id": "t42",
+    "tema": "Islamische Künste",
+    "kelimeler": [
+      "HAT",
+      "EBRU",
+      "TAZHIB",
+      "KACHEL",
+      "MINIATUR"
+    ]
+  },
+  {
+    "id": "t50",
+    "tema": "Glaubenssäulen",
+    "kelimeler": [
+      "ALLAH",
+      "ENGEL",
+      "BUCH",
+      "ACHIRA",
+      "QADAR"
+    ]
+  },
+  {
+    "id": "t13",
+    "tema": "Gefährtennamen",
+    "kelimeler": [
+      "UMAR",
+      "ALI",
+      "UTHMAN",
+      "BILAL",
+      "HAMZA"
+    ]
+  },
+  {
+    "id": "t35",
+    "tema": "Herzensbegriffe",
+    "kelimeler": [
+      "IHSAN",
+      "DHIKR",
+      "TAFAKKUR",
+      "CHUSCHU",
+      "RIDA"
+    ]
+  },
+  {
+    "id": "t61",
+    "tema": "Quds & Haramayn",
+    "kelimeler": [
+      "KAABA",
+      "RAWDA",
+      "AQSA",
+      "HIRA",
+      "THAWR"
+    ]
+  },
+  {
+    "id": "t14",
+    "tema": "Hidschra-Monate",
+    "kelimeler": [
+      "RADSCHAB",
+      "SCHABAN",
+      "RAMADAN",
+      "SCHAWWAL",
+      "MUHARRAM"
+    ]
+  },
+  {
+    "id": "t36",
+    "tema": "Ramadan-Bräuche",
+    "kelimeler": [
+      "TARAWIH",
+      "MUQABALA",
+      "FITRA",
+      "FASTEN",
+      "MAHYA"
+    ]
+  },
+  {
+    "id": "t3",
+    "tema": "Sure-Namen",
+    "kelimeler": [
+      "YASIN",
+      "RAHMAN",
+      "MULK",
+      "NAS",
+      "FALAQ"
+    ]
+  },
+  {
+    "id": "t52",
+    "tema": "Anatolische Weisheit",
+    "kelimeler": [
+      "MAWLANA",
+      "YUNUS",
+      "EDEBALI",
+      "YESEVI",
+      "AKSEMS"
+    ]
+  },
+  {
+    "id": "t51",
+    "tema": "Große Gelehrte",
+    "kelimeler": [
+      "GHAZALI",
+      "FARABI",
+      "BIRUNI",
+      "CHWARIZMI",
+      "DSCHAZARI"
+    ]
+  },
+  {
+    "id": "t41",
+    "tema": "Prophetenattribute",
+    "kelimeler": [
+      "SIDQ",
+      "AMANA",
+      "ISMA",
+      "FATANA",
+      "TABLIGH"
+    ]
+  },
+  {
+    "id": "t26",
+    "tema": "Koransuren III",
+    "kelimeler": [
+      "FATIHA",
+      "BAQARA",
+      "TAWBA",
+      "YUNUS",
+      "YUSUF"
+    ]
+  },
+  {
+    "id": "t68",
+    "tema": "Dhikr & Tasbih",
+    "kelimeler": [
+      "HAMD",
+      "TAKBIR",
+      "TASBIH",
+      "TAHLIL",
+      "SALAT"
+    ]
+  },
+  {
+    "id": "t63",
+    "tema": "Rechtsquellen",
+    "kelimeler": [
+      "KORAN",
+      "SUNNA",
+      "HADITH",
+      "IDSCHMA",
+      "QIYAS"
+    ]
+  },
+  {
+    "id": "t62",
+    "tema": "Sinans Werke",
+    "kelimeler": [
+      "SELIMIYE",
+      "SCHEHZADE",
+      "MIHRIMAH",
+      "RUSTEM",
+      "SULEYMAN"
+    ]
+  },
+  {
+    "id": "t56",
+    "tema": "Ramadan-Tradition",
+    "kelimeler": [
+      "MAHYA",
+      "MUQABALA",
+      "FITRA",
+      "IMSAK",
+      "SAHUR"
+    ]
+  },
+  {
+    "id": "t28",
+    "tema": "Propheten III",
+    "kelimeler": [
+      "ISMAIL",
+      "ISHAQ",
+      "YAQUB",
+      "HARUN",
+      "ZAKARIYYA"
+    ]
+  },
+  {
+    "id": "t27",
+    "tema": "Propheten II",
+    "kelimeler": [
+      "ADAM",
+      "NUH",
+      "AYYUB",
+      "SULAYMAN",
+      "YUNUS"
+    ]
+  },
+  {
+    "id": "t40",
+    "tema": "Jenseitsbegriffe",
+    "kelimeler": [
+      "DSCHANNA",
+      "MIZAN",
+      "SIRAT",
+      "SCHAFAA",
+      "HISAB"
+    ]
+  },
+  {
+    "id": "t65",
+    "tema": "Bittgebetszeiten",
+    "kelimeler": [
+      "SAHAR",
+      "FREITAG",
+      "IFTAR",
+      "REGEN",
+      "ARAFA"
+    ]
+  },
+  {
+    "id": "t24",
+    "tema": "Gesegnete Nächte",
+    "kelimeler": [
+      "RAGHAIB",
+      "MIRADSCH",
+      "BARAT",
+      "QADR",
+      "MAWLID"
+    ]
+  },
+  {
+    "id": "t59",
+    "tema": "Herzenszustände",
+    "kelimeler": [
+      "CHUSCHU",
+      "ICHLAS",
+      "TAQWA",
+      "TAWAKKUL",
+      "SCHUKR"
+    ]
+  },
+  {
+    "id": "t60",
+    "tema": "Herzensreichtum",
+    "kelimeler": [
+      "QANAA",
+      "SABR",
+      "GROSSMUT",
+      "IHSAN",
+      "LIEBE"
+    ]
+  },
+  {
+    "id": "t33",
+    "tema": "Rechtsschul-Imame",
+    "kelimeler": [
+      "HANAFI",
+      "MALIKI",
+      "SCHAFII",
+      "HANBAL",
+      "MATURIDI"
+    ]
+  },
+  {
+    "id": "t9",
+    "tema": "Mekka & Medina",
+    "kelimeler": [
+      "KAABA",
+      "HIRA",
+      "ARAFAT",
+      "THAWR",
+      "QUBA"
+    ]
+  },
+  {
+    "id": "t55",
+    "tema": "Sure-Namen 3",
+    "kelimeler": [
+      "KAHF",
+      "YUSUF",
+      "MARYAM",
+      "LUQMAN",
+      "FATH"
+    ]
+  },
+  {
+    "id": "t10",
+    "tema": "Edler Charakter",
+    "kelimeler": [
+      "ADAB",
+      "TREUE",
+      "HAYA",
+      "DEMUT",
+      "IFFA"
+    ]
+  },
+  {
+    "id": "t1",
+    "tema": "Gebetszeiten",
+    "kelimeler": [
+      "FADSCHR",
+      "DHUHR",
+      "ASR",
+      "MAGHRIB",
+      "ISCHA"
+    ]
+  },
+  {
+    "id": "t11",
+    "tema": "Säulen des Gebets",
+    "kelimeler": [
+      "QIYAM",
+      "QIRAA",
+      "RUKU",
+      "SUDSCHUD",
+      "TAKBIR"
+    ]
+  },
+  {
+    "id": "t31",
+    "tema": "Vier Große Bücher",
+    "kelimeler": [
+      "KORAN",
+      "THORA",
+      "ZABUR",
+      "INDSCHIL",
+      "SUHUF"
+    ]
+  },
+  {
+    "id": "t12",
+    "tema": "Koranwissenschaften",
+    "kelimeler": [
+      "TAFSIR",
+      "TADSCHWID",
+      "HAFIZ",
+      "SURE",
+      "AYA"
+    ]
+  },
+  {
+    "id": "t20",
+    "tema": "Sunna-Leben",
+    "kelimeler": [
+      "SALAM",
+      "BASMALA",
+      "MISWAK",
+      "DUA",
+      "SCHUKR"
+    ]
+  },
+  {
+    "id": "t2",
+    "tema": "Propheten",
+    "kelimeler": [
+      "IBRAHIM",
+      "MUSA",
+      "ISA",
+      "YUSUF",
+      "DAWUD"
+    ]
+  },
+  {
+    "id": "t8",
+    "tema": "Ramadan-Klima",
+    "kelimeler": [
+      "SAHUR",
+      "IFTAR",
+      "TARAWIH",
+      "FITRA",
+      "FASTEN"
+    ]
+  },
+  {
+    "id": "t18",
+    "tema": "Göttliche Schriften",
+    "kelimeler": [
+      "KORAN",
+      "THORA",
+      "ZABUR",
+      "INDSCHIL",
+      "WAHY"
+    ]
+  },
+  {
+    "id": "t19",
+    "tema": "Propheten 2",
+    "kelimeler": [
+      "NUH",
+      "AYYUB",
+      "YUNUS",
+      "SULAYMAN",
+      "YAQUB"
+    ]
+  },
+  {
+    "id": "t22",
+    "tema": "Moscheeteile",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "KUPPEL",
+      "MINARETT",
+      "HOF"
+    ]
+  },
+  {
+    "id": "t43",
+    "tema": "Hadsch-Rituale",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "SAY",
+      "WUQUF",
+      "ZAMZAM"
+    ]
+  },
+  {
+    "id": "t23",
+    "tema": "Hadsch-Begriffe",
+    "kelimeler": [
+      "IHRAM",
+      "TAWAF",
+      "WUQUF",
+      "ARAFAT",
+      "MINA"
+    ]
+  },
+  {
+    "id": "t67",
+    "tema": "Zakat & Hilfe",
+    "kelimeler": [
+      "ZAKAT",
+      "SADAQA",
+      "INFAQ",
+      "USCHR",
+      "WAQF"
+    ]
+  },
+  {
+    "id": "t32",
+    "tema": "Sira-Schlachten",
+    "kelimeler": [
+      "BADR",
+      "UHUD",
+      "CHANDAQ",
+      "CHAYBAR",
+      "HUNAYN"
+    ]
+  },
+  {
+    "id": "t25",
+    "tema": "Koransuren II",
+    "kelimeler": [
+      "QADR",
+      "ICHLAS",
+      "KAUTHAR",
+      "MASAD",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t39",
+    "tema": "Familie & Gesellschaft",
+    "kelimeler": [
+      "LIEBE",
+      "RESPEKT",
+      "NACHBAR",
+      "GAST",
+      "AMANA"
+    ]
+  },
+  {
+    "id": "t54",
+    "tema": "Sure-Namen 2",
+    "kelimeler": [
+      "FATIHA",
+      "BAQARA",
+      "ICHLAS",
+      "KAUTHAR",
+      "ASR"
+    ]
+  },
+  {
+    "id": "t49",
+    "tema": "Vier Große Kalifen",
+    "kelimeler": [
+      "ABUBAKR",
+      "UMAR",
+      "UTHMAN",
+      "ALI",
+      "KALIF"
+    ]
+  },
+  {
+    "id": "t17",
+    "tema": "Vier Große Engel",
+    "kelimeler": [
+      "DSCHIBRIL",
+      "MIKAIL",
+      "ISRAFIL",
+      "AZRAIL",
+      "ENGEL"
+    ]
+  },
+  {
+    "id": "t66",
+    "tema": "Prophetenfreunde",
+    "kelimeler": [
+      "HAMZA",
+      "BILAL",
+      "SALMAN",
+      "MUADH",
+      "CHALID"
+    ]
+  },
+  {
+    "id": "t16",
+    "tema": "Güte & Spende",
+    "kelimeler": [
+      "SADAQA",
+      "INFAQ",
+      "ZAKAT",
+      "IKRAM",
+      "GUTES"
+    ]
+  },
+  {
+    "id": "t58",
+    "tema": "Propheten der Qissa",
+    "kelimeler": [
+      "ADAM",
+      "IDRIS",
+      "HUD",
+      "SALIH",
+      "SCHUAYB"
+    ]
+  },
+  {
+    "id": "t15",
+    "tema": "Masdschid-Bereiche",
+    "kelimeler": [
+      "MIHRAB",
+      "MINBAR",
+      "MINARETT",
+      "KUPPEL",
+      "HOF"
+    ]
+  },
+  {
+    "id": "t45",
+    "tema": "Edle Moral 2",
+    "kelimeler": [
+      "DEMUT",
+      "IFFA",
+      "ADALA",
+      "RAHMA",
+      "TREUE"
+    ]
+  },
+  {
+    "id": "t6",
+    "tema": "Säulen des Islams",
+    "kelimeler": [
+      "SALAT",
+      "FASTEN",
+      "ZAKAT",
+      "HADSCH",
+      "SCHAHADA"
+    ]
+  },
+  {
+    "id": "t29",
+    "tema": "Edle Moral II",
+    "kelimeler": [
+      "DEMUT",
+      "TREUE",
+      "GROSSMUT",
+      "ADALA",
+      "HAYA"
+    ]
+  },
+  {
+    "id": "t70",
+    "tema": "Jüngster Tag",
+    "kelimeler": [
+      "MIZAN",
+      "SIRAT",
+      "HASCHR",
+      "DSCHANNA",
+      "KAUTHAR"
+    ]
+  },
+  {
+    "id": "t38",
+    "tema": "Dhikr-Ausdrücke",
+    "kelimeler": [
+      "BASMALA",
+      "HAMD",
+      "TAKBIR",
+      "TAHLIL",
+      "SALAWAT"
+    ]
+  },
+  {
+    "id": "t4",
+    "tema": "Islamische Begriffe",
+    "kelimeler": [
+      "TAQWA",
+      "IMAN",
+      "IHSAN",
+      "SABR",
+      "SCHUKR"
+    ]
+  },
+  {
+    "id": "t34",
+    "tema": "Islamische Gelehrte",
+    "kelimeler": [
+      "BUCHARI",
+      "MUSLIM",
+      "GHAZALI",
+      "BIRUNI",
+      "IBNSINA"
+    ]
+  }
+]

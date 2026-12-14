@@ -1,0 +1,7142 @@
+[
+  {
+    "soru": "Over approximately how many years was the Noble Quran revealed?",
+    "siklar": [
+      "10 years",
+      "23 years",
+      "30 years",
+      "15 years"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "On which day of Hajj does the Standing at Arafat (Wuquf) take place?",
+    "siklar": [
+      "8th Dhul-Hijjah",
+      "11th Dhul-Hijjah",
+      "9th Dhul-Hijjah",
+      "10th Dhul-Hijjah"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the period of the four Rightly Guided Caliphs called in Islamic history?",
+    "siklar": [
+      "Khulafa ar-Rashidun Period",
+      "Pre-Prophetic Era",
+      "Abbasid Period",
+      "Umayyad Period"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which year was Prophet Muhammad (pbuh) born?",
+    "siklar": [
+      "571",
+      "572",
+      "570",
+      "573"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion did the Prophet (pbuh) ask 'By what will you judge?' when sending him as governor/judge to Yemen?",
+    "siklar": [
+      "Abu Musa al-Ash'ari",
+      "Ali ibn Abi Talib",
+      "Zayd ibn Thabit",
+      "Mu'adh ibn Jabal"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah is the command to leave trade and hasten to the Friday (Jumu'ah) prayer?",
+    "siklar": [
+      "At-Talaq",
+      "Al-Jumu'ah",
+      "At-Taghabun",
+      "Al-Munafiqun"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which voluntary prayer of gratitude is performed after sunrise until before Dhuhr?",
+    "siklar": [
+      "Janazah",
+      "Witr",
+      "Duha (Forenoon)",
+      "Tarawih"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of the Arabic word 'Shams'?",
+    "siklar": [
+      "Cloud",
+      "Moon",
+      "Sun",
+      "Star"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which number Surah is 'Ya-Sin' in the Quran?",
+    "siklar": [
+      "36",
+      "33",
+      "30",
+      "39"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah does the verse 'O My servants who have transgressed against themselves, do not despair of the mercy of Allah' appear?",
+    "siklar": [
+      "Fussilat",
+      "Ghafir",
+      "Ash-Shura",
+      "Az-Zumar (53)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Through which daughter of the Prophet (pbuh) did his lineage continue?",
+    "siklar": [
+      "Umm Kulthum",
+      "Ruqayyah",
+      "Fatimah",
+      "Zaynab"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which ancient people is the city of 'Iram' mentioned in the Quran associated with?",
+    "siklar": [
+      "Thamud",
+      "Madyan",
+      "Ad",
+      "Lut"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which year did the first migration (Hijrah) to Abyssinia take place?",
+    "siklar": [
+      "610",
+      "615",
+      "620",
+      "622"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prayer is performed to seek Allah's guidance for the best choice when undecided between two options?",
+    "siklar": [
+      "Tahajjud",
+      "Awwabin",
+      "Istikharah",
+      "Ishraq"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses are in Surah Al-Baqarah, the longest Surah in the Quran?",
+    "siklar": [
+      "300",
+      "286",
+      "255",
+      "200"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many verses does Surah Al-Baqarah consist of?",
+    "siklar": [
+      "286",
+      "200",
+      "255",
+      "300"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Up to how many people may share in the sacrifice of a cow or camel for Eid al-Adha?",
+    "siklar": [
+      "5",
+      "7",
+      "3",
+      "10"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the Islamic institution in which a person permanently donates property for public benefit for the sake of Allah?",
+    "siklar": [
+      "Stock Exchange",
+      "Company",
+      "Waqf (Endowment)",
+      "Trading House"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the 60-day fasting expiation for deliberately breaking a Ramadan fast without a valid excuse called?",
+    "siklar": [
+      "Kaffarah",
+      "Qada",
+      "Fidyah",
+      "I'tikaf"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "The verses beginning with 'Huwallahulladhi' appear at the end of which Surah?",
+    "siklar": [
+      "Al-Hashr",
+      "Al-Fath",
+      "Al-Mulk",
+      "Al-Waqiah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many verses are in the Noble Quran according to the Kufan (standard) count?",
+    "siklar": [
+      "5500",
+      "6000",
+      "6236",
+      "6666"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which relative of Prophet Muhammad (pbuh) passed away when he was 8 years old?",
+    "siklar": [
+      "His grandfather Abd al-Muttalib",
+      "Hamza",
+      "His uncle Abu Talib",
+      "Khadijah"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year was the Treaty of Hudaybiyyah signed?",
+    "siklar": [
+      "624",
+      "630",
+      "626",
+      "628"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which year did the Battle of Uhud take place?",
+    "siklar": [
+      "626",
+      "625",
+      "624",
+      "627"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Great Seljuk Sultan opened the gates of Anatolia at the Battle of Manzikert?",
+    "siklar": [
+      "Malik-Shah",
+      "Tughril Beg",
+      "Alp Arslan",
+      "Kilij Arslan"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which major hadith collection does 'A good word is charity' appear?",
+    "siklar": [
+      "Masnavi",
+      "Ihya",
+      "Sahih al-Bukhari",
+      "Muwatta"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the last of the Four Rightly Guided Caliphs?",
+    "siklar": [
+      "Ali (ra)",
+      "Uthman (ra)",
+      "Abu Bakr (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the capital of the Umayyad Caliphate?",
+    "siklar": [
+      "Damascus",
+      "Jerusalem",
+      "Cairo",
+      "Baghdad"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the first social covenant made by the Prophet (pbuh) with the communities of Medina called?",
+    "siklar": [
+      "Constitution (Charter) of Medina",
+      "Aqabah",
+      "Farewell Sermon",
+      "Hudaybiyyah"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which of the following falls under Sadaqah Jariyah (ongoing charity)?",
+    "siklar": [
+      "Greeting on Eid",
+      "A single day's meal",
+      "Building a school, well, or hospital, or leaving beneficial knowledge",
+      "A one-time greeting"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which period's Surahs is the address 'O mankind!' more frequent than 'O you who believe!'?",
+    "siklar": [
+      "Medinan Surahs",
+      "Only short Surahs",
+      "Only the last Juz",
+      "Meccan Surahs"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who is the first prophet mentioned by name in the Quran?",
+    "siklar": [
+      "Prophet Nuh (as)",
+      "Prophet Idris (as)",
+      "Prophet Adam (as)",
+      "Prophet Ibrahim (as)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is included in Prophet Luqman's advice to his son in Surah Luqman?",
+    "siklar": [
+      "Not engaging in trade",
+      "Not walking with arrogance",
+      "Living alone",
+      "Running fast"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Approximately how long did the caliphate of Abu Bakr (ra) last?",
+    "siklar": [
+      "10 years",
+      "2 years and 3 months",
+      "5 years",
+      "12 years"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who is the only woman mentioned by her proper name in the Quran?",
+    "siklar": [
+      "Maryam (as)",
+      "Khadijah (ra)",
+      "Hawwa",
+      "Asiya"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the shaded area beside Masjid an-Nabawi in Medina where poor companions studied knowledge called?",
+    "siklar": [
+      "Mihrab",
+      "Riwaq",
+      "Suffah",
+      "Minbar"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of the name of Surah Al-'Asr?",
+    "siklar": [
+      "Sea",
+      "Time / Era / Afternoon",
+      "Sun",
+      "Night"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "During which caliph's reign were standardized copies of the Quran distributed to major centers to prevent recitation disputes?",
+    "siklar": [
+      "Umar (ra)",
+      "Ali (ra)",
+      "Uthman (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion narrated the greatest number of hadiths?",
+    "siklar": [
+      "Uthman (ra)",
+      "Abu Hurayrah (ra)",
+      "Abu Bakr (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which event were the five daily prayers made obligatory?",
+    "siklar": [
+      "Hijrah",
+      "Badr",
+      "Isra and Mi'raj",
+      "Hudaybiyyah"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the time when fasting begins at dawn called?",
+    "siklar": [
+      "Zawal",
+      "Imsak",
+      "Iftar",
+      "Asr"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many rak'ahs in total does the Dhuhr (noon) prayer have (including Sunnah)?",
+    "siklar": [
+      "10",
+      "8",
+      "4",
+      "12"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the only woman mentioned by name in the Noble Quran?",
+    "siklar": [
+      "Khadijah",
+      "Fatimah",
+      "Maryam (Mary)",
+      "Aisha"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What was the name of the just Christian king (Negus) of Abyssinia who protected the Muslim migrants?",
+    "siklar": [
+      "Muqawqis",
+      "Ashamah",
+      "Khosrow",
+      "Heraclius"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which Ottoman navigator and scholar is famous for 'Kitab-i Bahriye' and his world map?",
+    "siklar": [
+      "Turgut Reis",
+      "Seydi Ali Reis",
+      "Barbarossa Hayreddin",
+      "Piri Reis"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the two-rak'ah greeting prayer performed upon entering a mosque before sitting down called?",
+    "siklar": [
+      "Tahiyyat al-Masjid",
+      "Istikharah",
+      "Hajah",
+      "Awwabin"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Over approximately how many years was the Quran revealed in stages?",
+    "siklar": [
+      "30",
+      "10",
+      "15",
+      "23"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which scribe of revelation headed the committee that compiled the Quran into a single book?",
+    "siklar": [
+      "Ubayy ibn Ka'b",
+      "Mu'adh ibn Jabal",
+      "Zayd ibn Thabit",
+      "Abdullah ibn Mas'ud"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Turkish province are the historic Divrigi Great Mosque and Hospital located?",
+    "siklar": [
+      "Kars",
+      "Diyarbakir",
+      "Sivas",
+      "Mardin"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "To which prophet was the divine scripture Zabur (Psalms) revealed?",
+    "siklar": [
+      "Sulayman (as)",
+      "Dawud (as)",
+      "Musa (as)",
+      "Isa (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Keeping trusts, fulfilling promises, and avoiding lies are requirements of which core virtues?",
+    "siklar": [
+      "Sidq & Amanah (Truthfulness & Trustworthiness)",
+      "Stinginess",
+      "Hastiness",
+      "Anger"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which city did Prophet Muhammad (pbuh) pass away?",
+    "siklar": [
+      "Mecca",
+      "Taif",
+      "Jerusalem",
+      "Medina"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the supplication 'My Lord, increase me in knowledge' appear?",
+    "siklar": [
+      "Al-Anbiya",
+      "Al-Hajj",
+      "Ta-Ha (114)",
+      "Al-Mu'minun"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which great Anatolian Sufi poet is famous for saying 'Let us love and be loved, the world remains to no one'?",
+    "siklar": [
+      "Fuzuli",
+      "Yunus Emre",
+      "Karacaoglan",
+      "Baki"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Hijri month is Mawlid (the Prophet's birth) commemorated?",
+    "siklar": [
+      "Sha'ban",
+      "Muharram",
+      "Rabi' al-Awwal",
+      "Rajab"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which city was founded as the capital of the Abbasid Caliphate?",
+    "siklar": [
+      "Cairo",
+      "Baghdad",
+      "Istanbul",
+      "Damascus"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What was the name of Prophet Muhammad's (pbuh) mother?",
+    "siklar": [
+      "Fatimah",
+      "Halimah",
+      "Khadijah",
+      "Aminah"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which voluntary prayer is performed after sunrise until shortly before Dhuhr?",
+    "siklar": [
+      "Tahajjud",
+      "Tarawih",
+      "Duha",
+      "Awwabin"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who is recognized as the first Shaykh al-Islam of the Ottoman Empire?",
+    "siklar": [
+      "Ibn Kemal",
+      "Molla Fenari",
+      "Ebussuud Efendi",
+      "Zenbilli Ali Efendi"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What is standing upright during Salah called?",
+    "siklar": [
+      "Ruku",
+      "Sujud",
+      "Qiyam",
+      "Qira'ah"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which battle did Prophet Muhammad (pbuh) fight right after the Conquest of Mecca, resulting in victory for the Muslim army?",
+    "siklar": [
+      "Hunayn",
+      "Uhud",
+      "Badr",
+      "Khandaq"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who were the two sons of Prophet Ibrahim (as) who were prophets?",
+    "siklar": [
+      "Musa and Harun",
+      "Dawud and Sulayman",
+      "Isma'il and Ishaq",
+      "Ya'qub and Yusuf"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of 'Ikhlas'?",
+    "siklar": [
+      "Patience",
+      "Sincerity and pure monotheism",
+      "Abundance",
+      "Fear"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of 'Nas'?",
+    "siklar": [
+      "Stars",
+      "Angels",
+      "Jinn",
+      "Mankind / People"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which year did the Conquest of Mecca take place?",
+    "siklar": [
+      "628",
+      "631",
+      "630",
+      "629"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does 'Taharah' mean in Islamic jurisprudence (Fiqh)?",
+    "siklar": [
+      "Supplication",
+      "Prayer",
+      "Fasting",
+      "Purification / Cleanliness"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the founder of the Hanafi school of jurisprudence, known as Imam al-A'zam?",
+    "siklar": [
+      "Imam ash-Shafi'i",
+      "Ahmad ibn Hanbal",
+      "Abu Hanifah (Nu'man ibn Thabit)",
+      "Imam Malik"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the ten companions who were given the glad tidings of Paradise during their lifetimes called?",
+    "siklar": [
+      "Ashab as-Suffah",
+      "Asharah al-Mubashsharah",
+      "Companions of Badr",
+      "Muhajirun"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which divine scripture was revealed to Prophet Isa (as)?",
+    "siklar": [
+      "Torah",
+      "Zabur",
+      "Suhuf",
+      "Injil (Gospel)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the famous shepherdess who offered milk to the Prophet (pbuh) and Abu Bakr (ra) during the Hijrah?",
+    "siklar": [
+      "Halimah",
+      "Asma",
+      "Umm Ayman",
+      "Umm Ma'bad"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which Muslim scholar, considered a pioneer of optics, wrote 'Kitab al-Manazir' (Book of Optics)?",
+    "siklar": [
+      "Ibn al-Haytham",
+      "Al-Razi",
+      "Jabir ibn Hayyan",
+      "Al-Kindi"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which Surah does the verse 'We have certainly created man in the best of stature (ahsan-i taqwim)' appear?",
+    "siklar": [
+      "Al-Qiyamah",
+      "At-Tin",
+      "Al-Infitar",
+      "Al-Alaq"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the author of the famous work on sociology and philosophy of history, 'Al-Muqaddimah'?",
+    "siklar": [
+      "Ibn Battuta",
+      "Al-Mas'udi",
+      "At-Tabari",
+      "Ibn Khaldun"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Upon whom is Zakat al-Fitr (Fitrah) obligatory?",
+    "siklar": [
+      "Every Muslim possessing nisab above basic needs",
+      "Only memorizers of the Quran",
+      "Only pilgrims",
+      "Only merchants"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does 'Al-Kawthar' refer to in the Quran and Hadith?",
+    "siklar": [
+      "A wind",
+      "A mountain",
+      "A star",
+      "A river in Paradise and abundant good"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who pursued the Prophet (pbuh) during the Hijrah to Medina but repented and turned back when his horse's legs sank into the sand?",
+    "siklar": [
+      "Suraqah ibn Malik",
+      "Abu Jahl",
+      "Utbah ibn Rabi'ah",
+      "Umayyah ibn Khalaf"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which palace built in Andalusia is considered a masterpiece of Islamic architecture?",
+    "siklar": [
+      "Topkapi Palace",
+      "Baghdad Palace",
+      "Umayyad Palace",
+      "Alhambra Palace"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Approximately how many pages is one Juz of the Noble Quran (standard Mushaf)?",
+    "siklar": [
+      "20",
+      "30",
+      "10",
+      "15"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Ottoman Sultan conquered Istanbul?",
+    "siklar": [
+      "Selim I",
+      "Murad II",
+      "Suleiman the Magnificent",
+      "Mehmed the Conqueror (Fatih)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which blessed stone at the southeastern corner of the Kaaba marks the starting point of Tawaf?",
+    "siklar": [
+      "Mount Marwah",
+      "Maqam Ibrahim",
+      "Hajar al-Aswad (Black Stone)",
+      "Mount Safa"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Sunnah prayer is performed after Isha during the month of Ramadan?",
+    "siklar": [
+      "Duha",
+      "Tarawih",
+      "Tahajjud",
+      "Awwabin"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which bird brought news to Prophet Sulayman (as) about the Queen of Sheba (Bilqis) in the Quran?",
+    "siklar": [
+      "Dove",
+      "Eagle",
+      "Nightingale",
+      "Hudhud (Hoopoe)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many pillars (articles) of Iman (faith) are there?",
+    "siklar": [
+      "7",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How old was Prophet Muhammad (pbuh) when his mother Aminah passed away?",
+    "siklar": [
+      "12",
+      "10",
+      "6",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What word is said after reciting Surah Al-Fatihah in prayer, meaning 'O Allah, accept our supplication'?",
+    "siklar": [
+      "Alhamdulillah",
+      "Subhanallah",
+      "Ameen",
+      "Allahu Akbar"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is referred to in the Quran as 'Dhun-Nun' (the Companion of the Fish)?",
+    "siklar": [
+      "Prophet Yusuf (as)",
+      "Prophet Ayyub (as)",
+      "Prophet Ilyas (as)",
+      "Prophet Yunus (as)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Where did Prophet Muhammad (pbuh) receive the first revelation?",
+    "siklar": [
+      "Kaaba",
+      "Cave Hira",
+      "Cave Thawr",
+      "Medina"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the name of the highest center of science and education founded by Mehmed the Conqueror in Istanbul?",
+    "siklar": [
+      "Sahn-i Seman Madrasahs",
+      "Bayt al-Hikmah",
+      "Darulfunun",
+      "Nizamiyyah Madrasah"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which number Surah is Surah An-Nur in the Quran?",
+    "siklar": [
+      "24",
+      "28",
+      "30",
+      "20"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Who is known as the founder of algebra and authored 'Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabalah'?",
+    "siklar": [
+      "Al-Khwarizmi",
+      "Ali Qushji",
+      "Ulugh Beg",
+      "Ibn Khaldun"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prophet, like his father Zakariyya (as), was a prophet and was granted wisdom as a child?",
+    "siklar": [
+      "Prophet Isma'il (as)",
+      "Prophet Yahya (as)",
+      "Prophet Isa (as)",
+      "Prophet Yusuf (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many obligatory acts (fard) are there in Ghusl (full ritual bath) according to the Hanafi school?",
+    "siklar": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which country is the famous Alhambra Palace of Andalusia located today?",
+    "siklar": [
+      "Portugal",
+      "Spain",
+      "Italy",
+      "Morocco"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the designated boundary stations where pilgrims enter the state of Ihram for Hajj or Umrah called?",
+    "siklar": [
+      "Marwah",
+      "Miqat",
+      "Muzdalifah",
+      "Mina"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which companion, titled 'The Lion of Allah', was martyred at the Battle of Uhud after the archers left their post?",
+    "siklar": [
+      "Hamza ibn Abd al-Muttalib (ra)",
+      "Khalid ibn al-Walid (ra)",
+      "Sa'd ibn Abi Waqqas (ra)",
+      "Ali (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of the Arabic word 'Nur'?",
+    "siklar": [
+      "Darkness",
+      "Water",
+      "Light / Illumination",
+      "Wind"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the 9th day of Dhul-Hijjah called?",
+    "siklar": [
+      "Ashura",
+      "Tarwiyah",
+      "Eid",
+      "Day of Arafah"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the supplication 'Our Lord, grant us good in this world and good in the Hereafter...' appear?",
+    "siklar": [
+      "Al-Kawthar (2)",
+      "Al-Baqarah (201)",
+      "Al-Fatihah (5)",
+      "Al-Ikhlas (1)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Where was the very first Friday (Jumu'ah) prayer led by the Prophet (pbuh)?",
+    "siklar": [
+      "Masjid an-Nabawi",
+      "Valley of Ranuna",
+      "Mecca",
+      "Quba"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which companion suggested digging a trench around Medina in the Battle of the Trench (Khandaq)?",
+    "siklar": [
+      "Salman al-Farisi (ra)",
+      "Ali (ra)",
+      "Hamza (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Under whose care did Prophet Muhammad (pbuh) grow up after the passing of his grandfather?",
+    "siklar": [
+      "Al-Abbas",
+      "Hamza",
+      "Abu Lahab",
+      "Abu Talib"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which sacred structure did Prophet Ibrahim (as) and his son Isma'il (as) raise the foundations of together?",
+    "siklar": [
+      "Quba Mosque",
+      "The Kaaba",
+      "Masjid an-Nabawi",
+      "Masjid al-Aqsa"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Hijri month is the Hajj pilgrimage performed?",
+    "siklar": [
+      "Dhul-Hijjah",
+      "Rajab",
+      "Muharram",
+      "Sha'ban"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who authored the famous Turkish Quran commentary 'Hak Dini Kur'an Dili'?",
+    "siklar": [
+      "Omer Nasuhi Bilmen",
+      "Elmalili Muhammed Hamdi Yazir",
+      "Mehmet Akif Ersoy",
+      "Ahmet Hamdi Akseki"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does the hadith 'Pay the worker his wages before his sweat dries' protect?",
+    "siklar": [
+      "The rights of labor and the worker",
+      "The heir",
+      "The guest",
+      "Taxation"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the Prophet's uncle titled 'Master of the Martyrs' (Sayyid ash-Shuhada)?",
+    "siklar": [
+      "Abu Ubaydah",
+      "Hamza ibn Abd al-Muttalib (ra)",
+      "Abu Talib",
+      "Al-Abbas"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year was the Battle of Manzikert won?",
+    "siklar": [
+      "1091",
+      "1081",
+      "1061",
+      "1071"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which mosque was the first built in Medina, founded upon piety (taqwa)?",
+    "siklar": [
+      "Masjid an-Nabawi",
+      "Masjid al-Ghamamah",
+      "Masjid al-Qiblatayn",
+      "Masjid Quba"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah in the Noble Quran is known as 'The Heart of the Quran'?",
+    "siklar": [
+      "Ya-Sin",
+      "Al-Mulk",
+      "Al-Fatihah",
+      "Ar-Rahman"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Why is the year 619 CE called the 'Year of Sorrow' (Am al-Huzn) in the Seerah?",
+    "siklar": [
+      "Because Khadijah (ra) and Abu Talib passed away",
+      "Because of the Battle of Badr",
+      "Because of the Hijrah",
+      "Because of a famine"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the additional verses or short Surah recited after Surah Al-Fatihah in prayer called?",
+    "siklar": [
+      "Damm as-Surah (additional recitation)",
+      "Tasbihat",
+      "Qunut",
+      "Qiyam"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first child companion to accept Islam and believe in Prophet Muhammad (pbuh)?",
+    "siklar": [
+      "Anas ibn Malik (ra)",
+      "Zayd ibn Thabit (ra)",
+      "Abdullah ibn Abbas (ra)",
+      "Ali ibn Abi Talib (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah begins with 'When the victory of Allah has come and the conquest...' and carried a sign of farewell?",
+    "siklar": [
+      "An-Nasr",
+      "Al-Jumu'ah",
+      "Al-Fath",
+      "As-Saff"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which city are the Green Tomb (Yesil Turbe) and Green Mosque, famous early Ottoman landmarks, located?",
+    "siklar": [
+      "Konya",
+      "Edirne",
+      "Bursa",
+      "Kayseri"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah is stated in authentic hadith to be equivalent to one-third of the Quran?",
+    "siklar": [
+      "Al-Kawthar",
+      "An-Nas",
+      "Al-Fatihah",
+      "Al-Ikhlas"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses does Surah Al-Fatihah consist of?",
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the renowned scholar who taught astronomy and mathematics in Istanbul during the reign of Mehmed the Conqueror?",
+    "siklar": [
+      "Piri Reis",
+      "Ali Qushji",
+      "Lagari Hasan",
+      "Taqi ad-Din"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which is the very last Surah of the Noble Quran?",
+    "siklar": [
+      "An-Nas",
+      "Al-Masad",
+      "Al-Falaq",
+      "Al-Ikhlas"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many rak'ahs in total (Sunnah and Fard combined, excluding Witr) does the Isha prayer have?",
+    "siklar": [
+      "12",
+      "10",
+      "13",
+      "8"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "For what are the eras of Abbasid Caliphs Harun ar-Rashid and al-Ma'mun especially famous in Islamic history?",
+    "siklar": [
+      "Being a golden age of science, translation, medicine, and philosophy",
+      "Only naval battles",
+      "Conquest of Istanbul",
+      "The Crusades"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which commander liberated Jerusalem from Crusader occupation (Battle of Hattin, 1187)?",
+    "siklar": [
+      "Sultan Baybars",
+      "Alp Arslan",
+      "Nur ad-Din Zangi",
+      "Saladin (Salah ad-Din al-Ayyubi)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does the Prophet's (pbuh) hadith 'A believer is one from whose hand and tongue other Muslims are safe' define?",
+    "siklar": [
+      "War strategy",
+      "Travel etiquette",
+      "Commercial law",
+      "A trustworthy and harmless believer's character"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Regarding the virtue of Friday, what do the Sunnah prayers and salawat before and after the sermon signify?",
+    "siklar": [
+      "Sending salawat and seeking the hour of accepted supplication",
+      "Traveling",
+      "Fasting",
+      "Sleeping"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What were the poor companions who stayed and studied beside Masjid an-Nabawi in Medina called?",
+    "siklar": [
+      "Ansar",
+      "Muhajirun",
+      "Hawariyun",
+      "Ashab as-Suffah"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many internal obligatory pillars (rukn) are there inside Salah (prayer)?",
+    "siklar": [
+      "8",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the woman who preserved her faith despite living in Pharaoh's palace and is held as an example for believers in the Quran?",
+    "siklar": [
+      "Maryam (as)",
+      "Asiya (ra)",
+      "Bilqis",
+      "Hawwa"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "From which animal does Surah An-Nahl take its name?",
+    "siklar": [
+      "Spider",
+      "Camel",
+      "Honeybee",
+      "Ant"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Ottoman Sultan first used the title 'Khadim al-Haramayn' (Servant of the Two Holy Sanctuaries)?",
+    "siklar": [
+      "Selim I (Yavuz)",
+      "Bayezid II",
+      "Mehmed the Conqueror",
+      "Suleiman the Magnificent"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is circling the Kaaba seven times called?",
+    "siklar": [
+      "Tawaf",
+      "Sa'y",
+      "Wuquf",
+      "Ihram"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In Islamic jurisprudence, what is a person called who misses the first rak'ah of a congregational prayer and joins later?",
+    "siklar": [
+      "Mudrik",
+      "Masbuq",
+      "Lahiq",
+      "Muqim"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What does 'Sami'Allahu liman hamidah', recited when rising from Ruku, mean?",
+    "siklar": [
+      "Allah hears whoever praises Him",
+      "Allah is the Greatest",
+      "My Lord forgive me",
+      "Peace be upon you"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "On which days of Dhul-Hijjah is the Udhiyyah/Qurban sacrifice performed according to the Hanafi school?",
+    "siklar": [
+      "10th, 11th, and 12th days",
+      "Only the 10th day",
+      "11th, 12th, and 13th days",
+      "9th and 10th days"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the call recited inside the mosque right before starting the congregational prayer after the Adhan?",
+    "siklar": [
+      "Tasbihat",
+      "Iqamah",
+      "Sala",
+      "Takbir"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the parable of the Light of the heavens and the earth appear?",
+    "siklar": [
+      "Ash-Shams",
+      "Al-Layl",
+      "An-Nur",
+      "Al-Fajr"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is NOT among the Asharah al-Mubashsharah (ten companions promised Paradise)?",
+    "siklar": [
+      "Abd al-Rahman ibn Awf",
+      "Abu Bakr as-Siddiq",
+      "Sa'd ibn Abi Waqqas",
+      "Bilal al-Habashi"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What are the four major Sunni schools of Islamic jurisprudence (Fiqh)?",
+    "siklar": [
+      "Shafi'i, Maturidi, Mawlawi, Yasawi",
+      "Hanafi, Shafi'i, Maliki, Hanbali",
+      "Maliki, Hanbali, Ash'ari, Naqshbandi",
+      "Hanafi, Ash'ari, Maturidi, Zahiri"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is regarded as the pioneer of tailoring and writing?",
+    "siklar": [
+      "Prophet Lut (as)",
+      "Prophet Idris (as)",
+      "Prophet Salih (as)",
+      "Prophet Hud (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which number Surah is Surah Al-Mulk in the Quran?",
+    "siklar": [
+      "55",
+      "97",
+      "67",
+      "78"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which companion saw the words of the Adhan in a dream, told the Prophet (pbuh), and taught them to Bilal (ra) with the Prophet's approval?",
+    "siklar": [
+      "Abu Hurayrah",
+      "Anas ibn Malik",
+      "Ammar ibn Yasir",
+      "Abdullah ibn Zayd"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which Surah is the command 'Indeed, We have granted you al-Kawthar; so pray to your Lord and sacrifice' found?",
+    "siklar": [
+      "Quraysh",
+      "Al-Ma'un",
+      "Al-Fil",
+      "Al-Kawthar"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are commendable actions that earn reward when done, carry no sin if omitted, and are loved in religion called?",
+    "siklar": [
+      "Makruh",
+      "Mustahabb",
+      "Wajib",
+      "Haram"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which caliph's reign was Jerusalem conquered?",
+    "siklar": [
+      "Ali (ra)",
+      "Umar (ra)",
+      "Uthman (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the fourth Caliph known as 'The Lion of Allah' and 'The Gate to the City of Knowledge'?",
+    "siklar": [
+      "Ali (ra)",
+      "Uthman (ra)",
+      "Umar (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many obligatory acts (fard) are there in Wudu (ablution)?",
+    "siklar": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "During which caliph's reign was Jerusalem peacefully conquered?",
+    "siklar": [
+      "Uthman (ra)",
+      "Abu Bakr (ra)",
+      "Ali (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the pact of brotherhood established between the Meccan Muhajirun and Medinan Ansar called?",
+    "siklar": [
+      "Bay'ah",
+      "Mu'akhat",
+      "Shura",
+      "Hijrah"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What is the real name of Abu Hanifah, founder of the Hanafi school?",
+    "siklar": [
+      "Nu'man ibn Thabit",
+      "Muhammad ibn Idris",
+      "Malik ibn Anas",
+      "Ahmad ibn Hanbal"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Whom did Prophet Muhammad (pbuh) marry when he was 25 years old?",
+    "siklar": [
+      "Sawdah (ra)",
+      "Hafsa (ra)",
+      "Khadijah (ra)",
+      "Aisha (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the administrative institution established during Umar's (ra) caliphate to keep systematic records of state revenues and soldiers?",
+    "siklar": [
+      "Diwan System",
+      "Timar System",
+      "Janissary Corps",
+      "Madrasah"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which event was adopted as the starting point of the Hijri calendar?",
+    "siklar": [
+      "Battle of Badr",
+      "Conquest of Mecca",
+      "First Revelation",
+      "Hijrah from Mecca to Medina"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which topics does Surah Al-Hujurat primarily address?",
+    "siklar": [
+      "Maritime trade",
+      "War spoils",
+      "Social ethics, suspicion, and brotherhood",
+      "Inheritance calculations"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which blessed Hijri month is Laylat al-Mi'raj commemorated?",
+    "siklar": [
+      "Sha'ban",
+      "Rajab",
+      "Ramadan",
+      "Shawwal"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Islamic discipline explains and interprets the verses of the Quran?",
+    "siklar": [
+      "Tafsir",
+      "Hadith",
+      "Aqidah",
+      "Seerah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "The verse 'Allah does not burden a soul beyond that it can bear' is the closing verse of which Surah?",
+    "siklar": [
+      "Al-Baqarah",
+      "An-Nisa",
+      "Al-Ma'idah",
+      "Ali 'Imran"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which divine scripture was revealed to Prophet Musa (as)?",
+    "siklar": [
+      "Tawrat (Torah)",
+      "Zabur",
+      "Injil",
+      "Quran"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the name of Prophet Muhammad's (pbuh) father?",
+    "siklar": [
+      "Abu Talib",
+      "Abdullah",
+      "Abd al-Muttalib",
+      "Hamza"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'And indeed, you are of a great moral character' appear?",
+    "siklar": [
+      "Ad-Duha",
+      "Al-Muzzammil",
+      "Al-Muddaththir",
+      "Al-Qalam"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah are Prophet Luqman's (as) pieces of advice to his son recorded?",
+    "siklar": [
+      "Al-Ahzab",
+      "Al-Isra",
+      "Luqman",
+      "As-Sajdah"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which hadith collection is it narrated that fasting 6 days of Shawwal after Ramadan is like fasting the whole year?",
+    "siklar": [
+      "Al-Bukhari",
+      "Sahih Muslim",
+      "Muwatta",
+      "Riyad as-Salihin"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of 'Al-Fatihah'?",
+    "siklar": [
+      "Shield",
+      "The Opening / Beginning",
+      "The End",
+      "Light"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does the hadith 'Make things easy and do not make them difficult; give glad tidings and do not drive people away' advise?",
+    "siklar": [
+      "Dining etiquette",
+      "Travel speed",
+      "Bargaining in trade",
+      "Gentleness and giving hope in communication and guidance"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah is the journey of Khidr (as) and Prophet Musa (as) narrated?",
+    "siklar": [
+      "Ash-Shu'ara",
+      "Al-Kahf",
+      "Ta-Ha",
+      "Al-Qasas"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah does the verse 'Indeed, the most noble of you in the sight of Allah is the most righteous of you' appear?",
+    "siklar": [
+      "Al-Hujurat (13)",
+      "Al-Baqarah",
+      "An-Nisa",
+      "Al-Ma'idah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is walking back and forth seven times between the hills of Safa and Marwah called?",
+    "siklar": [
+      "Wuquf",
+      "Sa'y",
+      "Ihram",
+      "Tawaf"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the only companion of the Prophet (pbuh) mentioned by name in the Noble Quran?",
+    "siklar": [
+      "Ali (ra)",
+      "Umar (ra)",
+      "Zayd ibn Harithah (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What title of honor did the Quran give to the wives of Prophet Muhammad (pbuh)?",
+    "siklar": [
+      "Queens of Medina",
+      "Mothers of the Believers",
+      "Women of the Ansar",
+      "Teachers of Suffah"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who are the two great Imams of Sunni Islamic creed (Aqidah)?",
+    "siklar": [
+      "Al-Bukhari and Muslim",
+      "Imam al-Ghazali and Ibn Sina",
+      "Imam al-Maturidi and Imam al-Ash'ari",
+      "Rumi and Yunus Emre"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which primary hadith work does 'The best of you are those who learn the Quran and teach it' appear?",
+    "siklar": [
+      "All (primarily Al-Bukhari)",
+      "Ibn Majah",
+      "At-Tirmidhi",
+      "Sahih al-Bukhari"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "With which mother and child's story is the gushing forth of Zamzam water associated?",
+    "siklar": [
+      "Sarah and Ishaq (as)",
+      "Hajar and Isma'il (as)",
+      "Maryam and Isa (as)",
+      "Aminah and Muhammad (pbuh)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is a person who has memorized the entire Quran from beginning to end called?",
+    "siklar": [
+      "Muhaddith",
+      "Hafiz",
+      "Mufassir",
+      "Faqih"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of 'Al-Falaq'?",
+    "siklar": [
+      "Daybreak / Dawn",
+      "The Creator",
+      "Mankind",
+      "Darkness of night"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "From whom was the land for building Masjid an-Nabawi in Medina purchased?",
+    "siklar": [
+      "From two orphan brothers named Sahl and Suhayl",
+      "From Abu Sufyan",
+      "From the Negus",
+      "From Khosrow"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prophet had iron softened in his hands and had the mountains and birds glorify Allah with him?",
+    "siklar": [
+      "Dhul-Kifl (as)",
+      "Sulayman (as)",
+      "Al-Yasa (as)",
+      "Dawud (as)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is carrying tales from one person to another in order to sow discord between them called?",
+    "siklar": [
+      "Irshad",
+      "Tabligh",
+      "Namimah (Tale-bearing / Gossip)",
+      "Shura"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Muslim scholar accurately calculated the Earth's radius and latitude/longitude measurements and authored 'Al-Qanun al-Mas'udi'?",
+    "siklar": [
+      "Al-Ghazali",
+      "Ibn Khaldun",
+      "Al-Biruni",
+      "At-Tabari"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which year did the Farewell Pilgrimage (Hajjat al-Wada'), during which the Prophet (pbuh) delivered the Farewell Sermon, take place?",
+    "siklar": [
+      "630",
+      "633",
+      "632",
+      "631"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah in the Quran is named after the principle of mutual consultation (Shura)?",
+    "siklar": [
+      "Al-Jathiyah",
+      "Ash-Shura",
+      "Al-Ahqaf",
+      "Fussilat"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "By when at the latest should Zakat al-Fitr (Fitrah) be given?",
+    "siklar": [
+      "In Sha'ban",
+      "Before the Eid al-Fitr prayer",
+      "During Eid al-Adha",
+      "In Muharram"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Between which two mosques does the night journey mentioned in the first verse of Surah Al-Isra take place?",
+    "siklar": [
+      "Masjid an-Nabawi and Masjid al-Aqsa",
+      "Masjid al-Haram and Masjid al-Aqsa",
+      "Quba and Masjid an-Nabawi",
+      "The Kaaba and Quba"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which city is Masjid al-Haram, housing the Kaaba (the Qibla of Muslims), located?",
+    "siklar": [
+      "Mecca",
+      "Taif",
+      "Jeddah",
+      "Medina"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the religious ruling on the pre-dawn meal (Suhoor)?",
+    "siklar": [
+      "Forbidden (Haram)",
+      "Obligatory (Fard)",
+      "A blessed Sunnah",
+      "Disliked (Makruh)"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "By what name is the area inside Masjid an-Nabawi where the Prophet's (pbuh) grave is located known?",
+    "siklar": [
+      "Maqam Ibrahim",
+      "Hajar al-Aswad",
+      "Rawdah al-Mutahharah / Hujrah as-Sa'adah",
+      "Mizab al-Rahmah"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which verse/story did Prophet Muhammad (pbuh) recite at the Kaaba on the Conquest of Mecca to declare general amnesty?",
+    "siklar": [
+      "Prophet Yusuf's words to his brothers: 'No blame will there be upon you today'",
+      "Surah Al-Fil",
+      "Surah Quraysh",
+      "Surah Al-Masad"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Artuqid-era scholar is considered a pioneer of mechanics and cybernetics, designing water clocks and automata?",
+    "siklar": [
+      "Piri Reis",
+      "Ali Qushji",
+      "Mimar Sinan",
+      "Al-Jazari"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah is known as the heart of the Noble Quran?",
+    "siklar": [
+      "Al-Waqi'ah",
+      "Ya-Sin",
+      "Al-Mulk",
+      "Ar-Rahman"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the Prophet's (pbuh) companion during the Hijrah to Medina?",
+    "siklar": [
+      "Ali (ra)",
+      "Abu Bakr as-Siddiq (ra)",
+      "Umar (ra)",
+      "Uthman (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which monumental mosque built in Damascus during the Umayyad era is among the oldest in Islamic history?",
+    "siklar": [
+      "Suleymaniye Mosque",
+      "Selimiye Mosque",
+      "Sultanahmet Mosque",
+      "Umayyad Mosque (Great Mosque of Damascus)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In Surah Al-Qadr, which night is stated to be better than a thousand months?",
+    "siklar": [
+      "Laylat al-Qadr (Night of Power)",
+      "Laylat al-Bara'ah",
+      "Laylat ar-Raghaib",
+      "Laylat al-Mi'raj"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many Sunnah and Fard rak'ahs does the Fajr (dawn) prayer consist of?",
+    "siklar": [
+      "4 Fard",
+      "2 Sunnah, 2 Fard",
+      "4 Sunnah, 2 Fard",
+      "2 Sunnah, 4 Fard"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which renowned Muslim philosopher and scholar of logic and music is known as 'Al-Mu'allim ath-Thani' (The Second Teacher)?",
+    "siklar": [
+      "Al-Farabi",
+      "Ibn Rushd",
+      "Ibn Sina",
+      "Al-Kindi"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "To which prophet was the divine scripture Injil (Gospel) revealed?",
+    "siklar": [
+      "Zakariyya (as)",
+      "Yahya (as)",
+      "Ilyas (as)",
+      "Isa (as)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is mentioned in the Quran as having called his people to faith for 950 years?",
+    "siklar": [
+      "Hud (as)",
+      "Lut (as)",
+      "Salih (as)",
+      "Nuh (as)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Gregorian year did Prophet Muhammad's (pbuh) Hijrah to Medina take place?",
+    "siklar": [
+      "624",
+      "610",
+      "632",
+      "622"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which mountain is mentioned in the Quran as the resting place of Prophet Nuh's (as) Ark?",
+    "siklar": [
+      "Mount Tur",
+      "Mount Judi",
+      "Mount Hira",
+      "Mount Sinai"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Where did the tragic martyrdom of the Prophet's grandson Husayn (ra) take place?",
+    "siklar": [
+      "Karbala",
+      "Mecca",
+      "Medina",
+      "Kufa"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who designed the Selimiye Mosque in Edirne during the Ottoman Empire?",
+    "siklar": [
+      "Mimar Sinan",
+      "Mimar Kemaleddin",
+      "Sedefkar Mehmed Agha",
+      "Mimar Hayreddin"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who wrote 'Wasilat an-Najat' (Mawlid), famously recited on Mawlid nights in Turkish tradition?",
+    "siklar": [
+      "Rumi (Mawlana)",
+      "Suleyman Celebi",
+      "Fuzuli",
+      "Yunus Emre"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which famous Muslim polymath authored 'Al-Qanun fi al-Tibb' (The Canon of Medicine)?",
+    "siklar": [
+      "Ibn Sina (Avicenna)",
+      "Al-Khwarizmi",
+      "Al-Biruni",
+      "Al-Farabi"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which two Surahs are known in the Quran as 'Al-Mu'awwidhatayn' (the Two Surahs of Seeking Refuge)?",
+    "siklar": [
+      "Al-Fatihah & Al-Baqarah",
+      "Al-Ikhlas & Al-Kawthar",
+      "Al-Falaq & An-Nas",
+      "Al-'Asr & Al-Qadr"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Gregorian year did Prophet Muhammad (pbuh) pass away?",
+    "siklar": [
+      "632",
+      "630",
+      "622",
+      "634"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which mosque in Istanbul did Mimar Sinan call 'the work of my journeyman period'?",
+    "siklar": [
+      "Sehzade Mosque",
+      "Suleymaniye Mosque",
+      "Selimiye Mosque",
+      "Rustem Pasha Mosque"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many external prerequisites (conditions) are there before starting Salah?",
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does the hadith 'Whoever sees an evil, let him change it with his hand; if unable, with his tongue; and if unable, with his heart' teach?",
+    "siklar": [
+      "How to perform Wudu",
+      "How to fast",
+      "The measured approach to enjoining good and forbidding wrong",
+      "How to perform Hajj"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year was the Ottoman Empire founded?",
+    "siklar": [
+      "1300",
+      "1299",
+      "1301",
+      "1288"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the wet nurse (foster mother) of Prophet Muhammad (pbuh)?",
+    "siklar": [
+      "Umm Ayman",
+      "Halimah as-Sa'diyyah",
+      "Aminah",
+      "Sumayyah"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Laylat al-Bara'ah (Night of Forgiveness) falls on the 15th night of which Hijri month?",
+    "siklar": [
+      "Muharram",
+      "Ramadan",
+      "Sha'ban",
+      "Rajab"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the 10th day of Muharram called?",
+    "siklar": [
+      "Raghaib",
+      "Day of Ashura",
+      "Arafah",
+      "Mawlid"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Where was Prophet Muhammad (pbuh) born?",
+    "siklar": [
+      "Jerusalem",
+      "Medina",
+      "Mecca",
+      "Taif"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does 'Karahat times' refer to in prayer jurisprudence?",
+    "siklar": [
+      "Suhoor time",
+      "Isha time",
+      "Imsak time",
+      "Times when voluntary prayers are disliked (sunrise, zenith, and sunset)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of 'As-salatu khayrun min an-nawm', recited uniquely in the Fajr Adhan?",
+    "siklar": [
+      "Prayer is better than sleep",
+      "Come to prayer",
+      "Come to success",
+      "Allah is the Greatest"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first human being and the first prophet?",
+    "siklar": [
+      "Nuh (as)",
+      "Adam (as)",
+      "Shith (as)",
+      "Idris (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which city is Masjid al-Aqsa located?",
+    "siklar": [
+      "Mecca",
+      "Medina",
+      "Damascus",
+      "Jerusalem"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the recitation of Quranic verses during Salah called?",
+    "siklar": [
+      "Qa'dah",
+      "Ruku",
+      "Qira'ah",
+      "Qiyam"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Approximately how long did the caliphate of Umar ibn al-Khattab (ra) last?",
+    "siklar": [
+      "2 years",
+      "4 years",
+      "20 years",
+      "10 years"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the famous Seljuk vizier and founder of the Nizamiyyah Madrasahs?",
+    "siklar": [
+      "Nizam al-Mulk",
+      "Yusuf Khass Hajib",
+      "Imam al-Ghazali",
+      "Mahmud al-Kashgari"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What are scholars specializing in the science of Hadith called?",
+    "siklar": [
+      "Mutakallim",
+      "Faqih",
+      "Muhaddith",
+      "Mufassir"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "During which night and month did the first revelation begin?",
+    "siklar": [
+      "Ramadan - Laylat al-Qadr",
+      "Rajab - Mi'raj",
+      "Sha'ban - Bara'ah",
+      "Muharram - Ashura"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which hadith collections does 'He is not of us who does not show mercy to our young and respect to our elders' appear?",
+    "siklar": [
+      "Mawlawiyyah",
+      "Diwan",
+      "Fatawa",
+      "At-Tirmidhi and Abu Dawud"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah does the verse 'And We have not sent you except as a mercy to the worlds' appear?",
+    "siklar": [
+      "Al-Qalam",
+      "Al-Fath",
+      "Al-Ahzab",
+      "Al-Anbiya"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the minimum threshold of wealth beyond basic needs that makes Zakat obligatory called?",
+    "siklar": [
+      "Mulk",
+      "Sadaqah",
+      "Nisab",
+      "Zakat"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which verse number in Surah Al-Baqarah is Ayat al-Kursi?",
+    "siklar": [
+      "155",
+      "255",
+      "201",
+      "286"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which discipline teaches the proper pronunciation and rules for reciting the Quran beautifully?",
+    "siklar": [
+      "Tafsir",
+      "Kalam",
+      "Fiqh",
+      "Tajwid"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which two Surahs are known as 'Al-Mu'awwidhatayn' (the two protective Surahs)?",
+    "siklar": [
+      "Al-Falaq and An-Nas",
+      "Al-Fatihah and Al-Baqarah",
+      "Al-'Asr and Al-Fil",
+      "Al-Ikhlas and Al-Kawthar"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is completing the recitation of the entire Noble Quran from start to finish called?",
+    "siklar": [
+      "Khatm",
+      "Tilawah",
+      "Qira'ah",
+      "Muqabalah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In Surah Al-Fil, which birds were sent against the army marching to destroy the Kaaba?",
+    "siklar": [
+      "Cranes",
+      "Doves",
+      "Hoopoes",
+      "Ababil (flocks of birds)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the name of the renowned educational institutions established by Seljuk vizier Nizam al-Mulk?",
+    "siklar": [
+      "Sahn-i Seman",
+      "Enderun",
+      "Dar al-Hadith",
+      "Nizamiyyah Madrasahs"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many rak'ahs is the Witr prayer?",
+    "siklar": [
+      "1",
+      "5",
+      "2",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "During which event did the Pledge of Ridwan take place beneath a tree?",
+    "siklar": [
+      "During the journey of Hudaybiyyah",
+      "At the Farewell Hajj",
+      "During the Tabuk expedition",
+      "Before Badr"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Under which Ottoman Sultan and in which city was the first Ottoman madrasah (higher education institution) opened?",
+    "siklar": [
+      "Orhan Ghazi — Iznik",
+      "Mehmed II — Istanbul",
+      "Suleiman — Edirne",
+      "Selim I — Egypt"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of 'Al-Fatihah', the first Surah of the Quran?",
+    "siklar": [
+      "The End / Closing",
+      "The Opener / Beginning",
+      "Light / Illumination",
+      "Mercy"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah begins with 'By the morning brightness'?",
+    "siklar": [
+      "Ad-Duha",
+      "Al-Fajr",
+      "Ash-Shams",
+      "Al-'Asr"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What criterion does the hadith 'The best of people are those most beneficial to people' emphasize?",
+    "siklar": [
+      "Age",
+      "Fame",
+      "Wealth",
+      "Benefit to society"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which is the longest Surah in the Noble Quran?",
+    "siklar": [
+      "Al-Baqarah",
+      "Al-An'am",
+      "An-Nisa",
+      "Al-Imran"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "On which blessed night is the miracle of Isra and Mi'raj commemorated?",
+    "siklar": [
+      "Laylat al-Bara'ah",
+      "Laylat al-Qadr",
+      "Laylat ar-Raghaib",
+      "Laylat al-Mi'raj"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which early Muslim family suffered persecution and became the first martyrs in Mecca for accepting Islam?",
+    "siklar": [
+      "Family of Uthman",
+      "Family of Abu Bakr",
+      "Family of Umar",
+      "Family of Yasir (Sumayyah & Yasir)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the mentor of Mehmed the Conqueror, remembered as the spiritual conqueror of Istanbul?",
+    "siklar": [
+      "Molla Fenari",
+      "Katip Celebi",
+      "Akshamsaddin",
+      "Ebussuud Efendi"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which divine scripture was revealed to Prophet Dawud (as)?",
+    "siklar": [
+      "Suhuf",
+      "Torah",
+      "Zabur (Psalms)",
+      "Injil"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'And that there is not for man except that for which he strives' appear?",
+    "siklar": [
+      "Al-Hadid",
+      "Al-Waqi'ah",
+      "Al-Qamar",
+      "An-Najm"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the legal ruling of the Funeral (Janazah) prayer?",
+    "siklar": [
+      "Recommended (Mustahab)",
+      "Communal obligation (Fard al-Kifayah)",
+      "Emphasized Sunnah",
+      "Individual obligation (Fard al-Ayn)"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year was Mecca conquered?",
+    "siklar": [
+      "628",
+      "630",
+      "632",
+      "627"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which 27th Surah of the Quran contains the story of Prophet Sulayman (as) and the ant?",
+    "siklar": [
+      "An-Naml (The Ant)",
+      "Al-Ankabut (The Spider)",
+      "Al-Fil",
+      "An-Nahl (The Bee)"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the balcony-like section on minarets where the muezzin steps out to give the Adhan called?",
+    "siklar": [
+      "Kulah",
+      "Alem",
+      "Sherefe (Balcony)",
+      "Mihrab"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Sufi scholar wrote 'Divan-i Hikmet', playing a major role in the Islamization of Turkic peoples?",
+    "siklar": [
+      "Khoja Ahmad Yasawi",
+      "Yunus Emre",
+      "Haci Bayram-i Veli",
+      "Mawlana Rumi"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which creatures' languages did Prophet Sulayman (as) understand by Allah's leave?",
+    "siklar": [
+      "Birds and ants",
+      "Only fish",
+      "Only angels",
+      "Only humans"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of the Arabic word 'Fajr'?",
+    "siklar": [
+      "Night",
+      "Sunset",
+      "Breaking of dawn",
+      "Midday heat"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which vegetable dish was among the favorites of Prophet Muhammad (pbuh)?",
+    "siklar": [
+      "Tomato",
+      "Gourd / Squash",
+      "Potato",
+      "Corn"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "To which people—who carved homes out of rock—was Prophet Salih (as) sent?",
+    "siklar": [
+      "Aykah",
+      "Sheba",
+      "Thamud",
+      "Ad"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which prophet's time did the miracle of the parting of the sea take place?",
+    "siklar": [
+      "Prophet Dawud (as)",
+      "Prophet Musa (as)",
+      "Prophet Isa (as)",
+      "Prophet Nuh (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Does eating or drinking out of forgetfulness while fasting break the fast?",
+    "siklar": [
+      "Counts as half a day",
+      "Yes, Qada is required",
+      "No, stop as soon as you remember and continue fasting",
+      "Yes, Kaffarah is required"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was Prophet Muhammad's (pbuh) closest friend before prophethood and the first adult male to accept Islam?",
+    "siklar": [
+      "Hamza (ra)",
+      "Abu Bakr as-Siddiq (ra)",
+      "Uthman (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the station near the Kaaba containing the stone upon which Prophet Ibrahim (as) stood while building the Kaaba?",
+    "siklar": [
+      "Safa",
+      "Hajar al-Aswad",
+      "Maqam Ibrahim",
+      "Marwah"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the standing/staying at Arafat during Hajj called?",
+    "siklar": [
+      "Tawaf",
+      "Sa'y",
+      "Ihram",
+      "Wuquf"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the concept of worshipping Allah as if you see Him, knowing that He sees you?",
+    "siklar": [
+      "Ihsan",
+      "Bukhl (Stinginess)",
+      "Hasad (Envy)",
+      "Israf (Wastefulness)"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Why is the 9th year of Hijrah called 'Sanat al-Wufud' (Year of Delegations)?",
+    "siklar": [
+      "Because the first Hajj took place",
+      "Because tribal delegations from across Arabia came to Medina to accept Islam",
+      "Because of a severe drought",
+      "Because Mecca was conquered"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many Takbirs are recited in the funeral prayer (Salat al-Janazah)?",
+    "siklar": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first Sultan of the Great Seljuk Empire?",
+    "siklar": [
+      "Sultan Sanjar",
+      "Malik-Shah",
+      "Tughril Beg",
+      "Alp Arslan"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which caliph was known for his justice and titled 'Al-Faruq' (Distinguisher of truth and falsehood)?",
+    "siklar": [
+      "Umar (ra)",
+      "Ali (ra)",
+      "Uthman (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which bird brought news to Prophet Sulayman (as) from the land of Sheba?",
+    "siklar": [
+      "Crow",
+      "Ababil",
+      "Hudhud (Hoopoe)",
+      "Nightingale"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "When is the 'Subhanaka' supplication recited in prayer?",
+    "siklar": [
+      "After Ruku",
+      "In the first rak'ah (and 3rd rak'ah of Asr/Isha Sunnah)",
+      "In every rak'ah",
+      "In the final sitting"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah is referred to as 'Ahsan al-Qasas' (the best of stories)?",
+    "siklar": [
+      "Maryam",
+      "Al-Kahf",
+      "Yusuf",
+      "Al-Qasas"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What was Prophet Muhammad's (pbuh) most famous title among the people of Mecca?",
+    "siklar": [
+      "Al-Hakim",
+      "Al-Karim",
+      "Al-Faruq",
+      "Al-Amin (The Trustworthy)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the blessed pre-dawn meal eaten before beginning the fast in Ramadan called?",
+    "siklar": [
+      "Suhoor",
+      "Iftar",
+      "Imsak",
+      "Duha"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the ritual of walking seven times between the hills of Safa and Marwah called?",
+    "siklar": [
+      "Sa'y",
+      "Wuquf",
+      "Tawaf",
+      "Ihram"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What was the first Qiblah (direction of prayer) for Muslims?",
+    "siklar": [
+      "Masjid an-Nabawi",
+      "The Kaaba",
+      "Masjid al-Aqsa",
+      "Masjid Quba"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which city was the first Islamic state established via the Charter of Medina?",
+    "siklar": [
+      "Mecca",
+      "Jerusalem",
+      "Medina",
+      "Damascus"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of 'Baqarah' in Surah Al-Baqarah?",
+    "siklar": [
+      "Horse",
+      "Cow / Heifer",
+      "Sheep",
+      "Camel"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet mentioned in the Quran shaped iron and made coats of armor?",
+    "siklar": [
+      "Prophet Dawud (as)",
+      "Prophet Idris (as)",
+      "Prophet Zakariyya (as)",
+      "Prophet Nuh (as)"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which cave did the Prophet (pbuh) and Abu Bakr (ra) take shelter during the Hijrah?",
+    "siklar": [
+      "Cave of Kahf",
+      "Cave Hira",
+      "Mount Tur",
+      "Cave Thawr"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How is the funeral prayer (Salat al-Janazah) performed?",
+    "siklar": [
+      "Sitting down",
+      "With Ruku and Sujud",
+      "With only 2 Sujuds",
+      "Standing, without Ruku or Sujud, with 4 Takbirs"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses are in Surah Al-Kawthar, the shortest Surah in the Quran?",
+    "siklar": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many years after the Hijrah was Mecca conquered?",
+    "siklar": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is praying 2 rak'ahs and making dua to ask Allah for the best outcome in a decision called?",
+    "siklar": [
+      "Istikharah",
+      "I'tikaf",
+      "Imsak",
+      "Istighfar"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How did Prophet Muhammad (pbuh) resolve the dispute over placing the Black Stone (Hajar al-Aswad) at the Kaaba?",
+    "siklar": [
+      "Postponed it to the next day",
+      "Drew lots",
+      "Carried it alone",
+      "Placed it on a cloth and had all tribal chiefs hold its edges together"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion slept in the Prophet's (pbuh) bed on the night of Hijrah to return people's trusts?",
+    "siklar": [
+      "Ali ibn Abi Talib (ra)",
+      "Uthman (ra)",
+      "Umar (ra)",
+      "Talhah ibn Ubaydullah (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Turkish city is the tomb of Mawlana Jalal ad-Din Rumi located?",
+    "siklar": [
+      "Konya",
+      "Ankara",
+      "Istanbul",
+      "Bursa"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many Juz (parts) are in the Noble Quran?",
+    "siklar": [
+      "20",
+      "30",
+      "40",
+      "25"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah begins with 'Say: I seek refuge in the Lord of mankind...'?",
+    "siklar": [
+      "Al-Ikhlas",
+      "An-Nas",
+      "Al-Falaq",
+      "Al-Kawthar"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which is the first of the internal pillars (rukun) of Salah?",
+    "siklar": [
+      "Qa'dah al-Akhirah",
+      "Takbirat al-Ihram (Opening Takbir)",
+      "Sujud",
+      "Ruku"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the pledges where Medinan Muslims vowed loyalty to the Prophet (pbuh) before the Hijrah called?",
+    "siklar": [
+      "Charter of Medina",
+      "Pledge of Ridwan",
+      "Treaty of Hudaybiyyah",
+      "Pledges of Aqabah"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which is the only Surah in the Quran that does not begin with Bismillah?",
+    "siklar": [
+      "At-Tawbah",
+      "Al-Anfal",
+      "Yunus",
+      "Hud"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Where was Imam al-Bukhari, compiler of Sahih al-Bukhari, from?",
+    "siklar": [
+      "Bukhara",
+      "Damascus",
+      "Cairo",
+      "Baghdad"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In Surah Al-'Asr, after stating that mankind is in loss, what is listed first among the traits of those saved?",
+    "siklar": [
+      "Traveling",
+      "Sleeping much",
+      "Accumulating wealth",
+      "Having faith (Iman)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is mindfulness of Allah's commands and prohibitions and guarding oneself against sin called?",
+    "siklar": [
+      "Nifaq",
+      "Taqwa",
+      "Israf",
+      "Fisq"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "From which creature does Surah Al-Ankabut take its name?",
+    "siklar": [
+      "Horse",
+      "Bird",
+      "Fish",
+      "Spider"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In Islamic jurisprudence, what is the consensus of qualified scholars on a legal issue called?",
+    "siklar": [
+      "Urf",
+      "Istihsan",
+      "Qiyas",
+      "Ijma"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which companion passed away during the siege of Constantinople and has his resting place in Istanbul?",
+    "siklar": [
+      "Sa'd ibn Mu'adh",
+      "Ja'far ibn Abi Talib",
+      "Mus'ab ibn Umayr",
+      "Abu Ayyub al-Ansari (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Where was the Umayyad Emirate/Caliphate of Cordoba established?",
+    "siklar": [
+      "Egypt",
+      "Iraq",
+      "Syria",
+      "Spain (Andalusia)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah in the Quran contains Bismillah twice?",
+    "siklar": [
+      "An-Naml",
+      "Al-Baqarah",
+      "Yusuf",
+      "Al-Kahf"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which is the first of the Five Pillars of Islam?",
+    "siklar": [
+      "Declaring the Shahadah",
+      "Performing Salah",
+      "Giving Zakat",
+      "Fasting"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which voluntary prayer is performed after waking up from sleep during the night?",
+    "siklar": [
+      "Duha",
+      "Ishraq",
+      "Tahajjud",
+      "Tahiyyat al-Masjid"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many obligatory (Fard) rak'ahs does the Friday (Jumu'ah) prayer have?",
+    "siklar": [
+      "4 rak'ahs",
+      "2 rak'ahs",
+      "8 rak'ahs",
+      "10 rak'ahs"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which is the shortest Surah in the Noble Quran?",
+    "siklar": [
+      "Al-Ikhlas",
+      "Al-Fil",
+      "Al-Kawthar",
+      "Al-'Asr"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the four major revealed scriptures in Islamic belief?",
+    "siklar": [
+      "Suhuf, Injil, Quran",
+      "Zabur, Injil, Quran",
+      "Torah, Injil, Hadith",
+      "Torah, Zabur, Injil, Quran"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is known as the founder of the Ahi Brotherhood (Ahilik) guild system in Anatolia?",
+    "siklar": [
+      "Ibn Arabi",
+      "Haci Bektas-i Veli",
+      "Mawlana Rumi",
+      "Ahi Evran"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which night is described in the Quran as 'better than a thousand months'?",
+    "siklar": [
+      "Barat",
+      "Raghaib",
+      "Laylat al-Qadr",
+      "Mi'raj"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which commander crossed into Andalusia (Spain) and initiated the golden age of Islamic civilization in Europe?",
+    "siklar": [
+      "Tariq ibn Ziyad",
+      "Sultan Baybars",
+      "Salahuddin al-Ayyubi",
+      "Alp Arslan"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is NOT one of the four archangels?",
+    "siklar": [
+      "Jibril",
+      "Mika'il",
+      "Munkar",
+      "Azra'il"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which is the first month of the Hijri year?",
+    "siklar": [
+      "Ramadan",
+      "Safar",
+      "Rajab",
+      "Muharram"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'Verily, in the remembrance of Allah do hearts find rest' appear?",
+    "siklar": [
+      "Al-Hijr",
+      "Ar-Ra'd",
+      "An-Nahl",
+      "Ibrahim"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah begins with the verse 'Did We not expand for you, [O Muhammad], your breast?'",
+    "siklar": [
+      "Al-Qadr",
+      "At-Tin",
+      "Ad-Duha",
+      "Ash-Sharh (Al-Inshirah)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "By which opening phrase are the last three verses of Surah Al-Hashr widely known?",
+    "siklar": [
+      "Amana ar-Rasul",
+      "Shahidallahu",
+      "Qul Huwallah",
+      "Huwallahulladhi"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah is the verse 'Unquestionably, by the remembrance of Allah hearts are assured' located?",
+    "siklar": [
+      "An-Nahl",
+      "Al-Hijr",
+      "Ibrahim",
+      "Ar-Ra'd"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which is the final Surah in the Mushaf order of the Quran?",
+    "siklar": [
+      "Al-Ikhlas",
+      "Al-Masad",
+      "Al-Falaq",
+      "An-Nas"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Under what conditions is Friday (Jumu'ah) prayer an individual obligation (fard al-ayn) for men?",
+    "siklar": [
+      "Only for travelers",
+      "Only for imams",
+      "Only for the elderly",
+      "Sane, adult, free, resident men without health or safety excuses"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of 'Ad-Duha'?",
+    "siklar": [
+      "Morning brightness / Forenoon",
+      "Noon",
+      "Midnight",
+      "Evening"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which was the first mosque in Islamic history whose foundation was laid upon piety (taqwa)?",
+    "siklar": [
+      "Masjid al-Qiblatayn",
+      "Masjid al-Aqsa",
+      "Masjid an-Nabawi",
+      "Masjid Quba"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prophet prayed inside the belly of the fish: 'There is no deity except You; exalted are You'?",
+    "siklar": [
+      "Prophet Yunus (as)",
+      "Prophet Ilyas (as)",
+      "Prophet Al-Yasa (as)",
+      "Prophet Ayyub (as)"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which year did the Farewell Pilgrimage take place where the Prophet (pbuh) delivered the Farewell Sermon?",
+    "siklar": [
+      "630",
+      "632",
+      "628",
+      "634"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which prophet's story in the Quran does the phrase 'the junction of the two seas' (Majma' al-Bahrayn) appear?",
+    "siklar": [
+      "Prophet Ibrahim (as)",
+      "Prophet Musa (as)",
+      "Prophet Isa (as)",
+      "Prophet Nuh (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which blessed Hijri month does Laylat al-Ragha'ib fall?",
+    "siklar": [
+      "Sha'ban",
+      "Rajab",
+      "Ramadan",
+      "Dhul-Hijjah"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Where and in which year did Prophet Muhammad (pbuh) deliver the Farewell Sermon?",
+    "siklar": [
+      "Mecca / Arafat - 632",
+      "Uhud - 625",
+      "Medina - 630",
+      "Quba - 622"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is NOT one of the Five Pillars of Islam?",
+    "siklar": [
+      "Salah (Prayer)",
+      "Hajj (Pilgrimage)",
+      "Sawm (Fasting)",
+      "Qurbani (Sacrifice)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'Indeed, with hardship [will be] ease' appear?",
+    "siklar": [
+      "Ad-Duha",
+      "Al-'Asr",
+      "At-Tin",
+      "Ash-Sharh (Al-Inshirah)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah conveys the message 'O disbelievers, I do not worship what you worship... For you is your religion, and for me is my religion'?",
+    "siklar": [
+      "Al-Ikhlas",
+      "Al-Masad",
+      "Al-Kafirun",
+      "An-Nasr"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is done in prayer if a wajib (necessary act) is inadvertently delayed or omitted?",
+    "siklar": [
+      "Sujud at-Tilawah is performed",
+      "Sujud ash-Shukr is performed",
+      "Sujud as-Sahw (prostration of forgetfulness) is performed",
+      "The prayer is restarted"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the prostration performed when reciting or hearing a verse of prostration in the Quran called?",
+    "siklar": [
+      "Sujud at-Tilawah (Prostration of Recitation)",
+      "Tahiyyat",
+      "Sujud ash-Shukr",
+      "Sujud as-Sahw"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "To which city was the capital of the Caliphate moved from Medina during the reign of Ali (ra)?",
+    "siklar": [
+      "Cairo",
+      "Kufa",
+      "Baghdad",
+      "Damascus"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "After the Conquest of Istanbul, over the grave of which companion were the Eyup Sultan Tomb and Mosque built?",
+    "siklar": [
+      "Bilal al-Habashi",
+      "Sa'd ibn Abi Waqqas",
+      "Abu Ayyub al-Ansari",
+      "Khalid ibn al-Walid"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "To whom among the following may Zakat be given?",
+    "siklar": [
+      "One's spouse",
+      "Parents",
+      "A needy sibling",
+      "Children and grandchildren"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the name of the great center of learning and translation founded in Baghdad during the Abbasid era?",
+    "siklar": [
+      "Bayt al-Hikmah (House of Wisdom)",
+      "Al-Qarawiyyin",
+      "Al-Azhar",
+      "Nizamiyyah Madrasah"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which period did the last caliph to hold the title 'Khalifat al-Muslimin' live?",
+    "siklar": [
+      "Fatimids",
+      "Abbasids",
+      "Ottoman era (Abdulmecid Efendi)",
+      "Umayyads"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What is it called when a believer takes all necessary precautions and efforts, then entrusts the outcome to Allah?",
+    "siklar": [
+      "Despair (Ya's)",
+      "Heedlessness (Ghaflah)",
+      "Tawakkul (Trust in Allah)",
+      "Laziness"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of the Arabic word 'Qamar'?",
+    "siklar": [
+      "Earth",
+      "Sky",
+      "Moon",
+      "Sun"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is financial support and kindness shown to close relatives such as parents, siblings, or spouses called in Islam?",
+    "siklar": [
+      "Backbiting",
+      "Silat ar-Rahim / Infaq",
+      "Extravagance",
+      "Stinginess"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'So whoever does an atom's weight of good will see it' appear?",
+    "siklar": [
+      "At-Takathur",
+      "Az-Zalzalah",
+      "Al-'Asr",
+      "Al-Qari'ah"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the boundary time when fasting begins at dawn called?",
+    "siklar": [
+      "Zawal",
+      "Ishraq",
+      "Iftar",
+      "Imsak"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many rak'ahs in total does the Asr (afternoon) prayer have (Sunnah and Fard combined)?",
+    "siklar": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "During which caliph's reign was the Hijri calendar officially established?",
+    "siklar": [
+      "Ali (ra)",
+      "Umar (ra)",
+      "Uthman (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which Ottoman Sultan's reign was the Suleymaniye Mosque built?",
+    "siklar": [
+      "Selim I",
+      "Abdulhamid II",
+      "Mehmed the Conqueror",
+      "Suleiman the Magnificent"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "To whom did the house belong where the early Muslims secretly gathered to learn Islam?",
+    "siklar": [
+      "Uthman (ra)",
+      "Umar (ra)",
+      "Al-Arqam ibn Abi al-Arqam",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which caliph's reign was the first Islamic naval fleet established?",
+    "siklar": [
+      "Umar (ra)",
+      "Uthman (ra)",
+      "Abu Bakr (ra)",
+      "Ali (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah does the verse 'And seek help through patience and prayer' appear?",
+    "siklar": [
+      "Al-Fatihah",
+      "Al-'Asr",
+      "Al-Kawthar",
+      "Al-Baqarah"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which wife of the Prophet (pbuh) was prominent in narrating hadith and possessed deep knowledge of jurisprudence?",
+    "siklar": [
+      "Juwayriyyah (ra)",
+      "Aisha (ra)",
+      "Maymunah (ra)",
+      "Sawdah (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion is mentioned by name in the Noble Quran?",
+    "siklar": [
+      "Ali (ra)",
+      "Umar (ra)",
+      "Zayd ibn Harithah (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which Surah is the Quranic verse specifying the obligatory acts of Wudu?",
+    "siklar": [
+      "Al-Ma'idah",
+      "An-Nisa",
+      "At-Tawbah",
+      "Al-Baqarah"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "How many times is the verse 'So which of the favors of your Lord would you deny?' repeated in Surah Ar-Rahman?",
+    "siklar": [
+      "41",
+      "21",
+      "11",
+      "31"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "How many times does the name 'Muhammad' appear in the Noble Quran?",
+    "siklar": [
+      "2",
+      "10",
+      "7",
+      "4"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What is the compensation paid for each missed day of fasting by those permanently unable to fast due to chronic illness or old age called?",
+    "siklar": [
+      "Ushr",
+      "Fidyah",
+      "Fitrah",
+      "Zakat"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many obligatory acts (fard) are there in Tayammum (dry ablution) according to the Hanafi school?",
+    "siklar": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the subject of Surah Az-Zalzalah?",
+    "siklar": [
+      "Rain",
+      "Sea voyage",
+      "The shaking of the earth on the Day of Judgment",
+      "War"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion served Prophet Muhammad (pbuh) for 10 years?",
+    "siklar": [
+      "Ibn Umar",
+      "Ibn Abbas",
+      "Abu Hurayrah",
+      "Anas ibn Malik (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What does 'At-Takwir' mean in the Noble Quran?",
+    "siklar": [
+      "The blowing of the wind",
+      "The rising of the moon",
+      "The wrapping up / dimming of the sun",
+      "The falling of rain"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many Surahs does the Noble Quran consist of?",
+    "siklar": [
+      "110",
+      "114",
+      "100",
+      "120"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What feeling and bond does the hadith 'A person is with those whom he loves' give glad tidings of?",
+    "siklar": [
+      "Only travel",
+      "Rivalry",
+      "Sincere love for Allah and His Messenger",
+      "Only worldly wealth"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the name of the place with water wells between Mecca and Medina where the Battle of Badr took place?",
+    "siklar": [
+      "Badr",
+      "Hunayn",
+      "Khaybar",
+      "Tabuk"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which collection is the hadith 'Allah does not look at your outward appearance or wealth, rather He looks at your hearts and deeds' found?",
+    "siklar": [
+      "Sahih Muslim",
+      "Risalah",
+      "Muwatta",
+      "Al-Fiqh al-Akbar"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which city is the Prophet's (pbuh) grave (Rawdah al-Mutahharah) located?",
+    "siklar": [
+      "Mecca",
+      "Medina",
+      "Jerusalem",
+      "Taif"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the last two verses of Surah Al-Baqarah commonly called?",
+    "siklar": [
+      "Amana ar-Rasul",
+      "Ayat al-Kursi",
+      "Law Anzalna",
+      "Huwallahulladhi"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the blessed area between the Prophet's (pbuh) chamber and his pulpit (minbar) called?",
+    "siklar": [
+      "Hatim",
+      "Multazam",
+      "Maqam Ibrahim",
+      "Rawdah al-Mutahharah"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "When traveling (safar), how many rak'ahs are 4-rak'ah Fard prayers shortened to according to the Hanafi school?",
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How old was Prophet Muhammad (pbuh) when he received the first revelation?",
+    "siklar": [
+      "30",
+      "40",
+      "35",
+      "45"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah is the longest verse of the Quran (Ayat al-Dayn / Verse of Debt) located?",
+    "siklar": [
+      "Al-Imran",
+      "An-Nisa",
+      "Al-Baqarah",
+      "Al-Ma'idah"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which companion is known as the 'Poet of the Prophet (pbuh)'?",
+    "siklar": [
+      "Abdullah ibn Rawahah",
+      "Ka'b ibn Malik",
+      "Hassan ibn Thabit",
+      "Anas ibn Malik"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which prophet was thrown into a fire by Nimrod, yet the fire became cool and peaceful for him?",
+    "siklar": [
+      "Prophet Musa (as)",
+      "Prophet Lut (as)",
+      "Prophet Ibrahim (as)",
+      "Prophet Nuh (as)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the name of Prophet Muhammad's (pbuh) grandfather?",
+    "siklar": [
+      "Abbas",
+      "Qusayy",
+      "Abd al-Muttalib",
+      "Hashim"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the virtue of fasting on the Day of Arafah (9th Dhul-Hijjah) for those not performing Hajj?",
+    "siklar": [
+      "It is disliked (makruh)",
+      "It is obligatory (fard)",
+      "It is hoped to expiate the minor sins of the past and coming year",
+      "It is forbidden"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah begins with 'Exalt the name of your Lord, the Most High (Sabbihisma Rabbika al-A'la)'?",
+    "siklar": [
+      "Al-Balad",
+      "Al-A'la",
+      "Ash-Shams",
+      "Al-Ghashiyah"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the historic bond of brotherhood established between the Muhajirun and the Ansar in Medina called?",
+    "siklar": [
+      "Muwazanah",
+      "Musafahah",
+      "Mu'akhat (Brotherhood Pact)",
+      "Mukatabah"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What are the illuminated messages hung between two minarets of mosques during Ramadan called in Ottoman/Turkish tradition?",
+    "siklar": [
+      "Chandelier",
+      "Sherefe (Balcony)",
+      "Mahya",
+      "Kandil"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which supplication recited in the final sitting of prayer means 'All compliments, prayers, and pure words are for Allah'?",
+    "siklar": [
+      "Qunut",
+      "At-Tahiyyat",
+      "Rabbana",
+      "Subhanaka"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Approximately 55 days after which event was Prophet Muhammad (pbuh) born?",
+    "siklar": [
+      "Hilf al-Fudul",
+      "The Year of the Elephant",
+      "The Hijrah",
+      "The Fijar War"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which great Muslim commander and companion was given the title 'Sayfullah' (Sword of Allah)?",
+    "siklar": [
+      "Amr ibn al-As",
+      "Khalid ibn al-Walid",
+      "Sa'd ibn Abi Waqqas",
+      "Hamza (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first person to accept Islam?",
+    "siklar": [
+      "Abu Bakr (ra)",
+      "Khadijah (ra)",
+      "Ali (ra)",
+      "Zayd (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is referred to as 'Khalilullah' (the Close Friend of Allah) in the Quran?",
+    "siklar": [
+      "Prophet Musa (as)",
+      "Prophet Isa (as)",
+      "Prophet Dawud (as)",
+      "Prophet Ibrahim (as)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the only woman mentioned by name in the Quran and after whom a Surah is named?",
+    "siklar": [
+      "Maryam (as)",
+      "Asiya",
+      "Hawwa",
+      "Sarah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which historic institution in Cairo, Egypt, has been a renowned center of Islamic scholarship for centuries?",
+    "siklar": [
+      "Nizamiyyah",
+      "Cordoba",
+      "Sahn-i Seman",
+      "Al-Azhar"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the year in which both Khadijah (ra) and Abu Talib passed away called in Islamic history?",
+    "siklar": [
+      "Year of the Elephant",
+      "Year of Delegations",
+      "Year of Conquest",
+      "Year of Sorrow (Am al-Huzn)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Hijri year did the Battle of Badr take place?",
+    "siklar": [
+      "3 AH",
+      "2 AH",
+      "5 AH",
+      "1 AH"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the pre-Islamic period in Arabia before the advent of Islam called?",
+    "siklar": [
+      "Fatrah Period",
+      "Hijrah Period",
+      "Asr al-Sa'adah",
+      "Age of Ignorance (Jahiliyyah)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'O you who have believed, bow and prostrate and worship your Lord and do good that you may succeed' appear?",
+    "siklar": [
+      "Al-Baqarah",
+      "An-Nahl",
+      "Al-Hajj (77)",
+      "Al-Ma'idah"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What is the zakat given on agricultural produce from the land called?",
+    "siklar": [
+      "Ushr",
+      "Khums",
+      "Fitrah",
+      "Fidyah"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What are the takbirs recited after obligatory prayers during the days of Eid al-Adha called?",
+    "siklar": [
+      "Takbir al-Tashriq",
+      "Takbir al-Iftitah",
+      "Zawaid Takbir",
+      "Takbir of Sujud"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In the supplication recited after performing Wudu and bearing witness, what does a believer ask to be made among?",
+    "siklar": [
+      "Sleep",
+      "Those who repent and those who purify themselves",
+      "Ease in travel",
+      "Rain"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Gregorian year did the Battle of Badr take place?",
+    "siklar": [
+      "627",
+      "624",
+      "622",
+      "625"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many verses does Surah Ya-Sin consist of?",
+    "siklar": [
+      "83",
+      "103",
+      "93",
+      "73"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which Surah is described in the Quran as 'Ahsan al-Qasas' (the Best of Stories)?",
+    "siklar": [
+      "Maryam",
+      "Al-Kahf",
+      "Ta-Ha",
+      "Yusuf"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "To which city did Prophet Muhammad (pbuh) travel to invite its people to Islam, where he was pelted with stones?",
+    "siklar": [
+      "Ta'if",
+      "Yemen",
+      "Tabuk",
+      "Khaybar"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first teacher (mu'allim) companion sent to Medina before the Hijrah to teach Islam?",
+    "siklar": [
+      "Mus'ab ibn Umayr (ra)",
+      "Mu'adh ibn Jabal (ra)",
+      "Abdullah ibn Mas'ud (ra)",
+      "Zayd ibn Thabit (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many prophets are mentioned by name in the Noble Quran?",
+    "siklar": [
+      "25",
+      "30",
+      "28",
+      "20"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the brother of Prophet Musa (as) whom he asked Allah to appoint as his helper and minister?",
+    "siklar": [
+      "Prophet Yusha (as)",
+      "Prophet Harun (as)",
+      "Prophet Ilyas (as)",
+      "Prophet Shu'ayb (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the traditional Islamic art of illuminating book pages and panels with gold leaf and pigments called?",
+    "siklar": [
+      "Qat'i (Paper-cut)",
+      "Tadhhib (Illumination)",
+      "Tilework",
+      "Calligraphy"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does 'Sunnah Mu'akkadah' mean in Islamic jurisprudence?",
+    "siklar": [
+      "Fard (Obligatory)",
+      "Mustahab (Recommended)",
+      "Wajib",
+      "A strongly emphasized Sunnah regularly practiced by the Prophet (pbuh)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What does purification (tuhur) encompass in the hadith 'Cleanliness is half of faith'?",
+    "siklar": [
+      "Both physical and spiritual purity",
+      "Only the house",
+      "Only clothing",
+      "Only the streets"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is circling the Kaaba seven times while in Ihram and reciting Talbiyah during Hajj called?",
+    "siklar": [
+      "Wuquf",
+      "Tawaf",
+      "Sa'y",
+      "Shawt"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which number Surah is Surah Ar-Rahman in the Quran?",
+    "siklar": [
+      "65",
+      "60",
+      "50",
+      "55"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "At what age did Prophet Muhammad (pbuh) pass away?",
+    "siklar": [
+      "63",
+      "60",
+      "70",
+      "65"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses does Surah Al-Ikhlas consist of?",
+    "siklar": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Of which Surah is 'Indeed, We sent it (the Quran) down during the Night of Decree' the opening verse?",
+    "siklar": [
+      "Ad-Dukhan",
+      "Al-Qadr",
+      "Al-Baqarah",
+      "Ash-Shu'ara"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first President of Religious Affairs (Diyanet) of the Republic of Turkey?",
+    "siklar": [
+      "Serafettin Yaltkaya",
+      "Omer Nasuhi Bilmen",
+      "Ahmet Hamdi Akseki",
+      "Mehmet Rifat Borekci"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "By what name is the 30th Juz of the Quran commonly known?",
+    "siklar": [
+      "Alif Lam Mim Juz",
+      "Ya-Sin Juz",
+      "Tabaraka Juz",
+      "Amma Juz"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the Muslims who migrated from Mecca to Medina called?",
+    "siklar": [
+      "Ahl as-Suffah",
+      "Tabi'un",
+      "Ansar",
+      "Muhajirun"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the legal ruling of Eid al-Fitr and Eid al-Adha prayers according to the Hanafi school?",
+    "siklar": [
+      "Mustahab",
+      "Wajib",
+      "Fard",
+      "Sunnah"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the traditional art of beautiful writing in Islamic culture called?",
+    "siklar": [
+      "Miniature",
+      "Ebru (Marbling)",
+      "Calligraphy (Husn-i Khatt)",
+      "Illumination"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is an enduring charitable endowment left in memory of a Muslim or for public welfare called?",
+    "siklar": [
+      "Zakat",
+      "Fidyah",
+      "Fitrah",
+      "Sadaqah Jariyah"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many rak'ahs in total does the Asr (afternoon) prayer have (including Sunnah)?",
+    "siklar": [
+      "6",
+      "10",
+      "8",
+      "4"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is NOT among the qualities of those who are saved from loss in Surah Al-'Asr?",
+    "siklar": [
+      "Doing righteous deeds",
+      "Advising each other to truth and patience",
+      "Accumulating great wealth",
+      "Having faith (Iman)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What does the Quranic term 'Infitar' mean?",
+    "siklar": [
+      "The folding up of the sun",
+      "The shaking of the earth",
+      "The overflowing of the sea",
+      "The splitting apart of the sky"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which verse of Surah Al-Isra states 'And your Lord has decreed that you not worship except Him, and to parents, good treatment'?",
+    "siklar": [
+      "17",
+      "35",
+      "23",
+      "44"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which companion slept in the Prophet's bed during the night of Hijrah to return trusts to their owners?",
+    "siklar": [
+      "Uthman (ra)",
+      "Talhah (ra)",
+      "Umar (ra)",
+      "Ali (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Of which Surah are the 'Amana ar-Rasulu' verses the final two verses?",
+    "siklar": [
+      "Al-Imran",
+      "Al-Hashr",
+      "Al-Baqarah",
+      "An-Nisa"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which tasbih is recited while in bowing (Ruku) during prayer?",
+    "siklar": [
+      "Subhana Rabbiyal-Azim",
+      "Subhanallahi wa bihamdihi",
+      "Subhana Rabbiyal-A'la",
+      "Alhamdulillah"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is reciting verses or a Surah from the Quran during prayer called?",
+    "siklar": [
+      "Qira'ah",
+      "Qa'dah Akhirah",
+      "Qiyam",
+      "Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the Quran command not even to say 'Uff' (a word of disrespect) to one's parents?",
+    "siklar": [
+      "Al-Isra",
+      "Al-Ahqaf",
+      "Al-Ankabut",
+      "Luqman"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "To which prophet was the Torah (Tawrat) revealed?",
+    "siklar": [
+      "Prophet Dawud (as)",
+      "Prophet Musa (as)",
+      "Prophet Isa (as)",
+      "Prophet Harun (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "On which of the following days is fasting forbidden (haram)?",
+    "siklar": [
+      "1st day of Eid al-Fitr",
+      "Thursday",
+      "2nd day of Shawwal",
+      "Monday"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Does fasting 6 voluntary days in Shawwal substitute for missed obligatory Ramadan fasts?",
+    "siklar": [
+      "Yes",
+      "No, missed fasts must be made up separately",
+      "Counts for half",
+      "Only for the elderly"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During the reign of which caliph was the Quran compiled into a single bound volume (Mushaf)?",
+    "siklar": [
+      "Umar (ra)",
+      "Abu Bakr (ra)",
+      "Uthman (ra)",
+      "Ali (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which three sacred months follow one another in sequence as the 'Blessed Three Months'?",
+    "siklar": [
+      "Dhul-Qa'dah - Dhul-Hijjah - Muharram",
+      "Sha'ban - Ramadan - Shawwal",
+      "Rajab - Sha'ban - Ramadan",
+      "Muharram - Safar - Rajab"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the standard rate of Zakat on gold, silver, and cash?",
+    "siklar": [
+      "1%",
+      "10%",
+      "5%",
+      "2.5% (1/40)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which major battle during Caliph Umar's (ra) era completed the conquest of Syria against the Byzantine army?",
+    "siklar": [
+      "Tabuk",
+      "Khaybar",
+      "Hunayn",
+      "Yarmouk"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which act of worship does Surah Al-Muzzammil begin by urging the Prophet (pbuh) to perform?",
+    "siklar": [
+      "Fasting",
+      "Hajj",
+      "Standing in night prayer (Tahajjud)",
+      "Zakat"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the final sitting in prayer long enough to recite At-Tahiyyat called?",
+    "siklar": [
+      "Ta'dil al-Arkan",
+      "Qiyam",
+      "Qa'dah Akhirah",
+      "Iftitah"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which female companion secretly brought food to the Prophet (pbuh) and her father Abu Bakr (ra) in Cave Thawr and earned the title 'Dhat an-Nitaqayn'?",
+    "siklar": [
+      "Asma bint Abi Bakr (ra)",
+      "Aisha (ra)",
+      "Hafsa (ra)",
+      "Fatimah (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year was Hagia Sophia converted into a mosque as a symbol of the conquest of Istanbul?",
+    "siklar": [
+      "1453",
+      "1461",
+      "1451",
+      "1481"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is praised as an example of patience and was restored to health after a severe trial of illness?",
+    "siklar": [
+      "Prophet Lut (as)",
+      "Prophet Ayyub (as)",
+      "Prophet Idris (as)",
+      "Prophet Yunus (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses are in the Noble Quran according to the standard Mushaf arrangement?",
+    "siklar": [
+      "4500",
+      "6236",
+      "7000",
+      "5000"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "At what age was Prophet Muhammad (pbuh) commissioned as a prophet?",
+    "siklar": [
+      "25",
+      "35",
+      "40",
+      "45"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the Light Verse beginning with 'Allah is the Light of the heavens and the earth' appear?",
+    "siklar": [
+      "Ash-Shams",
+      "Al-Qadr",
+      "An-Nur",
+      "Al-Fajr"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah is the very first revealed verse of the Quran found?",
+    "siklar": [
+      "Al-Fatihah",
+      "Al-Ikhlas",
+      "Al-Alaq",
+      "Al-Muddaththir"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the prophet father of Prophet Yusuf (as)?",
+    "siklar": [
+      "Prophet Isma'il (as)",
+      "Prophet Ya'qub (as)",
+      "Prophet Ishaq (as)",
+      "Prophet Ibrahim (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is staying in the mosque with the intention of worship during the last ten days of Ramadan called?",
+    "siklar": [
+      "I'tikaf",
+      "Tawaf",
+      "Ihram",
+      "Wuquf"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which heroic companion took the banner and opened the gate at the conquest of Khaybar Fortress?",
+    "siklar": [
+      "Umar (ra)",
+      "Zubayr ibn al-Awwam (ra)",
+      "Ali ibn Abi Talib (ra)",
+      "Abu Bakr (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which event is described in the Quran as 'a clear victory' (Fathan Mubinan)?",
+    "siklar": [
+      "Hunayn",
+      "Treaty of Hudaybiyyah",
+      "Badr",
+      "Tabuk"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which cave did Prophet Muhammad (pbuh) and Abu Bakr (ra) take shelter during the Hijrah?",
+    "siklar": [
+      "Cave Thawr",
+      "Cave of the Sleepers",
+      "Mount Tur",
+      "Cave Hira"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How did the Conquest of Mecca take place?",
+    "siklar": [
+      "With a great battle",
+      "With general amnesty and peace",
+      "After a long siege",
+      "By sea"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which former President of Religious Affairs in Turkey is famous for authoring 'Buyuk Islam Ilmihali'?",
+    "siklar": [
+      "Suleyman Ates",
+      "Omer Nasuhi Bilmen",
+      "Elmalili Hamdi Yazir",
+      "Rifat Borekci"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many verses does Surah Al-Kawthar consist of?",
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the Surahs revealed during the Medina period called?",
+    "siklar": [
+      "Meccan (Makki)",
+      "Nabawi",
+      "Sunni",
+      "Medinan (Madani)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How were literate captives from the Battle of Badr granted their freedom?",
+    "siklar": [
+      "Free of charge",
+      "By teaching 10 Muslims how to read and write",
+      "By being exiled",
+      "By cleaning the mosque"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which major victories against the Sasanians during Umar's (ra) caliphate opened Persia to Islam?",
+    "siklar": [
+      "Yarmouk",
+      "Badr and Uhud",
+      "Al-Qadisiyyah and Nahavand",
+      "Mu'tah"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What are the sayings, actions, and tacit approvals of Prophet Muhammad (pbuh) collectively called?",
+    "siklar": [
+      "Qiyas",
+      "Ijma",
+      "Fatwa",
+      "Sunnah"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the supplications recited in the third rak'ah of Witr prayer before bowing (ruku) called?",
+    "siklar": [
+      "Iftitah",
+      "Salli-Barik",
+      "Qunut supplications",
+      "Tasbihat"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the blessed area in Masjid an-Nabawi between the Prophet's grave and his pulpit called?",
+    "siklar": [
+      "Suffah",
+      "Hajar al-Aswad",
+      "Maqam Ibrahim",
+      "Rawdah al-Mutahharah"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What does 'Satr al-Awrah', one of the external conditions of prayer, mean?",
+    "siklar": [
+      "Covering the parts of the body required to be covered",
+      "Making intention",
+      "Facing the Qibla",
+      "Entry of prayer time"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is facing the Qibla in prayer called?",
+    "siklar": [
+      "Istiqbal al-Qibla",
+      "Taharah from impurity",
+      "Taharah from ritual state",
+      "Satr al-Awrah"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is NOT among the five Ulul-Azm (Messengers of Strong Resolve) prophets?",
+    "siklar": [
+      "Prophet Nuh (as)",
+      "Prophet Yusuf (as)",
+      "Prophet Ibrahim (as)",
+      "Prophet Musa (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which uncle of Prophet Muhammad (pbuh) was martyred at the Battle of Uhud?",
+    "siklar": [
+      "Harith",
+      "Al-Abbas",
+      "Abu Talib",
+      "Hamza (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many obligatory acts (fard) are there in Ghusl (full ritual bath)?",
+    "siklar": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'Good and evil are not equal; repel evil with that which is best' appear?",
+    "siklar": [
+      "Ad-Dukhan",
+      "Fussilat",
+      "Az-Zukhruf",
+      "Ash-Shura"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prophet is associated with carpentry and building the ark?",
+    "siklar": [
+      "Prophet Isa (as)",
+      "Prophet Yunus (as)",
+      "Prophet Nuh (as)",
+      "Prophet Yusuf (as)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "During whose caliphate was the Quran first compiled between two covers into a single book (Mushaf)?",
+    "siklar": [
+      "Uthman (ra)",
+      "Ali (ra)",
+      "Abu Bakr (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which great Muslim commander recaptured Jerusalem from the Crusaders in 1187?",
+    "siklar": [
+      "Nur ad-Din Zangi",
+      "Baybars",
+      "Saladin (Salah ad-Din al-Ayyubi)",
+      "Sultan Alp Arslan"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet was renowned in Egypt for interpreting dreams and served as minister of treasury/finance?",
+    "siklar": [
+      "Prophet Ya'qub (as)",
+      "Prophet Yusuf (as)",
+      "Prophet Ishaq (as)",
+      "Prophet Musa (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the name of the octagonal structure with a golden dome in the Al-Aqsa compound in Jerusalem?",
+    "siklar": [
+      "Quba Mosque",
+      "Suleymaniye",
+      "Dome of the Rock (Qubbat as-Sakhrah)",
+      "Alhambra"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion was titled 'Amin al-Ummah' (The Trustworthy One of the Ummah)?",
+    "siklar": [
+      "Hudhayfah ibn al-Yaman",
+      "Khalid ibn al-Walid",
+      "Abu Ubaydah ibn al-Jarrah",
+      "Ammar ibn Yasir"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which two works among Kutub al-Sittah are known as the 'Sahihayn' (the two most authentic collections)?",
+    "siklar": [
+      "Abu Dawud and Ibn Majah",
+      "Muwatta and Musnad",
+      "Bukhari and Muslim",
+      "Tirmidhi and Nasa'i"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "On behalf of how many people can a single sheep or goat be sacrificed for Eid al-Adha?",
+    "siklar": [
+      "3 people",
+      "5 people",
+      "7 people",
+      "1 person"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the poet of the famous poetry collection 'Safahat' and the Turkish National Anthem?",
+    "siklar": [
+      "Yahya Kemal",
+      "Mehmet Akif Ersoy",
+      "Necip Fazil",
+      "Ziya Gokalp"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many obligatory (fard) rak'ahs in total are prayed across the five daily prayers?",
+    "siklar": [
+      "25",
+      "20",
+      "17",
+      "30"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Into what did Prophet Musa's (as) staff miraculously transform?",
+    "siklar": [
+      "Fire",
+      "A bird",
+      "Light",
+      "A serpent"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the duration for wiping over leather socks (khuff) for a traveler (musafir)?",
+    "siklar": [
+      "7 days",
+      "1 day",
+      "3 days (72 hours)",
+      "2 days"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which area does the Prophet's warning 'Whoever deceives us is not one of us' especially emphasize honesty?",
+    "siklar": [
+      "Only in war",
+      "Only in sports",
+      "Only in sleep",
+      "In trade and human relations"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah is praised in hadiths as 'The Heart of the Quran'?",
+    "siklar": [
+      "Al-Mulk",
+      "Ar-Rahman",
+      "Al-Kahf",
+      "Ya-Sin"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which of the following is NOT one of the obligatory acts (fard) of Ghusl?",
+    "siklar": [
+      "Rinsing the nose with water",
+      "Making intention and saying Bismillah",
+      "Rinsing the mouth with water",
+      "Washing the entire body"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Where is the ritual of stoning the pillars (Ramy al-Jamarat) performed during Hajj?",
+    "siklar": [
+      "Arafat",
+      "Mina",
+      "Muzdalifah",
+      "Quba"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah does the verse 'We have sent you only as a mercy to the worlds' appear?",
+    "siklar": [
+      "An-Nur",
+      "Al-Anbiya",
+      "Al-Mu'minun",
+      "Al-Hajj"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Where did the Muslims make their very first migration (Hijrah)?",
+    "siklar": [
+      "Damascus",
+      "Taif",
+      "Abyssinia (Ethiopia)",
+      "Medina"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Until what time can the Fajr (dawn) prayer be performed?",
+    "siklar": [
+      "Until sunrise",
+      "Until forenoon (Duha)",
+      "Until noon",
+      "Until afternoon"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which alliance of virtue against injustice did Prophet Muhammad (pbuh) join in his youth?",
+    "siklar": [
+      "Suffah",
+      "Hilf al-Fudul",
+      "Dar an-Nadwah",
+      "Aqabah"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of 'Al-Muddaththir'?",
+    "siklar": [
+      "The one wrapped in a cloak",
+      "The one praying",
+      "The one setting out",
+      "The one fasting"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many obligatory acts (fard) of Wudu are mentioned in the Quran (Al-Ma'idah 5:6)?",
+    "siklar": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the verse 'The believers are but brothers' appear?",
+    "siklar": [
+      "Al-Fath",
+      "Al-Jumu'ah",
+      "As-Saff",
+      "Al-Hujurat"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah is the story of the Companions of the Cave (Ashab al-Kahf) narrated?",
+    "siklar": [
+      "Al-Isra",
+      "Al-Furqan",
+      "Al-Anbiya",
+      "Al-Kahf"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "After which event did Prophet Muhammad (pbuh) send letters inviting neighboring rulers (Byzantium, Persia, Egypt, Abyssinia) to Islam?",
+    "siklar": [
+      "After the Treaty of Hudaybiyyah",
+      "Day of first revelation",
+      "After Badr",
+      "After Uhud"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who served as the arbitrator to place the Black Stone (Hajar al-Aswad) during the rebuilding of the Kaaba?",
+    "siklar": [
+      "Abu Bakr (ra)",
+      "Abd al-Muttalib",
+      "Prophet Muhammad (pbuh)",
+      "Waraqah ibn Nawfal"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who are the two grandsons of the Prophet (pbuh) whom he praised as 'Masters of the Youth of Paradise'?",
+    "siklar": [
+      "Ali and Umar",
+      "Abdullah and Tayyib",
+      "Qasim and Ibrahim",
+      "Hasan and Husayn"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the night journey of Prophet Muhammad (pbuh) from Masjid al-Haram to Masjid al-Aqsa called?",
+    "siklar": [
+      "Al-Isra",
+      "Hijrah",
+      "Farewell",
+      "Aqabah"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the duration for wiping over leather socks (khuff) in Wudu for a resident (non-traveler)?",
+    "siklar": [
+      "72 hours (3 days)",
+      "24 hours (1 day)",
+      "48 hours",
+      "12 hours"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surahs does the verse 'Every soul shall taste death' appear?",
+    "siklar": [
+      "Only Al-Fatihah",
+      "Only An-Nas",
+      "Only Al-Kawthar",
+      "Al-Imran, Al-Anbiya, and Al-Ankabut"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "By what title was Prophet Muhammad (pbuh) known in his youth due to his honesty?",
+    "siklar": [
+      "Sayyid ash-Shuhada",
+      "Abul-Anbiya",
+      "Muhammad al-Amin (The Trustworthy)",
+      "Dhun-Nurayn"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which daughter of the Prophet (pbuh) did he praise as 'Lady of the Women of Paradise'?",
+    "siklar": [
+      "Zaynab",
+      "Fatimah (ra)",
+      "Umm Kulthum",
+      "Ruqayyah"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who first took Prophet Muhammad (pbuh) into his care when his mother Aminah passed away?",
+    "siklar": [
+      "Abu Talib",
+      "Hamza",
+      "Al-Abbas",
+      "His grandfather Abd al-Muttalib"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the prostration performed before or after salam when a mistake occurs in prayer called?",
+    "siklar": [
+      "Sujud as-Sahw (Prostration of Forgetfulness)",
+      "Sujud ash-Shukr",
+      "Sujud at-Tilawah",
+      "Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the sermon delivered by the imam from the pulpit during the Friday prayer called?",
+    "siklar": [
+      "Wa'z (Lecture)",
+      "Khutbah",
+      "Qira'ah",
+      "Iqamah"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "On which day of the month of Muharram does the Day of Ashura fall?",
+    "siklar": [
+      "27th",
+      "15th",
+      "10th",
+      "1st"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In the first revealed verses, what does the word 'Alaq' refer to?",
+    "siklar": [
+      "River",
+      "A clinging clot / embryo",
+      "Star",
+      "Mountain"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah is 'Indeed, with hardship comes ease' repeated twice?",
+    "siklar": [
+      "At-Tin",
+      "Al-Alaq",
+      "Ash-Sharh (Al-Inshirah)",
+      "Ad-Duha"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is narrated in the Quran to have supplicated inside the belly of a fish?",
+    "siklar": [
+      "Prophet Al-Yasa (as)",
+      "Prophet Ayyub (as)",
+      "Prophet Yunus (as)",
+      "Prophet Ilyas (as)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does 'Indeed, Allah commands justice, excellence (ihsan), and giving to relatives' appear?",
+    "siklar": [
+      "Al-Isra",
+      "Maryam",
+      "An-Nahl (90)",
+      "Al-Kahf"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah compares backbiting to eating the flesh of one's dead brother?",
+    "siklar": [
+      "Al-Isra",
+      "Al-Hujurat",
+      "An-Nisa",
+      "An-Nur"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which wife comforted the Prophet (pbuh) after the first revelation, saying 'Allah will never disgrace you'?",
+    "siklar": [
+      "Khadijah (ra)",
+      "Umm Salamah (ra)",
+      "Zaynab (ra)",
+      "Aisha (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the animal sacrifice offered out of gratitude to Allah for a newborn child called?",
+    "siklar": [
+      "Shukr sacrifice",
+      "Nadhr sacrifice",
+      "Aqiqah sacrifice",
+      "Hady sacrifice"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah begins with 'Say: He is Allah, the One...'?",
+    "siklar": [
+      "Al-Masad",
+      "An-Nasr",
+      "Al-Kafirun",
+      "Al-Ikhlas"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "To which prophet does the story called 'Ahsan al-Qasas' (the best of stories) in the Quran belong?",
+    "siklar": [
+      "Prophet Isa (as)",
+      "Prophet Yusuf (as)",
+      "Prophet Dawud (as)",
+      "Prophet Musa (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which country is Al-Qarawiyyin, recognized as one of the oldest universities in the world, located?",
+    "siklar": [
+      "Syria",
+      "Egypt",
+      "Tunisia",
+      "Morocco"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which prophet is mentioned by name the most times in the Noble Quran?",
+    "siklar": [
+      "Prophet Ibrahim (as)",
+      "Prophet Musa (as)",
+      "Prophet Nuh (as)",
+      "Prophet Isa (as)"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah is 'Ayat al-Kursi' (Verse of the Throne) located?",
+    "siklar": [
+      "Al-Ma'idah",
+      "Al-Imran",
+      "An-Nisa",
+      "Al-Baqarah"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the general rate of Zakat paid on wealth that reaches the nisab threshold?",
+    "siklar": [
+      "10% (1/10)",
+      "5% (1/20)",
+      "1% (1/100)",
+      "2.5% (1/40)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which mosque in Istanbul did Mimar Sinan describe as his 'apprenticeship work'?",
+    "siklar": [
+      "Suleymaniye Mosque",
+      "Selimiye Mosque",
+      "Mihrimah Sultan Mosque",
+      "Sehzade Mosque"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the first wife of Prophet Muhammad (pbuh)?",
+    "siklar": [
+      "Zaynab",
+      "Hafsa",
+      "Aisha",
+      "Khadijah (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the two unstitched garments worn (or the sacred state entered) at the Miqat for Hajj or Umrah called?",
+    "siklar": [
+      "Tawaf",
+      "Sa'y",
+      "Jamrah",
+      "Ihram"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the multi-tap, often domed ablution fountain built in mosque courtyards called?",
+    "siklar": [
+      "Sabil",
+      "Kulliyyah",
+      "Imaret",
+      "Shadirvan"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Surah contains 'Bismillah' twice?",
+    "siklar": [
+      "At-Tawbah",
+      "Al-Baqarah",
+      "An-Nisa",
+      "An-Naml"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the wise spiritual guide considered the spiritual founder of the Ottoman State and father-in-law of Osman Ghazi?",
+    "siklar": [
+      "Molla Gurani",
+      "Zenbilli Ali Efendi",
+      "Aksemseddin",
+      "Shaykh Edebali"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which people did Prophet Shu'ayb (as) call to be honest in weights and measures?",
+    "siklar": [
+      "Children of Israel",
+      "Ad",
+      "Madyan",
+      "Thamud"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is speaking about someone behind their back in a way they would dislike called, and what is its ruling?",
+    "siklar": [
+      "Nasihah — Rewarding",
+      "Istisharah — Sunnah",
+      "Ghibah (Backbiting) — Haram",
+      "Ghibtah — Praiseworthy"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What did Prophet Muhammad (pbuh) emphasize with his saying 'He whose two days are equal is at a loss'?",
+    "siklar": [
+      "Continuously improving oneself and advancing in good",
+      "Sleeping a lot",
+      "Living alone",
+      "Not trading"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which battle was Ja'far ibn Abi Talib (ra) martyred after losing both arms, earning the title 'Ja'far at-Tayyar'?",
+    "siklar": [
+      "Badr",
+      "Uhud",
+      "Mu'tah",
+      "Khaybar"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is walking seven times back and forth between the hills of Safa and Marwah called?",
+    "siklar": [
+      "Wuquf",
+      "Hady",
+      "Sa'y",
+      "Tawaf"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the opening takbir recited at the start of prayer called?",
+    "siklar": [
+      "Takbir al-Iftitah",
+      "Takbir al-Intiqal",
+      "Takbir at-Tashriq",
+      "Takbir ar-Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which is the correct chronological order of the Four Rightly Guided Caliphs?",
+    "siklar": [
+      "Abu Bakr - Uthman - Umar - Ali",
+      "Umar - Abu Bakr - Uthman - Ali",
+      "Abu Bakr - Umar - Uthman - Ali",
+      "Abu Bakr - Ali - Umar - Uthman"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which mosque was the Qibla changed from Jerusalem to the Kaaba?",
+    "siklar": [
+      "Masjid al-Qiblatayn",
+      "Masjid ad-Dirar",
+      "Masjid al-Jumu'ah",
+      "Masjid Quba"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which collection does the hadith 'Smiling in the face of your brother is charity for you' appear?",
+    "siklar": [
+      "Diwan-i Hikmat",
+      "Masnavi",
+      "Siyar-i Nabi",
+      "Sunan at-Tirmidhi"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prayer is disliked (makruh) to perform when the sun is at its zenith (zawal time)?",
+    "siklar": [
+      "Isha prayer",
+      "Tarawih",
+      "Any voluntary (nafilah) prayer",
+      "Fajr prayer"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the wise scholar to whom Khadijah (ra) took the Prophet (pbuh) to understand the first revelation?",
+    "siklar": [
+      "Monk Bahira",
+      "Quss ibn Sa'idah",
+      "Zayd ibn Amr",
+      "Waraqah ibn Nawfal"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "When is Tayammum (dry ablution) performed?",
+    "siklar": [
+      "Only at night",
+      "Only in Ramadan",
+      "Only while traveling",
+      "When water is unavailable or cannot be used"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is 'unnecessary spending beyond one's needs', forbidden in the Quran and Sunnah as disrespect toward blessings, called?",
+    "siklar": [
+      "Iqtisad (Moderation)",
+      "Ihsan",
+      "Infaq",
+      "Israf (Extravagance)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the people of Medina who welcomed and helped the Muslims migrating from Mecca called?",
+    "siklar": [
+      "Ansar",
+      "Mu'allafat al-Qulub",
+      "Quraysh",
+      "Muhajirun"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which two days of the week did Prophet Muhammad (pbuh) regularly observe voluntary fasting?",
+    "siklar": [
+      "Tuesday and Friday",
+      "Monday and Thursday",
+      "Friday and Sunday",
+      "Wednesday and Saturday"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which angel brought the glad tidings of Prophet Isa (as) to Maryam (as)?",
+    "siklar": [
+      "Azrail",
+      "Jibril (Gabriel)",
+      "Israfil",
+      "Mikail"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who was the first Caliph of the Four Rightly Guided Caliphs (Khulafa ar-Rashidun) era?",
+    "siklar": [
+      "Umar (ra)",
+      "Abu Bakr (ra)",
+      "Ali (ra)",
+      "Uthman (ra)"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which Muslim physician made the groundbreaking historical discovery regarding human anatomy and pulmonary (lesser) blood circulation?",
+    "siklar": [
+      "Ibn al-Nafis",
+      "Al-Farabi",
+      "Ibn Khaldun",
+      "Al-Jahiz"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which cave did Prophet Muhammad (pbuh) and Abu Bakr (ra) hide for three days during the Hijrah?",
+    "siklar": [
+      "Uhud",
+      "Safa",
+      "Hira",
+      "Thawr"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the meaning of 'Al-Furqan'?",
+    "siklar": [
+      "The Criterion distinguishing truth from falsehood",
+      "The Guide",
+      "The Healer",
+      "The Protector"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which companion hosted Prophet Muhammad (pbuh) in his home for seven months upon his arrival in Medina?",
+    "siklar": [
+      "Sa'd ibn Ubadah",
+      "Abu Bakr",
+      "As'ad ibn Zurarah",
+      "Abu Ayyub al-Ansari"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who is the great Sufi poet famous for his work 'Masnavi'?",
+    "siklar": [
+      "Mawlana Jalaluddin Rumi",
+      "Yunus Emre",
+      "Haji Bektash Veli",
+      "Sheikh Edebali"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet is mentioned in the Quran as an emblem of patience who was restored to health after his trial?",
+    "siklar": [
+      "Prophet Shu'ayb (as)",
+      "Prophet Dhul-Kifl (as)",
+      "Prophet Ayyub (as)",
+      "Prophet Lut (as)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion of the Asharah al-Mubashsharah shielded the Prophet (pbuh) with his own body at the Battle of Uhud, resulting in a paralyzed hand?",
+    "siklar": [
+      "Zubayr ibn al-Awwam",
+      "Talhah ibn Ubaydullah",
+      "Sa'id ibn Zayd",
+      "Abu Ubaydah ibn al-Jarrah"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Which uncle raised Prophet Muhammad (pbuh) after his grandfather Abd al-Muttalib passed away?",
+    "siklar": [
+      "Hamza",
+      "Al-Abbas",
+      "Abu Talib",
+      "Zubayr"
+    ],
+    "dogru": 2,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which prophet spoke from the cradle to vindicate his mother?",
+    "siklar": [
+      "Prophet Yahya (as)",
+      "Prophet Isma'il (as)",
+      "Prophet Isa (as)",
+      "Prophet Musa (as)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the ruling on fasting on the 1st–4th days of Eid al-Adha and the 1st day of Eid al-Fitr?",
+    "siklar": [
+      "Sunnah",
+      "Prohibited (Tahriman Makruh / Haram)",
+      "Permissible",
+      "Obligatory"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which was the last military expedition (Ghazwah) led by Prophet Muhammad (pbuh)?",
+    "siklar": [
+      "Tabuk",
+      "Khaybar",
+      "Hunayn",
+      "Mu'tah"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many rak'ahs in total does the Maghrib (sunset) prayer have?",
+    "siklar": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the traditional Islamic art of marbling created by sprinkling pigments onto thickened water and transferring them to paper called?",
+    "siklar": [
+      "Ebru (Marbling)",
+      "Calligraphy",
+      "Inlay",
+      "Illumination (Tazhib)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In Islam, what is the general term for the responsibility to protect another person's property, life, and honor?",
+    "siklar": [
+      "Mustahab",
+      "Waqt",
+      "Haqq al-Ibad (Rights of Servants)",
+      "Nafl"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which companion, known for his deep knowledge of the Quran, was titled 'Tarjuman al-Quran' (Interpreter of the Quran)?",
+    "siklar": [
+      "Abu Ayyub al-Ansari",
+      "Abdullah ibn Abbas",
+      "Salman al-Farisi",
+      "Abu Dharr"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prophet is titled 'Kalimullah' because Allah spoke to him directly without an intermediary?",
+    "siklar": [
+      "Prophet Musa (as)",
+      "Prophet Nuh (as)",
+      "Prophet Sulayman (as)",
+      "Prophet Isa (as)"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Turkish province is the lodge (Dergah) of Haji Bektash Veli located?",
+    "siklar": [
+      "Nevsehir",
+      "Konya",
+      "Sivas",
+      "Erzurum"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year did the Battle of the Trench (Khandaq / Ahzab) take place?",
+    "siklar": [
+      "630",
+      "625",
+      "624",
+      "627"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "To which tribe did the Prophet's (pbuh) foster brother and wet nurse Halimah belong?",
+    "siklar": [
+      "Banu Sa'd",
+      "Aws",
+      "Banu Umayyah",
+      "Banu Hashim"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Sunnah prayer is performed exclusively during Ramadan after the Isha prayer?",
+    "siklar": [
+      "Tarawih",
+      "Tahajjud",
+      "Awwabin",
+      "Duha"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which major mosque was built by the Prophet (pbuh) in Medina after the Hijrah?",
+    "siklar": [
+      "Masjid al-Jumu'ah",
+      "Masjid an-Nabawi",
+      "Masjid al-Haram",
+      "Masjid al-Aqsa"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the names of the Prophet's (pbuh) two grandsons through his daughter Fatimah (ra)?",
+    "siklar": [
+      "Hamza and Abbas",
+      "Hasan and Husayn",
+      "Abdullah and Abdurrahman",
+      "Umar and Uthman"
+    ],
+    "dogru": 1,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the nisab (minimum threshold) for Zakat on gold in grams?",
+    "siklar": [
+      "60",
+      "80.18",
+      "100",
+      "70"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "What phrase is recited when rising from Ruku (bowing) in prayer?",
+    "siklar": [
+      "Subhana Rabbiyal-Azim",
+      "Allahu Akbar",
+      "Sami'Allahu liman hamidah",
+      "Subhana Rabbiyal-A'la"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What are the battles fought during Abu Bakr's (ra) caliphate against false prophets and apostates called?",
+    "siklar": [
+      "Riddah Wars",
+      "Battle of the Camel",
+      "Siffin",
+      "Qadisiyyah"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which caliph's reign was the first Islamic navy established?",
+    "siklar": [
+      "Umar (ra)",
+      "Ali (ra)",
+      "Abu Bakr (ra)",
+      "Uthman (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which companion and commander was known as 'Sayfullah' (The Sword of Allah)?",
+    "siklar": [
+      "Amr ibn al-As",
+      "Sa'd ibn Abi Waqqas",
+      "Khalid ibn al-Walid",
+      "Zayd ibn Harithah"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Where was the very first migration (Hijrah) in Islamic history directed?",
+    "siklar": [
+      "Damascus",
+      "Medina",
+      "Yemen",
+      "Abyssinia (Ethiopia)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Who is the author of the famous work 'Ihya Ulum al-Din' (Revival of the Religious Sciences)?",
+    "siklar": [
+      "Al-Farabi",
+      "Imam Rabbani",
+      "Ibn Sina",
+      "Imam al-Ghazali"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which prophet is associated with the supplication 'Our Lord, send down to us a table spread with food from heaven' in the Quran?",
+    "siklar": [
+      "Prophet Isa (as)",
+      "Prophet Ibrahim (as)",
+      "Prophet Musa (as)",
+      "Prophet Nuh (as)"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What does the Quran state regarding the exact number of the Companions of the Cave (Ashab al-Kahf)?",
+    "siklar": [
+      "They are 12",
+      "Definitely 5",
+      "Allah knows best their number",
+      "Definitely 7"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "Who was the first among the children to accept Islam?",
+    "siklar": [
+      "Ali ibn Abi Talib (ra)",
+      "Hasan (ra)",
+      "Anas ibn Malik (ra)",
+      "Zayd ibn Thabit (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the elevated stepped pulpit in a mosque from which the Imam delivers Friday and Eid sermons called?",
+    "siklar": [
+      "Last congregation area",
+      "Mihrab",
+      "Shadirvan",
+      "Minbar"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is performing acts of worship solely for the sake of Allah, free from showing off, called?",
+    "siklar": [
+      "Riya",
+      "Ikhlas (Sincerity)",
+      "Ujub",
+      "Sum'ah"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the Basmala ('Bismillahirrahmanirrahim') appear twice?",
+    "siklar": [
+      "Al-Kahf",
+      "Al-Baqarah",
+      "An-Naml",
+      "Ya-Sin"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What was the special calligraphic royal signature/seal placed on Ottoman imperial decrees called?",
+    "siklar": [
+      "Berat",
+      "Firman",
+      "Tughra",
+      "Muhurdar"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In Islamic jurisprudence, what are acts commanded by clear, definitive evidence called?",
+    "siklar": [
+      "Makruh",
+      "Fard (Obligatory)",
+      "Mubah",
+      "Sunnah"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses of prostration (Sajdah at-Tilawah) are in the Noble Quran (Hanafi & widely accepted count)?",
+    "siklar": [
+      "12",
+      "16",
+      "10",
+      "14"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the meaning of the Arabic word 'Layl'?",
+    "siklar": [
+      "Spring",
+      "Night",
+      "Day",
+      "Morning"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Approximately how long did the caliphate of Uthman (ra) last?",
+    "siklar": [
+      "2 years",
+      "12 years",
+      "5 years",
+      "25 years"
+    ],
+    "dogru": 1,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is stated about Laylat al-Qadr (the Night of Decree) in Surah Al-Qadr?",
+    "siklar": [
+      "It is better than a thousand months",
+      "It is better than a lifetime",
+      "It is better than a hundred months",
+      "It is better than ten years"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many verses of prostration (Tilawah) are in the Quran according to the Hanafi school?",
+    "siklar": [
+      "14",
+      "20",
+      "7",
+      "10"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which caliph's reign was the island of Cyprus first conquered?",
+    "siklar": [
+      "Ali (ra)",
+      "Umar (ra)",
+      "Muawiyah",
+      "Uthman (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "hard"
+  },
+  {
+    "soru": "In which Surah does the verse 'If you are grateful, I will surely increase you [in favor]' appear?",
+    "siklar": [
+      "Fatir",
+      "Saba",
+      "Luqman",
+      "Ibrahim (7)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "To which country did Muslims first migrate when persecution in Mecca intensified?",
+    "siklar": [
+      "Abyssinia",
+      "Damascus",
+      "Yemen",
+      "Egypt"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many rak'ahs in total does the Isha prayer have (excluding Witr)?",
+    "siklar": [
+      "13",
+      "12",
+      "10",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the principle 'There shall be no compulsion in [acceptance of] the religion' appear?",
+    "siklar": [
+      "Al-Ahzab",
+      "At-Tawbah",
+      "Al-Anfal",
+      "Al-Baqarah (256)"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which historic Islamic region was the Great Mosque of Cordoba built?",
+    "siklar": [
+      "Andalusia (Spain)",
+      "Khorasan",
+      "Iraq",
+      "Egypt"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is staying in a mosque during the last ten days of Ramadan for worship and reflection called?",
+    "siklar": [
+      "Ihram",
+      "Wuquf",
+      "Tawaf",
+      "I'tikaf"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the righteous woman raised under the care of Prophet Zakariyya (as) who was provided with out-of-season sustenance in the sanctuary?",
+    "siklar": [
+      "Hajar",
+      "Maryam (as)",
+      "Asiya",
+      "Sarah"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first female martyr in Islam?",
+    "siklar": [
+      "Sumayyah (ra)",
+      "Aisha (ra)",
+      "Fatimah (ra)",
+      "Khadijah (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Caliph was titled 'Dhun-Nurayn' (Possessor of Two Lights)?",
+    "siklar": [
+      "Abu Bakr (ra)",
+      "Ali (ra)",
+      "Uthman (ra)",
+      "Umar (ra)"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is the state of complete humility, reverence, and focus of the heart toward Allah during prayer and supplication called?",
+    "siklar": [
+      "Khushu",
+      "Kibr (Arrogance)",
+      "Ghaflah",
+      "Riya"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the recessed niche in a mosque wall indicating the direction of Qiblah where the Imam leads prayer called?",
+    "siklar": [
+      "Kursi",
+      "Minbar",
+      "Mihrab",
+      "Muezzin's gallery"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first of the Four Rightly Guided Caliphs?",
+    "siklar": [
+      "Abu Bakr (ra)",
+      "Umar (ra)",
+      "Ali (ra)",
+      "Uthman (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which is the first Surah of the 29th Juz of the Noble Quran?",
+    "siklar": [
+      "Ya-Sin",
+      "Al-Fath",
+      "Al-Mulk (Tabarak)",
+      "An-Naba (Amma)"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which mosque in Edirne did Mimar Sinan call his 'masterpiece'?",
+    "siklar": [
+      "Sehzade Mosque",
+      "Uc Serefeli Mosque",
+      "Suleymaniye Mosque",
+      "Selimiye Mosque"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which tasbih is recited while in Sujud (prostration) during prayer?",
+    "siklar": [
+      "Subhana Rabbiyal-Azim",
+      "Allahumma salli",
+      "Subhana Rabbiyal-A'la",
+      "Rabbana atina"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What was the study circle at Masjid an-Nabawi, considered a forerunner of Islamic hospitals and colleges, called?",
+    "siklar": [
+      "Nizamiyyah",
+      "Bayt al-Hikmah",
+      "As-Suffah",
+      "Dar al-Arqam"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "From what meaning in its final verse does Surah Al-Ma'un take its name?",
+    "siklar": [
+      "Journey",
+      "Small kindnesses / everyday utensils",
+      "Gold",
+      "Grand palace"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What is each of the 7 circuits around the Kaaba during Tawaf called?",
+    "siklar": [
+      "Sa'y",
+      "Hajar",
+      "Shawt",
+      "Rukn"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah is the Event of the Elephant (Abraha's attack on the Kaaba) narrated?",
+    "siklar": [
+      "Al-Fil",
+      "Quraysh",
+      "Al-Ma'un",
+      "Al-Humazah"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the opening Takbir recited at the start of Salah called?",
+    "siklar": [
+      "Takbir al-Iftitah (Tahrimah)",
+      "Takbir at-Tashriq",
+      "Takbir al-Intiqal",
+      "Takbir ar-Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the first Muezzin of Islam?",
+    "siklar": [
+      "Uthman (ra)",
+      "Umar (ra)",
+      "Ali (ra)",
+      "Bilal al-Habashi (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "How many rak'ahs in total does the Maghrib prayer have?",
+    "siklar": [
+      "3",
+      "5",
+      "9",
+      "7"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What are the Surahs revealed during the Meccan period called?",
+    "siklar": [
+      "Hijri",
+      "Qudsi",
+      "Madani",
+      "Makki"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "In which Surah does the warning 'O you who believe, avoid much [negative] assumption' appear?",
+    "siklar": [
+      "Al-Mujadilah",
+      "Al-Hujurat",
+      "Al-Hashr",
+      "Al-Mumtahanah"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah is described as the 'Bride of the Quran' (Arus al-Quran)?",
+    "siklar": [
+      "Yusuf",
+      "Maryam",
+      "Ar-Rahman",
+      "An-Nisa"
+    ],
+    "dogru": 2,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which famous companion narrated the hadith 'Actions are judged by intentions'?",
+    "siklar": [
+      "Bilal al-Habashi (ra)",
+      "Salman al-Farisi (ra)",
+      "Uthman (ra)",
+      "Umar ibn al-Khattab (ra)"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which city was the renowned center of scholarship and translation 'Bayt al-Hikmah' (House of Wisdom) established?",
+    "siklar": [
+      "Damascus",
+      "Cordoba",
+      "Samarkand",
+      "Baghdad"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which year and cave did the first revelation take place?",
+    "siklar": [
+      "615 - Thawr",
+      "622 - Hira",
+      "610 - Thawr",
+      "610 - Hira"
+    ],
+    "dogru": 3,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is the Ramadan practice of one person reciting the Quran aloud while others follow along called?",
+    "siklar": [
+      "Munajat",
+      "Muqabalah",
+      "Khatm",
+      "Tawshih"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the famous Great Seljuk vizier and author of 'Siyasatnama'?",
+    "siklar": [
+      "Koprulu Mehmed Pasha",
+      "Sokollu Mehmed Pasha",
+      "Nizam al-Mulk",
+      "Candarli Halil Pasha"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "What was the official Ottoman caravan that carried gifts and aid to the Hijaz during the Hajj season called?",
+    "siklar": [
+      "Janissary",
+      "Mehter",
+      "Sipahi",
+      "Surre Regiment (Surre Alayi)"
+    ],
+    "dogru": 3,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "According to the Hanafi school, upon whom is Qurbani (sacrifice) Wajib?",
+    "siklar": [
+      "Obligatory on everyone",
+      "Only married people",
+      "Only pilgrims",
+      "Those who possess the nisab threshold of wealth"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Which value does the hadith 'He is not a believer whose stomach is filled while his neighbor goes hungry' highlight?",
+    "siklar": [
+      "Neighborhood rights and solidarity",
+      "Freedom of travel",
+      "Architecture",
+      "Sports"
+    ],
+    "dogru": 0,
+    "kategori": "Seerah",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "Who was the founder of the Ahi Brotherhood (Ahilik) organization in Anatolia?",
+    "siklar": [
+      "Yunus Emre",
+      "Haci Bayram-i Veli",
+      "Ahi Evran",
+      "Aksemseddin"
+    ],
+    "dogru": 2,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "During which caliph's reign was the Noble Quran duplicated and sent to major Islamic centers?",
+    "siklar": [
+      "Uthman (ra)",
+      "Umar (ra)",
+      "Abu Bakr (ra)",
+      "Ali (ra)"
+    ],
+    "dogru": 0,
+    "kategori": "History",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah does the verse 'And I did not create the jinn and mankind except to worship Me' appear?",
+    "siklar": [
+      "Adh-Dhariyat",
+      "Al-Mulk",
+      "Ar-Rahman",
+      "Ya-Sin"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "With which event is the Quranic term 'Sidrat al-Muntaha' (Lote Tree of the Utmost Boundary) associated?",
+    "siklar": [
+      "Badr",
+      "Hijrah",
+      "The Flood",
+      "Isra and Mi'raj"
+    ],
+    "dogru": 3,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "How many verses does Surah Al-Mulk consist of?",
+    "siklar": [
+      "30",
+      "20",
+      "50",
+      "40"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "Which Surah begins with 'Say: I seek refuge in the Lord of daybreak...'?",
+    "siklar": [
+      "An-Nas",
+      "Al-Falaq",
+      "Al-Ikhlas",
+      "Al-Fatihah"
+    ],
+    "dogru": 1,
+    "kategori": "Quran",
+    "zorluk": "easy"
+  },
+  {
+    "soru": "What is deriving the ruling of a new issue not explicitly stated in the Quran or Sunnah by comparing it with a similar known case called?",
+    "siklar": [
+      "Tajwid",
+      "Tafsir",
+      "Ijma",
+      "Qiyas (Analogical Reasoning)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "medium"
+  },
+  {
+    "soru": "In which Surah is the story of Dhul-Qarnayn narrated?",
+    "siklar": [
+      "Al-Kahf",
+      "Al-Anbiya",
+      "An-Naml",
+      "Saba"
+    ],
+    "dogru": 0,
+    "kategori": "Quran",
+    "zorluk": "medium"
+  }
+]

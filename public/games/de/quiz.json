@@ -1,0 +1,7166 @@
+[
+  {
+    "soru": "Über ungefähr wie viele Jahre wurde der Edle Koran offenbart?",
+    "siklar": [
+      "10 Jahre",
+      "23 Jahre",
+      "30 Jahre",
+      "15 Jahre"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "An welchem Tag der Hadsch findet das Stehen in Arafat (Wuquf) statt?",
+    "siklar": [
+      "8. Dhul-Hiddscha",
+      "11. Dhul-Hiddscha",
+      "9. Dhul-Hiddscha",
+      "10. Dhul-Hiddscha"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie wird die Epoche der vier rechtgeleiteten Kalifen in der islamischen Geschichte genannt?",
+    "siklar": [
+      "Zeit der Chulafa ar-Raschidun",
+      "Vorprophetische Zeit",
+      "Abbasiden-Zeit",
+      "Umayyaden-Zeit"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Jahr wurde der Prophet Muhammad (s) geboren?",
+    "siklar": [
+      "571",
+      "572",
+      "570",
+      "573"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Gefährten fragte der Prophet (s) bei seiner Entsendung nach Jemen: ‚Wonach wirst du urteilen?‘",
+    "siklar": [
+      "Abu Musa al-Asch'ari",
+      "Ali ibn Abi Talib",
+      "Zayd ibn Thabit",
+      "Mu'adh ibn Dschabal"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht das Gebot, beim Freitagsgebet den Handel zu verlassen und zum Gebet zu eilen?",
+    "siklar": [
+      "At-Talaq",
+      "Al-Dschumu'a",
+      "At-Taghabun",
+      "Al-Munafiqun"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches freiwillige Dankgebet wird nach Sonnenaufgang bis vor dem Mittagsgebet verrichtet?",
+    "siklar": [
+      "Dschanaza",
+      "Witr",
+      "Duha (Vormittagsgebet)",
+      "Tarawih"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das arabische Wort ‚Schams‘?",
+    "siklar": [
+      "Wolke",
+      "Mond",
+      "Sonne",
+      "Stern"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Die wievielte Sure im Koran ist ‚Ya-Sin‘?",
+    "siklar": [
+      "36",
+      "33",
+      "30",
+      "39"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers: ‚O Meine Diener, die ihr gegen euch selbst maßlos wart, verliert nicht die Hoffnung auf Allahs Barmherzigkeit‘?",
+    "siklar": [
+      "Fussilat",
+      "Ghafir",
+      "Asch-Schura",
+      "Az-Zumar (53)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Über welche Tochter des Propheten (s) setzte sich seine Nachkommenschaft fort?",
+    "siklar": [
+      "Umm Kulthum",
+      "Ruqayya",
+      "Fatima",
+      "Zaynab"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Mit welchem Volk wird die im Koran erwähnte Stadt ‚Iram‘ in Verbindung gebracht?",
+    "siklar": [
+      "Thamud",
+      "Madyan",
+      "Ad",
+      "Lut"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welchem Jahr fand die erste Auswanderung (Hidschra) nach Abessinien statt?",
+    "siklar": [
+      "610",
+      "615",
+      "620",
+      "622"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches Gebet verrichtet man, um bei einer Entscheidung zwischen zwei Möglichkeiten um das Beste zu bitten?",
+    "siklar": [
+      "Tahadschud",
+      "Awwabin",
+      "Istichara",
+      "Ischraq"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Verse hat Sure Al-Baqara, die längste Sure des Korans?",
+    "siklar": [
+      "300",
+      "286",
+      "255",
+      "200"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Aus wie vielen Versen besteht Sure Al-Baqara?",
+    "siklar": [
+      "286",
+      "200",
+      "255",
+      "300"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Personen dürfen sich höchstens an einem Rind oder Kamel als Opfertier beteiligen?",
+    "siklar": [
+      "5",
+      "7",
+      "3",
+      "10"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die islamische Einrichtung, bei der jemand sein Vermögen dauerhaft zum Wohl der Gesellschaft stiftet?",
+    "siklar": [
+      "Börse",
+      "Unternehmen",
+      "Waqf (Stiftung)",
+      "Handelshaus"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das 60-tägige Sühnefasten für das absichtliche Brechen des Ramadan-Fastens ohne Entschuldigung?",
+    "siklar": [
+      "Kaffara",
+      "Qada",
+      "Fidya",
+      "I'tikaf"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Am Ende welcher Sure stehen die Verse, die mit ‚Huwallahulladhi‘ beginnen?",
+    "siklar": [
+      "Al-Haschr",
+      "Al-Fath",
+      "Al-Mulk",
+      "Al-Waqi'a"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Verse umfasst der Edle Koran nach der kufischen Standardzählung?",
+    "siklar": [
+      "5500",
+      "6000",
+      "6236",
+      "6666"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Verwandte des Propheten (s) starb, als der Prophet 8 Jahre alt war?",
+    "siklar": [
+      "Sein Großvater Abd al-Muttalib",
+      "Hamza",
+      "Sein Onkel Abu Talib",
+      "Chadidscha"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr wurde der Vertrag von Hudaybiya unterzeichnet?",
+    "siklar": [
+      "624",
+      "630",
+      "626",
+      "628"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welchem Jahr fand die Schlacht von Uhud statt?",
+    "siklar": [
+      "626",
+      "625",
+      "624",
+      "627"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Großseldschuken-Sultan öffnete bei Manzikert die Tore Anatoliens?",
+    "siklar": [
+      "Malik-Schah",
+      "Tughrul Beg",
+      "Alp Arslan",
+      "Kilitsch Arslan"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher bekannten Hadith-Sammlung steht ‚Ein gutes Wort ist eine Sadaqa‘?",
+    "siklar": [
+      "Masnawi",
+      "Ihya",
+      "Sahih al-Buchari",
+      "Muwatta"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der letzte der vier rechtgeleiteten Kalifen?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was war die Hauptstadt des Umayyaden-Reiches?",
+    "siklar": [
+      "Damaskus",
+      "Jerusalem",
+      "Kairo",
+      "Bagdad"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie heißt der erste Gesellschaftsvertrag des Propheten (s) mit den Gemeinschaften von Medina?",
+    "siklar": [
+      "Verfassung von Medina",
+      "Aqaba",
+      "Abschiedspredigt",
+      "Hudaybiya"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was zählt zur Sadaqa Dschariya (fortdauernde Wohltat)?",
+    "siklar": [
+      "Festtagsgrüße",
+      "Eine einmalige Mahlzeit",
+      "Bau einer Schule, eines Brunnens oder Krankenhauses bzw. nützliches Wissen",
+      "Einmaliger Gruß"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchen Suren kommt die Anrede ‚O ihr Menschen!‘ häufiger vor als ‚O die ihr glaubt!‘?",
+    "siklar": [
+      "Medinensische Suren",
+      "Nur kurze Suren",
+      "Nur im letzten Dschuz",
+      "Mekkanische Suren"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer ist der erste im Koran namentlich genannte Prophet?",
+    "siklar": [
+      "Nuh (a.s.)",
+      "Idris (a.s.)",
+      "Adam (a.s.)",
+      "Ibrahim (a.s.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Ratschlag gehört zu Luqmans Ermahnungen an seinen Sohn in Sure Luqman?",
+    "siklar": [
+      "Keinen Handel treiben",
+      "Nicht hochmütig umhergehen",
+      "Allein leben",
+      "Schnell laufen"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lange dauerte ungefähr das Kalifat von Abu Bakr (r.a.)?",
+    "siklar": [
+      "10 Jahre",
+      "2 Jahre und 3 Monate",
+      "5 Jahre",
+      "12 Jahre"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer ist die einzige Frau, die im Koran mit ihrem Eigennamen genannt wird?",
+    "siklar": [
+      "Maryam (a.s.)",
+      "Chadidscha (r.a.)",
+      "Hawwa",
+      "Asiya"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß der überdachte Bereich neben der Prophetenmoschee in Medina für mittellose lernende Gefährten?",
+    "siklar": [
+      "Mihrab",
+      "Riwaq",
+      "Suffa",
+      "Minbar"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet der Name der Sure Al-'Asr?",
+    "siklar": [
+      "Meer",
+      "Zeit / Zeitalter / Nachmittag",
+      "Sonne",
+      "Nacht"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurden vereinheitlichte Koran-Abschriften in wichtige Zentren gesandt?",
+    "siklar": [
+      "Umar (r.a.)",
+      "Ali (r.a.)",
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte überlieferte die meisten Hadithe?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Abu Hurayra (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Bei welchem Ereignis wurden die fünf täglichen Pflichtgebete vorgeschrieben?",
+    "siklar": [
+      "Hidschra",
+      "Badr",
+      "Isra und Miradsch",
+      "Hudaybiya"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der Beginn der täglichen Fastenzeit in der Morgendämmerung?",
+    "siklar": [
+      "Zawal",
+      "Imsak",
+      "Iftar",
+      "Asr"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Gebetseinheiten (Rak'at) hat das Mittagsgebet (Dhuhr) insgesamt (mit Sunna)?",
+    "siklar": [
+      "10",
+      "8",
+      "4",
+      "12"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Frau wird im Edlen Koran namentlich erwähnt?",
+    "siklar": [
+      "Chadidscha",
+      "Fatima",
+      "Maryam (Maria)",
+      "Aischa"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie hieß der gerechte König (Negus) von Abessinien, der die Muslime beschützte?",
+    "siklar": [
+      "Muqawqis",
+      "Aschama",
+      "Chosrau",
+      "Herakleios"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher osmanische Seefahrer ist für sein Werk ‚Kitab-i Bahriye‘ und seine Weltkarte berühmt?",
+    "siklar": [
+      "Turgut Reis",
+      "Seydi Ali Reis",
+      "Barbaros Hayreddin",
+      "Piri Reis"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das Begrüßungsgebet von zwei Rak'at beim Betreten einer Moschee vor dem Hinsetzen?",
+    "siklar": [
+      "Tahiyyat al-Masdschid",
+      "Istichara",
+      "Hadscha",
+      "Awwabin"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Über wie viele Jahre wurde der Koran schrittweise offenbart?",
+    "siklar": [
+      "30",
+      "10",
+      "15",
+      "23"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Offenbarungsschreiber leitete die Kommission zur Zusammenstellung des Korans?",
+    "siklar": [
+      "Ubayy ibn Ka'b",
+      "Mu'adh ibn Dschabal",
+      "Zayd ibn Thabit",
+      "Abdullah ibn Mas'ud"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher türkischen Provinz befinden sich die historische Große Moschee und das Krankenhaus von Divrigi?",
+    "siklar": [
+      "Kars",
+      "Diyarbakir",
+      "Sivas",
+      "Mardin"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welchem Propheten wurde die göttliche Schrift Zabur (Psalmen) offenbart?",
+    "siklar": [
+      "Sulayman (a.s.)",
+      "Dawud (a.s.)",
+      "Musa (a.s.)",
+      "Isa (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Anvertrautes zu wahren, Versprechen zu halten und nicht zu lügen gehören zu welcher Grundtugend?",
+    "siklar": [
+      "Sidq und Amana (Wahrhaftigkeit & Treue)",
+      "Geiz",
+      "Übereilung",
+      "Zorn"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Stadt starb der Prophet Muhammad (s)?",
+    "siklar": [
+      "Mekka",
+      "Taif",
+      "Jerusalem",
+      "Medina"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht das Bittgebet ‚Mein Herr, mehre mir mein Wissen‘?",
+    "siklar": [
+      "Al-Anbiya",
+      "Al-Hadsch",
+      "Ta-Ha (114)",
+      "Al-Mu'minun"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher große anatolische Sufi-Dichter prägte die Verse ‚Lasst uns lieben und geliebt werden, die Welt bleibt niemandem‘?",
+    "siklar": [
+      "Fuzuli",
+      "Yunus Emre",
+      "Karacaoglan",
+      "Baki"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Monat des Hidschra-Kalenders wird Mawlid an-Nabi gefeiert?",
+    "siklar": [
+      "Scha'ban",
+      "Muharram",
+      "Rabi' al-Awwal",
+      "Radschab"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Stadt wurde als Hauptstadt des Abbasiden-Reiches gegründet?",
+    "siklar": [
+      "Kairo",
+      "Bagdad",
+      "Istanbul",
+      "Damaskus"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie hieß die Mutter des Propheten Muhammad (s)?",
+    "siklar": [
+      "Fatima",
+      "Halima",
+      "Chadidscha",
+      "Amina"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches freiwillige Gebet wird nach Sonnenaufgang bis vor dem Mittagsgebet verrichtet?",
+    "siklar": [
+      "Tahadschud",
+      "Tarawih",
+      "Duha",
+      "Awwabin"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer gilt als der erste Scheichülislam des Osmanischen Reiches?",
+    "siklar": [
+      "Ibn Kemal",
+      "Molla Fenari",
+      "Ebussuud Efendi",
+      "Zenbilli Ali Efendi"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie nennt man das aufrechte Stehen im Gebet?",
+    "siklar": [
+      "Ruku",
+      "Sudschud",
+      "Qiyam",
+      "Qira'a"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Schlacht focht der Prophet Muhammad (s) direkt nach der Einnahme Mekkas, die mit dem Sieg der Muslime endete?",
+    "siklar": [
+      "Hunayn",
+      "Uhud",
+      "Badr",
+      "Graben-Schlacht"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer waren die beiden Söhne des Propheten Ibrahim (a.s.), die ebenfalls Propheten waren?",
+    "siklar": [
+      "Musa und Harun",
+      "Dawud und Sulayman",
+      "Isma'il und Ishaq",
+      "Ya'qub und Yusuf"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet der Begriff ‚Ichlas‘?",
+    "siklar": [
+      "Geduld",
+      "Aufrichtigkeit und reiner Monotheismus",
+      "Überfluss",
+      "Furcht"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das arabische Wort ‚Nas‘?",
+    "siklar": [
+      "Sterne",
+      "Engel",
+      "Dschinn",
+      "Menschen"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Jahr fand die friedliche Einnahme Mekkas statt?",
+    "siklar": [
+      "628",
+      "631",
+      "630",
+      "629"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet ‚Tahara‘ in der islamischen Rechtswissenschaft (Fiqh)?",
+    "siklar": [
+      "Bittgebet",
+      "Gebet",
+      "Fasten",
+      "Reinheit / Reinigung"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist der Gründer der hanafitischen Rechtsschule, bekannt als Imam al-A'zam?",
+    "siklar": [
+      "Imam asch-Schafi'i",
+      "Ahmad ibn Hanbal",
+      "Abu Hanifa (Nu'man ibn Thabit)",
+      "Imam Malik"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die zehn Gefährten, denen schon zu Lebzeiten das Paradies verheißen wurde?",
+    "siklar": [
+      "Ashab as-Suffa",
+      "Aschara al-Mubaschschara",
+      "Gefährten von Badr",
+      "Muhadschirun"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche göttliche Schrift wurde dem Propheten Isa (a.s.) offenbart?",
+    "siklar": [
+      "Thora",
+      "Zabur",
+      "Suhuf",
+      "Indschil (Evangelium)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß die berühmte Hirtin, die dem Propheten (s) und Abu Bakr (r.a.) während der Hidschra Milch reichte?",
+    "siklar": [
+      "Halima",
+      "Asma",
+      "Umm Ayman",
+      "Umm Ma'bad"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher muslimische Gelehrte gilt als Pionier der Optik und schrieb das ‚Kitab al-Manazir‘?",
+    "siklar": [
+      "Ibn al-Haitham",
+      "Ar-Razi",
+      "Dschabir ibn Hayyan",
+      "Al-Kindi"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers: ‚Wir haben den Menschen wahrlich in bester Gestalt (ahsan-i taqwim) erschaffen‘?",
+    "siklar": [
+      "Al-Qiyama",
+      "At-Tin",
+      "Al-Infitar",
+      "Al-Alaq"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist der Autor des berühmten sozial- und geschichtsphilosophischen Werks ‚Muqaddima‘?",
+    "siklar": [
+      "Ibn Battuta",
+      "Al-Mas'udi",
+      "At-Tabari",
+      "Ibn Chaldun"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Für wen ist die Zakat al-Fitr (Fitra) verpflichtend?",
+    "siklar": [
+      "Für jeden Muslim mit Nisab über den Grundbedarf hinaus",
+      "Nur für Hafiz",
+      "Nur für Pilger",
+      "Nur für Kaufleute"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bezeichnet ‚Al-Kauthar‘ im Koran und in den Hadithen?",
+    "siklar": [
+      "Einen Wind",
+      "Einen Berg",
+      "Einen Stern",
+      "Einen Fluss im Paradies und überreiches Gutes"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer verfolgte den Propheten (s) bei der Hidschra nach Medina, bereute aber und kehrte um, als sein Pferd im Sand einsank?",
+    "siklar": [
+      "Suraqa ibn Malik",
+      "Abu Dschahl",
+      "Utba ibn Rabi'a",
+      "Umayya ibn Chalaf"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Palast in Andalusien gilt als Meisterwerk der islamischen Architektur?",
+    "siklar": [
+      "Topkapi-Palast",
+      "Bagdad-Palast",
+      "Umayyaden-Palast",
+      "Alhambra"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Ungefähr wie viele Seiten umfasst ein Dschuz im Edlen Koran (Standard-Mushaf)?",
+    "siklar": [
+      "20",
+      "30",
+      "10",
+      "15"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher osmanische Sultan eroberte Istanbul?",
+    "siklar": [
+      "Selim I.",
+      "Murad II.",
+      "Süleyman der Prächtige",
+      "Mehmed II. der Eroberer (Fatih)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher gesegnete Stein an der Südostecke der Kaaba markiert den Beginn des Tawaf?",
+    "siklar": [
+      "Hügel Marwa",
+      "Maqam Ibrahim",
+      "Hadschar al-Aswad (Schwarzer Stein)",
+      "Hügel Safa"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Sunna-Gebet wird im Monat Ramadan nach dem Nachtgebet (Ischa) verrichtet?",
+    "siklar": [
+      "Duha",
+      "Tarawih",
+      "Tahadschud",
+      "Awwabin"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Vogel brachte dem Propheten Sulayman (a.s.) Nachricht über die Königin von Saba (Bilqis)?",
+    "siklar": [
+      "Taube",
+      "Adler",
+      "Nachtigall",
+      "Wiedehopf (Hudhud)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Glaubensartikel (Säulen des Iman) gibt es im Islam?",
+    "siklar": [
+      "7",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie alt war der Prophet Muhammad (s), als seine Mutter Amina starb?",
+    "siklar": [
+      "12",
+      "10",
+      "6",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches Wort spricht man nach Sure Al-Fatiha im Gebet, das ‚Unser Herr, erhöre unser Gebet‘ bedeutet?",
+    "siklar": [
+      "Alhamdulillah",
+      "Subhanallah",
+      "Amin",
+      "Allahu Akbar"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet wird im Koran mit dem Beinamen ‚Dhun-Nun‘ (Gefährte des Fisches) genannt?",
+    "siklar": [
+      "Prophet Yusuf (a.s.)",
+      "Prophet Ayyub (a.s.)",
+      "Prophet Ilyas (a.s.)",
+      "Prophet Yunus (a.s.)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wo erhielt der Prophet Muhammad (s) die erste Offenbarung?",
+    "siklar": [
+      "Kaaba",
+      "Höhle Hira",
+      "Höhle Thawr",
+      "Medina"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß die von Mehmed dem Eroberer in Istanbul gegründete höchste Wissenschafts- und Bildungsstätte?",
+    "siklar": [
+      "Sahn-i Seman Medresen",
+      "Bait al-Hikma",
+      "Darülfünun",
+      "Nizamiyya-Medrese"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Die wievielte Sure im Koran ist Sure An-Nur?",
+    "siklar": [
+      "24",
+      "28",
+      "30",
+      "20"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wer gilt als Begründer der Algebra und verfasste das Werk ‚Al-Kitab al-Muchtasar fi Hisab al-Dschabr wal-Muqabala‘?",
+    "siklar": [
+      "Al-Chwarizmi",
+      "Ali Quschdschi",
+      "Ulugh Beg",
+      "Ibn Chaldun"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Prophet war wie sein Vater Zakariyya (a.s.) ein Prophet und erhielt schon als Kind Weisheit?",
+    "siklar": [
+      "Prophet Isma'il (a.s.)",
+      "Prophet Yahya (a.s.)",
+      "Prophet Isa (a.s.)",
+      "Prophet Yusuf (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Pflichthandlungen (Fard) hat der Ghusl (Ganzkörperwaschung) nach hanafitischer Lehre?",
+    "siklar": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Land befindet sich heute die berühmte Alhambra von Andalusien?",
+    "siklar": [
+      "Portugal",
+      "Spanien",
+      "Italien",
+      "Marokko"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die festgelegten Grenzorte, an denen Pilger für Hadsch oder Umrah in den Ihram eintreten?",
+    "siklar": [
+      "Marwa",
+      "Miqat",
+      "Muzdalifa",
+      "Mina"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gefährte mit dem Beinamen ‚Löwe Allahs‘ fiel in der Schlacht von Uhud als Märtyrer?",
+    "siklar": [
+      "Hamza ibn Abd al-Muttalib (r.a.)",
+      "Chalid ibn al-Walid (r.a.)",
+      "Sa'd ibn Abi Waqqas (r.a.)",
+      "Ali (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das arabische Wort ‚Nur‘?",
+    "siklar": [
+      "Dunkelheit",
+      "Wasser",
+      "Licht / Erleuchtung",
+      "Wind"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der 9. Tag des Monats Dhul-Hiddscha?",
+    "siklar": [
+      "Aschura",
+      "Tarwiya",
+      "Festtag",
+      "Tag von Arafat"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht das Bittgebet ‚Unser Herr, gib uns Gutes im Diesseits und Gutes im Jenseits...‘?",
+    "siklar": [
+      "Al-Kauthar (2)",
+      "Al-Baqara (201)",
+      "Al-Fatiha (5)",
+      "Al-Ichlas (1)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wo wurde das allererste Freitagsgebet (Dschumu'a) verrichtet?",
+    "siklar": [
+      "Prophetenmoschee",
+      "Tal Ranuna",
+      "Mekka",
+      "Quba"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Gefährte hatte in der Grabenschlacht die Idee, einen Graben auszuheben?",
+    "siklar": [
+      "Salman al-Farisi (r.a.)",
+      "Ali (r.a.)",
+      "Hamza (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In wessen Obhut wuchs der Prophet Muhammad (s) nach dem Tod seines Großvaters auf?",
+    "siklar": [
+      "Al-Abbas",
+      "Hamza",
+      "Abu Lahab",
+      "Abu Talib"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches heilige Bauwerk errichteten Prophet Ibrahim (a.s.) und sein Sohn Isma'il (a.s.) gemeinsam auf seinen Fundamenten?",
+    "siklar": [
+      "Quba-Moschee",
+      "Die Kaaba",
+      "Prophetenmoschee",
+      "Al-Aqsa-Moschee"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Monat des Hidschra-Kalenders findet die Hadsch statt?",
+    "siklar": [
+      "Dhul-Hiddscha",
+      "Radschab",
+      "Muharram",
+      "Scha'ban"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer verfasste den bekannten türkischen Korankommentar ‚Hak Dini Kur'an Dili‘?",
+    "siklar": [
+      "Ömer Nasuhi Bilmen",
+      "Elmalili Muhammed Hamdi Yazir",
+      "Mehmet Akif Ersoy",
+      "Ahmet Hamdi Akseki"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was schützt der Hadith ‚Gebt dem Arbeiter seinen Lohn, bevor sein Schweiß getrocknet ist‘?",
+    "siklar": [
+      "Die Rechte der Arbeit und des Arbeiters",
+      "Den Erben",
+      "Den Gast",
+      "Die Steuer"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der Onkel des Propheten mit dem Beinamen ‚Meister der Märtyrer‘?",
+    "siklar": [
+      "Abu Ubayda",
+      "Hamza ibn Abd al-Muttalib (r.a.)",
+      "Abu Talib",
+      "Al-Abbas"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr wurde die Schlacht von Manzikert gewonnen?",
+    "siklar": [
+      "1091",
+      "1081",
+      "1061",
+      "1071"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Moschee war die erste in Medina, deren Fundament auf Gottesfurcht (Taqwa) gelegt wurde?",
+    "siklar": [
+      "Prophetenmoschee",
+      "Ghamama-Moschee",
+      "Qiblatayn-Moschee",
+      "Quba-Moschee"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure wird im Edlen Koran als ‚Herz des Korans‘ bezeichnet?",
+    "siklar": [
+      "Ya-Sin",
+      "Al-Mulk",
+      "Al-Fatiha",
+      "Ar-Rahman"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Warum wird das Jahr 619 in der Sira als ‚Jahr der Trauer‘ bezeichnet?",
+    "siklar": [
+      "Weil Chadidscha (r.a.) und Abu Talib starben",
+      "Wegen der Schlacht von Badr",
+      "Wegen der Hidschra",
+      "Wegen einer Hungersnot"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die kurze Sure oder die Verse, die im Gebet nach Sure Al-Fatiha rezitiert werden?",
+    "siklar": [
+      "Zamm-i Sure (Zusatzrezitation)",
+      "Tasbihat",
+      "Qunut",
+      "Qiyam"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste junge Gefährte, der an den Propheten Muhammad (s) glaubte?",
+    "siklar": [
+      "Anas ibn Malik (r.a.)",
+      "Zayd ibn Thabit (r.a.)",
+      "Abdullah ibn Abbas (r.a.)",
+      "Ali ibn Abi Talib (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure beginnt mit ‚Wenn Allahs Hilfe kommt und der Sieg...‘ und enthielt einen Hinweis auf den Abschied?",
+    "siklar": [
+      "An-Nasr",
+      "Al-Dschumu'a",
+      "Al-Fath",
+      "As-Saff"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Stadt befinden sich die berühmte ‚Grüne Türbe‘ und ‚Grüne Moschee‘ der frühen osmanischen Architektur?",
+    "siklar": [
+      "Konya",
+      "Edirne",
+      "Bursa",
+      "Kayseri"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure entspricht laut Hadithen einem Drittel des Korans?",
+    "siklar": [
+      "Al-Kauthar",
+      "An-Nas",
+      "Al-Fatiha",
+      "Al-Ichlas"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Aus wie vielen Versen besteht Sure Al-Fatiha?",
+    "siklar": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher berühmte Gelehrte lehrte zur Zeit Mehmeds des Eroberers Astronomie und Mathematik in Istanbul?",
+    "siklar": [
+      "Piri Reis",
+      "Ali Quschdschi",
+      "Lagari Hasan",
+      "Taqi ad-Din"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche ist die letzte Sure des Edlen Korans?",
+    "siklar": [
+      "An-Nas",
+      "Al-Masad",
+      "Al-Falaq",
+      "Al-Ichlas"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Rak'at hat das Nachtgebet (Ischa) insgesamt aus Sunna und Fard (ohne Witr)?",
+    "siklar": [
+      "12",
+      "10",
+      "13",
+      "8"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wodurch zeichnete sich die Epoche der Abbasiden-Kalifen Harun ar-Raschid und al-Ma'mun besonders aus?",
+    "siklar": [
+      "Als goldenes Zeitalter für Wissenschaft, Übersetzung, Medizin und Philosophie",
+      "Nur durch Seeschlachten",
+      "Eroberung Istanbuls",
+      "Die Kreuzzüge"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Feldherr befreite Jerusalem von den Kreuzfahrern (Schlacht von Hattin, 1187)?",
+    "siklar": [
+      "Sultan Baibars",
+      "Alp Arslan",
+      "Nur ad-Din Zengi",
+      "Saladin (Salah ad-Din al-Ayyubi)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was beschreibt der Hadith ‚Ein wahrer Gläubiger ist der, vor dessen Hand und Zunge die anderen Muslime sicher sind‘?",
+    "siklar": [
+      "Kriegsstrategie",
+      "Reiseetikette",
+      "Handelsrecht",
+      "Den verlässlichen und friedfertigen Charakter des Gläubigen"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das empfohlene Bittgebet und die Salawat vor und nach der Freitagspredigt?",
+    "siklar": [
+      "Salawat sprechen und auf die Stunde der Erhörung achten",
+      "Reisen",
+      "Fasten",
+      "Schlafen"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nannte man die mittellosen Gefährten, die neben der Prophetenmoschee in Medina lebten und Wissen erwarben?",
+    "siklar": [
+      "Ansar",
+      "Muhadschirun",
+      "Hawariyun",
+      "Ashab as-Suffa"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele innere Pflichtbestandteile (Rukn) hat das rituelle Gebet (Salah)?",
+    "siklar": [
+      "8",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist die Frau, die im Palast des Pharaos ihren Glauben bewahrte und im Koran als Vorbild genannt wird?",
+    "siklar": [
+      "Maryam (a.s.)",
+      "Asiya (r.a.)",
+      "Bilqis",
+      "Hawwa"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Nach welchem Tier ist Sure An-Nahl benannt?",
+    "siklar": [
+      "Spinne",
+      "Kamel",
+      "Honigbiene",
+      "Ameise"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher osmanische Sultan trug als Erster den Titel ‚Chadim al-Haramain‘ (Diener der beiden Heiligen Stätten)?",
+    "siklar": [
+      "Selim I. (Yavuz)",
+      "Bayezid II.",
+      "Mehmed der Eroberer",
+      "Süleyman der Prächtige"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man das siebenmalige Umkreisen der Kaaba?",
+    "siklar": [
+      "Tawaf",
+      "Sa'y",
+      "Wuquf",
+      "Ihram"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man im Fiqh jemanden, der die erste Rak'a des Gemeinschaftsgebets verpasst und später dazustößt?",
+    "siklar": [
+      "Mudrik",
+      "Masbuq",
+      "Lahiq",
+      "Muqim"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Was bedeutet der Ausruf ‚Sami'Allahu liman hamidah‘ beim Aufrichten aus dem Ruku?",
+    "siklar": [
+      "Allah erhört den, der Ihn preist",
+      "Allah ist der Größte",
+      "Mein Herr, vergib mir",
+      "Friede sei mit euch"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "An welchen Tagen des Dhul-Hiddscha wird das Opfertier (Qurban) nach hanafitischer Lehre geschlachtet?",
+    "siklar": [
+      "Am 10., 11. und 12. Tag",
+      "Nur am 10. Tag",
+      "Am 11., 12. und 13. Tag",
+      "Am 9. und 10. Tag"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man den Ruf, der nach dem Adhan unmittelbar vor Beginn des Gebets in der Moschee gesprochen wird?",
+    "siklar": [
+      "Tasbihat",
+      "Iqama",
+      "Sala",
+      "Takbir"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure findet sich das Gleichnis vom Licht der Himmel und der Erde?",
+    "siklar": [
+      "Asch-Schams",
+      "Al-Lail",
+      "An-Nur",
+      "Al-Fadschr"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer gehört NICHT zu den Aschara al-Mubaschschara (den zehn Gefährten, denen das Paradies verheißen wurde)?",
+    "siklar": [
+      "Abd ar-Rahman ibn Auf",
+      "Abu Bakr as-Siddiq",
+      "Sa'd ibn Abi Waqqas",
+      "Bilal al-Habaschi"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches sind die vier großen sunnitischen Rechtsschulen (Madhahib)?",
+    "siklar": [
+      "Schafi'i, Maturidi, Mawlawi, Yasawi",
+      "Hanafi, Schafi'i, Maliki, Hanbali",
+      "Maliki, Hanbali, Asch'ari, Naqschbandi",
+      "Hanafi, Asch'ari, Maturidi, Zahiri"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet gilt als Pionier des Schneiderhandwerks und des Schreibens?",
+    "siklar": [
+      "Prophet Lut (a.s.)",
+      "Prophet Idris (a.s.)",
+      "Prophet Salih (a.s.)",
+      "Prophet Hud (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Die wievielte Sure im Koran ist Sure Al-Mulk?",
+    "siklar": [
+      "55",
+      "97",
+      "67",
+      "78"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gefährte sah die Worte des Adhan im Traum und brachte sie mit Zustimmung des Propheten (s) Bilal bei?",
+    "siklar": [
+      "Abu Hurayra",
+      "Anas ibn Malik",
+      "Ammar ibn Yasir",
+      "Abdullah ibn Zayd"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welcher Sure steht ‚Wahrlich, Wir haben dir al-Kauthar gegeben; so bete zu deinem Herrn und opfere‘?",
+    "siklar": [
+      "Quraisch",
+      "Al-Ma'un",
+      "Al-Fil",
+      "Al-Kauthar"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man religiös erwünschte Taten, deren Ausführung belohnt wird, deren Unterlassung aber keine Sünde ist?",
+    "siklar": [
+      "Makruh",
+      "Mustahabb",
+      "Wadschib",
+      "Haram"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde Jerusalem erobert?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Umar (r.a.)",
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war der vierte Kalif, bekannt als ‚Löwe Allahs‘ und ‚Tor zur Stadt des Wissens‘?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Uthman (r.a.)",
+      "Umar (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Pflichthandlungen (Fard) hat die kleine Gebetswaschung (Wudu)?",
+    "siklar": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde Jerusalem auf friedlichem Wege übernommen?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Ali (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man den Brüderlichkeitsbund zwischen den Muhadschirun aus Mekka und den Ansar in Medina?",
+    "siklar": [
+      "Bai'a",
+      "Mu'achat",
+      "Schura",
+      "Hidschra"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie lautet der eigentliche Name von Abu Hanifa, dem Begründer der hanafitischen Rechtsschule?",
+    "siklar": [
+      "Nu'man ibn Thabit",
+      "Muhammad ibn Idris",
+      "Malik ibn Anas",
+      "Ahmad ibn Hanbal"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wen heiratete der Prophet Muhammad (s) im Alter von 25 Jahren?",
+    "siklar": [
+      "Sauda (r.a.)",
+      "Hafsa (r.a.)",
+      "Chadidscha (r.a.)",
+      "Aischa (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß die unter Kalif Umar (r.a.) geschaffene Behörde zur Erfassung der Staatseinnahmen und Soldatenregister?",
+    "siklar": [
+      "Diwan-Organisation",
+      "Timar-System",
+      "Janitscharen-Korps",
+      "Medrese"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches Ereignis wurde als Beginn des islamischen Hidschra-Kalenders festgelegt?",
+    "siklar": [
+      "Schlacht von Badr",
+      "Einnahme Mekkas",
+      "Erste Offenbarung",
+      "Hidschra von Mekka nach Medina"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Themen behandelt Sure Al-Hudschurat hauptsächlich?",
+    "siklar": [
+      "Seehandel",
+      "Kriegsbeute",
+      "Gesellschaftliche Ethik, Argwohn und Geschwisterlichkeit",
+      "Erbrecht"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem gesegneten Monat wird die Miradsch-Nacht begangen?",
+    "siklar": [
+      "Scha'ban",
+      "Radschab",
+      "Ramadan",
+      "Schawwal"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche islamische Wissenschaft erklärt und deutet die Verse des Korans?",
+    "siklar": [
+      "Tafsir",
+      "Hadith",
+      "Aqida",
+      "Sira"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Der Vers ‚Allah erlegt keiner Seele mehr auf, als sie zu leisten vermag‘ ist der Schlussvers welcher Sure?",
+    "siklar": [
+      "Al-Baqara",
+      "An-Nisa",
+      "Al-Ma'ida",
+      "Al Imran"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche göttliche Schrift wurde dem Propheten Musa (a.s.) offenbart?",
+    "siklar": [
+      "Thora (Tawrat)",
+      "Zabur",
+      "Indschil",
+      "Koran"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß der Vater des Propheten Muhammad (s)?",
+    "siklar": [
+      "Abu Talib",
+      "Abdullah",
+      "Abd al-Muttalib",
+      "Hamza"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Und wahrlich, du bist von großartigem Charakter‘?",
+    "siklar": [
+      "Ad-Duha",
+      "Al-Muzzammil",
+      "Al-Muddaththir",
+      "Al-Qalam"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure stehen die Ratschläge von Luqman (a.s.) an seinen Sohn?",
+    "siklar": [
+      "Al-Ahzab",
+      "Al-Isra",
+      "Luqman",
+      "As-Sadschda"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Hadith-Werk steht, dass 6 Tage Fasten im Schawwal nach dem Ramadan wie ein ganzes Jahr Fasten sind?",
+    "siklar": [
+      "Buchari",
+      "Sahih Muslim",
+      "Muwatta",
+      "Riyad as-Salihin"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet ‚Al-Fatiha‘?",
+    "siklar": [
+      "Schild",
+      "Die Eröffnung / Anfang",
+      "Das Ende",
+      "Licht"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was lehrt der Hadith ‚Erleichtert und erschwert nicht; verkündet frohe Botschaft und schreckt nicht ab‘?",
+    "siklar": [
+      "Tischmanieren",
+      "Reisegeschwindigkeit",
+      "Handel",
+      "Sanftmut und Hoffnung in Kommunikation und Führung"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure wird die Reise von Chidr (a.s.) und dem Propheten Musa (a.s.) erzählt?",
+    "siklar": [
+      "Asch-Schu'ara",
+      "Al-Kahf",
+      "Ta-Ha",
+      "Al-Qasas"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie lautet der Name des Vaters des Propheten Muhammad (s)?",
+    "siklar": [
+      "Abdullah",
+      "Abu Talib",
+      "Haschim",
+      "Abd al-Muttalib"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Der Edelste von euch bei Allah ist der Gottesfürchtigste‘?",
+    "siklar": [
+      "Al-Hudschurat (13)",
+      "Al-Baqara",
+      "An-Nisa",
+      "Al-Ma'ida"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das siebenmalige Gehen zwischen den Hügeln Safa und Marwa?",
+    "siklar": [
+      "Wuquf",
+      "Sa'y",
+      "Ihram",
+      "Tawaf"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist der einzige Gefährte des Propheten (s), der im Koran namentlich genannt wird?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Umar (r.a.)",
+      "Zayd ibn Haritha (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welchen Ehrentitel verleiht der Koran den Frauen des Propheten (s)?",
+    "siklar": [
+      "Königinnen von Medina",
+      "Mütter der Gläubigen",
+      "Frauen der Ansar",
+      "Lehrerinnen der Suffa"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer sind die beiden großen Imame der sunnitischen Glaubenslehre (Aqida)?",
+    "siklar": [
+      "Buchari und Muslim",
+      "Imam Ghazali und Ibn Sina",
+      "Imam Maturidi und Imam Asch'ari",
+      "Rumi und Yunus Emre"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher bekannten Hadith-Sammlung steht ‚Der Beste unter euch ist der, der den Koran lernt und lehrt‘?",
+    "siklar": [
+      "Alle (vor allem Buchari)",
+      "Ibn Madscha",
+      "Tirmidhi",
+      "Sahih al-Buchari"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Mit der Geschichte welcher Mutter und welches Kindes ist das Hervorsprudeln des Zamzam-Wassers verbunden?",
+    "siklar": [
+      "Sara und Ishaq (a.s.)",
+      "Hadschar und Isma'il (a.s.)",
+      "Maryam und Isa (a.s.)",
+      "Amina und Muhammad (s)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man jemanden, der den gesamten Koran auswendig gelernt hat?",
+    "siklar": [
+      "Muhaddith",
+      "Hafiz",
+      "Mufassir",
+      "Faqih"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet ‚Al-Falaq‘?",
+    "siklar": [
+      "Morgengrauen / Tagesanbruch",
+      "Der Schöpfer",
+      "Die Menschen",
+      "Dunkelheit der Nacht"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Von wem wurde das Grundstück für die Prophetenmoschee in Medina gekauft?",
+    "siklar": [
+      "Von zwei Waisenbrüdern namens Sahl und Suhail",
+      "Von Abu Sufyan",
+      "Vom Negus",
+      "Von Chosrau"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In den Händen welches Propheten wurde das Eisen weich, und mit ihm priesen Berge und Vögel Gott?",
+    "siklar": [
+      "Dhul-Kifl (a.s.)",
+      "Sulayman (a.s.)",
+      "Al-Yasa (a.s.)",
+      "Dawud (a.s.)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man das Weitertragen von Worten zwischen zwei Menschen, um Zwietracht zu säen?",
+    "siklar": [
+      "Irschad",
+      "Tabligh",
+      "Namima (Zwischenträgerei)",
+      "Schura"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher islamische Gelehrte berechnete den Erdradius sehr präzise und schrieb ‚Al-Qanun al-Mas'udi‘?",
+    "siklar": [
+      "Ghazali",
+      "Ibn Chaldun",
+      "Al-Biruni",
+      "At-Tabari"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welchem Jahr fand die Abschiedspilgerfahrt mit der Abschiedspredigt des Propheten (s) statt?",
+    "siklar": [
+      "630",
+      "633",
+      "632",
+      "631"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure im Koran trägt das Prinzip der gemeinsamen Beratung (Schura) im Namen?",
+    "siklar": [
+      "Al-Dschathiya",
+      "Asch-Schura",
+      "Al-Ahqaf",
+      "Fussilat"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Bis wann muss die Zakat al-Fitr (Fitra) spätestens entrichtet werden?",
+    "siklar": [
+      "Im Monat Scha'ban",
+      "Vor dem Festgebet zum Ramadanfest",
+      "Zum Opferfest",
+      "Im Muharram"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Zwischen welchen beiden Moscheen fand die im ersten Vers von Sure Al-Isra erwähnte Nachtreise statt?",
+    "siklar": [
+      "Prophetenmoschee und Al-Aqsa",
+      "Al-Masdschid al-Haram und Al-Aqsa",
+      "Quba und Prophetenmoschee",
+      "Kaaba und Quba"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Stadt befindet sich die Heilige Moschee (Masdschid al-Haram) mit der Kaaba, der Gebetsrichtung der Muslime?",
+    "siklar": [
+      "Mekka",
+      "Taif",
+      "Dschidda",
+      "Medina"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen religiösen Rang hat das Sahur-Mahl vor der Morgendämmerung?",
+    "siklar": [
+      "Es ist verboten (Haram)",
+      "Es ist Pflicht (Fard)",
+      "Es ist eine gesegnete Sunna",
+      "Es ist verpönt (Makruh)"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der Bereich in der Prophetenmoschee, in dem sich das Grab des Propheten Muhammad (s) befindet?",
+    "siklar": [
+      "Maqam Ibrahim",
+      "Hadschar al-Aswad",
+      "Rawda al-Mutahhara / Hudschra as-Sa'ada",
+      "Goldene Regenrinne"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Vers las der Prophet Muhammad (s) am Tag der Einnahme Mekkas an der Kaaba, um eine allgemeine Amnestie zu verkünden?",
+    "siklar": [
+      "Prophet Yusufs Worte an seine Brüder: ‚Heute trifft euch kein Vorwurf‘",
+      "Sure Al-Fil",
+      "Sure Quraisch",
+      "Sure Al-Masad"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gelehrte der Artuqiden-Zeit gilt als Pionier der Mechanik und Kybernetik mit Wasseruhren und Automaten?",
+    "siklar": [
+      "Piri Reis",
+      "Ali Quschdschi",
+      "Mimar Sinan",
+      "Al-Dschazari"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure wird als ‚Herz des Korans‘ bezeichnet?",
+    "siklar": [
+      "Al-Waqi'a",
+      "Ya-Sin",
+      "Al-Mulk",
+      "Ar-Rahman"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer begleitete den Propheten (s) bei der Auswanderung (Hidschra) nach Medina?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Abu Bakr as-Siddiq (r.a.)",
+      "Umar (r.a.)",
+      "Uthman (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche monumentale Moschee in Damaskus aus der Umayyaden-Zeit zählt zu den ältesten der islamischen Geschichte?",
+    "siklar": [
+      "Süleymaniye-Moschee",
+      "Selimiye-Moschee",
+      "Sultan-Ahmed-Moschee",
+      "Umayyaden-Moschee (Große Moschee von Damaskus)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Nacht ist laut Sure Al-Qadr besser als tausend Monate?",
+    "siklar": [
+      "Laylat al-Qadr (Nacht der Bestimmung)",
+      "Berat-Nacht",
+      "Ragaib-Nacht",
+      "Miradsch-Nacht"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Aus wie vielen Sunna- und Fard-Rak'at besteht das Morgengebet (Fadschr)?",
+    "siklar": [
+      "4 Fard",
+      "2 Sunna, 2 Fard",
+      "4 Sunna, 2 Fard",
+      "2 Sunna, 4 Fard"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher berühmte muslimische Philosoph, Logiker und Musikgelehrte trägt den Beinamen ‚Al-Mu'allim ath-Thani‘ (Der Zweite Lehrer)?",
+    "siklar": [
+      "Al-Farabi",
+      "Ibn Ruschd",
+      "Ibn Sina",
+      "Al-Kindi"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welchem Propheten wurde das heilige Buch Indschil (Evangelium) offenbart?",
+    "siklar": [
+      "Zakariyya (a.s.)",
+      "Yahya (a.s.)",
+      "Ilyas (a.s.)",
+      "Isa (a.s.)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet lud laut Koran sein Volk 950 Jahre lang zum Glauben ein?",
+    "siklar": [
+      "Hud (a.s.)",
+      "Lut (a.s.)",
+      "Salih (a.s.)",
+      "Nuh (a.s.)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr nach christlicher Zeitrechnung fand die Hidschra nach Medina statt?",
+    "siklar": [
+      "624",
+      "610",
+      "632",
+      "622"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Auf welchem Berg ließ sich laut Koran die Arche des Propheten Nuh (a.s.) nieder?",
+    "siklar": [
+      "Berg Tur",
+      "Berg Dschudi",
+      "Berg Hira",
+      "Berg Sinai"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wo ereignete sich das tragische Martyrium des Prophetenenkels Husayn (r.a.)?",
+    "siklar": [
+      "Kerbela",
+      "Mekka",
+      "Medina",
+      "Kufa"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer erbaute die berühmte Selimiye-Moschee in Edirne im Osmanischen Reich?",
+    "siklar": [
+      "Mimar Sinan",
+      "Mimar Kemaleddin",
+      "Sedefkar Mehmed Agha",
+      "Mimar Hayreddin"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer verfasste das berühmte Werk ‚Wasilat an-Nadschat‘ (Mawlid), das an Mawlid-Abenden rezitiert wird?",
+    "siklar": [
+      "Mevlana Rumi",
+      "Süleyman Çelebi",
+      "Fuzuli",
+      "Yunus Emre"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher berühmte muslimische Arzt und Gelehrte schrieb ‚Al-Qanun fi al-Tibb‘ (Der Kanon der Medizin)?",
+    "siklar": [
+      "Ibn Sina (Avicenna)",
+      "Al-Chwarizmi",
+      "Al-Biruni",
+      "Al-Farabi"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche beiden Suren sind im Koran als ‚Al-Mu'awwidhatayn‘ (die beiden Schutzsuren) bekannt?",
+    "siklar": [
+      "Al-Fatiha & Al-Baqara",
+      "Al-Ichlas & Al-Kauthar",
+      "Al-Falaq & An-Nas",
+      "Al-'Asr & Al-Qadr"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr starb der Prophet Muhammad (s)?",
+    "siklar": [
+      "632",
+      "630",
+      "622",
+      "634"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Moschee in Istanbul bezeichnete Mimar Sinan als ‚Werk meiner Gesellenzeit‘?",
+    "siklar": [
+      "Schehzade-Moschee",
+      "Süleymaniye-Moschee",
+      "Selimiye-Moschee",
+      "Rüstem-Pascha-Moschee"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele äußere Pflichtbedingungen (Voraussetzungen) gibt es vor Beginn des Gebets?",
+    "siklar": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was lehrt der Hadith ‚Wer von euch etwas Schlechtes sieht, soll es mit der Hand ändern, sonst mit der Zunge, sonst mit dem Herzen‘?",
+    "siklar": [
+      "Die Gebetswaschung",
+      "Das Fasten",
+      "Das rechte Maß beim Gebieten des Guten und Verwehren des Schlechten",
+      "Die Pilgerfahrt"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr wurde das Osmanische Reich gegründet?",
+    "siklar": [
+      "1300",
+      "1299",
+      "1301",
+      "1288"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war die Amme (Pflegemutter) des Propheten Muhammad (s)?",
+    "siklar": [
+      "Umm Ayman",
+      "Halima as-Sa'diyya",
+      "Amina",
+      "Sumayya"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In die 15. Nacht welches Mondmonats fällt die Berat-Nacht?",
+    "siklar": [
+      "Muharram",
+      "Ramadan",
+      "Scha'ban",
+      "Radschab"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der 10. Tag des Monats Muharram?",
+    "siklar": [
+      "Ragaib",
+      "Aschura-Tag",
+      "Arafat",
+      "Mawlid"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wo wurde der Prophet Muhammad (s) geboren?",
+    "siklar": [
+      "Jerusalem",
+      "Medina",
+      "Mekka",
+      "Taif"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet der Begriff ‚Karahat-Zeiten‘?",
+    "siklar": [
+      "Sahur-Zeit",
+      "Ischa-Zeit",
+      "Imsak-Zeit",
+      "Zeiten, in denen freiwillige Gebete verpönt sind (Sonnenaufgang, Zenit und Sonnenuntergang)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet der Satz ‚As-salatu chairun min an-naum‘, der nur beim Morgengebetsruf (Fadschr) gesprochen wird?",
+    "siklar": [
+      "Das Gebet ist besser als der Schlaf",
+      "Kommt zum Gebet",
+      "Kommt zum Erfolg",
+      "Allah ist am größten"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste Mensch und der erste Prophet?",
+    "siklar": [
+      "Nuh (a.s.)",
+      "Adam (a.s.)",
+      "Schith (a.s.)",
+      "Idris (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Stadt befindet sich die Al-Aqsa-Moschee?",
+    "siklar": [
+      "Mekka",
+      "Medina",
+      "Damaskus",
+      "Jerusalem"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das Rezitieren von Koranversen während des Gebets?",
+    "siklar": [
+      "Qa'da",
+      "Ruku",
+      "Qira'a",
+      "Qiyam"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lange dauerte ungefähr das Kalifat von Umar ibn al-Chattab (r.a.)?",
+    "siklar": [
+      "2 Jahre",
+      "4 Jahre",
+      "20 Jahre",
+      "10 Jahre"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war der berühmte Wesir der Großseldschuken und Gründer der Nizamiyya-Medresen?",
+    "siklar": [
+      "Nizam al-Mulk",
+      "Yusuf Chass Hadschib",
+      "Imam al-Ghazali",
+      "Mahmud al-Kaschgari"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man Gelehrte, die sich auf die Hadith-Wissenschaft spezialisiert haben?",
+    "siklar": [
+      "Mutakallim",
+      "Faqih",
+      "Muhaddith",
+      "Mufassir"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Nacht und welchem Monat begann die erste Offenbarung?",
+    "siklar": [
+      "Ramadan - Laylat al-Qadr",
+      "Radschab - Miradsch",
+      "Scha'ban - Berat",
+      "Muharram - Aschura"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchen Hadith-Werken steht: ‚Nicht zu uns gehört, wer sich unserer Jungen nicht erbarmt und unsere Älteren nicht achtet‘?",
+    "siklar": [
+      "Mawlawiyya",
+      "Diwan",
+      "Fatawa",
+      "At-Tirmidhi und Abu Dawud"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers: ‚Und Wir haben dich nur als Barmherzigkeit für alle Welten gesandt‘?",
+    "siklar": [
+      "Al-Qalam",
+      "Al-Fath",
+      "Al-Ahzab",
+      "Al-Anbiya"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie heißt das Mindestvermögen über den Grundbedarf hinaus, ab dem Zakat fällig wird?",
+    "siklar": [
+      "Mulk",
+      "Sadaqa",
+      "Nisab",
+      "Zakat"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Der wievielte Vers der Sure Al-Baqara ist der Thronvers (Ayat al-Kursi)?",
+    "siklar": [
+      "155",
+      "255",
+      "201",
+      "286"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Disziplin lehrt die korrekte und schöne Rezitation des Korans nach seinen Regeln?",
+    "siklar": [
+      "Tafsir",
+      "Kalam",
+      "Fiqh",
+      "Tadschwid"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche beiden Suren werden als ‚Mu'awwidhatayn‘ (die beiden Schutzsuren) bezeichnet?",
+    "siklar": [
+      "Al-Falaq und An-Nas",
+      "Al-Fatiha und Al-Baqara",
+      "Al-'Asr und Al-Fil",
+      "Al-Ichlas und Al-Kauthar"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man das vollständige Durchlesen des Edlen Korans von Anfang bis Ende?",
+    "siklar": [
+      "Chatm",
+      "Tilawa",
+      "Qira'a",
+      "Muqabala"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Vögel wurden in Sure Al-Fil gegen das Heer gesandt, das die Kaaba zerstören wollte?",
+    "siklar": [
+      "Kraniche",
+      "Tauben",
+      "Wiedehopfe",
+      "Ababil (Vogelschwärme)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hießen die berühmten Bildungseinrichtungen, die vom Seldschuken-Wesir Nizam al-Mulk gegründet wurden?",
+    "siklar": [
+      "Sahn-i Seman",
+      "Enderun",
+      "Dar al-Hadith",
+      "Nizamiyya-Medresen"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Aus wie vielen Gebetseinheiten (Rak'at) besteht das Witr-Gebet?",
+    "siklar": [
+      "1",
+      "5",
+      "2",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Während welchen Ereignisses fand der Treueid von Ridwan unter einem Baum statt?",
+    "siklar": [
+      "Während der Reise nach Hudaybiya",
+      "Bei der Abschiedspilgerfahrt",
+      "Beim Feldzug nach Tabuk",
+      "Vor Badr"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Sultan und in welcher Stadt wurde die erste osmanische Hochschule (Medrese) eröffnet?",
+    "siklar": [
+      "Orhan Gazi — Iznik",
+      "Mehmed II. — Istanbul",
+      "Süleyman — Edirne",
+      "Selim I. — Ägypten"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet der Name der ersten Koransure ‚Al-Fatiha‘?",
+    "siklar": [
+      "Das Ende / Abschluss",
+      "Die Eröffnende / Anfang",
+      "Licht / Erleuchtung",
+      "Barmherzigkeit"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure beginnt mit ‚Bei der Morgenhelle‘?",
+    "siklar": [
+      "Ad-Duha",
+      "Al-Fadschr",
+      "Asch-Schams",
+      "Al-'Asr"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Maßstab setzt der Hadith ‚Der Beste unter den Menschen ist der, der den Menschen am nützlichsten ist‘?",
+    "siklar": [
+      "Das Alter",
+      "Den Ruhm",
+      "Den Reichtum",
+      "Den Nutzen für die Gesellschaft"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche ist die längste Sure des Edlen Korans?",
+    "siklar": [
+      "Al-Baqara",
+      "Al-An'am",
+      "An-Nisa",
+      "Al-Imran"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Nacht wird das Wunder von Isra und Miradsch begangen?",
+    "siklar": [
+      "Berat-Nacht",
+      "Laylat al-Qadr",
+      "Ragaib-Nacht",
+      "Miradsch-Nacht"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Gefährtenfamilie erlitt in den ersten Jahren in Mekka Folter und brachte die ersten Märtyrer hervor?",
+    "siklar": [
+      "Familie Uthman",
+      "Familie Abu Bakr",
+      "Familie Umar",
+      "Familie Yasir (Sumayya und Yasir)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der Lehrer von Mehmed dem Eroberer, der als geistiger Eroberer Istanbuls gilt?",
+    "siklar": [
+      "Molla Fenari",
+      "Katip Çelebi",
+      "Akschamsaddin",
+      "Ebussuud Efendi"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche göttliche Schrift wurde dem Propheten Dawud (a.s.) offenbart?",
+    "siklar": [
+      "Suhuf",
+      "Thora",
+      "Zabur (Psalmen)",
+      "Indschil"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers: ‚Und dass der Mensch nur das erhält, wofür er sich bemüht‘?",
+    "siklar": [
+      "Al-Hadid",
+      "Al-Waqi'a",
+      "Al-Qamar",
+      "An-Nadschm"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welchen religiösen Rang hat das Totengebet (Dschanaza)?",
+    "siklar": [
+      "Empfohlen (Mustahab)",
+      "Gemeinschaftspflicht (Fard al-Kifaya)",
+      "Betonte Sunna",
+      "Einzelpflicht (Fard al-Ayn)"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr wurde Mekka eingenommen?",
+    "siklar": [
+      "628",
+      "630",
+      "632",
+      "627"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche 27. Sure des Korans enthält die Geschichte von Prophet Sulayman (a.s.) und der Ameise?",
+    "siklar": [
+      "An-Naml (Die Ameise)",
+      "Al-Ankabut (Die Spinne)",
+      "Al-Fil",
+      "An-Nahl (Die Biene)"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der balkonartige Umgang am Minarett, von dem der Muezzin zum Gebet ruft?",
+    "siklar": [
+      "Külah",
+      "Alem",
+      "Scherefe",
+      "Mihrab"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Sufi-Gelehrte verfasste das ‚Divan-i Hikmet‘ und prägte die Islamisierung der Turkvölker?",
+    "siklar": [
+      "Chodscha Ahmad Yasawi",
+      "Yunus Emre",
+      "Hadschi Bayram-i Veli",
+      "Mawlana Rumi"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sprachen der Geschöpfe verstand Prophet Sulayman (a.s.) mit Allahs Erlaubnis?",
+    "siklar": [
+      "Der Vögel und Ameisen",
+      "Nur der Fische",
+      "Nur der Engel",
+      "Nur der Menschen"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet das arabische Wort ‚Fadschr‘?",
+    "siklar": [
+      "Nacht",
+      "Sonnenuntergang",
+      "Morgendämmerung",
+      "Mittagshitze"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Gemüsegericht gehörte zu den Lieblingsspeisen des Propheten Muhammad (s)?",
+    "siklar": [
+      "Tomate",
+      "Kürbis",
+      "Kartoffel",
+      "Mais"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Zu welchem Volk, das Häuser in Felsen hieb, wurde der Prophet Salih (a.s.) gesandt?",
+    "siklar": [
+      "Ayka",
+      "Saba",
+      "Thamud",
+      "Ad"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Zur Zeit welches Propheten geschah das Wunder der Teilung des Meeres?",
+    "siklar": [
+      "Dawud (a.s.)",
+      "Musa (a.s.)",
+      "Isa (a.s.)",
+      "Nuh (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Bricht versehentliches Essen oder Trinken aus Vergesslichkeit das Fasten?",
+    "siklar": [
+      "Zählt als halber Tag",
+      "Ja, Qada nötig",
+      "Nein, man hört sofort auf und fastet weiter",
+      "Ja, Kaffara nötig"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der engste Freund des Propheten (s) vor dem Prophetentum und der erste erwachsene Mann im Islam?",
+    "siklar": [
+      "Hamza (r.a.)",
+      "Abu Bakr as-Siddiq (r.a.)",
+      "Uthman (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der Ort bei der Kaaba mit dem Stein, auf dem Prophet Ibrahim (a.s.) beim Bau stand?",
+    "siklar": [
+      "Safa",
+      "Hadschar al-Aswad",
+      "Maqam Ibrahim",
+      "Marwa"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man das Verweilen in Arafat während der Hadsch?",
+    "siklar": [
+      "Tawaf",
+      "Sa'y",
+      "Ihram",
+      "Wuquf"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt das Konzept, Allah zu dienen, als ob man Ihn sähe, im Bewusstsein, dass Er uns sieht?",
+    "siklar": [
+      "Ihsan",
+      "Buchl (Geiz)",
+      "Hasad (Neid)",
+      "Israf (Verschwendung)"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Warum wird das 9. Jahr der Hidschra als ‚Jahr der Gesandtschaften‘ bezeichnet?",
+    "siklar": [
+      "Weil die erste Hadsch stattfand",
+      "Weil Stammesdelegationen aus ganz Arabien zur Annahme des Islam nach Medina kamen",
+      "Wegen einer großen Dürre",
+      "Weil Mekka erobert wurde"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Mit wie vielen Takbiren wird das Totengebet (Dschanaza) verrichtet?",
+    "siklar": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste Sultan des Großseldschuken-Reiches?",
+    "siklar": [
+      "Sultan Sandschar",
+      "Malik-Schah",
+      "Tughrul Beg",
+      "Alp Arslan"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Kalif war für seine Gerechtigkeit bekannt und trug den Beinamen ‚Al-Faruq‘?",
+    "siklar": [
+      "Umar (r.a.)",
+      "Ali (r.a.)",
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Vogel brachte Prophet Sulayman (a.s.) Nachricht aus dem Land Saba?",
+    "siklar": [
+      "Krähe",
+      "Ababil",
+      "Wiedehopf (Hudhud)",
+      "Nachtigall"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wann wird das Bittgebet ‚Subhanaka‘ im Gebet rezitiert?",
+    "siklar": [
+      "Nach dem Ruku",
+      "In der 1. Rak'ah (und 3. Rak'ah der Asr/Ischa-Sunna)",
+      "In jeder Rak'ah",
+      "Beim letzten Sitzen"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure wird als ‚Ahsan al-Qasas‘ (die schönste der Geschichten) bezeichnet?",
+    "siklar": [
+      "Maryam",
+      "Al-Kahf",
+      "Yusuf",
+      "Al-Qasas"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher war der bekannteste Beiname des Propheten Muhammad (s) in Mekka?",
+    "siklar": [
+      "Al-Hakim",
+      "Al-Karim",
+      "Al-Faruq",
+      "Al-Amin (Der Vertrauenswürdige)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die gesegnete Mahlzeit vor der Morgendämmerung im Ramadan?",
+    "siklar": [
+      "Sahur",
+      "Iftar",
+      "Imsak",
+      "Duha"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das siebenmalige Hin- und Hergehen zwischen Safa und Marwa?",
+    "siklar": [
+      "Sa'y",
+      "Wuquf",
+      "Tawaf",
+      "Ihram"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was war die erste Gebetsrichtung (Qibla) der Muslime?",
+    "siklar": [
+      "Prophetenmoschee",
+      "Die Kaaba",
+      "Al-Aqsa-Moschee",
+      "Quba-Moschee"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Stadt wurde der erste islamische Staat mit der Verfassung von Medina gegründet?",
+    "siklar": [
+      "Mekka",
+      "Jerusalem",
+      "Medina",
+      "Damaskus"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das Wort ‚Baqara‘ in Sure Al-Baqara?",
+    "siklar": [
+      "Pferd",
+      "Kuh / Rind",
+      "Schaf",
+      "Kamel"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher im Koran genannte Prophet formte Eisen und stellte Panzerhemden her?",
+    "siklar": [
+      "Dawud (a.s.)",
+      "Idris (a.s.)",
+      "Zakariyya (a.s.)",
+      "Nuh (a.s.)"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Höhle verbargen sich der Prophet (s) und Abu Bakr (r.a.) während der Hidschra?",
+    "siklar": [
+      "Höhle der Gefährten",
+      "Höhle Hira",
+      "Berg Tur",
+      "Höhle Thawr"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie wird das Totengebet (Dschanaza) verrichtet?",
+    "siklar": [
+      "Im Sitzen",
+      "Mit Ruku und Sudschud",
+      "Mit nur 2 Sudschud",
+      "Im Stehen, ohne Ruku und Sudschud, mit 4 Takbiren"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Verse hat Sure Al-Kauthar, die kürzeste Sure des Korans?",
+    "siklar": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Jahre nach der Hidschra wurde Mekka eingenommen?",
+    "siklar": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man das Verrichten von 2 Rak'at und Bittgebet um die beste Entscheidung?",
+    "siklar": [
+      "Istichara",
+      "I'tikaf",
+      "Imsak",
+      "Istighfar"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie löste der Prophet (s) den Streit um das Einsetzen des Schwarzen Steins (Hadschar al-Aswad)?",
+    "siklar": [
+      "Auf den nächsten Tag verschoben",
+      "Los gezogen",
+      "Allein getragen",
+      "Auf ein Tuch gelegt und alle Stammesführer gemeinsam anfassen lassen"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte schlief in der Nacht der Hidschra im Bett des Propheten (s), um anvertraute Güter zurückzugeben?",
+    "siklar": [
+      "Ali ibn Abi Talib (r.a.)",
+      "Uthman (r.a.)",
+      "Umar (r.a.)",
+      "Talha ibn Ubaydullah (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher türkischen Stadt befindet sich das Grab von Mawlana Dschalal ad-Din Rumi?",
+    "siklar": [
+      "Konya",
+      "Ankara",
+      "Istanbul",
+      "Bursa"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Dschuz (Teile) hat der Edle Koran?",
+    "siklar": [
+      "20",
+      "30",
+      "40",
+      "25"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure beginnt mit ‚Sprich: Ich suche Zuflucht beim Herrn der Menschen...‘?",
+    "siklar": [
+      "Al-Ichlas",
+      "An-Nas",
+      "Al-Falaq",
+      "Al-Kauthar"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was ist die erste der inneren Säulen (Rukn) des Gebets?",
+    "siklar": [
+      "Letztes Sitzen",
+      "Eröffnungstakbir (Iftitah)",
+      "Sudschud",
+      "Ruku"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Treueide der Muslime von Medina vor der Hidschra?",
+    "siklar": [
+      "Verfassung von Medina",
+      "Eid von Ridwan",
+      "Vertrag von Hudaybiya",
+      "Treueide von Aqaba"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche ist die einzige Sure im Koran ohne Bismillah am Anfang?",
+    "siklar": [
+      "At-Tawbah",
+      "Al-Anfal",
+      "Yunus",
+      "Hud"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Woher stammte Imam al-Buchari, der Verfasser des Sahih al-Buchari?",
+    "siklar": [
+      "Buchara",
+      "Damaskus",
+      "Kairo",
+      "Bagdad"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was wird in Sure Al-'Asr als erste Eigenschaft der Geretteten genannt?",
+    "siklar": [
+      "Reisen",
+      "Viel schlafen",
+      "Reichtum sammeln",
+      "Glauben (Iman)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das Gottesbewusstsein und das Meiden von Sünden?",
+    "siklar": [
+      "Nifaq",
+      "Taqwa",
+      "Israf",
+      "Fisq"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Nach welchem Lebewesen ist Sure Al-Ankabut benannt?",
+    "siklar": [
+      "Pferd",
+      "Vogel",
+      "Fisch",
+      "Spinne"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man im islamischen Recht den Konsens der Gelehrten über eine Frage?",
+    "siklar": [
+      "Urf",
+      "Istihsan",
+      "Qiyas",
+      "Idschma"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gefährte starb bei der Belagerung Konstantinopels und liegt in Istanbul begraben?",
+    "siklar": [
+      "Sa'd ibn Mu'adh",
+      "Dscha'far ibn Abi Talib",
+      "Mus'ab ibn Umayr",
+      "Abu Ayyub al-Ansari (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wo wurde das Umayyaden-Reich von Córdoba gegründet?",
+    "siklar": [
+      "Ägypten",
+      "Irak",
+      "Syrien",
+      "Spanien (Andalusien)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure des Korans kommt die Bismillah zweimal vor?",
+    "siklar": [
+      "An-Naml",
+      "Al-Baqara",
+      "Yusuf",
+      "Al-Kahf"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Was ist die erste der fünf Säulen des Islam?",
+    "siklar": [
+      "Das Glaubensbekenntnis (Schahada)",
+      "Das Gebet verrichten",
+      "Zakat geben",
+      "Fasten"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches freiwillige Gebet wird verrichtet, wenn man nachts aus dem Schlaf erwacht?",
+    "siklar": [
+      "Duha",
+      "Ischraq",
+      "Tahadschud",
+      "Tahiyyat al-Masdschid"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Pflicht-Rak'at (Fard) hat das Freitagsgebet (Dschumu'a)?",
+    "siklar": [
+      "4 Rak'at",
+      "2 Rak'at",
+      "8 Rak'at",
+      "10 Rak'at"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche ist die kürzeste Sure des Edlen Korans?",
+    "siklar": [
+      "Al-Ichlas",
+      "Al-Fil",
+      "Al-Kauthar",
+      "Al-'Asr"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches sind die vier großen offenbarten Bücher im islamischen Glauben?",
+    "siklar": [
+      "Suhuf, Indschil, Koran",
+      "Zabur, Indschil, Koran",
+      "Thora, Indschil, Hadith",
+      "Thora, Zabur, Indschil, Koran"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer gilt als Begründer der Ahilik-Bruderschaft in Anatolien?",
+    "siklar": [
+      "Ibn Arabi",
+      "Hadschi Bektasch Veli",
+      "Mawlana Rumi",
+      "Ahi Evran"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Nacht wird im Koran als ‚besser als tausend Monate‘ beschrieben?",
+    "siklar": [
+      "Barat",
+      "Raghaib",
+      "Laylat al-Qadr",
+      "Miradsch"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Feldherr setzte nach Andalusien (Spanien) über und leitete das goldene Zeitalter in Europa ein?",
+    "siklar": [
+      "Tariq ibn Ziyad",
+      "Sultan Baybars",
+      "Saladin",
+      "Alp Arslan"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher der folgenden gehört NICHT zu den vier Erzengeln?",
+    "siklar": [
+      "Dschibril",
+      "Mika'il",
+      "Munkar",
+      "Azra'il"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches ist der erste Monat des Hidschra-Jahres?",
+    "siklar": [
+      "Ramadan",
+      "Safar",
+      "Radschab",
+      "Muharram"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Wahrlich, im Gedenken Allahs finden die Herzen Ruhe‘?",
+    "siklar": [
+      "Al-Hidschr",
+      "Ar-Ra'd",
+      "An-Nahl",
+      "Ibrahim"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure beginnt mit dem Vers ‚Haben Wir dir nicht deine Brust geweitet?‘?",
+    "siklar": [
+      "Al-Qadr",
+      "At-Tin",
+      "Ad-Duha",
+      "Asch-Scharh (Al-Inschirah)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Unter welchem Anfangsausdruck sind die letzten drei Verse der Sure Al-Haschr bekannt?",
+    "siklar": [
+      "Amana ar-Rasul",
+      "Schahidallahu",
+      "Qul Huwallah",
+      "Huwallahulladhi"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure befindet sich der Vers ‚Sicherlich, im Gedenken an Allah werden die Herzen ruhig‘?",
+    "siklar": [
+      "An-Nahl",
+      "Al-Hidschr",
+      "Ibrahim",
+      "Ar-Ra'd"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche ist die letzte Sure in der Anordnung des Mushafs?",
+    "siklar": [
+      "Al-Ichlas",
+      "Al-Masad",
+      "Al-Falaq",
+      "An-Nas"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Unter welchen Voraussetzungen ist das Freitagsgebet (Dschumu'a) für Männer eine individuelle Pflicht (Fard al-Ayn)?",
+    "siklar": [
+      "Nur für Reisende",
+      "Nur für Imame",
+      "Nur für Ältere",
+      "Zurechnungsfähige, erwachsene, freie, ansässige Männer ohne Gesundheits- oder Sicherheitsbehinderung"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet ‚Ad-Duha‘?",
+    "siklar": [
+      "Vormittagshelle",
+      "Mittag",
+      "Mitternacht",
+      "Abend"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche war die erste Moschee in der islamischen Geschichte, deren Fundament auf Gottesfurcht (Taqwa) errichtet wurde?",
+    "siklar": [
+      "Qiblatayn-Moschee",
+      "Al-Aqsa-Moschee",
+      "Prophetenmoschee",
+      "Quba-Moschee"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Prophet betete im Bauch des Fisches: ‚Es gibt keinen Gott außer Dir, gepriesen seist Du‘?",
+    "siklar": [
+      "Prophet Yunus (a.s.)",
+      "Prophet Ilyas (a.s.)",
+      "Prophet Al-Yasa (a.s.)",
+      "Prophet Ayyub (a.s.)"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Jahr fand die Abschiedspilgerfahrt statt, auf der der Prophet (s) die Abschiedspredigt hielt?",
+    "siklar": [
+      "630",
+      "632",
+      "628",
+      "634"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In der Geschichte welches Propheten kommt im Koran der Ausdruck ‚Zusammenfluss der beiden Meere‘ (Madschma' al-Bahrain) vor?",
+    "siklar": [
+      "Prophet Ibrahim (a.s.)",
+      "Prophet Musa (a.s.)",
+      "Prophet Isa (a.s.)",
+      "Prophet Nuh (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem gesegneten Hidschra-Monat liegt die Raghaib-Nacht?",
+    "siklar": [
+      "Scha'ban",
+      "Radschab",
+      "Ramadan",
+      "Dhul-Hiddscha"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wo und in welchem Jahr hielt der Prophet Muhammad (s) die Abschiedspredigt?",
+    "siklar": [
+      "Mekka / Arafat - 632",
+      "Uhud - 625",
+      "Medina - 630",
+      "Quba - 622"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was gehört NICHT zu den fünf Säulen des Islam?",
+    "siklar": [
+      "Gebet (Salah)",
+      "Pilgerfahrt (Hadsch)",
+      "Fasten (Saum)",
+      "Opfer (Qurban)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Wahrlich, mit der Erschwernis ist Erleichterung‘?",
+    "siklar": [
+      "Ad-Duha",
+      "Al-'Asr",
+      "At-Tin",
+      "Asch-Scharh (Al-Inschirah)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure verkündet ‚O ihr Ungläubigen, ich diene nicht dem, was ihr anbetet... Euch eure Religion und mir meine Religion‘?",
+    "siklar": [
+      "Al-Ichlas",
+      "Al-Masad",
+      "Al-Kafirun",
+      "An-Nasr"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was tut man im Gebet, wenn ein Wadschib versehentlich verzögert oder ausgelassen wurde?",
+    "siklar": [
+      "Rezitationsniederwerfung (Sudschud at-Tilawa)",
+      "Dankesniederwerfung",
+      "Ausgleichsniederwerfung (Sudschud as-Sahw)",
+      "Das Gebet wird neu begonnen"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Niederwerfung beim Lesen oder Hören eines Niederwerfungsverses im Koran?",
+    "siklar": [
+      "Sudschud at-Tilawa (Niederwerfung der Rezitation)",
+      "Tahiyyat",
+      "Dankesniederwerfung",
+      "Sudschud as-Sahw"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welche Stadt wurde das Zentrum des Kalifats unter Ali (r.a.) von Medina aus verlegt?",
+    "siklar": [
+      "Kairo",
+      "Kufa",
+      "Bagdad",
+      "Damaskus"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Über dem Grab welches Gefährten wurden nach der Eroberung Istanbuls die Eyüp-Sultan-Türbe und -Moschee erbaut?",
+    "siklar": [
+      "Bilal al-Habaschi",
+      "Sa'd ibn Abi Waqqas",
+      "Abu Ayyub al-Ansari",
+      "Chalid ibn al-Walid"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wem von den folgenden Personen darf Zakat gegeben werden?",
+    "siklar": [
+      "Dem Ehepartner",
+      "Den Eltern",
+      "Einem bedürftigen Geschwister",
+      "Kindern und Enkeln"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß das große Wissenschafts- und Übersetzungszentrum, das in der Abbasidenzeit in Bagdad gegründet wurde?",
+    "siklar": [
+      "Bait al-Hikma (Haus der Weisheit)",
+      "Al-Qarawiyyin",
+      "Al-Azhar",
+      "Nizamiyya-Medrese"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Epoche lebte der letzte Kalif, der den Titel ‚Chalifat al-Muslimin‘ trug?",
+    "siklar": [
+      "Fatimiden",
+      "Abbasiden",
+      "Osmanische Zeit (Abdülmecid Efendi)",
+      "Umayyaden"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie nennt man es, wenn der Gläubige alle möglichen Vorkehrungen trifft und sich dann auf Allah verlässt?",
+    "siklar": [
+      "Verzweiflung (Ya's)",
+      "Achtlosigkeit (Ghafla)",
+      "Tawakkul (Gottvertrauen)",
+      "Trägheit"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das arabische Wort ‚Qamar‘?",
+    "siklar": [
+      "Erde",
+      "Himmel",
+      "Mond",
+      "Sonne"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man im Islam materielle Hilfe und Fürsorge für nahe Verwandte wie Eltern, Geschwister oder Ehepartner?",
+    "siklar": [
+      "Üble Nachrede",
+      "Silat ar-Rahim / Infaq",
+      "Verschwendung",
+      "Geiz"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Wer auch nur eines Stäubchens Gewicht Gutes tut, wird es sehen‘?",
+    "siklar": [
+      "At-Takathur",
+      "Az-Zalzala",
+      "Al-'Asr",
+      "Al-Qari'a"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die Zeitgrenze für den Beginn des Fastens in der Morgendämmerung?",
+    "siklar": [
+      "Zawal",
+      "Ischraq",
+      "Iftar",
+      "Imsak"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Rak'at hat das Nachmittagsgebet (Asr) insgesamt (Sunna und Fard)?",
+    "siklar": [
+      "6",
+      "10",
+      "4",
+      "8"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde der Hidschra-Kalender offiziell eingeführt?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Umar (r.a.)",
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem osmanischen Sultan wurde die Süleymaniye-Moschee erbaut?",
+    "siklar": [
+      "Selim I.",
+      "Abdülhamid II.",
+      "Mehmed der Eroberer",
+      "Süleyman der Prächtige"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wem gehörte das Haus, in dem sich die ersten Muslime heimlich versammelten, um den Islam zu lernen?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Umar (r.a.)",
+      "Al-Arqam ibn Abi al-Arqam",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde die erste islamische Flotte aufgebaut?",
+    "siklar": [
+      "Umar (r.a.)",
+      "Uthman (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Ali (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Und sucht Hilfe durch Geduld und Gebet‘?",
+    "siklar": [
+      "Al-Fatiha",
+      "Al-'Asr",
+      "Al-Kauthar",
+      "Al-Baqara"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Ehefrau des Propheten (s) zeichnete sich durch Hadith-Überlieferung und tiefes Fiqh-Wissen aus?",
+    "siklar": [
+      "Dschuwairiyya (r.a.)",
+      "Aischa (r.a.)",
+      "Maimuna (r.a.)",
+      "Sauda (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte wird im Edlen Koran namentlich genannt?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Umar (r.a.)",
+      "Zayd ibn Haritha (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welcher Sure steht der Koranvers, der die Pflichten des Wudu (Gebetswaschung) nennt?",
+    "siklar": [
+      "Al-Ma'ida",
+      "An-Nisa",
+      "At-Tawbah",
+      "Al-Baqara"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie oft wird in Sure Ar-Rahman der Vers ‚Welche der Wohltaten eures Herrn wollt ihr da leugnen?‘ wiederholt?",
+    "siklar": [
+      "41",
+      "21",
+      "11",
+      "31"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie oft kommt der Name ‚Muhammad‘ im Edlen Koran vor?",
+    "siklar": [
+      "2",
+      "10",
+      "7",
+      "4"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie heißt die Ausgleichszahlung pro Tag für jene, die wegen Krankheit oder hohen Alters dauerhaft nicht fasten können?",
+    "siklar": [
+      "Uschr",
+      "Fidya",
+      "Fitra",
+      "Zakat"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Pflichthandlungen (Fard) hat der Tayammum nach hanafitischer Lehre?",
+    "siklar": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr wurde der Vertrag von Hudaybiya geschlossen?",
+    "siklar": [
+      "625",
+      "627",
+      "630",
+      "628"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wovon handelt Sure Az-Zalzala?",
+    "siklar": [
+      "Vom Regen",
+      "Von einer Seereise",
+      "Vom Beben der Erde am Jüngsten Tag",
+      "Vom Krieg"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte diente dem Propheten Muhammad (s) 10 Jahre lang?",
+    "siklar": [
+      "Ibn Umar",
+      "Ibn Abbas",
+      "Abu Hurayra",
+      "Anas ibn Malik (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet ‚At-Takwir‘ im Edlen Koran?",
+    "siklar": [
+      "Das Wehen des Windes",
+      "Das Aufgehen des Mondes",
+      "Das Zusammenrollen / Erlöschen der Sonne",
+      "Das Fallen des Regens"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Aus wie vielen Suren besteht der Edle Koran?",
+    "siklar": [
+      "110",
+      "114",
+      "100",
+      "120"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Gefühl und welche Verbundenheit verheißt der Hadith ‚Der Mensch ist mit denen, die er liebt‘?",
+    "siklar": [
+      "Nur das Reisen",
+      "Wettbewerb",
+      "Aufrichtige Liebe zu Allah und Seinem Gesandten",
+      "Nur weltlichen Besitz"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der Ort mit Wasserbrunnen zwischen Mekka und Medina, an dem die Schlacht von Badr stattfand?",
+    "siklar": [
+      "Badr",
+      "Hunayn",
+      "Chaybar",
+      "Tabuk"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sammlung steht der Hadith ‚Allah schaut nicht auf euer Äußeres und euren Besitz, sondern auf eure Herzen und Taten‘?",
+    "siklar": [
+      "Sahih Muslim",
+      "Risala",
+      "Muwatta",
+      "Al-Fiqh al-Akbar"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Stadt liegt das Grab des Propheten (s) (Rawda al-Mutahhara)?",
+    "siklar": [
+      "Mekka",
+      "Medina",
+      "Jerusalem",
+      "Taif"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie werden die letzten beiden Verse der Sure Al-Baqara im Volksmund genannt?",
+    "siklar": [
+      "Amana ar-Rasul",
+      "Ayat al-Kursi",
+      "Law Anzalna",
+      "Huwallahulladhi"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der gesegnete Bereich zwischen dem Grab des Propheten (s) und seiner Kanzel (Minbar)?",
+    "siklar": [
+      "Hatim",
+      "Multazam",
+      "Maqam Ibrahim",
+      "Rawda al-Mutahhara"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Auf wie viele Rak'at werden 4-rak'at-Pflichtgebete auf Reisen (Safar) nach hanafitischer Lehre verkürzt?",
+    "siklar": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie alt war der Prophet Muhammad (s), als er die erste Offenbarung erhielt?",
+    "siklar": [
+      "30",
+      "40",
+      "35",
+      "45"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der längste Vers des Korans (Schuldenvers / Ayat al-Dayn)?",
+    "siklar": [
+      "Al-Imran",
+      "An-Nisa",
+      "Al-Baqara",
+      "Al-Ma'ida"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Gefährte ist als der ‚Dichter des Propheten (s)‘ bekannt?",
+    "siklar": [
+      "Abdullah ibn Rawaha",
+      "Ka'b ibn Malik",
+      "Hassan ibn Thabit",
+      "Anas ibn Malik"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Prophet wurde von Nimrod ins Feuer geworfen, doch das Feuer wurde für ihn kühl und rettend?",
+    "siklar": [
+      "Prophet Musa (a.s.)",
+      "Prophet Lut (a.s.)",
+      "Prophet Ibrahim (a.s.)",
+      "Prophet Nuh (a.s.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß der Großvater des Propheten Muhammad (s)?",
+    "siklar": [
+      "Abbas",
+      "Qusayy",
+      "Abd al-Muttalib",
+      "Haschim"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Vorzug hat das Fasten am Tag von Arafat (9. Dhul-Hiddscha) für Nicht-Pilger?",
+    "siklar": [
+      "Es ist verpönt (makruh)",
+      "Es ist Pflicht (fard)",
+      "Es lässt die Sühne kleiner Sünden des vergangenen und kommenden Jahres erhoffen",
+      "Es ist verboten"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure beginnt mit ‚Preise den Namen deines Herrn, des Höchsten (Sabbihisma Rabbika al-A'la)‘?",
+    "siklar": [
+      "Al-Balad",
+      "Al-A'la",
+      "Asch-Schams",
+      "Al-Ghaschiya"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der historische Bund der Brüderlichkeit zwischen den Muhadschirun und den Ansar in Medina?",
+    "siklar": [
+      "Muwazana",
+      "Musafaha",
+      "Mu'achat (Verbrüderung)",
+      "Mukataba"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man die beleuchteten Schriftzüge, die im Ramadan zwischen zwei Minaretten aufgehängt werden?",
+    "siklar": [
+      "Kronleuchter",
+      "Scherefe (Balkon)",
+      "Mahya",
+      "Kandil"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Bittgebet wird im letzten Sitzen des Gebets gesprochen und bedeutet ‚Alle Ehrerbietung, Gebete und guten Worte gebühren Allah‘?",
+    "siklar": [
+      "Qunut",
+      "At-Tahiyyat",
+      "Rabbana",
+      "Subhanaka"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Etwa 55 Tage nach welchem Ereignis wurde der Prophet Muhammad (s) geboren?",
+    "siklar": [
+      "Hilf al-Fudul",
+      "Ereignis des Elefanten",
+      "Hidschra",
+      "Fidschar-Krieg"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher große islamische Feldherr und Gefährte erhielt den Beinamen ‚Sayfullah‘ (Schwert Allahs)?",
+    "siklar": [
+      "Amr ibn al-As",
+      "Chalid ibn al-Walid",
+      "Sa'd ibn Abi Waqqas",
+      "Hamza (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste Mensch, der den Islam annahm?",
+    "siklar": [
+      "Abu Bakr (r.a.)",
+      "Chadidscha (r.a.)",
+      "Ali (r.a.)",
+      "Zayd (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet wird im Koran als ‚Chalilullah‘ (Freund Allahs) bezeichnet?",
+    "siklar": [
+      "Musa (a.s.)",
+      "Isa (a.s.)",
+      "Dawud (a.s.)",
+      "Ibrahim (a.s.)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist die einzige im Koran namentlich genannte Frau, nach der auch eine Sure benannt ist?",
+    "siklar": [
+      "Maryam (a.s.)",
+      "Asiya",
+      "Hawwa",
+      "Sarah"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche jahrhundertealte Institution in Kairo gilt als bedeutendes Zentrum islamischer Gelehrsamkeit?",
+    "siklar": [
+      "Nizamiyya",
+      "Cordoba",
+      "Sahn-i Seman",
+      "Al-Azhar"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie wird das Jahr genannt, in dem Chadidscha (r.a.) und Abu Talib starben?",
+    "siklar": [
+      "Jahr des Elefanten",
+      "Jahr der Gesandtschaften",
+      "Jahr der Eroberung",
+      "Jahr der Trauer (Am al-Huzn)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welchem Jahr der Hidschra fand die Schlacht von Badr statt?",
+    "siklar": [
+      "3 n. H.",
+      "2 n. H.",
+      "5 n. H.",
+      "1 n. H."
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man die Zeit in Arabien vor der Verkündigung des Islam?",
+    "siklar": [
+      "Fatrah-Zeit",
+      "Hidschra-Zeit",
+      "Asr al-Sa'ada",
+      "Zeit der Unwissenheit (Dschahiliyya)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers: ‚O die ihr glaubt, verneigt euch, werft euch nieder, dient eurem Herrn und tut Gutes, auf dass es euch wohl ergehe‘?",
+    "siklar": [
+      "Al-Baqara",
+      "An-Nahl",
+      "Al-Hadsch (77)",
+      "Al-Ma'ida"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie nennt man die Zakat auf landwirtschaftliche Erzeugnisse?",
+    "siklar": [
+      "Uschr",
+      "Chums",
+      "Fitra",
+      "Fidya"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie heißen die Takbire, die an den Tagen des Opferfestes nach den Pflichtgebeten gesprochen werden?",
+    "siklar": [
+      "Taschriq-Takbir",
+      "Iftitah-Takbir",
+      "Zawaid-Takbir",
+      "Sudschud-Takbir"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Worum bittet man im Bittgebet nach dem Wudu und der Schahada?",
+    "siklar": [
+      "Schlaf",
+      "Zu den Reumütigen und Sich-Reinigenden zu gehören",
+      "Reiseerleichterung",
+      "Regen"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem gregorianischen Jahr fand die Schlacht von Badr statt?",
+    "siklar": [
+      "627",
+      "624",
+      "622",
+      "625"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Aus wie vielen Versen besteht Sure Ya-Sin?",
+    "siklar": [
+      "83",
+      "103",
+      "93",
+      "73"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welche Sure wird im Koran als ‚Ahsan al-Qasas‘ (die schönste der Geschichten) bezeichnet?",
+    "siklar": [
+      "Maryam",
+      "Al-Kahf",
+      "Ta-Ha",
+      "Yusuf"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welche Stadt ging der Prophet (s), um zum Islam einzuladen, und wurde dort mit Steinen beworfen?",
+    "siklar": [
+      "Ta'if",
+      "Jemen",
+      "Tabuk",
+      "Chaybar"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte wurde vor der Hidschra als erster Lehrer (Mu'allim) nach Medina gesandt?",
+    "siklar": [
+      "Mus'ab ibn Umayr (r.a.)",
+      "Mu'adh ibn Dschabal (r.a.)",
+      "Abdullah ibn Mas'ud (r.a.)",
+      "Zayd ibn Thabit (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Propheten werden im Edlen Koran namentlich erwähnt?",
+    "siklar": [
+      "25",
+      "30",
+      "28",
+      "20"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Pflicht-Rak'at hat das Freitagsgebet (Dschumu'a)?",
+    "siklar": [
+      "3 Rak'at",
+      "2 Rak'at",
+      "4 Rak'at",
+      "1 Rak'ah"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der Bruder des Propheten Musa (a.s.), für den er bat, ihn zu seinem Helfer zu machen?",
+    "siklar": [
+      "Yuscha (a.s.)",
+      "Harun (a.s.)",
+      "Ilyas (a.s.)",
+      "Schu'ayb (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die islamische Kunst, Buchseiten mit Blattgold und Farben zu verzieren?",
+    "siklar": [
+      "Kat'i",
+      "Tadhhib (Buchmalerei/Vergoldung)",
+      "Fliesenkunst",
+      "Kalligrafie"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet ‚Sunna Mu'akkada‘ im Fiqh?",
+    "siklar": [
+      "Fard",
+      "Mustahab",
+      "Wadschib",
+      "Eine vom Propheten (s) regelmäßig ausgeübte starke Sunna"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was umfasst die Reinheit (Tuhur) im Hadith ‚Reinheit ist die Hälfte des Glaubens‘?",
+    "siklar": [
+      "Sowohl äußere als auch innere Reinheit",
+      "Nur das Haus",
+      "Nur die Kleidung",
+      "Nur die Straßen"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das siebenmalige Umkreisen der Kaaba im Ihram mit Talbiya?",
+    "siklar": [
+      "Wuquf",
+      "Tawaf",
+      "Sa'y",
+      "Schawt"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Die wievielte Sure im Koran ist Sure Ar-Rahman?",
+    "siklar": [
+      "65",
+      "60",
+      "50",
+      "55"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Alter starb der Prophet Muhammad (s)?",
+    "siklar": [
+      "63",
+      "60",
+      "70",
+      "65"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Aus wie vielen Versen besteht Sure Al-Ichlas?",
+    "siklar": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Von welcher Sure ist ‚Wahrlich, Wir haben ihn (den Koran) in der Nacht der Bestimmung herabgesandt‘ der erste Vers?",
+    "siklar": [
+      "Ad-Duchan",
+      "Al-Qadr",
+      "Al-Baqara",
+      "Asch-Schu'ara"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste Präsident für religiöse Angelegenheiten (Diyanet) der Republik Türkei?",
+    "siklar": [
+      "Şerafettin Yaltkaya",
+      "Ömer Nasuhi Bilmen",
+      "Ahmet Hamdi Akseki",
+      "Mehmet Rıfat Börekçi"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Namen ist der 30. Dschuz des Korans im Volksmund bekannt?",
+    "siklar": [
+      "Alif Lam Mim Dschuz",
+      "Ya-Sin Dschuz",
+      "Tabaraka Dschuz",
+      "Amma Dschuz"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Muslime, die von Mekka nach Medina auswanderten?",
+    "siklar": [
+      "Ahl as-Suffa",
+      "Tabi'un",
+      "Ansar",
+      "Muhadschirun"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Rechtsstatus haben die Festgebete (Eid al-Fitr und Eid al-Adha) nach hanafitischer Schule?",
+    "siklar": [
+      "Mustahab",
+      "Wadschib",
+      "Fard",
+      "Sunna"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die traditionelle Kunst der schönen Handschrift in der islamischen Kultur?",
+    "siklar": [
+      "Miniatur",
+      "Ebru",
+      "Kalligrafie (Hüsn-i Hat)",
+      "Tadhhib"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man ein dauerhaftes Wohltätigkeitswerk im Namen eines Verstorbenen oder für die Allgemeinheit?",
+    "siklar": [
+      "Zakat",
+      "Fidya",
+      "Fitra",
+      "Sadaqa Dschariya"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Rak'at hat das Nachmittagsgebet (Asr) insgesamt (mit Sunna)?",
+    "siklar": [
+      "6",
+      "10",
+      "8",
+      "4"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was gehört in Sure Al-'Asr NICHT zu den Eigenschaften der Geretteten?",
+    "siklar": [
+      "Rechtschaffene Taten",
+      "Einander zur Wahrheit und Geduld raten",
+      "Viel Reichtum anhäufen",
+      "Glauben (Iman)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das Wort ‚Infitar‘ im Koran?",
+    "siklar": [
+      "Zusammenfalten der Sonne",
+      "Erbeben der Erde",
+      "Überfluten des Meeres",
+      "Spalten des Himmels"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Vers in Sure Al-Isra gebietet: ‚Dein Herr hat bestimmt, dass ihr nur Ihm dienen und zu den Eltern gütig sein sollt‘?",
+    "siklar": [
+      "17",
+      "35",
+      "23",
+      "44"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Gefährte schlief in der Nacht der Hidschra im Bett des Propheten, um anvertraute Güter zurückzugeben?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Talha (r.a.)",
+      "Umar (r.a.)",
+      "Ali (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Am Ende welcher Sure stehen die ‚Amana ar-Rasulu‘-Verse?",
+    "siklar": [
+      "Al-Imran",
+      "Al-Haschr",
+      "Al-Baqara",
+      "An-Nisa"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Lobpreis wird während der Verbeugung (Ruku) im Gebet gesprochen?",
+    "siklar": [
+      "Subhana Rabbiyal-Azim",
+      "Subhanallahi wa bihamdihi",
+      "Subhana Rabbiyal-A'la",
+      "Alhamdulillah"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das Rezitieren von Koranversen oder Suren im Gebet?",
+    "siklar": [
+      "Qira'a",
+      "Qa'da Achira",
+      "Qiyam",
+      "Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure gebietet der Koran, den Eltern nicht einmal ‚Uff‘ zu sagen?",
+    "siklar": [
+      "Al-Isra",
+      "Al-Ahqaf",
+      "Al-Ankabut",
+      "Luqman"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchem Propheten wurde die Thora (Tawrat) offenbart?",
+    "siklar": [
+      "Dawud (a.s.)",
+      "Musa (a.s.)",
+      "Isa (a.s.)",
+      "Harun (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "An welchem der folgenden Tage ist das Fasten verboten (Haram)?",
+    "siklar": [
+      "1. Tag des Fastenbrechenfestes (Eid al-Fitr)",
+      "Donnerstag",
+      "2. Tag des Schawwal",
+      "Montag"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Rak'at hat das Mittagsgebet (Dhuhr) insgesamt (mit Sunna)?",
+    "siklar": [
+      "4",
+      "8",
+      "10",
+      "12"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Ersetzt das freiwillige 6-tägige Fasten im Schawwal versäumte Pflichtfastentage aus dem Ramadan?",
+    "siklar": [
+      "Ja",
+      "Nein, versäumte Tage müssen gesondert nachgeholt werden",
+      "Zählt zur Hälfte",
+      "Nur bei älteren Menschen"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde der Koran zwischen zwei Buchdeckeln zu einem Mushaf zusammengestellt?",
+    "siklar": [
+      "Umar (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Uthman (r.a.)",
+      "Ali (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche drei Monate folgen als ‚Gesegnete Drei Monate‘ aufeinander?",
+    "siklar": [
+      "Dhul-Qa'da - Dhul-Hiddscha - Muharram",
+      "Scha'ban - Ramadan - Schawwal",
+      "Radschab - Scha'ban - Ramadan",
+      "Muharram - Safar - Radschab"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hoch ist der Zakat-Satz auf Gold, Silber und Bargeld?",
+    "siklar": [
+      "1 %",
+      "10 %",
+      "5 %",
+      "2,5 % (1/40)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche große Schlacht unter Kalif Umar (r.a.) vollendete die Eroberung Syriens gegen das Byzantinische Reich?",
+    "siklar": [
+      "Tabuk",
+      "Chaybar",
+      "Hunayn",
+      "Jarmuk"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Zu welcher Andacht ermuntert Sure Al-Muzzammil den Propheten (s) gleich zu Beginn?",
+    "siklar": [
+      "Fasten",
+      "Hadsch",
+      "Nachtgebet (Tahadschud)",
+      "Zakat"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie heißt das abschließende Sitzen am Ende des Gebets, um At-Tahiyyat zu sprechen?",
+    "siklar": [
+      "Ta'dil al-Arkan",
+      "Qiyam",
+      "Qa'da Achira",
+      "Iftitah"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Gefährtin brachte dem Propheten (s) und ihrem Vater Abu Bakr (r.a.) heimlich Essen in die Höhle Thawr und erhielt den Beinamen ‚Dhat an-Nitaqayn‘?",
+    "siklar": [
+      "Asma bint Abi Bakr (r.a.)",
+      "Aischa (r.a.)",
+      "Hafsa (r.a.)",
+      "Fatima (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr wurde die Hagia Sophia nach der Eroberung Istanbuls in eine Moschee umgewandelt?",
+    "siklar": [
+      "1453",
+      "1461",
+      "1451",
+      "1481"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet gilt als Vorbild der Geduld und erhielt nach schwerer Krankheit seine Gesundheit zurück?",
+    "siklar": [
+      "Prophet Lut (a.s.)",
+      "Prophet Ayyub (a.s.)",
+      "Prophet Idris (a.s.)",
+      "Prophet Yunus (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Verse hat der Edle Koran gemäß der Standard-Mushaf-Anordnung?",
+    "siklar": [
+      "4500",
+      "6236",
+      "7000",
+      "5000"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welchem Alter wurde der Prophet Muhammad (s) zum Propheten berufen?",
+    "siklar": [
+      "25",
+      "35",
+      "40",
+      "45"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Lichtvers ‚Allah ist das Licht der Himmel und der Erde‘?",
+    "siklar": [
+      "Asch-Schams",
+      "Al-Qadr",
+      "An-Nur",
+      "Al-Fadschr"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure befindet sich der allererste offenbarte Vers des Korans?",
+    "siklar": [
+      "Al-Fatiha",
+      "Al-Ichlas",
+      "Al-Alaq",
+      "Al-Muddaththir"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der Propheten-Vater des Propheten Yusuf (a.s.)?",
+    "siklar": [
+      "Prophet Isma'il (a.s.)",
+      "Prophet Ya'qub (a.s.)",
+      "Prophet Ishaq (a.s.)",
+      "Prophet Ibrahim (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man den Rückzug zur Andacht in der Moschee während der letzten zehn Tage des Ramadan?",
+    "siklar": [
+      "I'tikaf",
+      "Tawaf",
+      "Ihram",
+      "Wuquf"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher heldenhafte Gefährte trug die Fahne und öffnete das Tor bei der Eroberung der Festung Chaybar?",
+    "siklar": [
+      "Umar (r.a.)",
+      "Zubayr ibn al-Awwam (r.a.)",
+      "Ali ibn Abi Talib (r.a.)",
+      "Abu Bakr (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Ereignis wird im Koran als ‚ein offenkundiger Sieg‘ bezeichnet?",
+    "siklar": [
+      "Hunayn",
+      "Friedensvertrag von Hudaybiya",
+      "Badr",
+      "Tabuk"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welcher Höhle suchten der Prophet (s) und Abu Bakr (r.a.) während der Hidschra Schutz?",
+    "siklar": [
+      "Höhle Thawr",
+      "Höhle der Siebenschläfer",
+      "Berg Tur",
+      "Höhle Hira"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie erfolgte die Einnahme Mekkas?",
+    "siklar": [
+      "Mit einer großen Schlacht",
+      "Mit allgemeiner Amnestie und Frieden",
+      "Nach langer Belagerung",
+      "Über das Meer"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher ehemalige türkische Religionspräsident ist durch sein Werk ‚Büyük İslam İlmihali‘ bekannt?",
+    "siklar": [
+      "Süleyman Ates",
+      "Ömer Nasuhi Bilmen",
+      "Elmalili Hamdi Yazir",
+      "Rifat Börekçi"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Aus wie vielen Versen besteht Sure Al-Kauthar?",
+    "siklar": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Suren, die in der Medina-Zeit offenbart wurden?",
+    "siklar": [
+      "Mekkanisch (Makki)",
+      "Nabawi",
+      "Sunni",
+      "Medinensisch (Madani)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie wurden des Lesens und Schreibens kundige Gefangene nach Badr freigelassen?",
+    "siklar": [
+      "Kostenlos",
+      "Indem sie 10 Muslimen Lesen und Schreiben beibrachten",
+      "Durch Verbannung",
+      "Durch Moscheereinigung"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche großen Siege gegen die Sassaniden unter Umar (r.a.) öffneten Persien für den Islam?",
+    "siklar": [
+      "Yarmuk",
+      "Badr und Uhud",
+      "Al-Qadisiyya und Nahawand",
+      "Mu'ta"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wie nennt man die Aussagen, Handlungen und stillschweigenden Billigungen des Propheten (s) insgesamt?",
+    "siklar": [
+      "Qiyas",
+      "Idschma",
+      "Fatwa",
+      "Sunna"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißen die Bittgebete, die im dritten Rak'at des Witr-Gebets vor dem Ruku gesprochen werden?",
+    "siklar": [
+      "Iftitah",
+      "Salli-Barik",
+      "Qunut-Bittgebete",
+      "Tasbihat"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt der gesegnete Bereich in der Prophetenmoschee zwischen dem Grab und der Kanzel des Propheten?",
+    "siklar": [
+      "Suffa",
+      "Hadschar al-Aswad",
+      "Maqam Ibrahim",
+      "Rawda al-Mutahhara"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet ‚Satr al-Awra‘, eine der äußeren Bedingungen des Gebets?",
+    "siklar": [
+      "Die zu bedeckenden Körperstellen bedecken",
+      "Die Absicht fassen",
+      "Sich der Qibla zuwenden",
+      "Eintritt der Gebetszeit"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Ausrichtung zur Qibla im Gebet?",
+    "siklar": [
+      "Istiqbal al-Qibla",
+      "Reinigung von Unreinheit",
+      "Rituelle Reinigung",
+      "Satr al-Awra"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer gehört NICHT zu den fünf Ulul-Azm-Propheten (Propheten der großen Standhaftigkeit)?",
+    "siklar": [
+      "Prophet Nuh (a.s.)",
+      "Prophet Yusuf (a.s.)",
+      "Prophet Ibrahim (a.s.)",
+      "Prophet Musa (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Onkel des Propheten (s) fiel in der Schlacht von Uhud als Märtyrer?",
+    "siklar": [
+      "Harith",
+      "Al-Abbas",
+      "Abu Talib",
+      "Hamza (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Pflichthandlungen (Fard) gibt es beim Ghusl (Ganzkörperwaschung)?",
+    "siklar": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Das Gute und das Böse sind nicht gleich; wehre das Böse mit dem Besten ab‘?",
+    "siklar": [
+      "Ad-Duchan",
+      "Fussilat",
+      "Az-Zuchruf",
+      "Asch-Schura"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Prophet ist für Zimmerei und den Bau der Arche bekannt?",
+    "siklar": [
+      "Prophet Isa (a.s.)",
+      "Prophet Yunus (a.s.)",
+      "Prophet Nuh (a.s.)",
+      "Prophet Yusuf (a.s.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Unter wessen Kalifat wurde der Koran erstmals zwischen zwei Buchdeckeln (Mushaf) zusammengestellt?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Ali (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher große muslimische Feldherr eroberte 1187 Jerusalem von den Kreuzfahrern zurück?",
+    "siklar": [
+      "Nur ad-Din Zangi",
+      "Baibars",
+      "Saladin (Salah ad-Din al-Ayyubi)",
+      "Sultan Alp Arslan"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet war in Ägypten für Traumdeutung und als Schatzmeister bekannt?",
+    "siklar": [
+      "Prophet Ya'qub (a.s.)",
+      "Prophet Yusuf (a.s.)",
+      "Prophet Ishaq (a.s.)",
+      "Prophet Musa (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt das achteckige Bauwerk mit goldener Kuppel im Hof der Al-Aqsa in Jerusalem?",
+    "siklar": [
+      "Quba-Moschee",
+      "Süleymaniye",
+      "Felsendom (Qubbat as-Sachra)",
+      "Alhambra"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte trug den Beinamen ‚Amin al-Umma‘ (Der Vertrauenswürdige der Umma)?",
+    "siklar": [
+      "Hudhayfa ibn al-Yaman",
+      "Chalid ibn al-Walid",
+      "Abu Ubayda ibn al-Dscharrah",
+      "Ammar ibn Yasir"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche beiden Werke der Kutub al-Sitta gelten als die ‚Sahihayn‘?",
+    "siklar": [
+      "Abu Dawud und Ibn Madscha",
+      "Muwatta und Musnad",
+      "Buchari und Muslim",
+      "Tirmidhi und Nasa'i"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Für wie viele Personen darf ein einzelnes Schaf oder eine Ziege geopfert werden?",
+    "siklar": [
+      "3 Personen",
+      "5 Personen",
+      "7 Personen",
+      "1 Person"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist der Dichter des berühmten Werks ‚Safahat‘ und der türkischen Nationalhymne?",
+    "siklar": [
+      "Yahya Kemal",
+      "Mehmet Akif Ersoy",
+      "Necip Fazil",
+      "Ziya Gökalp"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Pflicht-Rak'at (Fard) werden in den fünf täglichen Gebeten insgesamt verrichtet?",
+    "siklar": [
+      "25",
+      "20",
+      "17",
+      "30"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wozu verwandelte sich der Stab des Propheten Musa (a.s.) als Wunder?",
+    "siklar": [
+      "Zu Feuer",
+      "Zu einem Vogel",
+      "Zu Licht",
+      "Zu einer Schlange"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lange darf ein Reisender (Musafir) über Ledersocken (Mest/Chuff) streichen?",
+    "siklar": [
+      "7 Tage",
+      "1 Tag",
+      "3 Tage (72 Stunden)",
+      "2 Tage"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Worauf legt die Warnung des Propheten ‚Wer uns betrügt, gehört nicht zu uns‘ besonderen Wert?",
+    "siklar": [
+      "Nur im Krieg",
+      "Nur im Sport",
+      "Nur im Schlaf",
+      "Im Handel und in zwischenmenschlichen Beziehungen"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure wird in den Hadithen als ‚Herz des Korans‘ gepriesen?",
+    "siklar": [
+      "Al-Mulk",
+      "Ar-Rahman",
+      "Al-Kahf",
+      "Ya-Sin"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was gehört NICHT zu den drei Fard-Handlungen des Ghusl?",
+    "siklar": [
+      "Die Nase mit Wasser ausspülen",
+      "Absicht fassen und Bismillah sagen",
+      "Den Mund mit Wasser ausspülen",
+      "Den gesamten Körper waschen"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wo findet während der Hadsch das symbolische Steinigen (Dschamarat) statt?",
+    "siklar": [
+      "Arafat",
+      "Mina",
+      "Muzdalifa",
+      "Quba"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Wir haben dich nur als Barmherzigkeit für die Welten gesandt‘?",
+    "siklar": [
+      "An-Nur",
+      "Al-Anbiya",
+      "Al-Mu'minun",
+      "Al-Hadsch"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wohin führte die allererste Auswanderung (Hidschra) der Muslime?",
+    "siklar": [
+      "Damaskus",
+      "Taif",
+      "Abessinien (Äthiopien)",
+      "Medina"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Bis wann kann das Morgengebet (Fadschr) verrichtet werden?",
+    "siklar": [
+      "Bis zum Sonnenaufgang",
+      "Bis zum Vormittag",
+      "Bis zum Mittag",
+      "Bis zum Nachmittag"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchem Tugendbündnis gegen Unrecht schloss sich der Prophet (s) in seiner Jugend an?",
+    "siklar": [
+      "Suffa",
+      "Hilf al-Fudul",
+      "Dar an-Nadwa",
+      "Aqaba"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet das Wort ‚Al-Muddaththir‘?",
+    "siklar": [
+      "Der in sein Gewand Gehüllte",
+      "Der Betende",
+      "Der Aufbrechende",
+      "Der Fastende"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Pflichthandlungen (Fard) des Wudu werden im Koran (Al-Ma'ida 5:6) genannt?",
+    "siklar": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers ‚Die Gläubigen sind doch Brüder‘?",
+    "siklar": [
+      "Al-Fath",
+      "Al-Dschumu'a",
+      "As-Saff",
+      "Al-Hudschurat"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure wird die Geschichte der Gefährten der Höhle (Ashab al-Kahf) erzählt?",
+    "siklar": [
+      "Al-Isra",
+      "Al-Furqan",
+      "Al-Anbiya",
+      "Al-Kahf"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Nach welchem Ereignis sandte der Prophet (s) Einladungsbriefe an benachbarte Herrscher (Byzanz, Persien, Ägypten, Abessinien)?",
+    "siklar": [
+      "Nach dem Vertrag von Hudaybiya",
+      "Am Tag der ersten Offenbarung",
+      "Nach Badr",
+      "Nach Uhud"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer schlichtete beim Wiederaufbau der Kaaba den Streit um das Einsetzen des Schwarzen Steins?",
+    "siklar": [
+      "Abu Bakr (r.a.)",
+      "Abd al-Muttalib",
+      "Prophet Muhammad (s)",
+      "Waraqa ibn Nawfal"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer sind die beiden Enkel des Propheten (s), die er als ‚Herren der Jugend des Paradieses‘ bezeichnete?",
+    "siklar": [
+      "Ali und Umar",
+      "Abdullah und Tayyib",
+      "Qasim und Ibrahim",
+      "Hasan und Husayn"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die nächtliche Reise des Propheten (s) von der Heiligen Moschee in Mekka zur Al-Aqsa-Moschee?",
+    "siklar": [
+      "Al-Isra",
+      "Hidschra",
+      "Abschied",
+      "Aqaba"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lange darf ein Nicht-Reisender (Muqim) beim Wudu über Ledersocken streichen?",
+    "siklar": [
+      "72 Stunden (3 Tage)",
+      "24 Stunden (1 Tag)",
+      "48 Stunden",
+      "12 Stunden"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchen Suren kommt der Vers ‚Jede Seele wird den Tod kosten‘ vor?",
+    "siklar": [
+      "Nur Al-Fatiha",
+      "Nur An-Nas",
+      "Nur Al-Kauthar",
+      "Al-Imran, Al-Anbiya und Al-Ankabut"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welchen Ehrentitel erhielt der Prophet (s) in seiner Jugend wegen seiner Ehrlichkeit?",
+    "siklar": [
+      "Sayyid asch-Schuhada",
+      "Abul-Anbiya",
+      "Muhammad al-Amin (Der Vertrauenswürdige)",
+      "Dhun-Nurayn"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Tochter des Propheten (s) wurde von ihm als ‚Herrin der Frauen des Paradieses‘ gepriesen?",
+    "siklar": [
+      "Zaynab",
+      "Fatima (r.a.)",
+      "Umm Kulthum",
+      "Ruqayya"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer nahm den Propheten (s) nach dem Tod seiner Mutter Amina zunächst in seine Obhut?",
+    "siklar": [
+      "Abu Talib",
+      "Hamza",
+      "Al-Abbas",
+      "Sein Großvater Abd al-Muttalib"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Niederwerfung vor oder nach dem Salam, wenn man sich im Gebet geirrt hat?",
+    "siklar": [
+      "Sudschud as-Sahw (Niederwerfung der Vergesslichkeit)",
+      "Sudschud asch-Schukr",
+      "Sudschud at-Tilawa",
+      "Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Predigt des Imams von der Kanzel beim Freitagsgebet?",
+    "siklar": [
+      "Wa'z (Vortrag)",
+      "Chutba",
+      "Qira'a",
+      "Iqama"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Der wievielte Tag des Monats Muharram ist der Aschura-Tag?",
+    "siklar": [
+      "27.",
+      "15.",
+      "10.",
+      "1."
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet das Wort ‚Alaq‘ in den ersten offenbarten Versen?",
+    "siklar": [
+      "Fluss",
+      "Etwas Anhaftendes / Embryo",
+      "Stern",
+      "Berg"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure wird ‚Wahrlich, mit der Erschwernis geht Erleichterung einher‘ zweimal wiederholt?",
+    "siklar": [
+      "At-Tin",
+      "Al-Alaq",
+      "Asch-Scharh (Al-Inschirah)",
+      "Ad-Duha"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet betete laut Koran im Bauch eines großen Fisches?",
+    "siklar": [
+      "Prophet Al-Yasa (a.s.)",
+      "Prophet Ayyub (a.s.)",
+      "Prophet Yunus (a.s.)",
+      "Prophet Ilyas (a.s.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht ‚Wahrlich, Allah gebietet Gerechtigkeit, Güte (Ihsan) und die Unterstützung der Verwandten‘?",
+    "siklar": [
+      "Al-Isra",
+      "Maryam",
+      "An-Nahl (90)",
+      "Al-Kahf"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure vergleicht üble Nachrede damit, das Fleisch des toten Bruders zu essen?",
+    "siklar": [
+      "Al-Isra",
+      "Al-Hudschurat",
+      "An-Nisa",
+      "An-Nur"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Ehefrau tröstete den Propheten (s) nach der ersten Offenbarung mit den Worten ‚Allah wird dich niemals enttäuschen‘?",
+    "siklar": [
+      "Chadidscha (r.a.)",
+      "Umm Salama (r.a.)",
+      "Zaynab (r.a.)",
+      "Aischa (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das Dankopfer für ein neugeborenes Kind?",
+    "siklar": [
+      "Schukr-Opfer",
+      "Nadhr-Opfer",
+      "Aqiqa-Opfer",
+      "Hady-Opfer"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure beginnt mit ‚Sprich: Er ist Allah, der Eine...‘?",
+    "siklar": [
+      "Al-Masad",
+      "An-Nasr",
+      "Al-Kafirun",
+      "Al-Ichlas"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Zu welchem Propheten gehört die im Koran als ‚Ahsan al-Qasas‘ (schönste Geschichte) bezeichnete Erzählung?",
+    "siklar": [
+      "Prophet Isa (a.s.)",
+      "Prophet Yusuf (a.s.)",
+      "Prophet Dawud (a.s.)",
+      "Prophet Musa (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Land befindet sich die Al-Qarawiyyin-Medrese, die als eine der ältesten Universitäten der Welt gilt?",
+    "siklar": [
+      "Syrien",
+      "Ägypten",
+      "Tunesien",
+      "Marokko"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Prophet wird im Edlen Koran am häufigsten namentlich erwähnt?",
+    "siklar": [
+      "Prophet Ibrahim (a.s.)",
+      "Prophet Musa (a.s.)",
+      "Prophet Nuh (a.s.)",
+      "Prophet Isa (a.s.)"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht der Thronvers ‚Ayat al-Kursi‘?",
+    "siklar": [
+      "Al-Ma'ida",
+      "Al-Imran",
+      "An-Nisa",
+      "Al-Baqara"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hoch ist im Allgemeinen der Zakat-Satz auf Vermögen, das den Nisab erreicht?",
+    "siklar": [
+      "10% (1/10)",
+      "5% (1/20)",
+      "1% (1/100)",
+      "2,5% (1/40)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Moschee in Istanbul bezeichnete Mimar Sinan als sein ‚Gesellenstück‘ (Lehrlingswerk)?",
+    "siklar": [
+      "Süleymaniye-Moschee",
+      "Selimiye-Moschee",
+      "Mihrimah-Sultan-Moschee",
+      "Schehzade-Moschee"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war die erste Ehefrau des Propheten Muhammad (s)?",
+    "siklar": [
+      "Zaynab",
+      "Hafsa",
+      "Aischa",
+      "Chadidscha (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die beiden ungenähten Tücher (bzw. den Weihezustand), die am Miqat für Hadsch oder Umrah angelegt werden?",
+    "siklar": [
+      "Tawaf",
+      "Sa'y",
+      "Dschamra",
+      "Ihram"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man den überdachten Waschbrunnen mit vielen Hähnen im Moscheehof?",
+    "siklar": [
+      "Sabil",
+      "Külliye",
+      "Imaret",
+      "Schadirwan"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure kommt zweimal ‚Bismillah‘ vor?",
+    "siklar": [
+      "At-Tawba",
+      "Al-Baqara",
+      "An-Nisa",
+      "An-Naml"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war der geistige Wegbereiter des Osmanischen Reiches und Schwiegervater von Osman Ghazi?",
+    "siklar": [
+      "Molla Gürani",
+      "Zenbilli Ali Efendi",
+      "Akschemseddin",
+      "Scheich Edebali"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welches Volk rief der Prophet Schu'ayb (a.s.) zu Ehrlichkeit bei Maß und Gewicht auf?",
+    "siklar": [
+      "Kinder Israels",
+      "Ad",
+      "Madyan",
+      "Thamud"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man das schlechte Reden über jemanden hinter seinem Rücken und wie lautet sein Urteil?",
+    "siklar": [
+      "Nasiha — Verdienstvoll",
+      "Istischara — Sunna",
+      "Ghiba (Üble Nachrede) — Haram",
+      "Ghibta — Gut"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was betonte der Prophet (s) mit dem Ausspruch ‚Wessen zwei Tage gleich sind, der ist im Verlust‘?",
+    "siklar": [
+      "Sich ständig weiterzuentwickeln und im Guten voranzukommen",
+      "Viel zu schlafen",
+      "Allein zu leben",
+      "Keinen Handel zu treiben"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Schlacht fiel Dscha'far ibn Abi Talib nach dem Verlust beider Arme und erhielt den Beinamen ‚Dscha'far at-Tayyar‘?",
+    "siklar": [
+      "Badr",
+      "Uhud",
+      "Mu'ta",
+      "Chaybar"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie heißt der erste Takbir zu Beginn des Gebets?",
+    "siklar": [
+      "Takbir al-Iftitah",
+      "Takbir al-Intiqal",
+      "Takbir at-Taschriq",
+      "Takbir ar-Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lautet die richtige zeitliche Reihenfolge der vier rechtgeleiteten Kalifen?",
+    "siklar": [
+      "Abu Bakr - Uthman - Umar - Ali",
+      "Umar - Abu Bakr - Uthman - Ali",
+      "Abu Bakr - Umar - Uthman - Ali",
+      "Abu Bakr - Ali - Umar - Uthman"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Moschee wurde die Gebetsrichtung (Qibla) von Jerusalem zur Kaaba geändert?",
+    "siklar": [
+      "Masdschid al-Qiblatayn",
+      "Masdschid ad-Dirar",
+      "Masdschid al-Dschumu'a",
+      "Quba-Moschee"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Hadith-Sammlung steht ‚Dein Lächeln im Gesicht deines Bruders ist eine Sadaqa‘?",
+    "siklar": [
+      "Diwan-i Hikmat",
+      "Masnawi",
+      "Siyar-i Nabi",
+      "Sunan at-Tirmidhi"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches Gebet ist zur Mittagszeit im Zenit (Zawal-Zeit) makruh (unerwünscht)?",
+    "siklar": [
+      "Ischa-Gebet",
+      "Tarawih",
+      "Jedes freiwillige (Nafila) Gebet",
+      "Fadschr-Gebet"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war der Gelehrte, zu dem Chadidscha (r.a.) den Propheten (s) nach der ersten Offenbarung brachte?",
+    "siklar": [
+      "Mönch Bahira",
+      "Quss ibn Sa'ida",
+      "Zayd ibn Amr",
+      "Waraqa ibn Nawfal"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wann wird Tayammum (trockene Reinigung) durchgeführt?",
+    "siklar": [
+      "Nur nachts",
+      "Nur im Ramadan",
+      "Nur auf Reisen",
+      "Wenn kein Wasser verfügbar ist oder nicht verwendet werden kann"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man unnötige Ausgaben über den eigenen Bedarf hinaus, die in Koran und Sunna als Undankbarkeit gegenüber Gaben verboten sind?",
+    "siklar": [
+      "Iqtisad (Mäßigung)",
+      "Ihsan",
+      "Infaq",
+      "Israf (Verschwendung)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie werden die Bewohner Medinas genannt, die den aus Mekka ausgewanderten Muslimen halfen?",
+    "siklar": [
+      "Ansar",
+      "Mu'allafat al-Qulub",
+      "Quraysch",
+      "Muhadschirun"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "An welchen beiden Wochentagen pflegte der Prophet Muhammad (s) freiwillig zu fasten?",
+    "siklar": [
+      "Dienstag und Freitag",
+      "Montag und Donnerstag",
+      "Freitag und Sonntag",
+      "Mittwoch und Samstag"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Engel überbrachte Maryam (a.s.) die frohe Botschaft über Isa (a.s.)?",
+    "siklar": [
+      "Azrail",
+      "Dschibril (Gabriel)",
+      "Israfil",
+      "Mikail"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer war der erste Kalif der vier rechtgeleiteten Kalifen (Chulafa ar-Raschidun)?",
+    "siklar": [
+      "Umar (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Ali (r.a.)",
+      "Uthman (r.a.)"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher muslimische Arzt machte die bahnbrechende Entdeckung über die menschliche Anatomie und den Lungenkreislauf?",
+    "siklar": [
+      "Ibn an-Nafis",
+      "Al-Farabi",
+      "Ibn Chaldun",
+      "Al-Dschahiz"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welcher Höhle verbargen sich der Prophet Muhammad (s) und Abu Bakr (r.a.) während der Hidschra drei Tage lang?",
+    "siklar": [
+      "Uhud",
+      "Safa",
+      "Hira",
+      "Thawr"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Was bedeutet ‚Al-Furqan‘?",
+    "siklar": [
+      "Das Unterscheidungsmerkmal zwischen Wahrheit und Falschheit",
+      "Der Wegweiser",
+      "Der Heilende",
+      "Der Beschützer"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gefährte beherbergte den Propheten (s) sieben Monate lang in Medina?",
+    "siklar": [
+      "Sa'd ibn Ubada",
+      "Abu Bakr",
+      "As'ad ibn Zurara",
+      "Abu Ayyub al-Ansari"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer ist der große Sufi-Dichter, bekannt für sein Werk ‚Masnawi‘?",
+    "siklar": [
+      "Mawlana Dschalaluddin Rumi",
+      "Yunus Emre",
+      "Hadschi Bektasch Veli",
+      "Scheich Edebali"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet wird im Koran als Vorbild der Geduld genannt und nach seiner Prüfung geheilt?",
+    "siklar": [
+      "Schu'ayb (a.s.)",
+      "Dhul-Kifl (a.s.)",
+      "Ayyub (a.s.)",
+      "Lut (a.s.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte der Aschara al-Mubaschschara schützte den Propheten (s) bei Uhud mit seinem Körper, wodurch seine Hand gelähmt wurde?",
+    "siklar": [
+      "Zubayr ibn al-Awwam",
+      "Talha ibn Ubaydullah",
+      "Sa'id ibn Zayd",
+      "Abu Ubayda ibn al-Dscharrah"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welcher Onkel zog den Propheten Muhammad (s) nach dem Tod seines Großvaters Abd al-Muttalib groß?",
+    "siklar": [
+      "Hamza",
+      "Al-Abbas",
+      "Abu Talib",
+      "Zubayr"
+    ],
+    "dogru": 2,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Prophet sprach schon in der Wiege, um seine Mutter zu entlasten?",
+    "siklar": [
+      "Yahya (a.s.)",
+      "Isma'il (a.s.)",
+      "Isa (a.s.)",
+      "Musa (a.s.)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lautet das Urteil über das Fasten am 1.–4. Tag des Opferfestes und am 1. Tag des Ramadanfestes?",
+    "siklar": [
+      "Sunna",
+      "Verboten (Tahriman Makruh / Haram)",
+      "Erlaubt",
+      "Pflicht"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher war der letzte Feldzug (Ghazwa), an dem der Prophet Muhammad (s) teilnahm?",
+    "siklar": [
+      "Tabuk",
+      "Chaybar",
+      "Hunayn",
+      "Mu'ta"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie viele Rak'at hat das Abendgebet (Maghrib) insgesamt?",
+    "siklar": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die traditionelle islamische Marmorierkunst auf verdicktem Wasser?",
+    "siklar": [
+      "Ebru (Marmorierung)",
+      "Kalligraphie",
+      "Intarsie",
+      "Tazhib (Buchvergoldung)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man im Islam allgemein die Verantwortung, Besitz, Leben und Ehre eines anderen zu schützen?",
+    "siklar": [
+      "Mustahab",
+      "Waqt",
+      "Haqq al-Ibad (Rechte der Mitmenschen)",
+      "Nafl"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welcher Gefährte trug wegen seines tiefen Koranverständnisses den Beinamen ‚Tardschuman al-Koran‘?",
+    "siklar": [
+      "Abu Ayyub al-Ansari",
+      "Abdullah ibn Abbas",
+      "Salman al-Farisi",
+      "Abu Dharr"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Prophet trägt den Titel ‚Kalimullah‘, weil Gott direkt mit ihm sprach?",
+    "siklar": [
+      "Musa (a.s.)",
+      "Nuh (a.s.)",
+      "Sulayman (a.s.)",
+      "Isa (a.s.)"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher türkischen Provinz liegt der Konvent (Dergah) von Hadschi Bektasch Veli?",
+    "siklar": [
+      "Nevsehir",
+      "Konya",
+      "Sivas",
+      "Erzurum"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr fand die Grabenschlacht (Chandaq / Ahzab) statt?",
+    "siklar": [
+      "630",
+      "625",
+      "624",
+      "627"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Zu welchem Stamm gehörten der Milchbruder und die Amme Halima des Propheten (s)?",
+    "siklar": [
+      "Banu Sa'd",
+      "Aws",
+      "Banu Umayya",
+      "Banu Haschim"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welches Sunna-Gebet wird ausschließlich im Ramadan nach dem Nachtgebet (Ischa) verrichtet?",
+    "siklar": [
+      "Tarawih",
+      "Tahadschud",
+      "Awwabin",
+      "Duha"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche große Moschee erbaute der Prophet (s) nach der Hidschra in Medina?",
+    "siklar": [
+      "Masdschid al-Dschumu'a",
+      "Prophetenmoschee (Masdschid an-Nabawi)",
+      "Masdschid al-Haram",
+      "Al-Aqsa-Moschee"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißen die beiden Enkel des Propheten (s) durch seine Tochter Fatima (r.a.)?",
+    "siklar": [
+      "Hamza und Abbas",
+      "Hasan und Husayn",
+      "Abdullah und Abdurrahman",
+      "Umar und Uthman"
+    ],
+    "dogru": 1,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hoch ist der Nisab (Mindestgrenze) für die Zakat bei Gold in Gramm?",
+    "siklar": [
+      "60",
+      "80.18",
+      "100",
+      "70"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Welchen Satz spricht man beim Aufrichten aus der Verbeugung (Ruku) im Gebet?",
+    "siklar": [
+      "Subhana Rabbiyal-Azim",
+      "Allahu Akbar",
+      "Sami'Allahu liman hamidah",
+      "Subhana Rabbiyal-A'la"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man die Kämpfe unter Abu Bakr (r.a.) gegen falsche Propheten und Abtrünnige?",
+    "siklar": [
+      "Ridda-Kriege",
+      "Kamelschlacht",
+      "Siffin",
+      "Qadisiyya"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Gefährte und Feldherr trug den Beinamen ‚Sayfullah‘ (Schwert Allahs)?",
+    "siklar": [
+      "Amr ibn al-As",
+      "Sa'd ibn Abi Waqqas",
+      "Chalid ibn al-Walid",
+      "Zayd ibn Haritha"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wohin erfolgte die allererste Auswanderung (Hidschra) in der islamischen Geschichte?",
+    "siklar": [
+      "Damaskus",
+      "Medina",
+      "Jemen",
+      "Abessinien"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wer ist der Verfasser des berühmten Werkes ‚Ihya Ulum ad-Din‘?",
+    "siklar": [
+      "Al-Farabi",
+      "Imam Rabbani",
+      "Ibn Sina",
+      "Imam al-Ghazali"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Mit welchem Propheten ist im Koran das Bittgebet ‚Unser Herr, sende uns eine gedeckte Tafel vom Himmel herab‘ verbunden?",
+    "siklar": [
+      "Isa (a.s.)",
+      "Ibrahim (a.s.)",
+      "Musa (a.s.)",
+      "Nuh (a.s.)"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was sagt der Koran über die genaue Anzahl der Gefährten der Höhle (Ashab al-Kahf)?",
+    "siklar": [
+      "Es sind 12",
+      "Genau 5",
+      "Allah weiß ihre Zahl am besten",
+      "Genau 7"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "Wer nahm als Erster unter den Kindern den Islam an?",
+    "siklar": [
+      "Ali ibn Abi Talib (r.a.)",
+      "Hasan (r.a.)",
+      "Anas ibn Malik (r.a.)",
+      "Zayd ibn Thabit (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die erhöhte Kanzel mit Stufen in einer Moschee für Freitags- und Festtagspredigten?",
+    "siklar": [
+      "Vorhalle",
+      "Mihrab",
+      "Schadirwan",
+      "Minbar"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das reine Handeln allein um Gottes willen ohne Augendienerei?",
+    "siklar": [
+      "Riya",
+      "Ichlas (Aufrichtigkeit)",
+      "Udschub",
+      "Sum'a"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure kommt die Basmala (‚Bismillahirrahmanirrahim‘) zweimal vor?",
+    "siklar": [
+      "Al-Kahf",
+      "Al-Baqara",
+      "An-Naml",
+      "Ya-Sin"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie hieß das kunstvolle kaiserliche Siegel/Unterschrift auf Erlassen der osmanischen Sultane?",
+    "siklar": [
+      "Berat",
+      "Ferman",
+      "Tughra",
+      "Mühürdar"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man in der islamischen Rechtswissenschaft Handlungen, die durch einen klaren, eindeutigen Beleg geboten sind?",
+    "siklar": [
+      "Makruh",
+      "Fard (Pflicht)",
+      "Mubah",
+      "Sunna"
+    ],
+    "dogru": 1,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Niederwerfungsverse (Sadschda at-Tilawa) gibt es im Edlen Koran (nach hanafitischer Zählung)?",
+    "siklar": [
+      "12",
+      "16",
+      "10",
+      "14"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was bedeutet das arabische Wort ‚Layl‘?",
+    "siklar": [
+      "Frühling",
+      "Nacht",
+      "Tag",
+      "Morgen"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie lange dauerte ungefähr das Kalifat von Uthman (r.a.)?",
+    "siklar": [
+      "2 Jahre",
+      "12 Jahre",
+      "5 Jahre",
+      "25 Jahre"
+    ],
+    "dogru": 1,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Was wird in Sure Al-Qadr über die Nacht der Bestimmung (Laylat al-Qadr) gesagt?",
+    "siklar": [
+      "Sie ist besser als tausend Monate",
+      "Sie ist besser als ein Leben",
+      "Sie ist besser als hundert Monate",
+      "Sie ist besser als zehn Jahre"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Niederwerfungsverse gibt es im Koran nach hanafitischer und weit verbreiteter Ansicht?",
+    "siklar": [
+      "14",
+      "20",
+      "7",
+      "10"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde die Insel Zypern erstmals erobert?",
+    "siklar": [
+      "Ali (r.a.)",
+      "Umar (r.a.)",
+      "Muawiya",
+      "Uthman (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "schwer"
+  },
+  {
+    "soru": "In welcher Sure steht die Verheißung: ‚Wenn ihr dankbar seid, werde Ich euch wahrlich noch mehr geben‘?",
+    "siklar": [
+      "Fatir",
+      "Saba",
+      "Luqman",
+      "Ibrahim (7)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welches Land wanderten Muslime zuerst aus, als der Druck in Mekka zunahm?",
+    "siklar": [
+      "Abessinien",
+      "Damaskus",
+      "Jemen",
+      "Ägypten"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche ist die einzige Sure des Korans, die nicht mit der Basmala beginnt?",
+    "siklar": [
+      "Al-Anfal",
+      "An-Nahl",
+      "Al-Hadsch",
+      "At-Tawbah"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie viele Rak'at hat das Nachtgebet (Ischa) insgesamt (ohne Witr)?",
+    "siklar": [
+      "13",
+      "12",
+      "10",
+      "8"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht der Grundsatz: ‚Es gibt keinen Zwang im Glauben‘?",
+    "siklar": [
+      "Al-Ahzab",
+      "At-Tawbah",
+      "Al-Anfal",
+      "Al-Baqara (256)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher historischen islamischen Region wurde die Große Moschee von Córdoba erbaut?",
+    "siklar": [
+      "Andalusien (Spanien)",
+      "Chorasan",
+      "Irak",
+      "Ägypten"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man den Rückzug in die Moschee zur Anbetung in den letzten zehn Tagen des Ramadan?",
+    "siklar": [
+      "Ihram",
+      "Wuquf",
+      "Tawaf",
+      "I'tikaf"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war die gottesfürchtige Frau in der Obhut von Zakariyya (a.s.), die im Heiligtum jahreszeitunabhängige Versorgung erhielt?",
+    "siklar": [
+      "Hadschar",
+      "Maryam (a.s.)",
+      "Asiya",
+      "Sara"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war die erste Märtyrerin im Islam?",
+    "siklar": [
+      "Sumayya (r.a.)",
+      "Aischa (r.a.)",
+      "Fatima (r.a.)",
+      "Chadidscha (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher Kalif trug den Beinamen ‚Dhun-Nurayn‘ (Besitzer zweier Lichter)?",
+    "siklar": [
+      "Abu Bakr (r.a.)",
+      "Ali (r.a.)",
+      "Uthman (r.a.)",
+      "Umar (r.a.)"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man die tiefe Ehrfurcht, Demut und Sammlung des Herzens vor Allah im Gebet?",
+    "siklar": [
+      "Chuschu",
+      "Kibr (Hochmut)",
+      "Ghafla",
+      "Riya"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie heißt die Gebetsnische in der Moschee, die die Qibla-Richtung anzeigt?",
+    "siklar": [
+      "Kursi",
+      "Minbar",
+      "Mihrab",
+      "Muezzin-Empore"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste der vier rechtgeleiteten Kalifen?",
+    "siklar": [
+      "Abu Bakr (r.a.)",
+      "Umar (r.a.)",
+      "Ali (r.a.)",
+      "Uthman (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welche Sure ist die erste Sure des 29. Dschuz im Edlen Koran?",
+    "siklar": [
+      "Ya-Sin",
+      "Al-Fath",
+      "Al-Mulk (Tabarak)",
+      "An-Naba (Amma)"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Moschee in Edirne bezeichnete Mimar Sinan als sein ‚Meisterwerk‘?",
+    "siklar": [
+      "Sehzade-Moschee",
+      "Üc-Serefeli-Moschee",
+      "Süleymaniye-Moschee",
+      "Selimiye-Moschee"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Lobpreis spricht man in der Niederwerfung (Sudschud) im Gebet?",
+    "siklar": [
+      "Subhana Rabbiyal-Azim",
+      "Allahumma salli",
+      "Subhana Rabbiyal-A'la",
+      "Rabbana atina"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie hieß der Lernkreis in der Prophetenmoschee, der als Vorläufer islamischer Krankenhäuser und Hochschulen gilt?",
+    "siklar": [
+      "Nizamiyya",
+      "Bait al-Hikma",
+      "As-Suffa",
+      "Dar al-Arqam"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Woher nimmt Sure Al-Ma'un aus ihrem letzten Vers ihren Namen?",
+    "siklar": [
+      "Reise",
+      "Kleinste Hilfeleistung / Alltagsgegenstände",
+      "Gold",
+      "Großer Palast"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie nennt man jede der 7 Umrundungen der Kaaba beim Tawaf?",
+    "siklar": [
+      "Sa'y",
+      "Hadschar",
+      "Schawt",
+      "Rukn"
+    ],
+    "dogru": 2,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure wird das Ereignis des Elefanten (Abrahas Angriff auf die Kaaba) erzählt?",
+    "siklar": [
+      "Al-Fil",
+      "Quraysch",
+      "Al-Ma'un",
+      "Al-Humaza"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man den ersten Takbir zu Beginn des Gebets?",
+    "siklar": [
+      "Takbir al-Iftitah (Tahrima)",
+      "Takbir at-Taschriq",
+      "Takbir al-Intiqal",
+      "Takbir ar-Ruku"
+    ],
+    "dogru": 0,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der erste Muezzin im Islam?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Umar (r.a.)",
+      "Ali (r.a.)",
+      "Bilal al-Habaschi (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man die Suren, die in der mekkanischen Periode offenbart wurden?",
+    "siklar": [
+      "Hidschri",
+      "Qudsi",
+      "Medinensisch",
+      "Mekkanisch (Makki)"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "In welcher Sure steht die Ermahnung: ‚O die ihr glaubt, meidet viel von der Vermutung‘?",
+    "siklar": [
+      "Al-Mudschadala",
+      "Al-Hudschurat",
+      "Al-Haschr",
+      "Al-Mumtahana"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure wird als ‚Braut des Korans‘ (Arus al-Koran) bezeichnet?",
+    "siklar": [
+      "Yusuf",
+      "Maryam",
+      "Ar-Rahman",
+      "An-Nisa"
+    ],
+    "dogru": 2,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welcher berühmte Gefährte überlieferte den Hadith ‚Die Taten sind entsprechend den Absichten‘?",
+    "siklar": [
+      "Bilal al-Habaschi (r.a.)",
+      "Salman al-Farisi (r.a.)",
+      "Uthman (r.a.)",
+      "Umar ibn al-Chattab (r.a.)"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Stadt wurde das berühmte Wissenschafts- und Übersetzungszentrum ‚Bait al-Hikma‘ gegründet?",
+    "siklar": [
+      "Damaskus",
+      "Córdoba",
+      "Samarkand",
+      "Bagdad"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welchem Jahr und in welcher Höhle erfolgte die erste Offenbarung?",
+    "siklar": [
+      "615 - Thawr",
+      "622 - Hira",
+      "610 - Thawr",
+      "610 - Hira"
+    ],
+    "dogru": 3,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man im Ramadan das gemeinsame Koranlesen, bei dem einer rezitiert und die anderen mitlesen?",
+    "siklar": [
+      "Munadschat",
+      "Muqabala",
+      "Chatm",
+      "Tawschih"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der berühmte Großseldschuken-Wesir und Autor des Werkes ‚Siyasatnama‘?",
+    "siklar": [
+      "Köprülü Mehmed Pascha",
+      "Sokollu Mehmed Pascha",
+      "Nizam al-Mulk",
+      "Candarli Halil Pascha"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Wie hieß der offizielle osmanische Zug, der zur Hadsch-Zeit Geschenke und Hilfen in den Hidschas brachte?",
+    "siklar": [
+      "Janitscharen",
+      "Mehter",
+      "Sipahi",
+      "Surre-Regiment (Surre Alayi)"
+    ],
+    "dogru": 3,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Für wen ist das Opfer (Qurban) nach hanafitischer Rechtsschule verpflichtend (Wadschib)?",
+    "siklar": [
+      "Für jeden Pflicht",
+      "Nur für Verheiratete",
+      "Nur für Pilger",
+      "Für jeden, der den Nisab-Betrag besitzt"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Welchen Wert betont der Hadith ‚Nicht gläubig ist der, der satt schläft, während sein Nachbar hungert‘?",
+    "siklar": [
+      "Nachbarschaftsrecht und Solidarität",
+      "Reisefreiheit",
+      "Architektur",
+      "Sport"
+    ],
+    "dogru": 0,
+    "kategori": "Sira",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wer war der Gründer der Ahilik-Bruderschaft in Anatolien?",
+    "siklar": [
+      "Yunus Emre",
+      "Haci Bayram-i Veli",
+      "Ahi Evran",
+      "Aksemseddin"
+    ],
+    "dogru": 2,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Unter welchem Kalifen wurde der Edle Koran vervielfältigt und in die Zentren gesandt?",
+    "siklar": [
+      "Uthman (r.a.)",
+      "Umar (r.a.)",
+      "Abu Bakr (r.a.)",
+      "Ali (r.a.)"
+    ],
+    "dogru": 0,
+    "kategori": "Geschichte",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure steht der Vers: ‚Und Ich habe die Dschinn und die Menschen nur erschaffen, damit sie Mir dienen‘?",
+    "siklar": [
+      "Adh-Dhariyat",
+      "Al-Mulk",
+      "Ar-Rahman",
+      "Ya-Sin"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Mit welchem Ereignis ist der koranische Begriff ‚Sidrat al-Muntaha‘ verbunden?",
+    "siklar": [
+      "Badr",
+      "Hidschra",
+      "Sintflut",
+      "Isra und Miradsch"
+    ],
+    "dogru": 3,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Aus wie vielen Versen besteht Sure Al-Mulk?",
+    "siklar": [
+      "30",
+      "20",
+      "50",
+      "40"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "Welche Sure beginnt mit ‚Sprich: Ich nehme Zuflucht beim Herrn des Morgengrauens...‘?",
+    "siklar": [
+      "An-Nas",
+      "Al-Falaq",
+      "Al-Ichlas",
+      "Al-Fatiha"
+    ],
+    "dogru": 1,
+    "kategori": "Koran",
+    "zorluk": "leicht"
+  },
+  {
+    "soru": "Wie nennt man das Ableiten einer Rechtsnorm durch Analogieschluss zu einem ähnlichen Fall aus Koran oder Sunna?",
+    "siklar": [
+      "Tadschwid",
+      "Tafsir",
+      "Idschma",
+      "Qiyas (Analogieschluss)"
+    ],
+    "dogru": 3,
+    "kategori": "Fiqh",
+    "zorluk": "mittel"
+  },
+  {
+    "soru": "In welcher Sure wird die Geschichte von Dhul-Qarnayn erzählt?",
+    "siklar": [
+      "Al-Kahf",
+      "Al-Anbiya",
+      "An-Naml",
+      "Saba"
+    ],
+    "dogru": 0,
+    "kategori": "Koran",
+    "zorluk": "mittel"
+  }
+]

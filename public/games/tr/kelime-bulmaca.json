@@ -1,0 +1,790 @@
+[
+  {
+    "word": "İNABE",
+    "note": "Günahtan pişmanlık duyup bütün gönlüyle Allah'a yönelmektir."
+  },
+  {
+    "word": "İSHAK",
+    "note": "Hz. İshak (a.s.), Hz. İbrahim’in peygamber olan iki oğlundan biridir."
+  },
+  {
+    "word": "HÜSNÜ",
+    "note": "Hüsn-i zan (iyi düşünmek) ve Hüsn-i hat (güzel yazı) gibi güzellik tamlamalarında geçer."
+  },
+  {
+    "word": "HÜKÜM",
+    "note": "Kur'an ve sünnetten çıkarılan dini kural ve adaletli karardır."
+  },
+  {
+    "word": "KAFİR",
+    "note": "Kur'an'da hakikati bile bile inkâr eden kimseler için kullanılan kavramdır."
+  },
+  {
+    "word": "DAVUD",
+    "note": "Hz. Davud (a.s.), kendisine Zebur verilen ve güzel sesiyle bilinen peygamberdir."
+  },
+  {
+    "word": "İNSAF",
+    "note": "Adaletle ve vicdanla hükmetmek, başkasının hakkını gözetmektir."
+  },
+  {
+    "word": "HAYRA",
+    "note": "İyiliğe, güzelliğe ve faydalı amele yönelmeyi ifade eder."
+  },
+  {
+    "word": "İNSAN",
+    "note": "Kur'an'da 'en güzel biçimde yaratıldığı' bildirilen ve emaneti yüklenen varlıktır."
+  },
+  {
+    "word": "ESRAR",
+    "note": "Hikmet ve sırlar anlamındadır; ibadetlerin derin manevi boyutunu ifade eder."
+  },
+  {
+    "word": "BAKİİ",
+    "note": "Medine'de Mescid-i Nebevî'nin yanındaki mübarek Cennetü'l-Bakî kabristanını hatırlatır."
+  },
+  {
+    "word": "HAŞİR",
+    "note": "Kıyamet günü bütün insanların hesap için toplanmasını ve Haşr suresini ifade eder."
+  },
+  {
+    "word": "GÜZEL",
+    "note": "'Allah güzeldir, güzelliği sever' hadisiyle hayatın her alanına yansıyan ölçüdür."
+  },
+  {
+    "word": "KADİR",
+    "note": "Kadir Gecesi, Kur’an’ın indirilmeye başlandığı, bin aydan hayırlı gecedir."
+  },
+  {
+    "word": "İBADİ",
+    "note": "Allah'ın salih kullarına ve kulluk bilincine işaret eder."
+  },
+  {
+    "word": "YAKUP",
+    "note": "Hz. Yakup (a.s.), sabrı ve tevekkülüyle örnek gösterilen peygamberdir."
+  },
+  {
+    "word": "HARUN",
+    "note": "Hz. Harun (a.s.), Hz. Musa’nın kardeşi ve tebliğde en yakın yardımcısıdır."
+  },
+  {
+    "word": "KELİM",
+    "note": "Kelîmullah, Allah ile doğrudan konuşan anlamında Hz. Mûsâ'nın (a.s.) unvanıdır."
+  },
+  {
+    "word": "EBRAR",
+    "note": "İyilik yapan, sözünde duran ve takva sahibi olan salih kullar demektir."
+  },
+  {
+    "word": "HİLİM",
+    "note": "Öfkeye kapılmadan yumuşak huyluluk ve ağırbaşlılıkla davranma erdemidir."
+  },
+  {
+    "word": "KISSA",
+    "note": "Kıssa, Kur’an’da ibret ve hikmet çıkarmamız için anlatılan gerçek peygamber öyküleridir."
+  },
+  {
+    "word": "İTİNA",
+    "note": "İbadetlere ve kul hakkına gösterilen titiz özeni ifade eder."
+  },
+  {
+    "word": "VAKFE",
+    "note": "Vakfe, hac ibadetinin rükünlerinden biri olarak Arafat'ta beklemektir."
+  },
+  {
+    "word": "ENSAR",
+    "note": "Ensar, Mekke'den hicret eden Muhacirlere kucak açan Medineli Müslümanlardır."
+  },
+  {
+    "word": "İŞRAK",
+    "note": "Güneş doğduktan sonra kılınan şükür ve bereket namazıdır."
+  },
+  {
+    "word": "FELEK",
+    "note": "Gök kubbe ve kâinatın yörüngesindeki düzeni ifade eder."
+  },
+  {
+    "word": "GURUR",
+    "note": "Kibirlenip aldanmaktır; Kur'an dünya hayatının aldatıcı gururuna karşı uyarır."
+  },
+  {
+    "word": "İRŞAD",
+    "note": "İnsanları doğru yola, iyiliğe ve hikmete güzellikle rehberlik etmektir."
+  },
+  {
+    "word": "HATİP",
+    "note": "Cuma ve bayram günlerinde minberden hutbe okuyan kimsedir."
+  },
+  {
+    "word": "İSLAM",
+    "note": "İslam, Allah’a teslim olmak anlamına gelir; barış ve esenlik dinidir."
+  },
+  {
+    "word": "SAHUR",
+    "note": "Sahur, oruç tutmak için imsak vaktinden önce yenen bereketli öğündür."
+  },
+  {
+    "word": "VİTİR",
+    "note": "Vitir, yatsı namazından sonra kılınan 3 rekâtlık vacip namazdır."
+  },
+  {
+    "word": "BEDİR",
+    "note": "Bedir, Müslümanların hicretten sonraki ilk büyük zaferinin kazanıldığı yerdir."
+  },
+  {
+    "word": "İHTAR",
+    "note": "Dostça uyarmak ve hakkı hatırlatmak anlamındadır."
+  },
+  {
+    "word": "ARŞIN",
+    "note": "Klasik ölçü birimi; adaletle ölçü ve tartıya riayet etmeyi hatırlatır."
+  },
+  {
+    "word": "REKAT",
+    "note": "Rekât, namazdaki kıyam, rükû ve iki secdeden oluşan her bir bölümdür."
+  },
+  {
+    "word": "YUSUF",
+    "note": "Hz. Yusuf (a.s.), kıssası Kur’an’da \"kıssaların en güzeli\" olarak anılan peygamberdir."
+  },
+  {
+    "word": "KAMET",
+    "note": "Kamet, farz namazlara başlamadan hemen önce okunan çağrıdır."
+  },
+  {
+    "word": "GAZVE",
+    "note": "Gazve, Peygamber Efendimizin (s.a.v.) bizzat katıldığı askeri seferlere denir."
+  },
+  {
+    "word": "FETİH",
+    "note": "Fetih, hayır kapılarının açılması ve Mekke’nin barışla fethini anlatan surenin adıdır."
+  },
+  {
+    "word": "SEHER",
+    "note": "Seher, gece ile sabah arasındaki dua ve istiğfar için en kıymetli vakittir."
+  },
+  {
+    "word": "İCRAİ",
+    "note": "İyiliği yalnızca niyette bırakmayıp eyleme dökmeyi ifade eder."
+  },
+  {
+    "word": "HUZUR",
+    "note": "Huzur, kalbin Allah'ı anmakla ve tevekkülle ulaştığı iç dinginliğidir."
+  },
+  {
+    "word": "İSLİM",
+    "note": "Teslimiyet, barış ve esenlik içinde Allah'a yönelmeyi hatırlatır."
+  },
+  {
+    "word": "BELDE",
+    "note": "Şehir anlamındadır; Mekke Kur'an'da 'emniyetli belde' (Beledü'l-Emîn) olarak anılır."
+  },
+  {
+    "word": "YUNUS",
+    "note": "Hz. Yunus (a.s.), balık karnındaki duasıyla sıkıntı anlarında hatırlanan peygamberdir."
+  },
+  {
+    "word": "SABIR",
+    "note": "Sabır, zorluklar karşısında metanetle durmaktır; Allah sabredenlerle beraberdir."
+  },
+  {
+    "word": "SIFAT",
+    "note": "Sıfat-ı Zâtiye ve Sübûtiye, Yüce Allah'ın kemal vasıflarını ifade eder."
+  },
+  {
+    "word": "BAHİR",
+    "note": "Deniz anlamına gelir; Kur'an'da karada ve denizde Allah'ın nimetlerine dikkat çekilir."
+  },
+  {
+    "word": "EYYUB",
+    "note": "Hz. Eyyûb (a.s.), ağır imtihanlara karşı sabır timsali olarak anılır."
+  },
+  {
+    "word": "NİSAB",
+    "note": "Nisab, zekât ve kurban gibi mali ibadetlerde zenginlik ölçüsüdür."
+  },
+  {
+    "word": "MİZAN",
+    "note": "Mizan, ahirette amellerin tartılacağı ilahi adalet terazisidir."
+  },
+  {
+    "word": "FİTRE",
+    "note": "Ramazan ayında bayram namazından önce verilmesi vacip olan fıtır sadakasıdır."
+  },
+  {
+    "word": "HUTBE",
+    "note": "Hutbe, Cuma ve bayram namazlarında hatibin minberden cemaate yaptığı dinî konuşmadır."
+  },
+  {
+    "word": "HÜZÜN",
+    "note": "Hüzün anlarında mümin, Hz. Yakup gibi derdini yalnızca Allah’a arz eder."
+  },
+  {
+    "word": "İMTİH",
+    "note": "Dünya hayatının sabır ve şükürle ölçülen imtihan boyutunu hatırlatır."
+  },
+  {
+    "word": "EHLİİ",
+    "note": "Bir işin uzmanı, ehli veya Ehl-i Beyt gibi seçkin toplulukları hatırlatır."
+  },
+  {
+    "word": "HALİL",
+    "note": "Halîlullah, Allah'ın dostu anlamında Hz. İbrahim'in (a.s.) unvanıdır."
+  },
+  {
+    "word": "İDRAK",
+    "note": "Mübarek gece ve günlerin anlamını kalple kavrayıp yaşamaktır."
+  },
+  {
+    "word": "HABER",
+    "note": "Doğruluğu araştırılmadan paylaşılmaması gereken bilgiyi (teyit ilkesini) hatırlatır."
+  },
+  {
+    "word": "DÜNYA",
+    "note": "Dünya, ahiret tarlası olarak görülen geçici imtihan yurdudur."
+  },
+  {
+    "word": "BEŞER",
+    "note": "İnsanoğlu anlamındadır; tüm peygamberler de insanlara örnek olmak üzere beşerdir."
+  },
+  {
+    "word": "FİDYE",
+    "note": "Oruç tutmaya gücü yetmeyen yaşlı ve hastaların günlük verdiği yardım bedelidir."
+  },
+  {
+    "word": "HİLAF",
+    "note": "Sözünde durmamak veya ayrılığa düşmekten sakınmayı hatırlatır."
+  },
+  {
+    "word": "EYYAM",
+    "note": "Günler anlamındadır; Eyyâm-ı Biyd (her kamerî ayın 13, 14, 15. günleri) orucunu hatırlatır."
+  },
+  {
+    "word": "İMANI",
+    "note": "Gönülden tasdik ederek Allah'a, meleklerine, kitaplarına ve peygamberlerine inanmaktır."
+  },
+  {
+    "word": "HABİB",
+    "note": "Sevgili demektir; Peygamber Efendimiz Allah'ın sevgilisi (Habîbullah) olarak anılır."
+  },
+  {
+    "word": "EBCED",
+    "note": "Ebced, Arap alfabesindeki harflerin sayısal değerlerine dayanan geleneksel sistemdir."
+  },
+  {
+    "word": "BİDAT",
+    "note": "Dinde aslı olmayan sonradan ortaya çıkarılmış uygulamaları ifade eder."
+  },
+  {
+    "word": "İDARE",
+    "note": "Emanet verilen işleri adalet ve ölçülülükle yürütmektir."
+  },
+  {
+    "word": "HAKİM",
+    "note": "Her işinde hikmet ve adalet bulunan demektir; Esmâ-i Hüsnâ'dandır."
+  },
+  {
+    "word": "HÜCCİ",
+    "note": "Sağlam delil ve kanıt anlamına gelen hüccet kökünden gelir."
+  },
+  {
+    "word": "İFADE",
+    "note": "Güzel ve doğru sözle meramını nezaketle anlatmaktır."
+  },
+  {
+    "word": "AHİRE",
+    "note": "Ölümden sonraki ebedi hayatın, hesap ve mükâfat yurdunun sıfatıdır."
+  },
+  {
+    "word": "İNFAK",
+    "note": "İnfak, Allah rızası için sahip olduklarından başkalarına harcamaktır."
+  },
+  {
+    "word": "IBRET",
+    "note": "Geçmiş kıssalardan ve olaylardan ders çıkarıp doğruya yönelmektir."
+  },
+  {
+    "word": "EKBER",
+    "note": "En büyük demektir; ezan ve namazlarda 'Allâhü ekber' diyerek tekrarlanır."
+  },
+  {
+    "word": "NİYAZ",
+    "note": "Niyaz, Allah’a samimi dua ve yakarışla yönelmektir."
+  },
+  {
+    "word": "İSMET",
+    "note": "Peygamberlerin günahlardan korunmuş olma sıfatıdır."
+  },
+  {
+    "word": "DİVAN",
+    "note": "İslam ve Osmanlı tarihinde devlet işlerinin görüşüldüğü meclis veya şiir kitabıdır."
+  },
+  {
+    "word": "İRFAN",
+    "note": "Kitap bilgisinin kalbe işleyerek hikmete ve ahlaka dönüşmesidir."
+  },
+  {
+    "word": "HİTAB",
+    "note": "Kur'an'ın insanlığa ve müminlere yönelttiği ilahi sesleniştir."
+  },
+  {
+    "word": "İFTAR",
+    "note": "İftar, akşam ezanıyla birlikte orucun açıldığı şükür vaktidir."
+  },
+  {
+    "word": "HİZİP",
+    "note": "Kur'an-ı Kerim'de her cüzün dörtte birini oluşturan okuma bölümüdür."
+  },
+  {
+    "word": "İTAAT",
+    "note": "Allah'a ve Resûlüne gönülden uyup emirlerini yerine getirmektir."
+  },
+  {
+    "word": "BATIN",
+    "note": "Allah'ın güzel isimlerindendir; gizli olan her şeyi bilen ve kuşatan anlamındadır."
+  },
+  {
+    "word": "DEHİR",
+    "note": "Uzun zaman ve çağ anlamındadır; İnsan suresinin diğer adı Dehr suresidir."
+  },
+  {
+    "word": "HARAM",
+    "note": "Haram, Allah tarafından kesin olarak yasaklanan davranış ve şeylerdir."
+  },
+  {
+    "word": "AYYAR",
+    "note": "Klasik kaynaklarda ölçüsüzlükten sakınıp istikamet üzere olmayı öğütleyen terimlerdendir."
+  },
+  {
+    "word": "CEMRE",
+    "note": "Hacda Mina'da şeytan taşlama sırasında atılan taşları ve bu mekanları ifade eder."
+  },
+  {
+    "word": "DİDAR",
+    "note": "Cennette müminlere vaat edilen ilahi cemali görme nimetini ifade eder."
+  },
+  {
+    "word": "FERAH",
+    "note": "Kalbin zikir, şükür ve güzel haberle genişleyip huzur bulmasıdır."
+  },
+  {
+    "word": "DELİL",
+    "note": "İslam hukukunda ve inançta hakikati ortaya koyan kesin kanıt ve rehberdir."
+  },
+  {
+    "word": "İLHAM",
+    "note": "İlham, Allah'ın kulunun kalbine güzel ve hayırlı bir anlam doğurmasıdır."
+  },
+  {
+    "word": "HAMDÜ",
+    "note": "Bütün övgü ve şükürlerin Allah'a ait olduğunu ifade eden hamd kelimesidir."
+  },
+  {
+    "word": "KUBBE",
+    "note": "Kubbe, cami mimarisinde gökyüzünü ve tevhidi simgeleyen yarım küre örtüdür."
+  },
+  {
+    "word": "İRADİ",
+    "note": "Kişinin kendi seçimi ve özgür iradesiyle hayrı tercih etmesidir."
+  },
+  {
+    "word": "TAVAF",
+    "note": "Tavaf, Kâbe'nin etrafında Hacerü'l-Esved hizasından başlayarak yedi kez dönmektir."
+  },
+  {
+    "word": "EDEBİ",
+    "note": "Edebe, zarafete ve güzel ahlaka uygun olanı ifade eder."
+  },
+  {
+    "word": "BERAT",
+    "note": "Berat, Şaban ayının 15. gecesi olarak anılan arınma ve bağışlanma gecesidir."
+  },
+  {
+    "word": "FAZİL",
+    "note": "Erdemli, üstün ahlaklı ve fazilet sahibi kimse demektir."
+  },
+  {
+    "word": "HAYAT",
+    "note": "Allah'ın Hayy sıfatının tecellisi olarak insana verilen en büyük emanettir."
+  },
+  {
+    "word": "HASEN",
+    "note": "Güzel ve makbul olan amel, söz veya hadis derecesini ifade eder."
+  },
+  {
+    "word": "CEMAL",
+    "note": "Allah'ın sonsuz güzelliğini ve lütfunu ifade eden sıfatıdır."
+  },
+  {
+    "word": "İFŞAA",
+    "note": "Emanet edilen bir sırrı veya başkasının ayıbını yaymaktan sakınmayı hatırlatır."
+  },
+  {
+    "word": "BEDEL",
+    "note": "Kefaret, fidye veya bir sorumluluğun yerine getirilen karşılığıdır."
+  },
+  {
+    "word": "RESUL",
+    "note": "Resul, kendisine yeni bir ilahi kitap ve şeriat verilen peygamber demektir."
+  },
+  {
+    "word": "ERKAN",
+    "note": "Bir ibadetin veya güzel ahlakın temel direkleri ve esaslarıdır."
+  },
+  {
+    "word": "NAMAZ",
+    "note": "Namaz, müminin miracıdır ve günde beş vakit kılınması farzdır."
+  },
+  {
+    "word": "MİSAK",
+    "note": "Misak, kulun Rabbine verdiği söz ve ahd anlamını taşır."
+  },
+  {
+    "word": "CİHAN",
+    "note": "Âlem ve dünya anlamındadır; İslam âlemlere rahmet mesajı taşır."
+  },
+  {
+    "word": "TEBÜK",
+    "note": "Tebük, İslam ordusunun zorlu şartlarda katıldığı önemli seferlerden biridir."
+  },
+  {
+    "word": "GÜNAH",
+    "note": "Günah, Allah’ın emirlerine aykırı davranıştır; samimi tevbe ile bağışlanır."
+  },
+  {
+    "word": "HAVUZ",
+    "note": "Cennette Peygamber Efendimize verilen ve müminlerin buluşacağı Kevser Havuzu'dur."
+  },
+  {
+    "word": "ERVAH",
+    "note": "Ruhlar anlamındadır; ezelde Allah'a verilen kulluk sözünü hatırlatır."
+  },
+  {
+    "word": "AZİZE",
+    "note": "İzzetli, onurlu ve Allah katında değeri yüksek olan anlamını taşır."
+  },
+  {
+    "word": "SECDE",
+    "note": "Secde, kulun alnını yere koyarak Rabbine en yakın olduğu kulluk halidir."
+  },
+  {
+    "word": "FESAT",
+    "note": "Yeryüzünde bozgunculuk çıkarmak olup Kur'an tarafından kesinlikle yasaklanmıştır."
+  },
+  {
+    "word": "HAFİD",
+    "note": "Kıymetli torun ve nesil anlamında kullanılan klasik kelimelerdendir."
+  },
+  {
+    "word": "HAZİN",
+    "note": "Hüzünlü kalbi Allah'a açıp teselli bulmayı hatırlatır."
+  },
+  {
+    "word": "SIRAT",
+    "note": "Sırat, dosdoğru yol anlamına gelir; Fâtiha suresinde istenir."
+  },
+  {
+    "word": "MELEK",
+    "note": "Melekler, nurdan yaratılmış ve Allah’ın emirlerine eksiksiz itaat eden varlıklardır."
+  },
+  {
+    "word": "HALİM",
+    "note": "Yumuşak huylu, aceleyle cezalandırmayan; Allah'ın güzel isimlerindendir."
+  },
+  {
+    "word": "ENFAL",
+    "note": "Enfâl, Kur’an-ı Kerim’in 8. suresidir."
+  },
+  {
+    "word": "İTKAN",
+    "note": "Yapılan her işi en güzel, sağlam ve özenli şekilde yapma sünnetidir."
+  },
+  {
+    "word": "İHLAS",
+    "note": "İhlas, ibadet ve iyilikleri yalnızca Allah rızası için yapmaktır."
+  },
+  {
+    "word": "NİYET",
+    "note": "Niyet, bir ibadeti veya işi Allah rızası için yapmaya kalben karar vermektir."
+  },
+  {
+    "word": "KIBLE",
+    "note": "Kıble, namazda yöneldiğimiz Mekke’deki Kâbe istikametidir."
+  },
+  {
+    "word": "İDRİS",
+    "note": "Hz. İdris (a.s.), Kur’an’da yüce bir makama yükseltildiği bildirilen peygamberdir."
+  },
+  {
+    "word": "SEVAP",
+    "note": "Sevap, Allah rızası için yapılan güzel işlerin manevi karşılığıdır."
+  },
+  {
+    "word": "NİZAM",
+    "note": "Nizam, kâinatta Allah'ın koyduğu kusursuz düzen ve ölçüdür."
+  },
+  {
+    "word": "HATİM",
+    "note": "Hatim, Kur’an-ı Kerim’i başından sonuna kadar okuyup tamamlamaktır."
+  },
+  {
+    "word": "YAHYA",
+    "note": "Hz. Yahya (a.s.), çocukluğundan itibaren hikmet ve şefkat verilen peygamberdir."
+  },
+  {
+    "word": "ŞUAYB",
+    "note": "Hz. Şuayb (a.s.), ölçü ve tartıda dürüstlüğü öğütleyen peygamberdir."
+  },
+  {
+    "word": "ATİYY",
+    "note": "Allah'ın kullarına karşılıksız ihsan ettiği lütuf ve bağışı ifade eder."
+  },
+  {
+    "word": "BURÜC",
+    "note": "Bürûc, Kur'an'ın 85. suresidir."
+  },
+  {
+    "word": "İHSAN",
+    "note": "İhsan, Allah’ı görüyormuşçasına bilinçle ve özenle kulluk etmektir."
+  },
+  {
+    "word": "ESBAB",
+    "note": "Sebepler anlamındadır; tevekkül önce sebeplere sarılmayı gerektirir."
+  },
+  {
+    "word": "NİMET",
+    "note": "Nimet, Allah’ın kullarına ihsan ettiği her türlü maddi ve manevi iyiliktir."
+  },
+  {
+    "word": "MİRAÇ",
+    "note": "Miraç, Peygamberimizin ilahi huzura yükseliş mucizesi ve beş vakit namazın müjdesidir."
+  },
+  {
+    "word": "TEVBE",
+    "note": "Tevbe, hatadan dönüp Allah’a yönelmektir; kapısı her zaman açıktır."
+  },
+  {
+    "word": "EMİRİ",
+    "note": "Allah ve Resûlünün emrine itaati, ilahi buyrukları ifade eder."
+  },
+  {
+    "word": "MÜMİN",
+    "note": "Mümin, Allah’a ve elçilerine gönülden iman eden güvenilir kimsedir."
+  },
+  {
+    "word": "SALİH",
+    "note": "Hz. Salih (a.s.), Semûd kavmine gönderilen ve deve mucizesiyle bilinen peygamberdir."
+  },
+  {
+    "word": "AKABE",
+    "note": "Mekke yakınlarında Medineli Müslümanların Peygamberimize bağlılık sözü verdiği yerdir."
+  },
+  {
+    "word": "EVRAD",
+    "note": "Günlük düzenli olarak okunan dua, zikir ve Kur'an bölümleridir."
+  },
+  {
+    "word": "SEVGİ",
+    "note": "Sevgi ve merhamet, müminler arasındaki kardeşlik bağının temelidir."
+  },
+  {
+    "word": "KADER",
+    "note": "Kader, Allah’ın her şeyi hikmetle bilip takdir etmesidir."
+  },
+  {
+    "word": "HİCAP",
+    "note": "Edep, örtünme ve haya duygusunu ifade eder."
+  },
+  {
+    "word": "CAHİL",
+    "note": "Gerçeği ve ilahi ölçüyü bilmeden hareket eden; Kur'an ilimle aydınlanmayı emreder."
+  },
+  {
+    "word": "HAKEM",
+    "note": "Anlaşmazlıklarda adaletle hükmeden; Allah'ın güzel isimlerindendir."
+  },
+  {
+    "word": "SELAM",
+    "note": "Selam, barış, esenlik ve güven dileği taşıyan peygamberî bir selamlaşmadır."
+  },
+  {
+    "word": "HİLAL",
+    "note": "Kamerî ayların ve Ramazan/Bayram vakitlerinin başlangıcını gösteren ay şeklidir."
+  },
+  {
+    "word": "VAHİY",
+    "note": "Vahiy, Allah’ın peygamberlerine bildirdiği ilahi mesajdır."
+  },
+  {
+    "word": "İZZET",
+    "note": "Allah'a ve O'nun dinine bağlılıktan doğan gerçek onur ve şereftir."
+  },
+  {
+    "word": "ZEKAT",
+    "note": "Zekât, malın temizlenmesi ve ihtiyaç sahiplerine ulaşması için İslam’ın beş şartından biridir."
+  },
+  {
+    "word": "İMAME",
+    "note": "İmame, tesbihin başında yer alan ve diziyi tamamlayan uzun parçadır."
+  },
+  {
+    "word": "HADİM",
+    "note": "Hizmet eden demektir; Osmanlı padişahları Mekke ve Medine'nin hizmetkârı sayılırdı."
+  },
+  {
+    "word": "HELAL",
+    "note": "Helal, dinen meşru, temiz ve serbest olan şeylerdir."
+  },
+  {
+    "word": "TAKVA",
+    "note": "Takva, Allah bilinciyle hareket edip haramlardan sakınmaktır."
+  },
+  {
+    "word": "CELAL",
+    "note": "Allah'ın sonsuz yüceliğini, azametini ve büyüklüğünü ifade eder."
+  },
+  {
+    "word": "İLYAS",
+    "note": "Hz. İlyas (a.s.), Kur’an-ı Kerim’de salih peygamberlerden biri olarak övülür."
+  },
+  {
+    "word": "HAFIZ",
+    "note": "Hafız, Kur’an-ı Kerim’i baştan sona ezberleyen ve koruyan kimsedir."
+  },
+  {
+    "word": "TARIK",
+    "note": "Târık, Kur'an'ın 86. suresidir ve geceleyin parlayan yıldız anlamına gelir."
+  },
+  {
+    "word": "FELAK",
+    "note": "Felak, Kur'an'ın 113. suresi olup sabah aydınlığının Rabbine sığınmayı öğretir."
+  },
+  {
+    "word": "DARUL",
+    "note": "Yurt ve ev anlamına gelen tamlamalarda kullanılır (Dârü's-Selâm: Esenlik yurdu)."
+  },
+  {
+    "word": "VAKAR",
+    "note": "Vakar, müminin ağırbaşlı, dengeli ve onurlu duruşudur."
+  },
+  {
+    "word": "CEVAZ",
+    "note": "Bir işin dinen yapılmasında sakınca olmaması, izin ve ruhsat anlamındadır."
+  },
+  {
+    "word": "AKİDE",
+    "note": "İslam inanç esaslarına gönülden bağlanmayı ifade eden iman ilkesidir."
+  },
+  {
+    "word": "ABİDE",
+    "note": "İslam medeniyetinin kalıcı mimari eserlerini ve anıtlarını ifade eder."
+  },
+  {
+    "word": "İMSAK",
+    "note": "İmsak, orucun başladığı ve sabah namazı vaktinin girdiği andır."
+  },
+  {
+    "word": "KIYAM",
+    "note": "Kıyam, namazda ayakta durmak ve Allah'ın huzurunda divana geçmektir."
+  },
+  {
+    "word": "İFFET",
+    "note": "Haramdan sakınan temiz ve onurlu duruşu ifade eden temel erdemdir."
+  },
+  {
+    "word": "BARİK",
+    "note": "Namazların son oturuşunda okunan 'Allâhümme Bârik' duasında bereket dileğidir."
+  },
+  {
+    "word": "İSRAF",
+    "note": "İhtiyaçtan fazla gereksiz harcama yapmak olup dinimizde yasaklanmıştır."
+  },
+  {
+    "word": "İNKAR",
+    "note": "Gerçeği ve nimeti görmezden gelmekten sakınmayı hatırlatır."
+  },
+  {
+    "word": "DİRİL",
+    "note": "Ölümden sonra ahirette yeniden dirilişi (Ba's) ve manevi uyanışı hatırlatır."
+  },
+  {
+    "word": "İKRAM",
+    "note": "Misafire, komşuya ve ihtiyaç sahibine güler yüzle ikramda bulunmaktır."
+  },
+  {
+    "word": "KURAN",
+    "note": "Kur’an-ı Kerim, 114 sureden oluşan son ilahi kitaptır."
+  },
+  {
+    "word": "İHRAM",
+    "note": "İhram, hac ve umre sırasında bazı helalleri dahi kendine haram kılarak girilen manevi haldir."
+  },
+  {
+    "word": "İHYAA",
+    "note": "Mübarek geceleri ibadetle değerlendirmek ve bir sünneti yeniden canlandırmaktır."
+  },
+  {
+    "word": "KEREM",
+    "note": "Kerem, karşılık beklemeden cömertçe ikramda bulunma erdemidir."
+  },
+  {
+    "word": "EFSUN",
+    "note": "Batıl inançlardan uzak durup yalnızca Allah'a sığınmanın önemini hatırlatır."
+  },
+  {
+    "word": "ASHAB",
+    "note": "Peygamber Efendimizi (s.a.v.) iman ederek görmüş ve onunla arkadaşlık etmiş müminlerdir."
+  },
+  {
+    "word": "İKAME",
+    "note": "Namazı şartlarına ve huşûya riayet ederek dosdoğru kılmaktır."
+  },
+  {
+    "word": "ENDER",
+    "note": "Çok nadir bulunan kıymetli manevi değerleri ifade eder."
+  },
+  {
+    "word": "HATEM",
+    "note": "Mühür ve son demektir; Hz. Muhammed (s.a.v.) Hâtemü'l-Enbiyâ'dır."
+  },
+  {
+    "word": "HANEF",
+    "note": "Batıldan yüz çevirip dosdoğru tevhid inancına yönelen (Hanîf) demektir."
+  },
+  {
+    "word": "SAHİH",
+    "note": "Sahih hadis, senedi kesintisiz ve râvileri güvenilir olan hadis çeşididir."
+  },
+  {
+    "word": "İBDAİ",
+    "note": "Allah'ın yoktan ve örneksiz yaratmasını ifade eden Bedî ismini hatırlatır."
+  },
+  {
+    "word": "ECZAA",
+    "note": "Kur'an cüzlerinin veya ilmi parçaların çoğulu olarak kullanılır."
+  },
+  {
+    "word": "GAYBİ",
+    "note": "Yalnızca Allah'ın bildiği görünmeyen âleme ve geleceğe ait olandır."
+  },
+  {
+    "word": "ŞÜKÜR",
+    "note": "Şükür, verilen nimetleri tanıyıp Allah’a minnet duymaktır."
+  },
+  {
+    "word": "ZİKİR",
+    "note": "Zikir, kalbin ve dilin Allah’ı anmasıdır; kalpler ancak zikirle huzur bulur."
+  },
+  {
+    "word": "MEKKE",
+    "note": "Mekke, Kâbe’nin bulunduğu ve Peygamberimizin doğduğu mübarek şehirdir."
+  },
+  {
+    "word": "AKİKA",
+    "note": "Yeni doğan çocuk için Allah'a şükür niyetiyle kesilen sünnet kurbandır."
+  },
+  {
+    "word": "BASİR",
+    "note": "Esmâ-i Hüsnâ'dan biri olup Allah'ın her şeyi eksiksiz gören olduğunu bildirir."
+  }
+]

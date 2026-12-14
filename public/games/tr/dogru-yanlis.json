@@ -1,0 +1,1958 @@
+[
+  {
+    "ifade": "Kurban Bayramı Hicri takvimde Zilhicce ayının 10. günü başlar.",
+    "dogruMu": true,
+    "aciklama": "9 Zilhicce Arefe günü, 10-13 Zilhicce ise Kurban Bayramı'nın 4 günüdür.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "El-Hârizmî matematikte cebir ilminin kurucularındandır.",
+    "dogruMu": true,
+    "aciklama": "Algoritma kelimesi de onun adının Latince telaffuzundan (Algorismi) türemiştir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "İstanbul'un fethi 1453 yılında Fatih Sultan Mehmed tarafından gerçekleştirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "29 Mayıs 1453'te fethedilmiş ve Ayasofya camiye çevrilmiştir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Vitir namazı akşam namazının hemen ardından kılınması gereken bir farzdır.",
+    "dogruMu": false,
+    "aciklama": "Vitir namazı Hanefî mezhebine göre vacip olup yatsı namazından sonra kılınır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kütüb-i Sitte İslam tarihindeki en meşhur altı hadis kitabını ifade eder.",
+    "dogruMu": true,
+    "aciklama": "Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce bu altı kitabı oluşturur.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) Mekke'de doğmuş ve Medine'de vefat etmiştir.",
+    "dogruMu": true,
+    "aciklama": "Hayatının ilk 53 yılını Mekke'de, son 10 yılını Medine'de geçirmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Aşure günü Ramazan ayının 10. günüdür.",
+    "dogruMu": false,
+    "aciklama": "Aşure günü Muharrem ayının 10. günüdür.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Rüzgar estiğinde rüzgara sövmek veya şikayet etmek yerine hayrını istemek gerekir.",
+    "dogruMu": true,
+    "aciklama": "Müslim'de rüzgarın Allah'ın emriyle estiği, bu yüzden hayrının istenip şerrinden sığınılması gerektiği bildirilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hudeybiye Antlaşması zahiren Müslümanların aleyhine gibi görünse de sonrasında İslam'ın hızla yayılmasına vesile olmuştur.",
+    "dogruMu": true,
+    "aciklama": "Barış ortamında insanlar İslam'ı tanımış ve kısa sürede Müslümanların sayısı katlanmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam tarihinde ilk hicret Medine’ye değil, Habeşistan’a yapılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Mekkeli müşriklerin baskıları artınca ilk Müslüman kafileleri 615 yılında Habeşistan’a hicret etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Akşam namazı 3 rekat farz ve 2 rekat sünnet olmak üzere toplam 5 rekattır.",
+    "dogruMu": true,
+    "aciklama": "Akşam namazı beş vakit namaz içinde farzı 3 rekat olan tek namazdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamber Efendimizin (s.a.v.) ilk eşi Hz. Âişe'dir (r.anhâ).",
+    "dogruMu": false,
+    "aciklama": "İlk eşi Hz. Hatice (r.anhâ) annemizdir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam'ın ilk şehidi Hz. Hamza'dır (r.a.).",
+    "dogruMu": false,
+    "aciklama": "İslam'ın ilk şehitleri Mekke döneminde şehit edilen Hz. Sümeyye ve Hz. Yâsir'dir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Zekât vermek malı eksiltir, bereketi azaltır.",
+    "dogruMu": false,
+    "aciklama": "Hadis-i şerife göre 'Sadaka ve zekât malı eksiltmez', aksine temizler ve bereketlendirir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mescid-i Aksâ Medine şehrinde yer alır.",
+    "dogruMu": false,
+    "aciklama": "Mescid-i Aksâ Kudüs'te yer alır; Medine'deki mescit Mescid-i Nebevî'dir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Borçlu olan ve borcunu ödeyecek imkanı bulunmayan kişiye zekât verilebilir.",
+    "dogruMu": true,
+    "aciklama": "Tevbe suresi 60. ayette sayılan 8 zekât sınıfından biri de borçlulardır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de toplam 114 sure bulunur.",
+    "dogruMu": true,
+    "aciklama": "Kur'an-ı Kerim Fâtiha suresi ile başlar, Nâs suresi ile sona erer ve 114 sureden oluşur.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) son peygamberdir (Hâtemü'l-Enbiyâ) ve ondan sonra peygamber gelmeyecektir.",
+    "dogruMu": true,
+    "aciklama": "Ahzâb suresi 40. ayette Peygamber Efendimizin nebilerin sonuncusu olduğu açıkça bildirilir.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Haya (utanma duygusu ve edep) imandan bir şubedir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte imanın altmış veya yetmiş küsur şubesi olduğu, hayânın da onlardan biri olduğu belirtilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Münker ve Nekir kabirde soru sormakla görevli meleklerdir.",
+    "dogruMu": true,
+    "aciklama": "İnsanın sağında ve solunda amelleri yazan melekler ise Kirâmen Kâtibîn'dir.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "İstihare namazı 4 rekât olarak kılınır.",
+    "dogruMu": false,
+    "aciklama": "İstihare namazı, farzlar dışında 2 rekât nafile namaz kılınıp ardından istihare duası okunarak yapılır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Amenerrasulü, Bakara suresinin ilk iki ayetidir.",
+    "dogruMu": false,
+    "aciklama": "Amenerrasulü, Bakara suresinin son iki ayetidir (285-286. ayetler).",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Teravih namazı sadece Ramazan ayında yatsı namazından sonra kılınır.",
+    "dogruMu": true,
+    "aciklama": "Teravih namazı Ramazan gecelerine özel sünnet-i müekkededir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hicret sırasında Peygamber Efendimizin (s.a.v.) yol arkadaşı Hz. Ömer'dir (r.a.).",
+    "dogruMu": false,
+    "aciklama": "Hicret yolculuğunda Peygamber Efendimize Hz. Ebubekir (r.a.) eşlik etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Sabır, sadece başa gelen musibetlere katlanmak değil, ibadetlerde sebat etmek ve günahtan uzak durmaktır.",
+    "dogruMu": true,
+    "aciklama": "İslam alimleri sabrı taatte sabır, musibete sabır ve masiyetten sakınmada sabır olarak üçe ayırır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "İnsanların yanında gizli kalması gereken bir sırrı başkalarına anlatmak emanete riayet sayılır.",
+    "dogruMu": false,
+    "aciklama": "Sır tutmak emanete riayettir; sırrı ifşa etmek ise emanete hıyanet olarak görülür.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Tilavet secdesi secde ayeti okunduğunda veya dinlendiğinde yapılır.",
+    "dogruMu": true,
+    "aciklama": "Hanefî mezhebine göre secde ayetini okuyan veya dinleyen kimsenin tilavet secdesi yapması vaciptir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mescid-i Harâm, Mescid-i Nebevî ve Mescid-i Aksâ İslam'da üç kutsal mescit olarak bilinir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte ibadet ve ziyaret amacıyla özellikle yolculuk yapılabilecek üç mescit olarak zikredilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) insanlara daima zor olanı seçmelerini söylerdi.",
+    "dogruMu": false,
+    "aciklama": "Hz. Âişe'nin bildirdiğine göre Efendimiz iki şey arasında serbest bırakıldığında günah olmamak şartıyla daima kolay olanı seçerdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Ezan okunduktan sonra \"Allâhümme Rabbe hâzihi’d-da’veti’t-tâmme...\" duasını okumak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî’de geçen hadise göre ezan duasını okuyan kimse Peygamberimizin şefaatine nail olur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hanefî, Şâfiî, Mâlikî ve Hanbelî İslam'ın dört büyük fıkıh mezhebidir.",
+    "dogruMu": true,
+    "aciklama": "İbadet ve muamelat konularında Kur'an ve sünneti esas alarak içtihat eden dört hak mezheptir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Büyüklerimize hürmet, küçüklerimize şefkat göstermek Peygamber Efendimizin (s.a.v.) sünnetidir.",
+    "dogruMu": true,
+    "aciklama": "Toplumda sevgi ve saygı bağını koruyan temel peygamberî ölçülerdendir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Cemaatle kılınan namaz tek başına kılınan namazdan 27 derece daha faziletlidir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de geçen sahih hadisle bu fazilet müjdelenmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Oruç sadece mideye giren yiyeceklerden değil, kötü söz ve davranışlardan da uzak durmayı gerektirir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerife göre yalanı ve kötü işi bırakmayanın aç kalmasına Allah'ın ihtiyacı yoktur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mescit ve camilere sağ ayakla girip dua etmek, çıkarken sol ayakla çıkmak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Lavaboya ise sol ayakla girip sağ ayakla çıkmak edeptendir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kur’an’da adı geçen tek kadın Hz. Meryem’dir.",
+    "dogruMu": true,
+    "aciklama": "Hz. İsa’nın annesi Hz. Meryem, Kur’an-ı Kerim’de ismi açıkça zikredilen tek kadındır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Regaip, Miraç ve Berat kandilleri Üç Aylar içerisinde yer alır.",
+    "dogruMu": true,
+    "aciklama": "Regaip ve Miraç Recep ayında, Berat Şaban ayında, Kadir Gecesi ise Ramazan ayındadır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "İhlas suresi Allah’ın birliğini (tevhidi) anlatır ve Kur’an’ın üçte birine denk tutulur.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şeriflerde İhlas suresinin tevhidi özlü biçimde anlatması sebebiyle büyük fazileti bildirilmiştir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kişinin kendi el emeğiyle kazandığı rızık en temiz ve en hayırlı kazançtır.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte 'Hiç kimse kendi elinin emeğinden daha hayırlı bir yemek yememiştir' buyrulmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Namazda Fâtiha'dan sonra zamm-ı sure okumak sadece öğle ve ikindi namazlarında yapılır.",
+    "dogruMu": false,
+    "aciklama": "Beş vakit namazın farzlarının ilk iki rekatında ve sünnet/nafilelerin her rekatında Fâtiha'dan sonra zamm-ı sure okunur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de 'İnsan için çalıştığından başkası yoktur' buyrulur.",
+    "dogruMu": true,
+    "aciklama": "Necm suresi 39. ayet emeğin ve gayretin değerini vurgular.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Aşure günü Zilhicce ayının 10. günüdür.",
+    "dogruMu": false,
+    "aciklama": "Aşure günü Muharrem ayının 10. günüdür; Zilhicce’nin 10. günü ise Kurban Bayramı’nın ilk günüdür.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Yatmadan önce Ayetel Kürsi, İhlas, Felak ve Nas surelerini okumak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz yatmadan önce bu sureleri okuyup ellerine üfleyerek vücuduna sürerdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Her duyduğu haberi araştırmadan başkalarına iletmek kişiye yalan olarak yeter.",
+    "dogruMu": true,
+    "aciklama": "Müslim'de geçen bu hadis, özellikle günümüzde bilgi ve haber teyidinin önemini gösterir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "İslam tarihinde ilk ezanı Hz. Ali (r.a.) okumuştur.",
+    "dogruMu": false,
+    "aciklama": "İslam tarihinin ilk müezzini Bilâl-i Habeşî'dir (r.a.).",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Sabah namazından sonra güneş doğuncaya kadar zikir ve tefekkürle meşgul olmak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Ardından iki rekat işrak namazı kılmanın büyük fazileti bildirilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Cenaze namazında rükû ve secde yapılmaz.",
+    "dogruMu": true,
+    "aciklama": "Cenaze namazı ayakta dört tekbir alınarak kılınan bir dua namazıdır; rükû ve secde yoktur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de toplam 30 cüz bulunur.",
+    "dogruMu": true,
+    "aciklama": "Kur'an-ı Kerim her biri yaklaşık 20 sayfadan oluşan 30 cüze ayrılmıştır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim Hz. Ömer (r.a.) döneminde çoğaltılarak şehirlere gönderilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'in çoğaltılıp önemli merkezlere gönderilmesi Hz. Osman (r.a.) döneminde yapılmıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Neml Suresi'nde iki kez besmele geçmektedir.",
+    "dogruMu": true,
+    "aciklama": "Neml Suresi'nin başında ve 30. ayetinde Hz. Süleyman'ın mektubu içinde besmele yer alır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Tevazu (alçakgönüllülük) insanı küçültmez, bilakis Allah katında yüceltir.",
+    "dogruMu": true,
+    "aciklama": "Müslim'de geçen hadiste 'Allah için tevazu göstereni Allah mutlaka yüceltir' buyrulmuştur.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "İslam’da işlenen bir kötülüğün ardından hemen iyilik yapmak o kötülüğü siler.",
+    "dogruMu": true,
+    "aciklama": "Hûd suresi 114. ayette \"Şüphesiz iyilikler kötülükleri giderir\" buyrulmaktadır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hicret 622 yılında Mekke'den Medine'ye yapılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hicret 622 yılında gerçekleşmiş ve Hicri takvimin başlangıcı kabul edilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Fıtır sadakası (Fitre) bayram namazından önce verilmelidir.",
+    "dogruMu": true,
+    "aciklama": "Ramazan içinde de verilebilir; en geç bayram namazından önce ihtiyaç sahiplerine ulaştırılması gerekir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hicri takvim Hz. Ömer (r.a.) döneminde başlatılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hicri takvim Hz. Ömer döneminde, 622 Hicret yılı başlangıç alınarak düzenlenmiştir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "İstişare, önemli bir karardan önce konunun ehli kimselere danışmaktır.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz de önemli meselelerde ashabıyla istişare ederdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim Hz. Ebû Bekir (r.a.) döneminde iki kapak arasında Mushaf haline getirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Ebû Bekir döneminde Zeyd b. Sâbit başkanlığındaki heyet Kur'an'ı bir araya getirmiş, Hz. Osman döneminde çoğaltılmıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Peygamberlerin ortak sıfatlarından 'Sıdk' doğru sözlü olmak demektir.",
+    "dogruMu": true,
+    "aciklama": "Sıdk (doğruluk), Emanet (güvenilirlik), İsmet (günahtan korunmuşluk), Fetanet (üstün akıl) ve Tebliğ peygamberlerin sıfatlarıdır.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) Bedir Savaşı'ndan sonra esirlere kötü muamele yapılmasını emretmiştir.",
+    "dogruMu": false,
+    "aciklama": "Bilakis esirlere iyi davranılmasını, yedirilen yemeklerin en iyisinin verilmesini emretmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de 'İhlâs' suresi 'Kul hüvallâhü ehad' diye başlar.",
+    "dogruMu": true,
+    "aciklama": "Anlamı 'De ki: O Allah birdir' şeklindedir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hac ibadeti ömründe bir kez, maddi gücü ve sağlığı yerinde olan her Müslümana farzdır.",
+    "dogruMu": true,
+    "aciklama": "Hac, gücü yeten kimseler için ömürde bir defa farz kılınmıştır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "İhramlıyken koku sürünmek ve tıraş olmak yasaktır.",
+    "dogruMu": true,
+    "aciklama": "Hac veya umre niyetiyle ihrama giren kişi ihram yasaklarına riayet etmelidir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kibir (büyüklenmek) ve insanları küçümsemek İslam ahlakında övülen bir özelliktir.",
+    "dogruMu": false,
+    "aciklama": "Kalbinde zerre kadar kibir bulunanın cennete giremeyeceği hadislerde bildirilmiştir; tevazu övülmüştür.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Hz. Yusuf (a.s.) kardeşleri tarafından kuyuya bırakıldıktan sonra Mısır’da aziz (vezir) olmuştur.",
+    "dogruMu": true,
+    "aciklama": "Yusuf suresinde sabır ve iffetinin ardından Allah’ın kendisine Mısır’da imkân verdiği anlatılır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) bir meselede karar verirken kimseye danışmazdı.",
+    "dogruMu": false,
+    "aciklama": "Âl-i İmrân 159. ayet gereği Efendimiz önemli kararlarda ashabıyla istişare ederdi.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Ashab-ı Kehf kıssası Yusuf suresinde anlatılır.",
+    "dogruMu": false,
+    "aciklama": "Ashab-ı Kehf (Mağara Arkadaşları) kıssası Kehf suresinde anlatılır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Bir kimse hastayı ziyaret ettiğinde veya halini sorduğunda onun için şifa duası etmesi sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamberimiz hastaya \"Lâ be’se tahûrun inşâallah\" diyerek moral ve şifa duası ederdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Veda Hutbesi'nde kadınların haklarının gözetilmesi ve emanet olarak görülmesi özellikle vurgulanmıştır.",
+    "dogruMu": true,
+    "aciklama": "'Kadınlar size Allah'ın emanetidir, onlara iyi davranın' tavsiyesi yer alır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Vitir namazı sabah namazından sonra kılınır.",
+    "dogruMu": false,
+    "aciklama": "Vitir namazı yatsı namazının farzı ve son sünneti kılındıktan sonra kılınır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Yemeğe besmele ile başlamak ve sağ elle yemek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamberimiz çocuğa \"Bismillah de, sağ elinle ve önünden ye\" tavsiyesinde bulunmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Tırnak kesmek, temiz giyinmek ve kişisel bakıma özen göstermek fıtrat sünnetlerindendir.",
+    "dogruMu": true,
+    "aciklama": "İslam temizliği ve tertibi ibadetin bir parçası olarak görür.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kıble başlangıçtan beri Kâbe olmuştur, hiç değişmemiştir.",
+    "dogruMu": false,
+    "aciklama": "Müslümanlar Medine’nin ilk 16-17 ayında Mescid-i Aksâ’ya yönelerek namaz kılmış, sonra kıble Kâbe’ye çevrilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de sadece 10 sure vardır.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim toplam 114 sureden oluşmaktadır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hicri takvim ayın Dünya etrafındaki hareketine (kamerî) göre düzenlenmiştir.",
+    "dogruMu": true,
+    "aciklama": "Bu nedenle Hicri aylar Miladi takvime göre her yıl yaklaşık 10-11 gün önce gelir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Ağaç dikmek ve faydasından insanların veya kuşların yararlanması sadaka hükmündedir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerife göre bir Müslümanın diktiği ağaçtan yenen her şey onun için sadakadır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Duâ ederken yalnızca kendimiz için değil, anne babamız ve tüm müminler için de dua etmek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "İbrâhîm suresi 41. ayetteki 'Rabbenağfirlî ve li-vâlideyye ve lil-mü'minîn' duası bunun en güzel örneğidir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Mevlid Kandili Peygamber Efendimizin (s.a.v.) dünyaya teşriflerini anma gecesidir.",
+    "dogruMu": true,
+    "aciklama": "Rebiülevvel ayının 12. gecesi Mevlid Kandili olarak idrak edilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Bir Müslümanın diğerinin ayıbını örtmesi Allah'ın da dünya ve ahirette onun ayıbını örtmesine vesiledir.",
+    "dogruMu": true,
+    "aciklama": "Müslim'de geçen hadis-i şerifte bu müjde açıkça verilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Veda Hutbesi'nde kan davaları ve faiz kesin olarak kaldırılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Cahiliye döneminden kalma tüm kan davaları ve faiz uygulamaları yasaklanmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Oruç tutarken sahura kalkmak sünnet ve bereket vesilesidir.",
+    "dogruMu": true,
+    "aciklama": "'Sahura kalkın, çünkü sahurda bereket vardır' hadisi Müslim ve Buhârî'de yer alır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Faydalı bir ağaç dikmek ve çevreye su bırakmak sadaka-i câriye hükmündedir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte bir Müslümanın diktiği ağaçtan insan veya hayvan yararlandıkça kendisine sadaka yazılacağı bildirilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Mekke'den Medine'ye hicret 622 yılında gerçekleşmiştir.",
+    "dogruMu": true,
+    "aciklama": "622 yılındaki hicret olayı daha sonra Hz. Ömer döneminde Hicri takvimin başlangıcı kabul edilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Cuma günü Kehf suresini okumak sünnette tavsiye edilen güzel amellerdendir.",
+    "dogruMu": true,
+    "aciklama": "Cuma günü Kehf suresini okuyan kimsenin iki cuma arasının nurlanacağı rivayet edilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimizin (s.a.v.) babasının adı Abdullah, annesinin adı Âmine'dir.",
+    "dogruMu": true,
+    "aciklama": "Babası Abdullah henüz o doğmadan önce vefat etmiş, annesi Âmine ise o 6 yaşındayken vefat etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Cenaze namazında rükû ve secde vardır.",
+    "dogruMu": false,
+    "aciklama": "Cenaze namazı ayakta 4 tekbirle kılınan bir dua namazıdır; rükû ve secdesi yoktur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Uhud Savaşı'nda okçuların yerlerini terk etmesi savaşın seyrini olumsuz etkilemiştir.",
+    "dogruMu": true,
+    "aciklama": "Ayneyn tepesindeki okçuların Peygamberimizin talimatına rağmen yerlerinden ayrılması üzerine müşrik süvarileri arkadan saldırmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) Medine'ye hicret etmeden önce Mekke'de 13 yıl tebliğ yapmıştır.",
+    "dogruMu": true,
+    "aciklama": "610-622 yılları arası Mekke dönemi, 622-632 yılları arası Medine dönemidir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam'da zekât nisabı altın için 80,18 gramdır.",
+    "dogruMu": true,
+    "aciklama": "Diyanet Din İşleri Yüksek Kurulu'na göre altının nisap miktarı 20 miskal yani 80,18 gramdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Bayram namazları yılda iki kez cemaatle kılınan vacip namazlardır (Hanefi mezhebine göre).",
+    "dogruMu": true,
+    "aciklama": "Ramazan ve Kurban Bayramı namazları 2 rekattır ve cemaatle kılınır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Abdestli iken uyumanın abdesti bozmadığı her durumda geçerlidir.",
+    "dogruMu": false,
+    "aciklama": "Yatarak veya bir yere yaslanarak derin şekilde uyumak abdesti bozar.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Yusuf (a.s.) rüya tabiri ilmiyle bilinen ve Mısır'da hazineden sorumlu yönetici olan peygamberdir.",
+    "dogruMu": true,
+    "aciklama": "Kralın rüyasını doğru yorumlayarak Mısır'ı yedi yıllık kıtlıktan kurtarmıştır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Hz. İbrahim’in (a.s.) oğullarının isimleri İsmail ve İshak’tır.",
+    "dogruMu": true,
+    "aciklama": "Kur'an-ı Kerim'de Hz. İbrahim'in iki oğlu Hz. İsmail ve Hz. İshak olarak zikredilir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Hz. Süleyman (a.s.) rüzgarlara ve kuşlara hükmetme nimetine sahip değildi.",
+    "dogruMu": false,
+    "aciklama": "Allah Teâlâ Hz. Süleyman'a rüzgarı, cinleri ve kuşların dilini anlama nimetini lütfetmiştir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Zekât nisabı altında 80,18 gram (20 miskal) olarak hesaplanır.",
+    "dogruMu": true,
+    "aciklama": "Borçları ve temel ihtiyaçları dışında 80,18 gram altın veya değerinde mala sahip olanlar zekâtla yükümlüdür.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Seferi (yolcu) olan kişi 2 rekatlık sabah namazını 1 rekata düşürür.",
+    "dogruMu": false,
+    "aciklama": "Seferilikte sadece 4 rekatlık farz namazlar (öğle, ikindi, yatsı) 2 rekat kılınır; sabah ve akşam namazları kısaltılmaz.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mekke'den Medine'ye göç eden Müslümanlara Ensar denir.",
+    "dogruMu": false,
+    "aciklama": "Göç edenlere Muhacir, onları Medine'de karşılayıp kucak açanlara ise Ensar denir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Bir kimsenin kendi hatasını kabul edip özür dilemesi İslam ahlakında erdemdir.",
+    "dogruMu": true,
+    "aciklama": "Hatada ısrar etmemek, tövbe ve helallik dilemek olgun mümin tavrıdır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Hz. Nuh’un (a.s.) kavmi 50 yıl davetle yetinmiştir.",
+    "dogruMu": false,
+    "aciklama": "Ankebût suresi 14. ayette Hz. Nuh’un kavmi arasında 950 yıl kaldığı bildirilir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Kudüs, Hz. Ömer (r.a.) döneminde fethedilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Ömer bizzat Kudüs'e giderek şehri barış ve emanname ile teslim almıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Medine'ye hicret edildiğinde temeli takva üzerine atılan ilk mescit Kuba Mescidi'dir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz Medine'ye varmadan hemen önce Kuba'da ilk mescidi inşa etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Mekke'nin fethi 630 yılında kan dökülmeden barış ve genel af ile gerçekleşmiştir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz Mekke'ye girdiğinde genel af ilan ederek büyük bir merhamet örneği göstermiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Suyu oturarak ve üç yudumda besmele ile içmek sünnete uygundur.",
+    "dogruMu": true,
+    "aciklama": "Suyu bardağın içine nefes vermeden, oturarak ve şükrederek içmek peygamberî bir adaptır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Yasin suresi hadislerde 'Kur'an'ın kalbi' olarak nitelendirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Tirmizî'de geçen rivayette Yasin suresi Kur'an'ın kalbi olarak anılır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı geçen tek kadın Hz. Meryem'dir.",
+    "dogruMu": true,
+    "aciklama": "Kur'an'da başka kadınlardan söz edilse de ismi açıkça geçen tek kadın Hz. Meryem'dir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de 'İki nur sahibi' anlamına gelen 'Zinnûreyn' lakabı Hz. Ali'ye verilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Zinnûreyn lakabı Peygamber Efendimizin iki kızıyla (Hz. Rukıyye ve Hz. Ümmü Gülsüm) evlenen Hz. Osman'a (r.a.) verilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Bakara suresinin ilk beş ayeti takva sahiplerinin özelliklerini anlatır.",
+    "dogruMu": true,
+    "aciklama": "Gayba iman etmek, namazı dosdoğru kılmak ve infak etmek bu özellikler arasındadır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Sehiv secdesi namazın sonunda selam verdikten sonra değil, selamdan önce veya bir tarafa selam verdikten sonra yapılır.",
+    "dogruMu": true,
+    "aciklama": "Hanefi mezhebine göre son oturuşta Ettehiyyâtü okunduktan sonra sağa selam verilip iki kez secdeye gidilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Müslümanların birbiriyle 3 günden fazla küs kalması dinen hoş görülmemiştir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte \"En hayırlınız ilk selam verendir\" buyrularak barışma teşvik edilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Abdestin farzları Kur’an’da Mâide suresinin 6. ayetinde bildirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Yüzü yıkamak, elleri dirseklerle yıkamak, başı meshetmek ve ayakları yıkamak Kur’an ile sabittir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Dinimizde anne ve babanın hayatta olan dostlarına vefa göstermek de anne babaya iyilikten sayılır.",
+    "dogruMu": true,
+    "aciklama": "Müslim'de geçen hadise göre kişi anne babasının vefatından sonra onların dostlarını ziyaret edip hatırlarını sorarak iyiliğini sürdürebilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) ev işlerinde ailesine yardım etmezdi.",
+    "dogruMu": false,
+    "aciklama": "Hz. Âişe'nin bildirdiğine göre Efendimiz ev işlerinde ailesine yardım eder, söküğünü kendi dikerdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Cuma günü, haftanın en faziletli ve mübarek günü olarak kabul edilir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte güneşin üzerine doğduğu en hayırlı günün Cuma günü olduğu bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kadir Gecesi Kur'an'da bin aydan daha hayırlı olarak bildirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Kadir suresinde Kadir Gecesi’nin bin aydan daha hayırlı olduğu açıkça ifade edilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Tilavet secdesi, Kur'an'daki 14 secde ayetinden biri okunduğunda veya dinlendiğinde yapılır.",
+    "dogruMu": true,
+    "aciklama": "Secde ayetini okuyan veya dinleyen kişinin bir kez tilavet secdesi yapması vaciptir (Hanefi mezhebine göre).",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı geçen tek peygamber Hz. Muhammed'dir (s.a.v.).",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'de 25 peygamberin adı açıkça zikredilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı en çok geçen peygamber Hz. Musa'dır (a.s.).",
+    "dogruMu": true,
+    "aciklama": "Kur'an-ı Kerim'de kıssası ve ismi en sık zikredilen peygamber Hz. Musa'dır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Yemekten sonra 'Elhamdülillâhillezî et'amenâ ve sekânâ ve cealenâ müslimîn' duası okunabilir.",
+    "dogruMu": true,
+    "aciklama": "Ebû Dâvûd ve Tirmizî'de geçen bu dua bizi yediren, içiren ve Müslüman kılan Allah'a hamdetmeyi öğretir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Ayetel Kürsi, Bakara suresinin 255. ayetidir.",
+    "dogruMu": true,
+    "aciklama": "Allah'ın yüceliğini ve kudretini anlatan Ayetel Kürsi Bakara suresinin 255. ayetidir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hastayı ziyaret etmek ve şifa duası okumak Müslümanın kardeşine karşı görevlerindendir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerife göre hastayı ziyaret eden kimse dönünceye kadar cennet bahçelerindedir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hz. Ebubekir (r.a.)'in lakabı 'es-Sıddîk'tır.",
+    "dogruMu": true,
+    "aciklama": "Miraç hadisesini duyduğunda hiç tereddüt etmeden 'O söylüyorsa doğrudur' dediği için Sıddîk lakabını almıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İbn Sînâ tıp alanında 'el-Kânûn fi't-Tıb' adlı eseri yazmıştır.",
+    "dogruMu": true,
+    "aciklama": "Bu eser yüzyıllarca hem İslam dünyasında hem Avrupa'da temel tıp ders kitabı olarak okutulmuştur.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Hz. Ebû Bekir (r.a.) döneminde Kur’an-ı Kerim ilk kez iki kapak arasında toplandı.",
+    "dogruMu": true,
+    "aciklama": "Yemâme Savaşı’ndan sonra hafızların şehit olması üzerine mushaf haline getirildi.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı geçen 'Tâhâ' suresi Hz. Ömer'in İslam'ı kabul etmesine vesile olmuştur.",
+    "dogruMu": true,
+    "aciklama": "Kız kardeşi Fâtıma'nın evinde Tâhâ suresinin ilk ayetlerini okuyan Hz. Ömer derinden etkilenip iman etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de toplam 114 surenin tamamı Medine'de inmiştir.",
+    "dogruMu": false,
+    "aciklama": "Surelerin yaklaşık üçte ikisi (86 sure) Mekke'de, geri kalanı (28 sure) Medine'de inmiştir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Mescid-i Aksâ, Medine’deki Peygamber Mescidi’nin adıdır.",
+    "dogruMu": false,
+    "aciklama": "Medine’deki mescit Mescid-i Nebevî’dir; Mescid-i Aksâ ise Kudüs’tedir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Ramazan Bayramı’nın birinci günü nafile oruç tutmak sünnettir.",
+    "dogruMu": false,
+    "aciklama": "Ramazan Bayramı’nın 1. günü ile Kurban Bayramı’nın 4 gününde oruç tutmak yasaktır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Yunus Emre'nin mezarı Mekke'dedir.",
+    "dogruMu": false,
+    "aciklama": "Yunus Emre Anadolu mutasavvıfıdır; türbesi Eskişehir Mihalıççık (Sarıöy) başta olmak üzere Anadolu'da anılır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Felak ve Nas sureleri Kur'an-ı Kerim'in ilk iki suresidir.",
+    "dogruMu": false,
+    "aciklama": "Felak ve Nas sureleri Kur'an-ı Kerim'in son iki suresidir (113 ve 114. sureler).",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kevser suresi Kur’an’ın en uzun suresidir.",
+    "dogruMu": false,
+    "aciklama": "Kevser suresi 3 ayetiyle Kur’an-ı Kerim’in en kısa suresidir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kur’an-ı Kerim’de 30 cüz bulunur.",
+    "dogruMu": true,
+    "aciklama": "Her biri yaklaşık 20 sayfadan oluşan 30 cüz, Kur’an-ı Kerim’i okumayı ve ezberlemeyi kolaylaştırır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hz. İsa (a.s.)'ya Tevrat adlı ilahi kitap indirilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Hz. İsa'ya İncil, Hz. Musa'ya Tevrat, Hz. Davud'a Zebur, Hz. Muhammed'e Kur'an-ı Kerim indirilmiştir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Güzel bir şey görüldüğünde nazar değmemesi ve Allah'ın kudretini anmak için 'Mâşâallah' denir.",
+    "dogruMu": true,
+    "aciklama": "Kehf suresi 39. ayette 'Mâşâallâh, lâ kuvvete illâ billâh' denilmesi tavsiye edilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Mescid-i Nebevî'de ezan okunduğunda herkesin işini bırakıp sükûnetle dinlemesi edeptendir.",
+    "dogruMu": true,
+    "aciklama": "Ezanı dinlemek ve tekrar etmek müminin namaza olan saygısını gösterir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Safa ile Merve tepeleri arasında 7 kez gidip gelmeye tavaf denir.",
+    "dogruMu": false,
+    "aciklama": "Safa ile Merve arasında gidip gelmeye sa'y denir; Kâbe etrafında dönmeye tavaf denir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kadir Gecesi yalnızca Şaban ayının 15. gecesidir.",
+    "dogruMu": false,
+    "aciklama": "Şaban'ın 15. gecesi Berat Gecesi'dir; Kadir Gecesi Ramazan ayının son on gününde aranır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Bir kimsenin kusurunu araştırmak (tecessüs) Kur'an'da yasaklanmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hucurât suresi 12. ayette 'Birbirinizin kusurunu araştırmayın' buyrulmuştur.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "İslam’ın ilk müezzini Hz. Ömer’dir (r.a.).",
+    "dogruMu": false,
+    "aciklama": "İslam’ın ilk müezzini Bilâl-i Habeşî (r.a.) hazretleridir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Komşulara yemek kokusu gittiğinde veya özel bir yemek piştiğinde onlara da bir tabak ikram etmek güzel bir sünnettir.",
+    "dogruMu": true,
+    "aciklama": "'Çorba pişirdiğinde suyunu biraz fazla koy ve komşularını gözet' hadisi dayanışmayı teşvik eder.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Abdestin farzları Kur'an-ı Kerim'de Mâide Suresi'nde belirtilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Mâide Suresi 6. ayette yüz, kollar, başın meshi ve ayaklar olmak üzere abdestin dört farzı bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Bilâl-i Habeşî (r.a.) İslam tarihinin ilk müezzinidir.",
+    "dogruMu": true,
+    "aciklama": "Mescid-i Nebevî'de ve Mekke'nin fethinde Kâbe'nin üzerinde ilk ezanı okumuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Hz. İbrahim (a.s.)'in babası veya amcası olarak geçen Âzer put yapıp satardı.",
+    "dogruMu": true,
+    "aciklama": "Hz. İbrahim onu tevhide ve putlara tapmayı bırakmaya davet etmiştir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Kader, Allah'ın ezeli ilmiyle her şeyi bilip takdir etmesi; kaza ise vakti geldiğinde gerçekleşmesidir.",
+    "dogruMu": true,
+    "aciklama": "İslam inancında kaza ve kader imanın altı esasından biridir.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Kurban Bayramı'nda kesilen kurbanlık hayvanın sağlıklı, kusursuz ve belirli yaş sınırını doldurmuş olması gerekir.",
+    "dogruMu": true,
+    "aciklama": "Koyun ve keçi 1 yaşını (koyun 6 ayı doldurup 1 yaşındakiler gibi gösterişliyse caizdir), sığır 2 yaşını, deve 5 yaşını doldurmuş olmalıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hicri takvimin başlangıcı Peygamber Efendimizin Mekke’den Medine’ye hicretidir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Ömer (r.a.) döneminde 622 yılındaki Hicret esas alınarak Hicri takvim başlatılmıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Hira Mağarası Medine şehrinin sınırları içindedir.",
+    "dogruMu": false,
+    "aciklama": "Hira Mağarası Mekke şehrindeki Nûr Dağı’nda bulunmaktadır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Allah'ın 99 güzel ismine 'Esmâ-i Hüsnâ' denir.",
+    "dogruMu": true,
+    "aciklama": "A'râf suresi 180. ayette 'En güzel isimler Allah'ındır, O'na o güzel isimlerle dua edin' buyrulur.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "İstihare namazı sadece evlilik için kılınır.",
+    "dogruMu": false,
+    "aciklama": "İstihare, hakkında kesin bilgi bulunmayan her türlü önemli ve hayırlı kararda Allah'tan hayırlısını istemek için kılınabilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "İslam'ın ilk halifesi Hz. Ömer'dir (r.a.).",
+    "dogruMu": false,
+    "aciklama": "İlk halife Hz. Ebubekir (r.a.), ikinci halife Hz. Ömer'dir (r.a.).",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Bir iş bittiğinde veya bir nimet elde edildiğinde 'Elhamdülillâh' demek şükrün ifadesidir.",
+    "dogruMu": true,
+    "aciklama": "Hamd, bütün övgülerin ve şükürlerin yalnızca Allah'a ait olduğunu ikrar etmektir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hicri takvimde ilk ay Muharrem ayıdır.",
+    "dogruMu": true,
+    "aciklama": "Hicri yılbaşı 1 Muharrem'dir ve 10 Muharrem ise Aşure günüdür.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Peygamber Efendimize salavat getirmek sadece namazın içinde yapılır.",
+    "dogruMu": false,
+    "aciklama": "Ahzâb suresi 56. ayet gereği müminler her zaman, özellikle Cuma günleri bolca salavat getirirler.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Üç aylar Recep, Şaban ve Şevval aylarıdır.",
+    "dogruMu": false,
+    "aciklama": "Mübarek Üç Aylar sırasıyla Recep, Şaban ve Ramazan aylarıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "İslam’ın beş şartı içinde kelime-i şehadet yer almaz.",
+    "dogruMu": false,
+    "aciklama": "Kelime-i şehadet getirmek, namaz kılmak, oruç tutmak, zekât vermek ve hacca gitmek İslam’ın beş şartıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kurban keserken kurbanlık hayvana eziyet etmemek ve bıçağı önceden hazırlamak gerekir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerifte kesimde merhametli davranmak ve hayvana acı çektirmemek emredilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) 40 yaşında peygamberlik görevini almıştır.",
+    "dogruMu": true,
+    "aciklama": "610 yılı Ramazan ayında Hira Mağarası’nda ilk vahiy geldiğinde 40 yaşındaydı.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) çocuklara da büyükler gibi selam verirdi.",
+    "dogruMu": true,
+    "aciklama": "Enes b. Mâlik'in rivayetine göre Efendimiz çocukların yanından geçerken tebessümle selam verirdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Uhud Savaşı Müslümanların kesin galibiyetiyle sonuçlanmıştır.",
+    "dogruMu": false,
+    "aciklama": "Uhud Savaşı'nda okçuların yerini terk etmesi sebebiyle Müslümanlar ağır kayıplar vermiş ve Hz. Hamza şehit olmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Yağmur yağarken 'Allâhümme sayyiben nâfiâ' (Allah'ım faydalı yağmur ver) diye dua etmek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Yağmur yağdığı vakit duaların kabul olduğu mübarek anlardandır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "İslam'da komşuluk hakkı sadece Müslüman komşular için geçerlidir.",
+    "dogruMu": false,
+    "aciklama": "Din, dil ve inanç farkı gözetmeksizin her komşunun hakkı vardır ve onlara iyilik etmek İslam ahlakındandır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "İlim öğrenmek için yola çıkan kimseye Allah'ın cennet yolunu kolaylaştıracağı müjdelenmiştir.",
+    "dogruMu": true,
+    "aciklama": "Sahîh-i Müslim'de geçen hadis-i şerifte bu müjde yer almaktadır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Ezan okunurken ezanı dinleyip müezzinin söylediği cümleleri içinden tekrarlamak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "'Hayye ale's-salâh' ve 'Hayye ale'l-felâh' kısımlarında ise 'Lâ havle velâ kuvvete illâ billâh' denir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Yemekten önce ve sonra elleri yıkamak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz yemeğin bereketinin yemekten önce ve sonra elleri yıkamakta olduğunu bildirmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) hiç kimseye beddua etmemeyi, aksine hidayet dilemeyi tercih ederdi.",
+    "dogruMu": true,
+    "aciklama": "Taif'te taşlandığında bile 'Rabbim, kavmime hidayet ver, onlar bilmiyorlar' diye dua etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Hz. Eyyûb (a.s.) sabrın timsali olarak bilinen peygamberdir.",
+    "dogruMu": true,
+    "aciklama": "Ağır hastalıklara ve kayıplara rağmen şükrünü hiç bozmamıştır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Yemekten sonra 'Elhamdülillâh' diyerek şükretmek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz yemek sonrasında Allah'a hamdetmeyi tavsiye etmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Müslümanlar ilk kıble olarak Kudüs'teki Mescid-i Aksâ'ya yönelerek namaz kılardı.",
+    "dogruMu": true,
+    "aciklama": "Hicretten yaklaşık 16-17 ay sonra kıble Kâbe'ye çevrilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an'da adı en çok geçen peygamber Hz. İsa'dır.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'de adı en çok zikredilen peygamber Hz. Mûsâ'dır (136 kez).",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hz. Yunus (a.s.) büyük bir balığın karnında Allah'ı tesbih ederek kurtulmuştur.",
+    "dogruMu": true,
+    "aciklama": "Enbiyâ suresi 87. ayetteki duasıyla Allah onu selamete çıkarmıştır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "İftira atmak, suizan beslemek ve alay etmek Kur'an'da kesinlikle yasaklanmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hucurât suresinde müminlerin birbirleriyle alay etmemeleri ve kötü zandan kaçınmaları emredilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "İlk vahiy Sevr Mağarası'nda gelmiştir.",
+    "dogruMu": false,
+    "aciklama": "İlk vahiy Hira Mağarası'nda gelmiştir; Sevr Mağarası hicret sırasında sığınılan mağaradır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Sabah ve yatsı namazlarını cemaatle kılmanın fazileti hadislerde özellikle övülmüştür.",
+    "dogruMu": true,
+    "aciklama": "Yatsıyı cemaatle kılanın gecenin yarısını, sabahı da cemaatle kılanın gecenin tamamını ibadetle geçirmiş gibi olacağı bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Sabah namazı yolculuk sırasında öğle namazı ile birleştirilerek (cem edilerek) kılınabilir.",
+    "dogruMu": false,
+    "aciklama": "Din İşleri Yüksek Kurulu'nun belirttiği üzere sabah namazı hiçbir namazla birleştirilemez.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'in ilk suresi Fâtiha, son suresi Nâs'tır.",
+    "dogruMu": true,
+    "aciklama": "Mushaf tertibi Fâtiha ile başlar, Nâs suresi ile tamamlanır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Dinimizde sadece erkekler ilim öğrenmekle yükümlüdür.",
+    "dogruMu": false,
+    "aciklama": "İlim öğrenmek kadın ve erkek her Müslümana farzdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Oruçlu iken unutarak yemek ve içmek orucu bozmaz.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerife göre oruçlu olduğunu unutup yiyen veya içen kişi hatırladığı an ağzını temizleyip orucuna devam eder.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kadir Gecesi Ramazan ayının dışındaki aylarda da olabilir.",
+    "dogruMu": false,
+    "aciklama": "Kadir Gecesi Ramazan ayının içinde, özellikle son on gündeki tek gecelerde aranır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kurban edilecek hayvanın kurbana engel büyük bir kusurunun bulunmaması gerekir.",
+    "dogruMu": true,
+    "aciklama": "Kurbanlık hayvanın sağlıklı, azaları tam ve besili olması gerekir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Namazda rükûya giderken 'Sübhâne Rabbiye'l-azîm' denir.",
+    "dogruMu": true,
+    "aciklama": "Rükûda üç kez 'Sübhâne Rabbiye'l-azîm', secdede ise üç kez 'Sübhâne Rabbiye'l-a'lâ' demek sünnettir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Namaz kılarken dünya işleriyle meşgul olmak veya sağa sola aşırı bakmak namazın huşûsunu bozar.",
+    "dogruMu": true,
+    "aciklama": "Namazda secde yerine bakmak ve kalbi Allah'a yöneltmek esastır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Nuh (a.s.)'un gemisi Kur'an'da bildirildiğine göre Cûdî dağına oturmuştur.",
+    "dogruMu": true,
+    "aciklama": "Hûd suresi 44. ayette geminin Cûdî üzerine oturduğu açıkça belirtilir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "İnfak yalnızca zekât vermekten ibarettir.",
+    "dogruMu": false,
+    "aciklama": "İnfak, Allah rızası için yapılan her türlü maddi ve manevi harcamayı, ikramı ve sadakayı kapsar.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Dünya hayatı sadece çalışmadan beklemekle değil, sebeplere sarılıp Allah'a tevekkül etmekle yaşanır.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz 'Önce deveni bağla, sonra Allah'a tevekkül et' buyurmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kelime-i Tevhid 'Lâ ilâhe illallâh Muhammedün Resûlullah'tır.",
+    "dogruMu": true,
+    "aciklama": "Allah'tan başka ilah olmadığını ve Hz. Muhammed'in O'nun elçisi olduğunu ifade eder.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Anne ve babaya 'Öf!' bile dememek Kur'an-ı Kerim'in açık bir emridir.",
+    "dogruMu": true,
+    "aciklama": "İsrâ suresi 23. ayette anne babaya iyilik ve güzel söz emredilmiştir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Bedir Gazvesi Müslümanların Medine’deki ilk büyük zaferidir.",
+    "dogruMu": true,
+    "aciklama": "Hicretin 2. yılında (624) gerçekleşen Bedir Gazvesi zaferle sonuçlanmıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Bir mümin kardeşine gıyabında (arkasından) hayır dua ettiğinde melekler 'Âmin, aynısı sana da olsun' der.",
+    "dogruMu": true,
+    "aciklama": "Sahîh-i Müslim'de bu güzel müjde rivayet edilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Geleceğe dair bir plan veya söz söylerken 'İnşallah' (Allah dilerse) demek Kur'an'ın öğütlediği bir edeptir.",
+    "dogruMu": true,
+    "aciklama": "Kehf suresi 23-24. ayetlerde 'Allah'ın dilemesi dışında hiçbir şey için yarın yaparım deme' buyrulur.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Cuma namazı kadınlara da farz-ı ayndır.",
+    "dogruMu": false,
+    "aciklama": "Cuma namazı erkeklere farzdır; kadınlar dilerlerse camiye gidip cemaatle kılabilirler, gitmezlerse öğle namazını kılarlar.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Selâm vermek sünnet, verilen selâmı almak ise farzdır.",
+    "dogruMu": true,
+    "aciklama": "Nisâ suresi 86. ayette selâm verildiğinde daha güzeliyle veya aynısıyla karşılık verilmesi emredilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Namazda secdede alnın ve burnun yere değmesi gerekir.",
+    "dogruMu": true,
+    "aciklama": "Secdede alınla birlikte burnun, ellerin, dizlerin ve ayak parmaklarının yere temas etmesi gerekir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Esnerken eliyle ağzını kapatmak Peygamber Efendimizin (s.a.v.) tavsiye ettiği bir adaptır.",
+    "dogruMu": true,
+    "aciklama": "Esneme anında ağız kapatılır ve ses çıkarılmamaya özen gösterilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Umre ibadeti yalnızca Zilhicce ayında yapılabilir.",
+    "dogruMu": false,
+    "aciklama": "Hac belirli günlerde yapılırken, Umre yılın hac günleri dışındaki her zamanında yapılabilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "İslam'da sadece Ramazan ayında iyilik yapılır, diğer aylarda sadaka verilmez.",
+    "dogruMu": false,
+    "aciklama": "İyilik, sadaka ve yardımlaşma yılın her gününde teşvik edilen bir ibadettir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) Fil Yılı olan 571'de Mekke'de doğmuştur.",
+    "dogruMu": true,
+    "aciklama": "Diyanet kaynaklarında genel kabul olarak Hz. Muhammed'in (s.a.v.) 20 Nisan 571'de (12 Rebîülevvel) Mekke'de doğduğu belirtilir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Yemeği çok kaynar iken aceleyle yemek sünnete uygundur.",
+    "dogruMu": false,
+    "aciklama": "Sünnette yemeğin buharının çıkıp biraz ılımasını beklemek ve üflemeden yemek tavsiye edilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Namazda \"İftitah Tekbiri\" (Allâhü ekber) namaza girişin farzlarındandır.",
+    "dogruMu": true,
+    "aciklama": "Başlangıç tekbiri olmadan namaza girilmiş sayılmaz.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mescid-i Aksâ, Müslümanların ilk kıblesidir.",
+    "dogruMu": true,
+    "aciklama": "Hicretten yaklaşık 16-17 ay sonrasına kadar namazlar Kudüs'teki Mescid-i Aksâ'ya yönelerek kılınmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Söz verdikten sonra mazeretsiz yere randevuya geç kalmak ve sözünde durmamak mümin sıfatıdır.",
+    "dogruMu": false,
+    "aciklama": "Sözünde durmamak münafıklık alametlerinden sayılmıştır; mümin sözünün eridir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Dört büyük melek Cebrail, Mikail, İsrafil ve Azrail'dir.",
+    "dogruMu": true,
+    "aciklama": "Vahiy, tabiat olayları/rızık, sûr'a üfürme ve ruhları kabzetme görevleriyle bilinen dört büyük melektir.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Kurban Bayramı'nın dört günü boyunca oruç tutmak caiz değildir.",
+    "dogruMu": true,
+    "aciklama": "Ramazan Bayramı'nın 1. günü ile Kurban Bayramı'nın 4 gününde oruç tutmak yasaktır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Neml suresinin içinde iki tane besmele yer alır.",
+    "dogruMu": true,
+    "aciklama": "Neml suresinin başında bir besmele bulunduğu gibi, 30. ayetinde de Hz. Süleyman'ın mektubunda besmele geçer.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kurban Bayramı toplam 3 gün sürer.",
+    "dogruMu": false,
+    "aciklama": "Ramazan Bayramı 3 gün, Kurban Bayramı ise 4 gün sürer.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hendek Savaşı'nda hendek kazma fikrini Selmân-ı Fârisî (r.a.) önermiştir.",
+    "dogruMu": true,
+    "aciklama": "Selmân-ı Fârisî'nin önerisiyle Medine çevresine savunma hendeği kazılmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Tebbet suresi, İslam'a düşmanlık eden Ebû Leheb hakkında inmiştir.",
+    "dogruMu": true,
+    "aciklama": "Mekke döneminde inen surelerdendir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Sabah namazının sünneti, Peygamber Efendimizin en çok önem verdiği sünnetlerdendir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Âişe (r.anhâ), Efendimizin nafileler içinde sabah namazının iki rekat sünnetine gösterdiği özeni hiçbir şeye göstermediğini bildirmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Bir topluluğa su veya içecek ikram eden kişi en önce kendisi içmelidir.",
+    "dogruMu": false,
+    "aciklama": "Hadis-i şerife göre topluluğa su dağıtan kimse en son kendisi içer.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Veda Hutbesi'nde Peygamber Efendimiz (s.a.v.) tüm insanların eşit olduğunu, üstünlüğün ancak takvada bulunduğunu ilan etmiştir.",
+    "dogruMu": true,
+    "aciklama": "'Arabın Arap olmayana, beyazın siyaha üstünlüğü yoktur; üstünlük ancak takva iledir' buyurmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim Hz. Ebubekir (r.a.) döneminde kitap (Mushaf) haline getirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Yemâme savaşında birçok hafızın şehit olması üzerine Hz. Ömer'in önerisiyle Hz. Ebubekir Kur'an'ı bir araya toplatmıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Selamlaşmak sadece tanıdığımız insanlara mahsustur.",
+    "dogruMu": false,
+    "aciklama": "Hadis-i şerifte 'Tanıdığına da tanımadığına da selam ver' buyrulmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "İmam Mâlik, İmam Şâfiî, İmam Ebû Hanîfe ve Ahmed b. Hanbel dört büyük fıkıh mezhebinin imamlarıdır.",
+    "dogruMu": true,
+    "aciklama": "Ehl-i Sünnet fıkhında Hanefî, Mâlikî, Şâfiî ve Hanbelî mezhepleri bu dört imama nispet edilir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Namazda kıble yönüne dönmeye 'İstikbal-i Kıble' denir.",
+    "dogruMu": true,
+    "aciklama": "Namazın dışındaki hazırlık şartlarından biridir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mekke döneminde Müslümanlara 3 yıl süren ağır bir sosyal ve ekonomik boykot uygulanmıştır.",
+    "dogruMu": true,
+    "aciklama": "Ebû Talib mahallesinde uygulanan bu boykot sırasında Müslümanlar büyük sıkıntılar yaşamıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Mekke döneminde inen surelere Medeni sureler denir.",
+    "dogruMu": false,
+    "aciklama": "Mekke'de (hicretten önce) inen surelere Mekki, hicretten sonra inenlere Medeni sureler denir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kâbe’nin etrafında bir kez dönmeye \"şavt\", yedi kez dönmeye \"tavaf\" denir.",
+    "dogruMu": true,
+    "aciklama": "Yedi şavt bir tavafı oluşturur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim okurken abdestli olmak saygı ve edep açısından çok önemlidir.",
+    "dogruMu": true,
+    "aciklama": "Mushaf'a abdestli olarak dokunmak gerekir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Ashab-ı Suffe, Mescid-i Nebevî'nin gölgelik bölümünde kalıp ilim öğrenen sahabelerdir.",
+    "dogruMu": true,
+    "aciklama": "Ebû Hüreyre (r.a.) gibi pek çok hadis ravisi Suffe okulundan yetişmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Cenaze namazında iki rükû ve iki secde vardır.",
+    "dogruMu": false,
+    "aciklama": "Cenaze namazı rükûsuz ve secdesiz olarak ayakta 4 tekbirle kılınan bir dua namazıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) 40 yaşında peygamber olmuş, 63 yaşında vefat etmiştir.",
+    "dogruMu": true,
+    "aciklama": "610 yılında 40 yaşında ilk vahyi almış, 632 yılında 63 yaşında Medine'de vefat etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Mevlânâ Celâleddîn-i Rûmî'nin ünlü eseri 'Mesnevî'dir.",
+    "dogruMu": true,
+    "aciklama": "Mesnevî tasavvuf ve hikmet edebiyatının en önemli eserlerindendir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Su ikram etmek hadislerde en faziletli sadakalardan biri olarak anılır.",
+    "dogruMu": true,
+    "aciklama": "Sa’d b. Ubâde’ye (r.a.) Peygamberimiz \"En faziletli sadaka su ikram etmektir\" buyurmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Şükür, sadece dille 'Elhamdülillah' demekle sınırlıdır; nimetleri doğru yerde kullanmak gerekmez.",
+    "dogruMu": false,
+    "aciklama": "Gerçek şükür hem kalple inanmak, hem dille anmak hem de nimeti Allah'ın razı olduğu şekilde kullanmaktır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Hz. Zekeriyya (a.s.) yaşlılığında Allah'a dua ederek hayırlı bir evlat istemiş ve Hz. Yahya ile müjdelenmiştir.",
+    "dogruMu": true,
+    "aciklama": "Meryem ve Âl-i İmrân surelerinde bu dua ve müjde detaylıca anlatılır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim yaklaşık 23 yıllık bir süreçte parça parça indirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Vahiy 610 yılında başlamış ve 632 yılında Peygamber Efendimizin vefatına yakın tamamlanmıştır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Misvak veya diş fırçası kullanmak abdestten önce teşvik edilen bir sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamberimiz ümmetine zorluk vermeseydi her namazda diş temizliğini emredeceğini belirtmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Sabah namazı güneş doğduktan sonra kılınır.",
+    "dogruMu": false,
+    "aciklama": "Sabah namazının vakti imsak (fecr-i sâdık) ile başlar ve güneşin doğmasıyla sona erer.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Haset (kıskançlık), başkasındaki nimetin yok olmasını istemektir ve İslam ahlakında yasaklanmıştır.",
+    "dogruMu": true,
+    "aciklama": "Başkasındaki hayrın aynısının kendisinde de olmasını istemeye ise gıpta (imrenme) denir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Yatsı namazından sonra gereksiz sohbetleri uzatmak yerine erken dinlenmek sünnete daha uygundur.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de Efendimizin yatsıdan önce uyumayı ve yatsıdan sonra boş konuşmayı hoş görmediği bildirilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "İsraf sadece yiyeceklerde olur, su kullanımında israf olmaz.",
+    "dogruMu": false,
+    "aciklama": "Hadis-i şerifte akan bir nehrin kenarında bile abdest alırken suyu israf etmemek öğütlenmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Süleymaniye Camii Kanuni Sultan Süleyman adına Mimar Sinan tarafından yapılmıştır.",
+    "dogruMu": true,
+    "aciklama": "1550-1557 yılları arasında İstanbul'da inşa edilmiştir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Sadaka sadece para ile değil, güzel bir söz ve tebessümle de verilebilir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şeriflerde güzel sözün ve kardeşine tebessüm etmenin de sadaka olduğu bildirilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hz. Davud (a.s.) hem peygamber hem de hükümdar idi.",
+    "dogruMu": true,
+    "aciklama": "Kendisine Zebur verilmiş, adaletle hükmeden bir peygamber olarak anılmıştır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Çalışana ücretini teri kurumadan vermek Peygamber Efendimizin (s.a.v.) bir tavsiyesidir.",
+    "dogruMu": true,
+    "aciklama": "İbn Mâce'de geçen hadiste emeğin hakkının geciktirilmemesi emredilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimizin (s.a.v.) amcası Hz. Abbas Uhud Savaşı'nda şehit olmuştur.",
+    "dogruMu": false,
+    "aciklama": "Uhud Savaşı'nda şehit düşen amcası Hz. Hamza'dır (r.a.).",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Abdestte elleri dirseklerle beraber yıkamak farzdır.",
+    "dogruMu": true,
+    "aciklama": "Mâide suresi 6. ayette yüzle birlikte ellerin dirseklere kadar yıkanması emredilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Sadece kendi menfaatini düşünmek ve toplumun iyiliğine kayıtsız kalmak İslam kardeşliğiyle bağdaşmaz.",
+    "dogruMu": true,
+    "aciklama": "'Kendiniz için istediğinizi mümin kardeşiniz için de istemedikçe tam iman etmiş olmazsınız' buyrulmuştur.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Bir kimsenin öfkelendiğinde oturması, öfkesi geçmezse uzanması veya abdest alması tavsiye edilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Öfke anında 'Eûzü billâhi mine'ş-şeytâni'r-racîm' demek ve sükûneti seçmek sünnettir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Ayetel Kürsi Bakara Suresi'nin 255. ayetidir.",
+    "dogruMu": true,
+    "aciklama": "Bakara Suresi 255. ayet olan Ayetel Kürsi, tevhid ve Allah'ın sıfatlarını anlatır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "İlk vahiy Medine’deki Mescid-i Nebevî’de inmiştir.",
+    "dogruMu": false,
+    "aciklama": "İlk vahiy Mekke yakınlarındaki Nûr Dağı’nda bulunan Hira Mağarası’nda inmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Nasr suresi Mekke'nin fethi ve insanların grup grup İslam'a girmesini müjdeler.",
+    "dogruMu": true,
+    "aciklama": "Kur'an'da nazil olan son surelerden biri olarak kabul edilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "İhlas suresi Allah'ın birliğini (tevhidi) en özlü şekilde anlatır.",
+    "dogruMu": true,
+    "aciklama": "İhlas suresi tevhid inancının özüdür ve sevabının Kur'an'ın üçte birine denk olduğu bildirilmiştir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "İbn Haldûn, tarih ve toplum biliminin öncüsü sayılan 'Mukaddime' eserinin yazarıdır.",
+    "dogruMu": true,
+    "aciklama": "Tarih felsefesi ve sosyoloji alanında çığır açan bir İslam bilginidir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Şevval ayında tutulan 6 gün oruç, Ramazan kazalarının yerine geçer.",
+    "dogruMu": false,
+    "aciklama": "Şevval orucu nafiledir; Ramazan’da tutulamayan farz oruçların kazası ayrı tutulmalıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Şevval ayında tutulan altı günlük nafile oruç Ramazan'daki kaza oruçlarının yerine geçer.",
+    "dogruMu": false,
+    "aciklama": "Din İşleri Yüksek Kurulu'na göre Şevval orucu nafiledir ve kaza oruçlarının yerine geçmez.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kevser suresi Kur'an-ı Kerim'in en kısa suresidir.",
+    "dogruMu": true,
+    "aciklama": "Kevser suresi 3 ayetten oluşur ve Kur'an'ın en kısa suresidir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) Pazartesi ve Perşembe günleri nafile oruç tutmaya özen gösterirdi.",
+    "dogruMu": true,
+    "aciklama": "Amellerin Allah’a arz edildiği bu iki günde oruçlu olmayı sevdiğini bildirmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hz. İsa (a.s.)'nın havarileri Kur'an'da Allah'ın dininin yardımcıları olarak anılır.",
+    "dogruMu": true,
+    "aciklama": "Saf suresi 14. ayette havarilerin 'Biz Allah'ın yardımcılarıyız' dedikleri bildirilir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Mimar Sinan, Süleymaniye ve Selimiye camilerinin mimarıdır.",
+    "dogruMu": true,
+    "aciklama": "Osmanlı mimarisinin zirvesi kabul edilen yüzlerce esere imza atmıştır.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Namazda konuşmak namazı bozar.",
+    "dogruMu": true,
+    "aciklama": "Namaz içinde dışarıdan bir söz söylemek namazı bozan durumlardandır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Sağ elin verdiğini sol elin görmeyeceği şekilde gizli sadaka vermek çok faziletlidir.",
+    "dogruMu": true,
+    "aciklama": "Kıyamet günü Allah'ın gölgesinde gölgelenecek yedi sınıftan biri de gizli sadaka verendir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Her hayırlı işe başlarken 'Bismillâhirrahmânirrahîm' demek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz besmele ile başlanmayan her hayırlı işin bereketsiz kalacağını bildirmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) 571 yılında Mekke’de dünyaya gelmiştir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz (s.a.v.) Fil Vakası’nın ardından 571 yılında Mekke’de doğmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Sahur yemeği yemek zorunludur; sahura kalkmadan tutulan oruç geçersizdir.",
+    "dogruMu": false,
+    "aciklama": "Sahura kalkmak sünnet ve bereketli bir uygulamadır; ancak sahura kalkmadan niyet edilse de oruç geçerlidir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Gülümsemek hadis-i şerife göre sadaka sayılır.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz 'Kardeşinin yüzüne tebessüm etmen senin için bir sadakadır' buyurmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Gıybet, bir kişinin arkasından hoşlanmayacağı bir şeyi —doğru bile olsa— konuşmaktır.",
+    "dogruMu": true,
+    "aciklama": "Söylenen şey doğru değilse buna gıybet değil iftira denir; her ikisi de günahtır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "İki kişinin arasını düzeltmek için barış elçiliği yapmak büyük bir sevaptır.",
+    "dogruMu": true,
+    "aciklama": "Dargınları barıştırmak nafile namaz ve oruçtan bile daha faziletli ameller arasında sayılmıştır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Namazda Fatiha suresini okumak sadece imam için gereklidir, tek başına kılan okumaz.",
+    "dogruMu": false,
+    "aciklama": "Tek başına namaz kılan kimse de her rekâtta Fatiha suresini okur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Musa (a.s.) Allah ile doğrudan konuştuğu için Kelîmullah olarak anılır.",
+    "dogruMu": true,
+    "aciklama": "Tûr dağında Allah Teâlâ'nın hitabına mazhar olduğu için Kelîmullah unvanıyla bilinir.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Öğle namazının farzı 2 rekattır.",
+    "dogruMu": false,
+    "aciklama": "Öğle namazının farzı 4 rekattır (4 ilk sünnet, 4 farz, 2 son sünnet).",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Zekât verirken gösteriş yapmak ve başa kakmak yapılan iyiliğin sevabını yok eder.",
+    "dogruMu": true,
+    "aciklama": "Bakara suresi 264. ayette sadakaların başa kakma ve incitme ile boşa çıkarılmaması emredilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Hz. İsmail (a.s.) ve annesi Hz. Hâcer Mekke vadisine Allah'ın emriyle bırakılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hz. Hâcer'in su arayışı Sa'y ibadetinin, Zemzem'in çıkışı ise Allah'ın rahmetinin hatırasıdır.",
+    "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) Medine'de Mescid-i Nebevî'yi tek başına inşa etmiştir.",
+    "dogruMu": false,
+    "aciklama": "Mescid-i Nebevî'nin inşasında Efendimiz bizzat ashabıyla birlikte taş ve kerpiç taşıyarak çalışmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Selimiye Camii İstanbul'da bulunmaktadır.",
+    "dogruMu": false,
+    "aciklama": "Mimar Sinan'ın ustalık eseri olan Selimiye Camii Edirne'dedir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Abdest aldıktan sonra kurulanmak abdesti bozar.",
+    "dogruMu": false,
+    "aciklama": "Abdestten sonra kurulanmakta hiçbir sakınca yoktur, abdesti bozmaz.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hac ibadeti yılın her ayında farz olarak eda edilebilir.",
+    "dogruMu": false,
+    "aciklama": "Hac ibadeti yalnızca Zilhicce ayının belirli günlerinde yapılır; diğer zamanlarda yapılan ziyaret Umre’dir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mescid-i Nebevî'deki yeşil kubbe (Kubbe-i Hadrâ) Peygamber Efendimizin kabrinin üzerindedir.",
+    "dogruMu": true,
+    "aciklama": "Medine'nin sembolü olan bu kubbenin altında Peygamber Efendimiz ile Hz. Ebubekir ve Hz. Ömer'in kabirleri bulunur.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "İmam-ı Âzam Ebû Hanîfe Hanbelî mezhebinin kurucusudur.",
+    "dogruMu": false,
+    "aciklama": "Ebû Hanîfe Hanefî mezhebinin, Ahmed b. Hanbel ise Hanbelî mezhebinin kurucusudur.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Misafire ikramda bulunmak imanın ve güzel ahlakın gereklerindendir.",
+    "dogruMu": true,
+    "aciklama": "'Allah'a ve ahiret gününe iman eden kimse misafirine ikram etsin' buyrulmuştur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de 'Fîl' suresi Kâbe'yi yıkmaya gelen ordunun helakini anlatır.",
+    "dogruMu": true,
+    "aciklama": "Ebrehe'nin ordusunun ebabil kuşlarıyla bozguna uğratılışı bu surede anlatılır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Ticaretle uğraşırken malın kusurunu gizlemek satışı bereketlendirir.",
+    "dogruMu": false,
+    "aciklama": "Hadis-i şerife göre alıcı ve satıcı doğru söyler ve kusuru açıklarsa alışverişleri bereketlenir; gizlerlerse bereketi gider.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kurban Bayramı'nda kesilen kurban etinin üçte birinin fakirlere, üçte birinin komşu ve akrabalara verilmesi tavsiye edilir.",
+    "dogruMu": true,
+    "aciklama": "Kalan üçte biri ise ev halkı için ayrılır; ancak tamamı da dağıtılabilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Zekât verebilmek için kişinin malının üzerinden 1 kamerî yıl geçmesi şart değildir.",
+    "dogruMu": false,
+    "aciklama": "Nisap miktarına ulaşan malın üzerinden bir kamerî yıl (havelân-ı havl) geçmesi gerekir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Sabah namazının farzı 2 rekâttır.",
+    "dogruMu": true,
+    "aciklama": "Sabah namazı 2 rekât sünnet ve 2 rekât farz olmak üzere toplam 4 rekâttır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Fâtıma (r.anhâ) Peygamber Efendimizin (s.a.v.) kızı ve Hz. Ali'nin (r.a.) eşidir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Hasan ve Hz. Hüseyin'in annesidir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Gusül abdestinin farzları ağza su vermek, burna su vermek ve tüm bedeni yıkamaktır.",
+    "dogruMu": true,
+    "aciklama": "Bu üç şart yerine getirildiğinde gusül farzı tamamlanmış olur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kirâmen Kâtibîn melekleri insanın sadece kötü amellerini yazarlar.",
+    "dogruMu": false,
+    "aciklama": "Kirâmen Kâtibîn melekleri insanın hem iyiliklerini hem de kötülüklerini kaydederler.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Peygamber Efendimize (s.a.v.) peygamberlik 25 yaşında verilmiştir.",
+    "dogruMu": false,
+    "aciklama": "İlk vahiy 610 yılında Peygamber Efendimiz 40 yaşındayken Hira Mağarası'nda gelmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Başkasının evine girerken kapıyı çalıp izin istemek ve üç kez izin verilmezse dönmek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de izin isteme adabı bu şekilde öğretilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) hiçbir yemeği ayıplamaz, canı çekerse yer, çekmezse bırakırdı.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de geçen rivayete göre nimetlere saygısı gereği yemek hakkında olumsuz konuşmazdı.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Fıtır sadakası (fitre) Ramazan bayramı namazından önce verilmelidir.",
+    "dogruMu": true,
+    "aciklama": "Fitre Ramazan içinde veya en geç bayram namazından önce ihtiyaç sahiplerine ulaştırılır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Fâtiha suresi Kur'an-ı Kerim'in en uzun suresidir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'in en uzun suresi 286 ayetle Bakara suresidir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kâbe'nin etrafında bir kez dönmeye 'şavt', yedi kez dönmeye 'tavaf' denir.",
+    "dogruMu": true,
+    "aciklama": "Her bir dönüş şavt, yedi şavtın tamamı ise bir tavaf olarak adlandırılır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur’an-ı Kerim’in en uzun suresi Bakara suresidir.",
+    "dogruMu": true,
+    "aciklama": "Bakara suresi 286 ayetle Kur’an’ın en uzun suresidir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Teyemmüm su bulunduğu halde sadece üşengeçlikten dolayı yapılabilir.",
+    "dogruMu": false,
+    "aciklama": "Teyemmüm ancak su bulunamadığında veya suyu kullanmaya sağlık/güvenlik engeli olduğunda yapılır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) 571 yılında Mekke'de doğmuştur.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz Fil Yılı olarak bilinen 571 yılında Mekke'de dünyaya gelmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de tüm peygamberlere inanmak imanın şartlarından biridir.",
+    "dogruMu": true,
+    "aciklama": "Müminler Allah'ın gönderdiği hiçbir peygamber arasında ayrım yapmaz, hepsine iman ederler.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Ayakkabı giyerken önce sağ ayağa giymek, çıkarırken ise önce sol ayaktan çıkarmak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de bu günlük nezaket sünneti rivayet edilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "İslam'da her türlü yalan, hile ve aldatma haram kılınmıştır.",
+    "dogruMu": true,
+    "aciklama": "'Bizi aldatan bizden değildir' hadisi ticaret ve sosyal hayatın temel ölçüsüdür.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Hayvanlara merhamet etmek ve susuz bir hayvana su vermek sevap vesilesidir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de susamış bir köpeğe su veren kişinin bağışlandığı anlatılır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Evden çıkarken 'Bismillâh, tevekkeltü alallâh' demek kişiyi gün boyu ilahi korumaya alır.",
+    "dogruMu": true,
+    "aciklama": "Ebû Dâvûd ve Tirmizî'de evden çıkarken bu duayı okuyana 'Sana yetildi, korundun ve doğru yola iletildin' denildiği bildirilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Yoldan insanlara eziyet veren bir taşı veya engeli kaldırmak imanın şubelerinden biridir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî ve Müslim'de geçen hadise göre yoldan eziyet veren şeyi kaldırmak imandan bir şube ve sadakadır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Tövbe kapısı insanın son nefesine kadar her zaman açıktır.",
+    "dogruMu": true,
+    "aciklama": "Samimi bir pişmanlıkla (nasuh tevbe) Allah'a yönelen kimsenin tövbesinin kabul edileceği müjdelenmiştir.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) bir mecliste oturduğunda kimseye sırtını dönmez, herkesle ilgilenirdi.",
+    "dogruMu": true,
+    "aciklama": "Onun bu nezaketi sebebiyle meclisinde bulunan herkes kendisini en değerli kişi hissederdi.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Abdestte yüzü yıkamak sünnettir.",
+    "dogruMu": false,
+    "aciklama": "Yüzü yıkamak, kolları dirseklerle yıkamak, başı meshetmek ve ayakları yıkamak abdestin dört farzıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) yatmadan önce Mülk suresini okumaya özen gösterirdi.",
+    "dogruMu": true,
+    "aciklama": "Rivayetlerde Resûlullah’ın (s.a.v.) her gece Mülk (Tebâreke) suresini okumadan uyumadığı bildirilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) 632 yılında 63 yaşında Medine'de vefat etmiştir.",
+    "dogruMu": true,
+    "aciklama": "Veda Haccı'ndan kısa bir süre sonra Rebiülevvel ayında vefat etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Endülüs İslam Medeniyeti İspanya topraklarında kurulmuştur.",
+    "dogruMu": true,
+    "aciklama": "Kurtuba, Gırnata ve İşbiliye gibi şehirlerde yüzyıllarca bilim ve sanat merkezi olmuştur.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Teyemmüm su varken de yalnızca üşendiğimizde tercih edilebilir.",
+    "dogruMu": false,
+    "aciklama": "Teyemmüm, su bulunmadığında veya suyu kullanmaya sağlık/güvenlik engeli olduğunda yapılır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamber Efendimiz (s.a.v.) 25 yaşında Hz. Hatice (r.anhâ) ile evlenmiştir.",
+    "dogruMu": true,
+    "aciklama": "Bu evlilik Hz. Hatice'nin vefatına kadar 25 yıl boyunca büyük bir sevgi ve vefa ile sürmüştür.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Bedir Savaşı Müslümanların kazandığı ilk büyük zaferdir.",
+    "dogruMu": true,
+    "aciklama": "624 yılında yapılan Bedir Gazvesi'nde sayıca az olan Müslümanlar büyük bir zafer kazanmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Dünyada en hayırlı sözlerin başında 'Sübhânallâhi ve bihamdihî, sübhânallâhi'l-azîm' zikri gelir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî'nin son hadisinde bu iki cümlenin dile hafif, mizanda ağır ve Rahman'a sevimli olduğu bildirilir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Peygamber Efendimizin (s.a.v.) Medine'deki mescidinin adı Mescid-i Nebevî'dir.",
+    "dogruMu": true,
+    "aciklama": "Peygamberimizin kabri olan Ravza-i Mutahhara da bu mescidin içindedir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kadir Gecesi Ramazan ayının son on gününde aranması tavsiye edilen mübarek gecedir.",
+    "dogruMu": true,
+    "aciklama": "Özellikle Ramazan'ın 27. gecesi olarak ihya edilir ve bin aydan hayırlıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Zilhicce ayının ilk 10 gününde oruç tutmak yasaktır.",
+    "dogruMu": false,
+    "aciklama": "Zilhicce’nin ilk 9 günü nafile oruç tutmak müstehaptır; yalnızca 10. gün (bayramın 1. günü) oruç tutulmaz.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Pîrî Reis, Kitâb-ı Bahriye eseri ve çizdiği dünya haritasıyla tanınır.",
+    "dogruMu": true,
+    "aciklama": "1513 tarihli dünya haritası denizcilik tarihinin en önemli belgelerindendir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Peygamber Efendimizin (s.a.v.) Mekke'deki en bilinen lakabı 'el-Emîn' (güvenilir) idi.",
+    "dogruMu": true,
+    "aciklama": "Doğruluğu ve emanete riayeti sebebiyle Mekkeliler kendisine Muhammedü'l-Emîn derlerdi.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Nafile namazları evde kılmak camide kılmaktan daha faziletlidir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şeriflerde farz dışındaki sünnet ve nafile namazların evde kılınmasının daha faziletli olduğu bildirilmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Namazda sağa ve sola selam verirken yanımızdaki müminlere ve meleklere esenlik dilemiş oluruz.",
+    "dogruMu": true,
+    "aciklama": "'Esselâmü aleyküm ve rahmetullâh' diyerek namaz tamamlanır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Peygamberlerin akıllı ve zeki olmaları anlamına gelen sıfatları 'Tebliğ'dir.",
+    "dogruMu": false,
+    "aciklama": "Akıllı ve zeki olmaları 'Fetanet', Allah'ın emirlerini insanlara ulaştırmaları 'Tebliğ'dir.",
+    "kategori": "Akaid"
+  },
+  {
+    "ifade": "Kuşluk (Duhâ) namazı güneş doğup yükseldikten sonra öğle vaktine kadar kılınabilir.",
+    "dogruMu": true,
+    "aciklama": "Kuşluk namazı en az 2 rekât olarak kılınan ve şükür niyeti taşıyan sünnet bir namazdır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Zekât zengin olan kişinin anne, baba ve çocuklarına da verilebilir.",
+    "dogruMu": false,
+    "aciklama": "Anne, baba, dede, nine, eş ve çocuklara (usul ve fürua) zekât verilmez.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'i ezberleyen kimseye müezzin denir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an'ı baştan sona ezberleyen kimseye hafız denir; müezzin ezan okuyandır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Bir Müslümanın diğer bir Müslümanla üç günden fazla küs kalması dinen uygun değildir.",
+    "dogruMu": true,
+    "aciklama": "Hadis-i şerife göre iki müminin üç günden fazla küs durması helal değildir ve ilk selam veren daha hayırlıdır.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı geçen 'Lokmân' hikmet sahibi bir bilge olarak oğluna öğütler vermiştir.",
+    "dogruMu": true,
+    "aciklama": "Lokmân suresinde şirke düşmemek, anne babaya iyilik ve namazı kılmak gibi öğütler yer alır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Tevbe suresi besmele ile başlar.",
+    "dogruMu": false,
+    "aciklama": "Tevbe suresi, Kur'an-ı Kerim'de başında besmele bulunmayan tek suredir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de sadece 5 peygamberin kıssası anlatılır.",
+    "dogruMu": false,
+    "aciklama": "Kur'an'da adı geçen 25 peygamberin kıssaları farklı surelerde ibret için anlatılır.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Namazda Fâtiha suresini okumak Hanefi mezhebine göre vacip, diğer üç mezhebe göre farzdır.",
+    "dogruMu": true,
+    "aciklama": "Bu nedenle her rekatta Fâtiha suresinin okunmasına özen gösterilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Ebû Eyyûb el-Ensârî (r.a.) Medine'de Peygamberimizi evinde misafir eden sahabidir.",
+    "dogruMu": true,
+    "aciklama": "Daha sonra İstanbul kuşatmasına katılmış ve burada vefat etmiştir; kabri Eyüpsultan'dadır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Gusül abdesti alırken sadece yüzü ve elleri yıkamak yeterlidir.",
+    "dogruMu": false,
+    "aciklama": "Gusülde ağza su vermek, burna su çekmek ve tüm bedeni kuru yer kalmayacak şekilde yıkamak farzdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'in en uzun suresi Âl-i İmrân Suresi'dir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an'ın en uzun suresi 286 ayetle Bakara Suresi'dir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Cuma namazının farzı 4 rekâttır.",
+    "dogruMu": false,
+    "aciklama": "Cuma namazının farzı cemaatle kılınan 2 rekâttır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Kâbe'nin siyah örtüsüne 'Kisve-i Şerîfe' adı verilir.",
+    "dogruMu": true,
+    "aciklama": "Her yıl hac mevsiminde yenilenen bu örtü üzerinde ayetler işlidir.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Ramazan ayı her yıl Miladi takvimde aynı tarihe denk gelir.",
+    "dogruMu": false,
+    "aciklama": "Hicri takvim kamerî olduğu için Ramazan ayı her yıl yaklaşık 10-11 gün geriye kayar.",
+    "kategori": "İslam Tarihi"
+  },
+  {
+    "ifade": "Ezan bittikten sonra salavat getirip vesile duasını okumak sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Buhârî'de geçen hadise göre ezan duasını okuyan kimse Peygamberimizin şefaatine nail olur.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Kureyş suresi, Kureyş kabilesine verilen güvenlik ve ticaret nimetlerine şükretmelerini hatırlatır.",
+    "dogruMu": true,
+    "aciklama": "Kış ve yaz yolculuklarında emin kılınmalarına karşılık Kâbe'nin Rabbine kulluk etmeleri emredilir.",
+    "kategori": "Kur'an"
+  },
+  {
+    "ifade": "Cuma günleri gusül abdesti almak, temiz giyinmek ve güzel koku sürünmek sünnettir.",
+    "dogruMu": true,
+    "aciklama": "Peygamber Efendimiz Cuma namazına temiz ve özenli bir şekilde gidilmesini tavsiye etmiştir.",
+    "kategori": "Sünnet"
+  },
+  {
+    "ifade": "Hz. Eyyûb (a.s.) sabrıyla örnek gösterilen bir peygamberdir.",
+    "dogruMu": true,
+    "aciklama": "Ağır hastalık ve kayıplara rağmen şükrünü koruduğu için Kur’an’da övülmüştür.",
+    "kategori": "Kıssalar"
+  }
+]
