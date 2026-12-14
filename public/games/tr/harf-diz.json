@@ -758,5 +758,949 @@
   {
     "kelime": "KANAAT",
     "ipucu": "Elindeki helal rızka razı olup şükretme"
+  },
+  {
+    "kelime": "BAKARA",
+    "ipucu": "Kur'an-ı Kerim'in en uzun suresi"
+  },
+  {
+    "kelime": "NİSA",
+    "ipucu": "Aile ve miras hukukunun genişçe yer aldığı medeni sure"
+  },
+  {
+    "kelime": "MAİDE",
+    "ipucu": "Sofra anlamına gelen ve helal-haram hükümleri içeren sure"
+  },
+  {
+    "kelime": "ENAM",
+    "ipucu": "Tevhid delillerini ve hayvan isimlerini konu alan Mekki sure"
+  },
+  {
+    "kelime": "ARAF",
+    "ipucu": "Cennet ile cehennem arasındaki yüksek yeri anlatan sure"
+  },
+  {
+    "kelime": "ENFAL",
+    "ipucu": "Bedir Gazvesi ve ganimet hükümlerini bildiren sure"
+  },
+  {
+    "kelime": "MERYEM",
+    "ipucu": "Hz. İsa'nın annesinin adını taşıyan sure"
+  },
+  {
+    "kelime": "TAHA",
+    "ipucu": "Hz. Musa kıssasını ve Kur'an'ın rahmet oluşunu anlatan sure"
+  },
+  {
+    "kelime": "ENBİYA",
+    "ipucu": "Birçok peygamberin kıssasını bir arada anlatan sure"
+  },
+  {
+    "kelime": "MÜMİNUN",
+    "ipucu": "Kurtuluşa eren müminlerin vasıflarını sayan sure"
+  },
+  {
+    "kelime": "FURKAN",
+    "ipucu": "Hak ile batılı ayıran anlamına gelen Kur'an suresi"
+  },
+  {
+    "kelime": "NEML",
+    "ipucu": "Karınca anlamına gelen ve içinde iki Besmele bulunan sure"
+  },
+  {
+    "kelime": "KASAS",
+    "ipucu": "Hz. Musa'nın hayatını ayrıntılı anlatan sure"
+  },
+  {
+    "kelime": "ANKEBUT",
+    "ipucu": "Örümcek ağı örneğiyle dünya hayatının geçiciliğini anlatan sure"
+  },
+  {
+    "kelime": "LOKMAN",
+    "ipucu": "Bilge bir babanın oğluna öğütlerini içeren sure"
+  },
+  {
+    "kelime": "AHZAB",
+    "ipucu": "Hendek Gazvesi ve Peygamber ailesi adabını anlatan sure"
+  },
+  {
+    "kelime": "SEBE",
+    "ipucu": "Yemen'deki Sebe kavminin nimet ve imtihanını anlatan sure"
+  },
+  {
+    "kelime": "FATIR",
+    "ipucu": "Gökleri ve yeri yoktan yaratan anlamına gelen sure"
+  },
+  {
+    "kelime": "SAFFAT",
+    "ipucu": "Sıra sıra dizilen melekler üzerine yeminle başlayan sure"
+  },
+  {
+    "kelime": "ZÜMER",
+    "ipucu": "Müminlerin ve inkarcıların bölükler halinde toplanışını anlatan sure"
+  },
+  {
+    "kelime": "FUSSİLET",
+    "ipucu": "Ayetleri apaçık açıklanmış anlamına gelen sure"
+  },
+  {
+    "kelime": "ŞURA",
+    "ipucu": "Müminlerin işlerini danışarak yapmasını emreden sure"
+  },
+  {
+    "kelime": "ZUHRUF",
+    "ipucu": "Altın süs anlamına gelen ve dünya malının geçiciliğini anlatan sure"
+  },
+  {
+    "kelime": "DUHAN",
+    "ipucu": "Duman anlamına gelen 59 ayetlik Mekki sure"
+  },
+  {
+    "kelime": "CASİYE",
+    "ipucu": "Kıyamette diz üstü çöken ümmetleri anlatan sure"
+  },
+  {
+    "kelime": "AHKAF",
+    "ipucu": "Kum tepeleri anlamına gelen ve Ad kavmini anlatan sure"
+  },
+  {
+    "kelime": "FETİH",
+    "ipucu": "Hudeybiye sonrası inen ve büyük zaferi müjdeleyen sure"
+  },
+  {
+    "kelime": "HUCURAT",
+    "ipucu": "Müminler arası kardeşlik ve nezaket adabını öğreten sure"
+  },
+  {
+    "kelime": "KAF",
+    "ipucu": "Kıyamet ve diriliş gerçeğini güçlü biçimde hatırlatan sure"
+  },
+  {
+    "kelime": "ZARİYAT",
+    "ipucu": "Savurup dağıtan rüzgarlar üzerine yeminle başlayan sure"
+  },
+  {
+    "kelime": "TUR",
+    "ipucu": "Sina Dağı'na yeminle başlayan 49 ayetlik sure"
+  },
+  {
+    "kelime": "NECM",
+    "ipucu": "Yıldız anlamına gelen ve Miraç'a işaret eden sure"
+  },
+  {
+    "kelime": "KAMER",
+    "ipucu": "Ayın yarılması mucizesine işaret eden sure"
+  },
+  {
+    "kelime": "RAHMAN",
+    "ipucu": "Nimetleri hatırlatan ve 'Rabbinizin hangi nimetini yalanlarsınız' ayetini içeren sure"
+  },
+  {
+    "kelime": "VAKIA",
+    "ipucu": "Kıyamet anında insanların üç gruba ayrılışını anlatan sure"
+  },
+  {
+    "kelime": "HADİD",
+    "ipucu": "Demir madeninin indirilişinden ve infaktan söz eden sure"
+  },
+  {
+    "kelime": "HAŞR",
+    "ipucu": "Son ayetlerinde Esmaü'l-Hüsna'nın yer aldığı medeni sure"
+  },
+  {
+    "kelime": "SAF",
+    "ipucu": "Allah yolunda kenetlenmiş bir bina gibi saf tutmayı anlatan sure"
+  },
+  {
+    "kelime": "CUMA",
+    "ipucu": "Cuma namazı çağrısı yapıldığında ticareti bırakmayı emreden sure"
+  },
+  {
+    "kelime": "TEĞABÜN",
+    "ipucu": "Aldanma ve kazanç-kayıp gününün açığa çıkacağını anlatan sure"
+  },
+  {
+    "kelime": "TALAK",
+    "ipucu": "Aile hukuku ve boşanma sınırlarını düzenleyen sure"
+  },
+  {
+    "kelime": "KALEM",
+    "ipucu": "Peygamber Efendimizin yüce ahlakını öven sure"
+  },
+  {
+    "kelime": "HAKKA",
+    "ipucu": "Gerçekleşecek olan kıyamet gününü anlatan sure"
+  },
+  {
+    "kelime": "MEARİC",
+    "ipucu": "Yükseliş derecelerini ve namazına devam edenleri öven sure"
+  },
+  {
+    "kelime": "NUH",
+    "ipucu": "Hz. Nuh'un kavmini 950 yıl tevhide davetini anlatan sure"
+  },
+  {
+    "kelime": "CİN",
+    "ipucu": "Cinlerden bir topluluğun Kur'an'ı dinleyip iman etmesini anlatan sure"
+  },
+  {
+    "kelime": "MÜZEMMİL",
+    "ipucu": "Gece namazına kalkmayı öğütleyen Mekki sure"
+  },
+  {
+    "kelime": "KIYAME",
+    "ipucu": "Diriliş günü ve insanın vicdanına dikkat çeken sure"
+  },
+  {
+    "kelime": "İNSAN",
+    "ipucu": "İnsanın yaratılışını ve iyilerin cennet nimetlerini anlatan sure"
+  },
+  {
+    "kelime": "MÜRSELAT",
+    "ipucu": "Gönderilen rüzgarlara yeminle başlayan 50 ayetlik sure"
+  },
+  {
+    "kelime": "NEBE",
+    "ipucu": "Amme cüzünün ilk suresi olan büyük haber suresi"
+  },
+  {
+    "kelime": "NAZİAT",
+    "ipucu": "Ruhları çekip alan melekler üzerine yeminle başlayan sure"
+  },
+  {
+    "kelime": "ABESE",
+    "ipucu": "Ama sahabi Abdullah bin Ümmü Mektum olayı üzerine inen sure"
+  },
+  {
+    "kelime": "TEKVİR",
+    "ipucu": "Güneşin dürülüp söneceği kıyamet sahnelerini anlatan sure"
+  },
+  {
+    "kelime": "İNFİTAR",
+    "ipucu": "Göğün yarılacağını bildiren 19 ayetlik sure"
+  },
+  {
+    "kelime": "BURUC",
+    "ipucu": "Burçlarla dolu göğe yeminle başlayan ve Ashab-ı Uhdud'u anlatan sure"
+  },
+  {
+    "kelime": "TARIK",
+    "ipucu": "Gece parlayan yıldız üzerine yeminle başlayan sure"
+  },
+  {
+    "kelime": "ALA",
+    "ipucu": "Yüce Rabbin adını tesbih etmeyi emreden sure"
+  },
+  {
+    "kelime": "GAŞİYE",
+    "ipucu": "Kıyamet gününün dehşetini ve tefekkürü anlatan sure"
+  },
+  {
+    "kelime": "FECR",
+    "ipucu": "Tan yerine ve on geceye yeminle başlayan sure"
+  },
+  {
+    "kelime": "BELED",
+    "ipucu": "Mekke şehrine yeminle başlayan 20 ayetlik sure"
+  },
+  {
+    "kelime": "ŞEMS",
+    "ipucu": "Güneşe ve nefsini arındıranın kurtulacağına işaret eden sure"
+  },
+  {
+    "kelime": "LEYL",
+    "ipucu": "Geceye yemin eden ve cömertliği öven sure"
+  },
+  {
+    "kelime": "DUHA",
+    "ipucu": "Kuşluk vaktine yemin edip yetimi koruma emri veren sure"
+  },
+  {
+    "kelime": "İNŞİRAH",
+    "ipucu": "Her zorlukla beraber bir kolaylık olduğunu müjdeleyen sure"
+  },
+  {
+    "kelime": "TİN",
+    "ipucu": "İncir ve zeytine yemin edip insanın en güzel biçimde yaratıldığını bildiren sure"
+  },
+  {
+    "kelime": "ALAK",
+    "ipucu": "Oku emriyle başlayan ilk vahiy ayetlerini içeren sure"
+  },
+  {
+    "kelime": "BEYYİNE",
+    "ipucu": "Apaçık delil anlamına gelen 8 ayetlik medeni sure"
+  },
+  {
+    "kelime": "ZİLZAL",
+    "ipucu": "Zerre kadar iyilik ve kötülüğün karşılığını bildiren sure"
+  },
+  {
+    "kelime": "ADİYAT",
+    "ipucu": "Nefes nefese koşan atlara yeminle başlayan sure"
+  },
+  {
+    "kelime": "KARİA",
+    "ipucu": "İnsanların dağılmış kelebekler gibi olacağı günü anlatan sure"
+  },
+  {
+    "kelime": "TEKASÜR",
+    "ipucu": "Mal ve evlat çokluğuyla övünmenin oyalamasını eleştiren sure"
+  },
+  {
+    "kelime": "ASR",
+    "ipucu": "Zamana yemin edip iman, salih amel ve sabrı öğütleyen 3 ayetlik sure"
+  },
+  {
+    "kelime": "HÜMEZE",
+    "ipucu": "İnsanları arkadan çekiştiren ve kaş göz işaretiyle alay edenleri kınayan sure"
+  },
+  {
+    "kelime": "FİL",
+    "ipucu": "Ebrehe'nin Kabe'yi yıkmaya gelen ordusunun akıbetini anlatan sure"
+  },
+  {
+    "kelime": "KUREYŞ",
+    "ipucu": "Kabe'nin Rabbine kulluk etmeyi öğütleyen 4 ayetlik sure"
+  },
+  {
+    "kelime": "MAUN",
+    "ipucu": "Yetimi itip kakanı ve namazında gösteriş yapanı kınayan sure"
+  },
+  {
+    "kelime": "TEBBET",
+    "ipucu": "İslam'a düşmanlık eden Ebu Leheb hakkında inen sure"
+  },
+  {
+    "kelime": "NAS",
+    "ipucu": "İnsanların Rabbine sığınmayı öğreten Kur'an'ın son suresi"
+  },
+  {
+    "kelime": "ADEM",
+    "ipucu": "İlk insan ve ilk peygamber"
+  },
+  {
+    "kelime": "İDRİS",
+    "ipucu": "Kalemle ilk yazı yazan ve yüce makama yükseltilen peygamber"
+  },
+  {
+    "kelime": "HUD",
+    "ipucu": "Ad kavmine gönderilen peygamber"
+  },
+  {
+    "kelime": "SALİH",
+    "ipucu": "Semud kavmine kaya içinden çıkan deve mucizesiyle gönderilen peygamber"
+  },
+  {
+    "kelime": "LUT",
+    "ipucu": "Kavmini ahlaksızlıktan sakındıran ve Hz. İbrahim'in yeğeni olan peygamber"
+  },
+  {
+    "kelime": "YAKUP",
+    "ipucu": "On iki oğlu olan ve Hz. Yusuf'un babası peygamber"
+  },
+  {
+    "kelime": "ŞUAYB",
+    "ipucu": "Medyen halkına ölçü ve tartıda adaleti tebliğ eden peygamber"
+  },
+  {
+    "kelime": "HARUN",
+    "ipucu": "Hz. Musa'nın kardeşi ve tebliğdeki yardımcısı peygamber"
+  },
+  {
+    "kelime": "İLYAS",
+    "ipucu": "Kavmini putlara tapmaktan meneden İsrailoğulları peygamberi"
+  },
+  {
+    "kelime": "ELYESA",
+    "ipucu": "Hz. İlyas'tan sonra İsrailoğullarına gönderilen peygamber"
+  },
+  {
+    "kelime": "ZÜLKİFL",
+    "ipucu": "Kur'an'da sabırlı ve salihlerden olarak övülen peygamber"
+  },
+  {
+    "kelime": "YAHYA",
+    "ipucu": "Hz. Zekeriyya'nın oğlu olan ve çocukluğunda hikmet verilen peygamber"
+  },
+  {
+    "kelime": "İSA",
+    "ipucu": "İncil'in indirildiği ve mucizevi doğumu anlatılan Ulü'l-Azm peygamber"
+  },
+  {
+    "kelime": "MUHAMMED",
+    "ipucu": "Son peygamber ve alemlere rahmet olarak gönderilen elçi"
+  },
+  {
+    "kelime": "EBUBEKİR",
+    "ipucu": "İslam'ın ilk halifesi ve Sıddık lakaplı sahabi"
+  },
+  {
+    "kelime": "ÖMER",
+    "ipucu": "Adaletiyle tanınan ve Faruk lakabını taşıyan ikinci halife"
+  },
+  {
+    "kelime": "OSMAN",
+    "ipucu": "Kur'an'ı çoğaltıp merkezlere gönderen Zinnureyn lakaplı üçüncü halife"
+  },
+  {
+    "kelime": "ALİ",
+    "ipucu": "Peygamberimizin damadı, ilim kapısı ve dördüncü halife"
+  },
+  {
+    "kelime": "HATİCE",
+    "ipucu": "İlk iman eden ve müminlerin ilk annesi olan eş"
+  },
+  {
+    "kelime": "AİŞE",
+    "ipucu": "Hadis ve fıkıh ilminde önde gelen müminlerin annesi"
+  },
+  {
+    "kelime": "FATIMA",
+    "ipucu": "Peygamberimizin kızı ve cennet kadınlarının hanımefendisi"
+  },
+  {
+    "kelime": "HAMZA",
+    "ipucu": "Uhud şehidi ve Şehitlerin Efendisi lakaplı Peygamber amcası"
+  },
+  {
+    "kelime": "BİLAL",
+    "ipucu": "İslam'ın ilk müezzini olan Habeşli sahabi"
+  },
+  {
+    "kelime": "SELMAN",
+    "ipucu": "Hendek kazma fikrini veren İran asıllı sahabi"
+  },
+  {
+    "kelime": "MUSAB",
+    "ipucu": "Medine'ye gönderilen ilk İslam öğretmeni ve Uhud sancaktarı"
+  },
+  {
+    "kelime": "ZEYD",
+    "ipucu": "Vahiy katibi ve Kur'an'ın cem edilme heyetinin başkanı"
+  },
+  {
+    "kelime": "ENES",
+    "ipucu": "Peygamberimize on yıl hizmet eden Medineli sahabi"
+  },
+  {
+    "kelime": "MUAZ",
+    "ipucu": "Fıkıh bilgisiyle öne çıkıp Yemen'e kadı olarak gönderilen sahabi"
+  },
+  {
+    "kelime": "HALİD",
+    "ipucu": "Seyfullah lakaplı büyük İslam komutanı"
+  },
+  {
+    "kelime": "AMMAR",
+    "ipucu": "İslam'ın ilk yıllarında ailesiyle büyük sabır gösteren sahabi"
+  },
+  {
+    "kelime": "SÜMEYYE",
+    "ipucu": "İslam tarihinin ilk şehidi olan sahabi hanım"
+  },
+  {
+    "kelime": "HASAN",
+    "ipucu": "Peygamberimizin torunu ve barışa vesile olan beşinci raşid halife"
+  },
+  {
+    "kelime": "HÜSEYİN",
+    "ipucu": "Peygamberimizin Kerbela'da şehit düşen sevgili torunu"
+  },
+  {
+    "kelime": "TALHA",
+    "ipucu": "Uhud'da Peygamberimizi korumak için kendini siper eden Aşere-i Mübeşşere sahabisi"
+  },
+  {
+    "kelime": "ZÜBEYR",
+    "ipucu": "Peygamberimizin havarisi olarak anılan büyük sahabi"
+  },
+  {
+    "kelime": "CAFER",
+    "ipucu": "Habeşistan'da Necaşi'nin huzurunda Meryem Suresi'ni okuyan sahabi"
+  },
+  {
+    "kelime": "ESMA",
+    "ipucu": "Hicret'te Sevr Mağarası'na azık taşıyan Zatü'n-Nitakayn sahabisi"
+  },
+  {
+    "kelime": "BUHARİ",
+    "ipucu": "En sahih hadis külliyatı El-Camiu's-Sahih'in müellifi"
+  },
+  {
+    "kelime": "MÜSLİM",
+    "ipucu": "Sahih hadis külliyatı Sahih-i Müslim'in büyük alimi"
+  },
+  {
+    "kelime": "TİRMİZİ",
+    "ipucu": "Sünen ve Şemail eserleriyle tanınan muhaddis"
+  },
+  {
+    "kelime": "NESAİ",
+    "ipucu": "Kütüb-i Sitte'den Sünen-i Nesai'nin müellifi"
+  },
+  {
+    "kelime": "GAZALİ",
+    "ipucu": "İhyau Ulumi'd-Din eseriyle tanınan büyük İslam mütefekkiri"
+  },
+  {
+    "kelime": "ŞAFİİ",
+    "ipucu": "Fıkıh usulünün kurucusu sayılan dört büyük mezhep imamından biri"
+  },
+  {
+    "kelime": "MALİK",
+    "ipucu": "Medine ehlinin ameline dayanan Muvatta eserinin sahibi"
+  },
+  {
+    "kelime": "HANBEL",
+    "ipucu": "Müsned adlı dev hadis eserini derleyen mezhep imamı"
+  },
+  {
+    "kelime": "MATURİDİ",
+    "ipucu": "Ehl-i Sünnet kelam ekolünün büyük kurucu alimi"
+  },
+  {
+    "kelime": "EŞARİ",
+    "ipucu": "Ehl-i Sünnet kelamının önde gelen kurucu imamlarından"
+  },
+  {
+    "kelime": "SİNAN",
+    "ipucu": "Selimiye ve Süleymaniye camilerinin büyük başmimarı"
+  },
+  {
+    "kelime": "KIRAET",
+    "ipucu": "Namazda Kur'an-ı Kerim'den ayet veya sure okuma rüknü"
+  },
+  {
+    "kelime": "KADE",
+    "ipucu": "Namazın sonunda Tahiyyat okuyacak kadar oturmak"
+  },
+  {
+    "kelime": "İFTİTAH",
+    "ipucu": "Namaza başlarken Allahu Ekber diyerek alınan başlangıç tekbiri"
+  },
+  {
+    "kelime": "VİTİR",
+    "ipucu": "Yatsı namazından sonra kılınan tek rekatlı vacip namaz"
+  },
+  {
+    "kelime": "CENAZE",
+    "ipucu": "Vefat eden Müslüman için rükusuz ve secdesiz kılınan dua namazı"
+  },
+  {
+    "kelime": "BAYRAM",
+    "ipucu": "Ramazan ve Kurban günlerinde cemaatle kılınan sevinç namazı"
+  },
+  {
+    "kelime": "KÜSUF",
+    "ipucu": "Güneş tutulması esnasında kılınan sünnet namaz"
+  },
+  {
+    "kelime": "HUSUF",
+    "ipucu": "Ay tutulması esnasında kılınan iki rekatlık namaz"
+  },
+  {
+    "kelime": "SAY",
+    "ipucu": "Safa ile Merve tepeleri arasında yedi kez gidip gelme ibadeti"
+  },
+  {
+    "kelime": "MİKAT",
+    "ipucu": "Hac ve umre yolcularının ihrama girdiği sınır bölgeleri"
+  },
+  {
+    "kelime": "CEMRE",
+    "ipucu": "Hac ibadetinde Mina'da şeytan taşlanan üç mekan"
+  },
+  {
+    "kelime": "SAFA",
+    "ipucu": "Hacer validemizin su aradığı ve sa'y ibadetinin başladığı tepe"
+  },
+  {
+    "kelime": "MERVE",
+    "ipucu": "Sa'y ibadetinin yedinci şavtının tamamlandığı mübarek tepe"
+  },
+  {
+    "kelime": "FARZ",
+    "ipucu": "Yapılması kesin ayet ve delille emredilen dini sorumluluk"
+  },
+  {
+    "kelime": "VACİP",
+    "ipucu": "Farz kadar kesin olmamakla birlikte güçlü delille sabit görev"
+  },
+  {
+    "kelime": "MÜSTEHAP",
+    "ipucu": "Yapılması sevap olan, Peygamberimizin ara sıra yaptığı güzel amel"
+  },
+  {
+    "kelime": "MÜBAH",
+    "ipucu": "Yapılmasında veya terk edilmesinde sevap ya da günah olmayan helal iş"
+  },
+  {
+    "kelime": "MEKRUH",
+    "ipucu": "Haram olmamakla birlikte dinen hoş görülmeyen davranış"
+  },
+  {
+    "kelime": "HARAM",
+    "ipucu": "Kesin delille yasaklanmış olan ve kaçınılması gereken fiil"
+  },
+  {
+    "kelime": "HELAL",
+    "ipucu": "İslam dinine göre yenilmesi, içilmesi ve yapılması serbest olan"
+  },
+  {
+    "kelime": "RİBA",
+    "ipucu": "Kur'an'da kesin olarak yasaklanan haksız kazanç ve faiz"
+  },
+  {
+    "kelime": "KARZ",
+    "ipucu": "Allah rızası için karşılıksız ve faizsiz verilen güzel borç"
+  },
+  {
+    "kelime": "KEFARET",
+    "ipucu": "Bozulan yemin veya oruç gibi ibadetlerin telafi bedeli"
+  },
+  {
+    "kelime": "MESİH",
+    "ipucu": "Abdestte başı ıslak elle sıvazlama veya mest üzerine sürme"
+  },
+  {
+    "kelime": "TAHARET",
+    "ipucu": "Namaz ve ibadetler için maddi ve manevi temizlik"
+  },
+  {
+    "kelime": "NECASET",
+    "ipucu": "İbadete engel olan ve temizlenmesi gereken maddi kirlilik"
+  },
+  {
+    "kelime": "HAYIZ",
+    "ipucu": "Kadınlara mahsus olan ve belirli ibadetlere ara verilen hal"
+  },
+  {
+    "kelime": "NİFAK",
+    "ipucu": "İçi başka dışı başka olma hali, ikiyüzlülük"
+  },
+  {
+    "kelime": "TEVHİD",
+    "ipucu": "Allah'ın birliğini, tekliğini ve eşsizliğini kabul etme inancı"
+  },
+  {
+    "kelime": "İMAMET",
+    "ipucu": "Namazda cemaate önderlik etme görevi"
+  },
+  {
+    "kelime": "HİLM",
+    "ipucu": "Gücü yettiği halde öfkesini yenip yumuşak huylu davranma"
+  },
+  {
+    "kelime": "İSAR",
+    "ipucu": "Kendisi muhtaçken din kardeşini kendi nefsine tercih etme"
+  },
+  {
+    "kelime": "VERA",
+    "ipucu": "Şüpheli şeylerden dahi harama düşme endişesiyle kaçınma"
+  },
+  {
+    "kelime": "SEKİNET",
+    "ipucu": "Allah'ın mümin kalplere indirdiği manevi huzur ve sükunet"
+  },
+  {
+    "kelime": "MUHABBET",
+    "ipucu": "Allah'a, Resulüne ve müminlere duyulan derin sevgi"
+  },
+  {
+    "kelime": "İFFET",
+    "ipucu": "Haramlardan korunup onur ve namusu muhafaza etme"
+  },
+  {
+    "kelime": "CESARET",
+    "ipucu": "Hak ve adalet yolunda korkusuzca dik durabilme erdemi"
+  },
+  {
+    "kelime": "SIDK",
+    "ipucu": "Sözde, niyette ve davranışta daima doğru olma"
+  },
+  {
+    "kelime": "TEFEKKÜR",
+    "ipucu": "Allah'ın yarattığı kainat ve ayetler üzerinde derin düşünme"
+  },
+  {
+    "kelime": "TEZEKKÜR",
+    "ipucu": "Öğüt alıp hakikati hatırlama ve ibret çıkarma"
+  },
+  {
+    "kelime": "MURAKABE",
+    "ipucu": "Allah'ın her an bizi görüp gözettiğinin bilincinde olma"
+  },
+  {
+    "kelime": "MUHASEBE",
+    "ipucu": "Kişinin gün sonunda kendi nefsini hesaba çekmesi"
+  },
+  {
+    "kelime": "RİYA",
+    "ipucu": "İbadeti Allah için değil, insanların övgüsü için yapma"
+  },
+  {
+    "kelime": "KİBİR",
+    "ipucu": "Kendini başkalarından üstün görüp hakkı küçümseme hastalığı"
+  },
+  {
+    "kelime": "HASET",
+    "ipucu": "Başkasındaki nimetin yok olmasını isteme duygusu"
+  },
+  {
+    "kelime": "GIPTA",
+    "ipucu": "Başkasındaki iyiliğin gitmesini istemeden benzerini arzulama"
+  },
+  {
+    "kelime": "NEMİME",
+    "ipucu": "İnsanların arasını bozmak için söz taşıma günahı"
+  },
+  {
+    "kelime": "İFTİRA",
+    "ipucu": "Bir kimsede bulunmayan suçu veya kusuru ona yakıştırma"
+  },
+  {
+    "kelime": "TECESSÜS",
+    "ipucu": "Başkalarının gizli hallerini ve ayıplarını araştırma"
+  },
+  {
+    "kelime": "İKTİSAT",
+    "ipucu": "Harcamada aşırılıktan ve cimrilikten uzak orta yol tutumu"
+  },
+  {
+    "kelime": "AZİM",
+    "ipucu": "Bir hayırlı işe kararlılıkla ve sebatla sarılma"
+  },
+  {
+    "kelime": "İSTİKAMET",
+    "ipucu": "İnanç ve amelde doğruluk çizgisinden ayrılmadan yürüme"
+  },
+  {
+    "kelime": "RIZA",
+    "ipucu": "Allah'ın takdirine gönülden razı olup şikayet etmeme"
+  },
+  {
+    "kelime": "TEHLİL",
+    "ipucu": "La ilahe illallah diyerek Allah'ın birliğini ikrar etme"
+  },
+  {
+    "kelime": "TAHMİD",
+    "ipucu": "Elhamdülillah diyerek Allah'a övgü ve şükür sunma"
+  },
+  {
+    "kelime": "İSTİAZE",
+    "ipucu": "Kötülüklerden ve şeytandan Allah'a sığınma (Euzu çekme)"
+  },
+  {
+    "kelime": "NURDAĞI",
+    "ipucu": "İlk vahyin indiği Hira Mağarası'nı barındıran dağ"
+  },
+  {
+    "kelime": "HUNEYN",
+    "ipucu": "Mekke'nin fethinden hemen sonra gerçekleşen vadi savaşı"
+  },
+  {
+    "kelime": "MUTE",
+    "ipucu": "Bizans ordusuna karşı yapılan ve üç komutanın şehit olduğu sefer"
+  },
+  {
+    "kelime": "TAİF",
+    "ipucu": "Peygamberimizin Hüzün Yılı'nda davet için gittiği şehir"
+  },
+  {
+    "kelime": "AKABE",
+    "ipucu": "Medineli Müslümanların Hicret öncesi biat ettiği geçit"
+  },
+  {
+    "kelime": "RIDVAN",
+    "ipucu": "Hudeybiye'de ağaç altında yapılan ve Kur'an'da övülen biat"
+  },
+  {
+    "kelime": "MUAHAT",
+    "ipucu": "Medine'de Muhacir ile Ensar arasında kurulan kardeşlik bağı"
+  },
+  {
+    "kelime": "HİLAFET",
+    "ipucu": "Peygamberimizden sonra İslam toplumunu yönetme makamı"
+  },
+  {
+    "kelime": "MÜCAHELE",
+    "ipucu": "Kişinin kendi nefsinin kötü arzularıyla manevi mücadelesi"
+  },
+  {
+    "kelime": "MEŞVERET",
+    "ipucu": "Önemli işlerde ehil kimselere danışma sünneti"
+  },
+  {
+    "kelime": "EHLİBEYT",
+    "ipucu": "Peygamber Efendimizin mübarek ailesi ve ev halkı"
+  },
+  {
+    "kelime": "KERBELA",
+    "ipucu": "Hz. Hüseyin ve arkadaşlarının şehit edildiği hüzünlü mekan"
+  },
+  {
+    "kelime": "AŞERE",
+    "ipucu": "Hayattayken cennetle müjdelenen on seçkin sahabi topluluğu"
+  },
+  {
+    "kelime": "HACER",
+    "ipucu": "Hz. İsmail'in annesi ve Safa-Merve'de su arayan mübarek anne"
+  },
+  {
+    "kelime": "ASİYE",
+    "ipucu": "Firavun'un sarayında imanını koruyan örnek mümin hanım"
+  },
+  {
+    "kelime": "BELKIS",
+    "ipucu": "Hz. Süleyman'ın davetiyle hakka yönelen Sebe melikesi"
+  },
+  {
+    "kelime": "MÜDDESSİR",
+    "ipucu": "Örtüsüne bürünen Peygamber'e kalkıp uyarmasını emreden sure"
+  },
+  {
+    "kelime": "ŞİRK",
+    "ipucu": "Allah'a ortak koşma anlamına gelen en büyük inanç sapması"
+  },
+  {
+    "kelime": "ZÜHD",
+    "ipucu": "Dünya malına kalben bağlanmayıp ahireti önceleme hali"
+  },
+  {
+    "kelime": "KAVS",
+    "ipucu": "Kabe'nin etrafında ve İslam mimarisinde kemer formu"
+  },
+  {
+    "kelime": "NİYAZ",
+    "ipucu": "Gönülden yakarış ve dua anlamında kullanılan tasavvuf terimi"
+  },
+  {
+    "kelime": "VUSLAT",
+    "ipucu": "Sevenin sevdiğine, kulun Rabbine kavuşması"
+  },
+  {
+    "kelime": "FEYİZ",
+    "ipucu": "Manevi bolluk, bereket ve kalbe doğan ilham"
+  },
+  {
+    "kelime": "VECİBE",
+    "ipucu": "Yerine getirilmesi gereken ahlaki veya dini görev"
+  },
+  {
+    "kelime": "TASAVVUF",
+    "ipucu": "Kalbi arındırma ve nefsi terbiye etme ilmi"
+  },
+  {
+    "kelime": "MARİFET",
+    "ipucu": "Allah'ı isim ve sıfatlarıyla derinlemesine tanıma"
+  },
+  {
+    "kelime": "YAKİN",
+    "ipucu": "Hiçbir şüphe barındırmayan kesin iman ve bilgi"
+  },
+  {
+    "kelime": "İRFAN",
+    "ipucu": "Okumakla değil, hikmet ve gönül tecrübesiyle kazanılan derin bilgi"
+  },
+  {
+    "kelime": "BEŞARET",
+    "ipucu": "Müminlere verilen sevinçli ve hayırlı müjde"
+  },
+  {
+    "kelime": "HİMMET",
+    "ipucu": "Bir hayırlı işi başarmak için gösterilen yüce gayret"
+  },
+  {
+    "kelime": "RİAYET",
+    "ipucu": "Haklara, kurallara ve emanetlere özenle saygı gösterme"
+  },
+  {
+    "kelime": "ÜLFET",
+    "ipucu": "Müminler arasındaki sıcak kaynaşma ve dostluk"
+  },
+  {
+    "kelime": "LÜTUF",
+    "ipucu": "Allah'ın kullarına karşılıksız ihsanı ve inceliği"
+  },
+  {
+    "kelime": "KEREM",
+    "ipucu": "Cömertlik, iyilikseverlik ve yüce gönüllülük"
+  },
+  {
+    "kelime": "HİLMİYET",
+    "ipucu": "Yumuşak huyluluk ve acele etmeden sabırla davranma"
+  },
+  {
+    "kelime": "AFİF",
+    "ipucu": "Haramlardan uzak duran, temiz ve onurlu kimse"
+  },
+  {
+    "kelime": "EMİN",
+    "ipucu": "Sözüne ve emanetine tam güvenilen dürüst kimse"
+  },
+  {
+    "kelime": "HALİM",
+    "ipucu": "Yumuşak huylu, öfkelenmeyen ve hoşgörülü kimse"
+  },
+  {
+    "kelime": "MÜTTAKİ",
+    "ipucu": "Allah'a karşı sorumluluk bilinciyle günahlardan sakınan"
+  },
+  {
+    "kelime": "ŞAKİR",
+    "ipucu": "Verilen nimetlerin kıymetini bilip daima şükreden"
+  },
+  {
+    "kelime": "SABUR",
+    "ipucu": "Zorluklara karşı metanetini koruyup sabreden"
+  },
+  {
+    "kelime": "ZAKİR",
+    "ipucu": "Dilinde ve kalbinde Allah'ı çokça anan kimse"
+  },
+  {
+    "kelime": "ABİD",
+    "ipucu": "Kulluk ve ibadetlerini özenle yerine getiren kimse"
+  },
+  {
+    "kelime": "ALİM",
+    "ipucu": "İslam ilimlerinde derin bilgi ve hikmet sahibi kimse"
+  },
+  {
+    "kelime": "HAFİYE",
+    "ipucu": "Gizlice iyilik yapan veya kimse bilmeden infak eden"
+  },
+  {
+    "kelime": "NİMET",
+    "ipucu": "Allah'ın kullarına verdiği maddi ve manevi her türlü iyilik"
+  },
+  {
+    "kelime": "RAHME",
+    "ipucu": "Allah'ın tüm varlıkları kuşatan engin şefkati"
+  },
+  {
+    "kelime": "HİKAYET",
+    "ipucu": "İbret alınması için anlatılan manalı kıssa ve söz"
+  },
+  {
+    "kelime": "MİRA",
+    "ipucu": "Gereksiz tartışma ve çekişmeden kaçınma adabı"
+  },
+  {
+    "kelime": "TEVESSÜL",
+    "ipucu": "Salih ameller ve dua ile Allah'a yakınlık arama"
+  },
+  {
+    "kelime": "HİTABET",
+    "ipucu": "Cuma ve bayramlarda topluluğa etkili vaaz sunma sanatı"
+  },
+  {
+    "kelime": "HAT",
+    "ipucu": "Kur'an ayetlerini estetik ölçülerle güzel yazma sanatı"
+  },
+  {
+    "kelime": "RİBÂT",
+    "ipucu": "İslam tarihinde ilim, misafir ve sınır güvenliği merkezi"
   }
 ]

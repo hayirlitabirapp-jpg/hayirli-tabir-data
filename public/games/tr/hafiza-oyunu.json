@@ -768,5 +768,1315 @@
     "id": "91",
     "kavram": "TEFSİR",
     "ikon": "📜"
+  },
+  {
+    "id": "182",
+    "kavram": "İMSAK",
+    "ikon": "🌌"
+  },
+  {
+    "id": "183",
+    "kavram": "FECR",
+    "ikon": "🌅"
+  },
+  {
+    "id": "184",
+    "kavram": "ÖĞLE NAMAZI",
+    "ikon": "☀️"
+  },
+  {
+    "id": "185",
+    "kavram": "İKİNDİ NAMAZI",
+    "ikon": "🌤️"
+  },
+  {
+    "id": "186",
+    "kavram": "AKŞAM NAMAZI",
+    "ikon": "🌇"
+  },
+  {
+    "id": "187",
+    "kavram": "YATSI NAMAZI",
+    "ikon": "🌙"
+  },
+  {
+    "id": "188",
+    "kavram": "VİTİR NAMAZI",
+    "ikon": "🕯️"
+  },
+  {
+    "id": "189",
+    "kavram": "CUMA NAMAZI",
+    "ikon": "🕌"
+  },
+  {
+    "id": "190",
+    "kavram": "HUTBE",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "191",
+    "kavram": "İKAMET",
+    "ikon": "📢"
+  },
+  {
+    "id": "192",
+    "kavram": "MÜEZZİN",
+    "ikon": "📣"
+  },
+  {
+    "id": "193",
+    "kavram": "CEMAAT",
+    "ikon": "👥"
+  },
+  {
+    "id": "194",
+    "kavram": "TEYEMMÜM",
+    "ikon": "🪨"
+  },
+  {
+    "id": "195",
+    "kavram": "GUSÜL",
+    "ikon": "💧"
+  },
+  {
+    "id": "196",
+    "kavram": "FARZ",
+    "ikon": "📜"
+  },
+  {
+    "id": "197",
+    "kavram": "VACİP",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "198",
+    "kavram": "HELAL",
+    "ikon": "✅"
+  },
+  {
+    "id": "199",
+    "kavram": "MÜSTEHAP",
+    "ikon": "🌿"
+  },
+  {
+    "id": "200",
+    "kavram": "NİSAB",
+    "ikon": "🪙"
+  },
+  {
+    "id": "201",
+    "kavram": "ÖŞÜR",
+    "ikon": "🌾"
+  },
+  {
+    "id": "202",
+    "kavram": "FİDYE",
+    "ikon": "🍞"
+  },
+  {
+    "id": "203",
+    "kavram": "KEFFARET",
+    "ikon": "🤲"
+  },
+  {
+    "id": "204",
+    "kavram": "AKİKA",
+    "ikon": "🐑"
+  },
+  {
+    "id": "205",
+    "kavram": "ADAK",
+    "ikon": "🎗️"
+  },
+  {
+    "id": "206",
+    "kavram": "UMRE",
+    "ikon": "🕋"
+  },
+  {
+    "id": "207",
+    "kavram": "MÎKAT",
+    "ikon": "📍"
+  },
+  {
+    "id": "208",
+    "kavram": "TELBİYE",
+    "ikon": "🗣️"
+  },
+  {
+    "id": "209",
+    "kavram": "VAKFE",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "210",
+    "kavram": "MÜZDELİFE",
+    "ikon": "⛺"
+  },
+  {
+    "id": "211",
+    "kavram": "MİNA",
+    "ikon": "🏕️"
+  },
+  {
+    "id": "212",
+    "kavram": "SAFÂ İLE MERVE",
+    "ikon": "🏃"
+  },
+  {
+    "id": "213",
+    "kavram": "TEŞRİK TEKBİRİ",
+    "ikon": "🔊"
+  },
+  {
+    "id": "214",
+    "kavram": "BAYRAM NAMAZI",
+    "ikon": "🎉"
+  },
+  {
+    "id": "215",
+    "kavram": "CENAZE NAMAZI",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "216",
+    "kavram": "HUSUF NAMAZI",
+    "ikon": "🌑"
+  },
+  {
+    "id": "217",
+    "kavram": "KÜSUF NAMAZI",
+    "ikon": "🌒"
+  },
+  {
+    "id": "218",
+    "kavram": "YAĞMUR DUASI",
+    "ikon": "🌧️"
+  },
+  {
+    "id": "219",
+    "kavram": "EVVÂBİN",
+    "ikon": "🌆"
+  },
+  {
+    "id": "220",
+    "kavram": "TAHİYYETÜ'L-MESCİD",
+    "ikon": "🕌"
+  },
+  {
+    "id": "221",
+    "kavram": "SECDETÜ'T-TİLÂVET",
+    "ikon": "📖"
+  },
+  {
+    "id": "222",
+    "kavram": "SEHİV SECDESİ",
+    "ikon": "🙇"
+  },
+  {
+    "id": "223",
+    "kavram": "İFTİTAH TEKBİRİ",
+    "ikon": "🙌"
+  },
+  {
+    "id": "224",
+    "kavram": "KIRAAT-I KUR'AN",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "225",
+    "kavram": "KA'DE-İ ÂHİRE",
+    "ikon": "🧘"
+  },
+  {
+    "id": "226",
+    "kavram": "KUNUT DUASI",
+    "ikon": "🤲"
+  },
+  {
+    "id": "227",
+    "kavram": "FÂTİHA",
+    "ikon": "📖"
+  },
+  {
+    "id": "228",
+    "kavram": "BAKARA",
+    "ikon": "🐄"
+  },
+  {
+    "id": "229",
+    "kavram": "ÂL-İ İMRÂN",
+    "ikon": "🌳"
+  },
+  {
+    "id": "230",
+    "kavram": "NİSÂ",
+    "ikon": "👩"
+  },
+  {
+    "id": "231",
+    "kavram": "MÂİDE",
+    "ikon": "🍽️"
+  },
+  {
+    "id": "232",
+    "kavram": "EN'ÂM",
+    "ikon": "🐪"
+  },
+  {
+    "id": "233",
+    "kavram": "A'RÂF",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "234",
+    "kavram": "ENFÂL",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "235",
+    "kavram": "TEVBE SURESİ",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "236",
+    "kavram": "YÛNUS SURESİ",
+    "ikon": "🐋"
+  },
+  {
+    "id": "237",
+    "kavram": "HÛD SURESİ",
+    "ikon": "🌩️"
+  },
+  {
+    "id": "238",
+    "kavram": "YÛSUF SURESİ",
+    "ikon": "🌟"
+  },
+  {
+    "id": "239",
+    "kavram": "RA'D",
+    "ikon": "⚡"
+  },
+  {
+    "id": "240",
+    "kavram": "İBRÂHÎM SURESİ",
+    "ikon": "🔥"
+  },
+  {
+    "id": "241",
+    "kavram": "HİCR",
+    "ikon": "🪨"
+  },
+  {
+    "id": "242",
+    "kavram": "NAHL",
+    "ikon": "🐝"
+  },
+  {
+    "id": "243",
+    "kavram": "İSRÂ SURESİ",
+    "ikon": "🌌"
+  },
+  {
+    "id": "244",
+    "kavram": "KEHF",
+    "ikon": "🕳️"
+  },
+  {
+    "id": "245",
+    "kavram": "MERYEM SURESİ",
+    "ikon": "🌴"
+  },
+  {
+    "id": "246",
+    "kavram": "TÂHÂ",
+    "ikon": "📜"
+  },
+  {
+    "id": "247",
+    "kavram": "ENBİYÂ",
+    "ikon": "🌿"
+  },
+  {
+    "id": "248",
+    "kavram": "MÜ'MİNÛN",
+    "ikon": "💎"
+  },
+  {
+    "id": "249",
+    "kavram": "NÛR",
+    "ikon": "💡"
+  },
+  {
+    "id": "250",
+    "kavram": "FURKÂN",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "251",
+    "kavram": "ŞUARÂ",
+    "ikon": "✒️"
+  },
+  {
+    "id": "252",
+    "kavram": "NEML",
+    "ikon": "🐜"
+  },
+  {
+    "id": "253",
+    "kavram": "KASAS",
+    "ikon": "📖"
+  },
+  {
+    "id": "254",
+    "kavram": "ANKEBÛT",
+    "ikon": "🕸️"
+  },
+  {
+    "id": "255",
+    "kavram": "RÛM",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "256",
+    "kavram": "LOKMÂN",
+    "ikon": "🦉"
+  },
+  {
+    "id": "257",
+    "kavram": "AHZÂB",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "258",
+    "kavram": "YÂSÎN",
+    "ikon": "💚"
+  },
+  {
+    "id": "259",
+    "kavram": "SÂFFÂT",
+    "ikon": "🪶"
+  },
+  {
+    "id": "260",
+    "kavram": "ZÜMER",
+    "ikon": "🚪"
+  },
+  {
+    "id": "261",
+    "kavram": "FUSSİLET",
+    "ikon": "📜"
+  },
+  {
+    "id": "262",
+    "kavram": "ŞÛRÂ",
+    "ikon": "🤝"
+  },
+  {
+    "id": "263",
+    "kavram": "DUHÂN",
+    "ikon": "🌫️"
+  },
+  {
+    "id": "264",
+    "kavram": "MUHAMMED SURESİ",
+    "ikon": "🌹"
+  },
+  {
+    "id": "265",
+    "kavram": "HUCURÂT",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "266",
+    "kavram": "KÂF",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "267",
+    "kavram": "ZÂRİYÂT",
+    "ikon": "💨"
+  },
+  {
+    "id": "268",
+    "kavram": "TÛR",
+    "ikon": "🏔️"
+  },
+  {
+    "id": "269",
+    "kavram": "NECM",
+    "ikon": "⭐"
+  },
+  {
+    "id": "270",
+    "kavram": "KAMER",
+    "ikon": "🌕"
+  },
+  {
+    "id": "271",
+    "kavram": "RAHMÂN",
+    "ikon": "🌸"
+  },
+  {
+    "id": "272",
+    "kavram": "VÂKIA",
+    "ikon": "⏳"
+  },
+  {
+    "id": "273",
+    "kavram": "HADÎD",
+    "ikon": "⛓️"
+  },
+  {
+    "id": "274",
+    "kavram": "HAŞR",
+    "ikon": "🌿"
+  },
+  {
+    "id": "275",
+    "kavram": "MÜMTEHİNE",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "276",
+    "kavram": "SAFF",
+    "ikon": "🧱"
+  },
+  {
+    "id": "277",
+    "kavram": "CUM'A",
+    "ikon": "🕌"
+  },
+  {
+    "id": "278",
+    "kavram": "MÜLK",
+    "ikon": "👑"
+  },
+  {
+    "id": "279",
+    "kavram": "KALEM",
+    "ikon": "🖋️"
+  },
+  {
+    "id": "280",
+    "kavram": "NÛH SURESİ",
+    "ikon": "⛵"
+  },
+  {
+    "id": "281",
+    "kavram": "MÜZZEMMİL",
+    "ikon": "🧣"
+  },
+  {
+    "id": "282",
+    "kavram": "MÜDDESSİR",
+    "ikon": "🧥"
+  },
+  {
+    "id": "283",
+    "kavram": "İNSÂN",
+    "ikon": "🧍"
+  },
+  {
+    "id": "284",
+    "kavram": "NEBE'",
+    "ikon": "📣"
+  },
+  {
+    "id": "285",
+    "kavram": "ABESE",
+    "ikon": "👁️"
+  },
+  {
+    "id": "286",
+    "kavram": "TEKVÎR",
+    "ikon": "☀️"
+  },
+  {
+    "id": "287",
+    "kavram": "BÜRÛC",
+    "ikon": "🌌"
+  },
+  {
+    "id": "288",
+    "kavram": "TÂRIK",
+    "ikon": "🌠"
+  },
+  {
+    "id": "289",
+    "kavram": "A'LÂ",
+    "ikon": "✨"
+  },
+  {
+    "id": "290",
+    "kavram": "FECR SURESİ",
+    "ikon": "🌅"
+  },
+  {
+    "id": "291",
+    "kavram": "BELED",
+    "ikon": "🏙️"
+  },
+  {
+    "id": "292",
+    "kavram": "ŞEMS",
+    "ikon": "☀️"
+  },
+  {
+    "id": "293",
+    "kavram": "LEYL",
+    "ikon": "🌃"
+  },
+  {
+    "id": "294",
+    "kavram": "DUHÂ",
+    "ikon": "🌤️"
+  },
+  {
+    "id": "295",
+    "kavram": "İNŞİRÂH",
+    "ikon": "💚"
+  },
+  {
+    "id": "296",
+    "kavram": "TÎN",
+    "ikon": "🫒"
+  },
+  {
+    "id": "297",
+    "kavram": "ALAK",
+    "ikon": "📖"
+  },
+  {
+    "id": "298",
+    "kavram": "ZELZELE",
+    "ikon": "🌍"
+  },
+  {
+    "id": "299",
+    "kavram": "FÎL",
+    "ikon": "🐘"
+  },
+  {
+    "id": "300",
+    "kavram": "KUREYŞ",
+    "ikon": "🐪"
+  },
+  {
+    "id": "301",
+    "kavram": "FELAK VE NÂS",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "302",
+    "kavram": "TEVHİD",
+    "ikon": "☝️"
+  },
+  {
+    "id": "303",
+    "kavram": "NÜBÜVVET",
+    "ikon": "📜"
+  },
+  {
+    "id": "304",
+    "kavram": "AHİRET",
+    "ikon": "🌅"
+  },
+  {
+    "id": "305",
+    "kavram": "KADER",
+    "ikon": "✒️"
+  },
+  {
+    "id": "306",
+    "kavram": "SIRAT",
+    "ikon": "🌉"
+  },
+  {
+    "id": "307",
+    "kavram": "HAVZ-I KEVSER",
+    "ikon": "🌊"
+  },
+  {
+    "id": "308",
+    "kavram": "MAHŞER",
+    "ikon": "👥"
+  },
+  {
+    "id": "309",
+    "kavram": "BERZAH",
+    "ikon": "⏳"
+  },
+  {
+    "id": "310",
+    "kavram": "CEBRÂİL",
+    "ikon": "🪽"
+  },
+  {
+    "id": "311",
+    "kavram": "MÎKÂİL",
+    "ikon": "🌧️"
+  },
+  {
+    "id": "312",
+    "kavram": "İSRÂFİL",
+    "ikon": "📯"
+  },
+  {
+    "id": "313",
+    "kavram": "AZRÂİL",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "314",
+    "kavram": "KİRÂMEN KÂTİBÎN",
+    "ikon": "✍️"
+  },
+  {
+    "id": "315",
+    "kavram": "LEVH-İ MAHFÛZ",
+    "ikon": "📜"
+  },
+  {
+    "id": "316",
+    "kavram": "SİDRE-İ MÜNTAHÂ",
+    "ikon": "🌳"
+  },
+  {
+    "id": "317",
+    "kavram": "ARŞ-I ÂLÂ",
+    "ikon": "👑"
+  },
+  {
+    "id": "318",
+    "kavram": "TÛBÂ AĞACI",
+    "ikon": "🌴"
+  },
+  {
+    "id": "319",
+    "kavram": "HAMDELE",
+    "ikon": "🤲"
+  },
+  {
+    "id": "320",
+    "kavram": "SALVELE",
+    "ikon": "🌹"
+  },
+  {
+    "id": "321",
+    "kavram": "İSTİÂZE",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "322",
+    "kavram": "HAVKALE",
+    "ikon": "💪"
+  },
+  {
+    "id": "323",
+    "kavram": "TEHLİL",
+    "ikon": "☝️"
+  },
+  {
+    "id": "324",
+    "kavram": "TAHMİD",
+    "ikon": "🙏"
+  },
+  {
+    "id": "325",
+    "kavram": "TEMCİD",
+    "ikon": "✨"
+  },
+  {
+    "id": "326",
+    "kavram": "EVRÂD",
+    "ikon": "📿"
+  },
+  {
+    "id": "327",
+    "kavram": "MURÂKABE",
+    "ikon": "👁️"
+  },
+  {
+    "id": "328",
+    "kavram": "MUHÂSEBE",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "329",
+    "kavram": "MÜCÂHEDE",
+    "ikon": "🔥"
+  },
+  {
+    "id": "330",
+    "kavram": "ZÜHD",
+    "ikon": "🌿"
+  },
+  {
+    "id": "331",
+    "kavram": "VERÂ",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "332",
+    "kavram": "İSTİKÂMET",
+    "ikon": "📏"
+  },
+  {
+    "id": "333",
+    "kavram": "İTİDAL",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "334",
+    "kavram": "HİLM",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "335",
+    "kavram": "RİFK",
+    "ikon": "🌸"
+  },
+  {
+    "id": "336",
+    "kavram": "ŞEFKAT",
+    "ikon": "💗"
+  },
+  {
+    "id": "337",
+    "kavram": "MÜRÜVVET",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "338",
+    "kavram": "FÜTÜVVET",
+    "ikon": "🤝"
+  },
+  {
+    "id": "339",
+    "kavram": "ÎSÂR",
+    "ikon": "🎁"
+  },
+  {
+    "id": "340",
+    "kavram": "MAHVİYET",
+    "ikon": "🌱"
+  },
+  {
+    "id": "341",
+    "kavram": "HÜSN-İ HÂTİME",
+    "ikon": "🌟"
+  },
+  {
+    "id": "342",
+    "kavram": "MARİFETULLAH",
+    "ikon": "💡"
+  },
+  {
+    "id": "343",
+    "kavram": "HAŞYET",
+    "ikon": "🤲"
+  },
+  {
+    "id": "344",
+    "kavram": "RECÂ",
+    "ikon": "🌈"
+  },
+  {
+    "id": "345",
+    "kavram": "YAKÎN",
+    "ikon": "💎"
+  },
+  {
+    "id": "346",
+    "kavram": "BASİRET",
+    "ikon": "👁️"
+  },
+  {
+    "id": "347",
+    "kavram": "FERASET",
+    "ikon": "🧭"
+  },
+  {
+    "id": "348",
+    "kavram": "FIKIH",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "349",
+    "kavram": "KELÂM",
+    "ikon": "📜"
+  },
+  {
+    "id": "350",
+    "kavram": "HADİS",
+    "ikon": "📖"
+  },
+  {
+    "id": "351",
+    "kavram": "SİYER",
+    "ikon": "🕌"
+  },
+  {
+    "id": "352",
+    "kavram": "AKAİD",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "353",
+    "kavram": "İCAZET",
+    "ikon": "🎓"
+  },
+  {
+    "id": "354",
+    "kavram": "MEDRESE",
+    "ikon": "🏫"
+  },
+  {
+    "id": "355",
+    "kavram": "KÜLLİYE",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "356",
+    "kavram": "İMARET",
+    "ikon": "🍲"
+  },
+  {
+    "id": "357",
+    "kavram": "DARÜŞŞİFA",
+    "ikon": "🏥"
+  },
+  {
+    "id": "358",
+    "kavram": "SEBİL",
+    "ikon": "🚰"
+  },
+  {
+    "id": "359",
+    "kavram": "KERVANSARAY",
+    "ikon": "🐪"
+  },
+  {
+    "id": "360",
+    "kavram": "VAAZ",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "361",
+    "kavram": "MÜFTÜ",
+    "ikon": "📜"
+  },
+  {
+    "id": "362",
+    "kavram": "MÜDERRİS",
+    "ikon": "👨‍🏫"
+  },
+  {
+    "id": "363",
+    "kavram": "ÂLİM",
+    "ikon": "📚"
+  },
+  {
+    "id": "364",
+    "kavram": "ÂRİF",
+    "ikon": "🕯️"
+  },
+  {
+    "id": "365",
+    "kavram": "MUTTAKİ",
+    "ikon": "🌿"
+  },
+  {
+    "id": "366",
+    "kavram": "MUHSİN",
+    "ikon": "🤍"
+  },
+  {
+    "id": "367",
+    "kavram": "ŞEHİD",
+    "ikon": "🌹"
+  },
+  {
+    "id": "368",
+    "kavram": "TÂBİÎN",
+    "ikon": "👥"
+  },
+  {
+    "id": "369",
+    "kavram": "MUHADDİS",
+    "ikon": "📖"
+  },
+  {
+    "id": "370",
+    "kavram": "MÜFESSİR",
+    "ikon": "✒️"
+  },
+  {
+    "id": "371",
+    "kavram": "FAKİH",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "372",
+    "kavram": "HÂFIZ",
+    "ikon": "🧠"
+  },
+  {
+    "id": "373",
+    "kavram": "KURRÂ",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "374",
+    "kavram": "HZ. ÂDEM",
+    "ikon": "🌱"
+  },
+  {
+    "id": "375",
+    "kavram": "HZ. İDRİS",
+    "ikon": "✒️"
+  },
+  {
+    "id": "376",
+    "kavram": "HZ. NÛH",
+    "ikon": "⛵"
+  },
+  {
+    "id": "377",
+    "kavram": "HZ. HÛD",
+    "ikon": "💨"
+  },
+  {
+    "id": "378",
+    "kavram": "HZ. SÂLİH",
+    "ikon": "🐪"
+  },
+  {
+    "id": "379",
+    "kavram": "HZ. İBRÂHÎM",
+    "ikon": "🔥"
+  },
+  {
+    "id": "380",
+    "kavram": "HZ. İSMÂİL",
+    "ikon": "💧"
+  },
+  {
+    "id": "381",
+    "kavram": "HZ. İSHAK",
+    "ikon": "🌟"
+  },
+  {
+    "id": "382",
+    "kavram": "HZ. YÂKUB",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "383",
+    "kavram": "HZ. YÛSUF",
+    "ikon": "🌾"
+  },
+  {
+    "id": "384",
+    "kavram": "HZ. EYYÛB",
+    "ikon": "🤲"
+  },
+  {
+    "id": "385",
+    "kavram": "HZ. ŞUAYB",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "386",
+    "kavram": "HZ. MÛSÂ",
+    "ikon": "🌊"
+  },
+  {
+    "id": "387",
+    "kavram": "HZ. HÂRUN",
+    "ikon": "🗣️"
+  },
+  {
+    "id": "388",
+    "kavram": "HZ. DÂVUD",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "389",
+    "kavram": "HZ. SÜLEYMAN",
+    "ikon": "🐦"
+  },
+  {
+    "id": "390",
+    "kavram": "HZ. YÛNUS",
+    "ikon": "🐋"
+  },
+  {
+    "id": "391",
+    "kavram": "HZ. ZEKERİYYÂ",
+    "ikon": "🕌"
+  },
+  {
+    "id": "392",
+    "kavram": "HZ. YAHYÂ",
+    "ikon": "📜"
+  },
+  {
+    "id": "393",
+    "kavram": "HZ. ÎSÂ",
+    "ikon": "✨"
+  },
+  {
+    "id": "394",
+    "kavram": "HZ. MUHAMMED",
+    "ikon": "🌹"
+  },
+  {
+    "id": "395",
+    "kavram": "HZ. EBÛ BEKİR",
+    "ikon": "🤝"
+  },
+  {
+    "id": "396",
+    "kavram": "HZ. ÖMER",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "397",
+    "kavram": "HZ. OSMAN",
+    "ikon": "📖"
+  },
+  {
+    "id": "398",
+    "kavram": "HZ. ALİ",
+    "ikon": "🦁"
+  },
+  {
+    "id": "399",
+    "kavram": "HZ. HATİCE",
+    "ikon": "💎"
+  },
+  {
+    "id": "400",
+    "kavram": "HZ. ÂİŞE",
+    "ikon": "📚"
+  },
+  {
+    "id": "401",
+    "kavram": "HZ. FÂTIMA",
+    "ikon": "🌸"
+  },
+  {
+    "id": "402",
+    "kavram": "HZ. HASAN",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "403",
+    "kavram": "HZ. HÜSEYİN",
+    "ikon": "🌹"
+  },
+  {
+    "id": "404",
+    "kavram": "HZ. HAMZA",
+    "ikon": "🦁"
+  },
+  {
+    "id": "405",
+    "kavram": "BİLÂL-İ HABEŞÎ",
+    "ikon": "📢"
+  },
+  {
+    "id": "406",
+    "kavram": "SELMÂN-I FÂRİSÎ",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "407",
+    "kavram": "MUS'AB B. UMEYR",
+    "ikon": "🏴"
+  },
+  {
+    "id": "408",
+    "kavram": "HÂLİD B. VELÎD",
+    "ikon": "⚔️"
+  },
+  {
+    "id": "409",
+    "kavram": "EBÛ EYYÛB EL-ENSÂRÎ",
+    "ikon": "🕌"
+  },
+  {
+    "id": "410",
+    "kavram": "EBÛ HÜREYRE",
+    "ikon": "🐱"
+  },
+  {
+    "id": "411",
+    "kavram": "ZEYD B. SÂBİT",
+    "ikon": "✍️"
+  },
+  {
+    "id": "412",
+    "kavram": "ENES B. MÂLİK",
+    "ikon": "🤲"
+  },
+  {
+    "id": "413",
+    "kavram": "ABDULLAH B. ABBAS",
+    "ikon": "🌊"
+  },
+  {
+    "id": "414",
+    "kavram": "ABDULLAH B. MES'ÛD",
+    "ikon": "📖"
+  },
+  {
+    "id": "415",
+    "kavram": "TALHA B. UBEYDULLAH",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "416",
+    "kavram": "ZÜBEYR B. AVVÂM",
+    "ikon": "🐎"
+  },
+  {
+    "id": "417",
+    "kavram": "SA'D B. EBÎ VAKKÂS",
+    "ikon": "🏹"
+  },
+  {
+    "id": "418",
+    "kavram": "ABDURRAHMAN B. AVF",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "419",
+    "kavram": "EBÛ UBEYDE B. CERRÂH",
+    "ikon": "🤝"
+  },
+  {
+    "id": "420",
+    "kavram": "HZ. VEYSEL KARÂNÎ",
+    "ikon": "🧥"
+  },
+  {
+    "id": "421",
+    "kavram": "MEKKE",
+    "ikon": "🕋"
+  },
+  {
+    "id": "422",
+    "kavram": "MEDİNE",
+    "ikon": "🕌"
+  },
+  {
+    "id": "423",
+    "kavram": "KUDÜS",
+    "ikon": "🕌"
+  },
+  {
+    "id": "424",
+    "kavram": "MESCİD-İ NEBEVÎ",
+    "ikon": "💚"
+  },
+  {
+    "id": "425",
+    "kavram": "MESCİD-İ HARÂM",
+    "ikon": "🕋"
+  },
+  {
+    "id": "426",
+    "kavram": "MESCİD-İ AKSÂ",
+    "ikon": "🕌"
+  },
+  {
+    "id": "427",
+    "kavram": "KUBBETÜ'S-SAHRA",
+    "ikon": "🌟"
+  },
+  {
+    "id": "428",
+    "kavram": "KUBA MESCİDİ",
+    "ikon": "🕌"
+  },
+  {
+    "id": "429",
+    "kavram": "KIBLETEYN MESCİDİ",
+    "ikon": "🧭"
+  },
+  {
+    "id": "430",
+    "kavram": "UHUD",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "431",
+    "kavram": "HENDEK",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "432",
+    "kavram": "HAYBER",
+    "ikon": "🏰"
+  },
+  {
+    "id": "433",
+    "kavram": "VEDA HUTBESİ",
+    "ikon": "📜"
+  },
+  {
+    "id": "434",
+    "kavram": "AKABE BİATLARI",
+    "ikon": "🤝"
+  },
+  {
+    "id": "435",
+    "kavram": "RIDVAN BİATI",
+    "ikon": "🌳"
+  },
+  {
+    "id": "436",
+    "kavram": "HİLFÜ'L-FUDÛL",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "437",
+    "kavram": "DÂRÜ'L-ERKAM",
+    "ikon": "🏠"
+  },
+  {
+    "id": "438",
+    "kavram": "SUFFE",
+    "ikon": "📚"
+  },
+  {
+    "id": "439",
+    "kavram": "BÂKÎ KABRİSTANI",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "440",
+    "kavram": "REBÎÜLEVVEL",
+    "ikon": "🌙"
+  },
+  {
+    "id": "441",
+    "kavram": "MUHARREM",
+    "ikon": "📅"
+  },
+  {
+    "id": "442",
+    "kavram": "RAMAZAN",
+    "ikon": "🌙"
+  },
+  {
+    "id": "443",
+    "kavram": "ŞEVVAL",
+    "ikon": "🎉"
   }
 ]

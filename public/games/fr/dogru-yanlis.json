@@ -1942,5 +1942,1169 @@
     "dogruMu": true,
     "aciklama": "Le Coran le loue pour sa gratitude constante malgré la maladie et les épreuves.",
     "kategori": "Récits"
+  },
+  {
+    "ifade": "Le Saint Coran comprend un total de 114 sourates (chapitres).",
+    "dogruMu": true,
+    "aciklama": "Le Coran commence par la sourate Al-Fatiha et se termine par la sourate An-Nas.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La plus longue sourate du Saint Coran est la sourate Ya-Sin.",
+    "dogruMu": false,
+    "aciklama": "La plus longue sourate du Coran est la sourate Al-Baqara, composée de 286 versets.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "L'Hégire dans l'histoire islamique eut lieu en 622 de La Mecque vers Médine.",
+    "dogruMu": true,
+    "aciklama": "L'Hégire marque le point de départ du calendrier musulman hégirien.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La prière du Witr fait partie des cinq prières quotidiennes obligatoires (fard).",
+    "dogruMu": false,
+    "aciklama": "Les cinq prières obligatoires sont Fajr, Dhuhr, Asr, Maghrib et Isha ; le Witr n'est pas fard.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abou Bakr (r.a.) accompagna le Prophète Muhammad (paix et bénédictions sur lui) lors du voyage de l'Hégire.",
+    "dogruMu": true,
+    "aciklama": "Cette compagnie est mentionnée dans la sourate At-Tawba, verset 40.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La ghiba (médisance) consiste à signaler un défaut à une personne directement en face.",
+    "dogruMu": false,
+    "aciklama": "La ghiba consiste à parler en l'absence d'un croyant de quelque chose qu'il n'aimerait pas.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La seule femme explicitement mentionnée par son nom dans le Saint Coran est Maryam (Marie).",
+    "dogruMu": true,
+    "aciklama": "Maryam est citée 34 fois dans le Coran et une sourate porte son nom.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La bataille de Badr fut la deuxième grande bataille entre les musulmans et les polythéistes.",
+    "dogruMu": false,
+    "aciklama": "Survenue en l'an 2 de l'Hégire, la bataille de Badr fut la première grande bataille de l'histoire islamique.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Le jeûne dure de l'aube (Fajr) jusqu'au coucher du soleil (Maghrib).",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Baqara, verset 187 définit clairement les limites horaires du jeûne.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Omar ibn Al-Khattab (r.a.) fut le premier calife de l'histoire islamique.",
+    "dogruMu": false,
+    "aciklama": "Abou Bakr (r.a.) fut le premier calife ; Omar (r.a.) fut le deuxième calife.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Silat ar-rahim signifie maintenir les liens de parenté et prendre soin de ses proches.",
+    "dogruMu": true,
+    "aciklama": "Le maintien des liens familiaux est fermement ordonné dans le Coran et les hadiths authentiques.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Un total de 20 prophètes sont mentionnés par leur nom dans le Saint Coran.",
+    "dogruMu": false,
+    "aciklama": "Un total de 25 prophètes sont explicitement mentionnés par leur nom dans le Saint Coran.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La première révélation descendit durant le Ramadan dans la grotte de Hira sur le mont Nour.",
+    "dogruMu": true,
+    "aciklama": "Les premiers versets révélés furent les cinq premiers versets de la sourate Al-Alaq.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La prière du vendredi (Joumou'a) est obligatoire même pour les voyageurs.",
+    "dogruMu": false,
+    "aciklama": "La Joumou'a est obligatoire pour les résidents, tandis que les voyageurs en sont exemptés.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Bilal ibn Rabah (r.a.) fut le premier muezzin de l'Islam.",
+    "dogruMu": true,
+    "aciklama": "Il fut personnellement désigné par le Prophète (paix et bénédictions sur lui) pour lancer l'appel à la prière à Médine.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'Islam ordonne uniquement la bonté envers les parents et ne mentionne pas les droits du voisin.",
+    "dogruMu": false,
+    "aciklama": "La sourate An-Nisa, verset 36 et de nombreux hadiths authentiques ordonnent la bonté envers le voisin.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Kawthar est la plus courte sourate du Saint Coran.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Kawthar ne comporte que 3 versets.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le traité d'Al-Houdaybiya fut signé après la conquête de La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Le traité d'Al-Houdaybiya fut signé en l'an 6 de l'Hégire, deux ans avant la conquête de La Mecque.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Le tayammum est l'ablution sèche effectuée avec de la terre propre lorsque l'eau manque ou nuit à la santé.",
+    "dogruMu": true,
+    "aciklama": "La règle du tayammum est clairement établie dans la sourate Al-Ma'ida, verset 6.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Othman ibn Affan (r.a.) était le compagnon surnommé Asadullah (Lion d'Allah).",
+    "dogruMu": false,
+    "aciklama": "Asadullah était le surnom d'Ali et de Hamza ; Othman (r.a.) était surnommé Dhoun-Nourayn.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le tajassus consiste à espionner la vie privée et les défauts d'autrui, ce qui est interdit dans le Coran.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Houjourat, verset 12 interdit explicitement l'espionnage (tajassus).",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate At-Tawba commence par la Basmala tout comme toutes les autres sourates du Coran.",
+    "dogruMu": false,
+    "aciklama": "La sourate At-Tawba est la seule sourate du Coran qui ne commence pas par la Basmala.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La conquête de La Mecque eut lieu en la 8e année de l'Hégire (630).",
+    "dogruMu": true,
+    "aciklama": "Après la conquête, la Kaaba fut purifiée des idoles et une amnistie générale fut proclamée.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La Zakat est obligatoire pour tout musulman sans distinction de richesse ou de pauvreté.",
+    "dogruMu": false,
+    "aciklama": "La Zakat n'est obligatoire que pour les musulmans possédant un patrimoine supérieur au seuil du nisab.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Khadija (r.a.) fut la toute première personne à croire au Prophète Muhammad (paix et bénédictions sur lui).",
+    "dogruMu": true,
+    "aciklama": "Elle réconforta et soutint le Prophète dès la première révélation.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Mentir est tout à fait permis en Islam lorsqu'il s'agit d'une plaisanterie.",
+    "dogruMu": false,
+    "aciklama": "Les hadiths authentiques interdisent le mensonge même pour faire rire les gens.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate An-Naml contient deux Basmala : une au début et une autre dans la lettre du prophète Soulayman.",
+    "dogruMu": true,
+    "aciklama": "La seconde Basmala figure dans le texte de la sourate An-Naml, verset 30.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Abou Bakr (r.a.) proposa l'idée de creuser un fossé autour de Médine lors de la bataille du Fossé.",
+    "dogruMu": false,
+    "aciklama": "La stratégie du fossé fut proposée par Salman Al-Farisi (r.a.).",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Les prières de l'Aïd et la prière funéraire (Janaza) s'accomplissent en congrégation.",
+    "dogruMu": true,
+    "aciklama": "Ces prières sont effectuées collectivement et non individuellement.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Omar ibn Al-Khattab (r.a.) a rapporté le plus grand nombre de hadiths parmi les compagnons.",
+    "dogruMu": false,
+    "aciklama": "Abou Hourayra (r.a.) a rapporté le plus de hadiths, avec 5 374 récits.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'ithar consiste à préférer son frère croyant à soi-même malgré son propre besoin.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Hashr, verset 9 fait l'éloge des Ansar pour cette noble vertu.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Ayat al-Kursi est un verset situé dans la sourate Al-Imran.",
+    "dogruMu": false,
+    "aciklama": "Ayat al-Kursi est le verset 255 de la sourate Al-Baqara.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "L'émigration vers l'Abyssinie fut la première migration collective de l'histoire islamique.",
+    "dogruMu": true,
+    "aciklama": "Face aux persécutions à La Mecque, un groupe de musulmans émigra en Abyssinie en 615.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Laylat al-Qadr est définitivement fixée à la toute première nuit du Ramadan.",
+    "dogruMu": false,
+    "aciklama": "Il est recommandé de rechercher Laylat al-Qadr durant les nuits impaires des dix derniers jours du Ramadan.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Zayd ibn Thabit (r.a.) présida le comité chargé de compiler et de copier le Saint Coran en un Moushaf.",
+    "dogruMu": true,
+    "aciklama": "Il dirigea cette mission sous les califats d'Abou Bakr puis d'Othman (r.a.).",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Manquer à sa parole en Islam n'est considéré comme un péché que dans les grands traités d'État.",
+    "dogruMu": false,
+    "aciklama": "Tenir toute promesse légitime est un devoir moral fondamental du croyant.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le verset 282 de la sourate Al-Baqara est le plus long verset du Saint Coran.",
+    "dogruMu": true,
+    "aciklama": "Connu sous le nom d'Ayat al-Moudayana, il régit la mise par écrit des dettes.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le voyage du Prophète à Taïf eut lieu immédiatement après la conquête de La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Le voyage à Taïf eut lieu durant l'Année de la Tristesse, avant l'Hégire.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "L'entrée en Ihram, la station à Arafat et le Tawaf al-Ifada sont des piliers essentiels du Hajj.",
+    "dogruMu": true,
+    "aciklama": "Le Hajj est incomplet sans l'accomplissement de ces piliers fondamentaux.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Al-Achara Al-Moubachchara désigne dix commandants ayant combattu à la bataille de Badr.",
+    "dogruMu": false,
+    "aciklama": "Al-Achara Al-Moubachchara désigne les dix compagnons à qui le Paradis fut promis de leur vivant.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Respecter les dépôts confiés (Amana) inclut la protection des secrets et des responsabilités, pas seulement des biens matériels.",
+    "dogruMu": true,
+    "aciklama": "La sourate An-Nisa, verset 58 ordonne de restituer les dépôts à leurs ayants droit.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran fut révélé progressivement sur une période d'environ 10 ans.",
+    "dogruMu": false,
+    "aciklama": "Le Saint Coran fut révélé progressivement sur une période d'environ 23 ans.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le sermon d'adieu fut prononcé par le Prophète Muhammad (paix et bénédictions sur lui) en l'an 10 de l'Hégire (632).",
+    "dogruMu": true,
+    "aciklama": "Il souligna le caractère sacré de la vie et des biens, les droits des femmes et l'égalité humaine.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Manger ou boire par oubli durant le Ramadan annule le jeûne et oblige à le rattraper.",
+    "dogruMu": false,
+    "aciklama": "Selon un hadith authentique, manger ou boire par oubli n'invalide pas le jeûne.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Aïcha (r.a.) figurait parmi les principales femmes compagnons savantes en jurisprudence (fiqh) et en hadith.",
+    "dogruMu": true,
+    "aciklama": "De nombreux compagnons consultaient Aïcha (r.a.) sur les questions religieuses.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le hasad (envie) consiste à admirer le bienfait accordé à autrui sans souhaiter qu'il lui soit retiré.",
+    "dogruMu": false,
+    "aciklama": "Cela s'appelle la ghibta ; le hasad consiste à souhaiter la disparition du bienfait chez autrui.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Youssouf relate l'histoire d'un seul prophète du début à la fin.",
+    "dogruMu": true,
+    "aciklama": "Le Coran qualifie ce récit d'Ahsan al-Qasas (le plus beau des récits).",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La Qibla fut orientée d'Al-Aqsa vers la Kaaba à La Mecque avant l'Hégire.",
+    "dogruMu": false,
+    "aciklama": "La Qibla fut changée à Médine environ 16-17 mois après l'Hégire via la sourate Al-Baqara 144.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Laver le visage, les bras jusqu'aux coudes, passer les mains mouillées sur la tête et laver les pieds jusqu'aux chevilles sont obligatoires dans le woudou.",
+    "dogruMu": true,
+    "aciklama": "Ces quatre actes obligatoires du woudou sont précisés dans la sourate Al-Ma'ida, verset 6.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Les Ansar étaient les musulmans qui émigrèrent de La Mecque vers Médine.",
+    "dogruMu": false,
+    "aciklama": "Les émigrants de La Mecque étaient les Mouhajiroun ; les habitants de Médine qui les accueillirent étaient les Ansar.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La iffa (chasteté et pudeur) signifie s'abstenir de l'illicite et préserver sa dignité.",
+    "dogruMu": true,
+    "aciklama": "C'est une vertu morale fondamentale de l'Islam requise tant des hommes que des femmes.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Fatiha compte sept versets et fut révélée à Médine.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Fatiha compte sept versets, mais elle fut révélée à La Mecque.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Les serments d'Al-Aqaba furent des pactes par lesquels les musulmans de Médine prêtèrent allégeance au Prophète.",
+    "dogruMu": true,
+    "aciklama": "Le premier et le second serment d'Al-Aqaba préparèrent l'Hégire vers Médine.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La prière de Tarawih est une prière obligatoire (fard) durant le mois de Ramadan.",
+    "dogruMu": false,
+    "aciklama": "Tarawih n'est pas fard ; c'est une prière surérogatoire fortement recommandée (Sounna) propre aux nuits du Ramadan.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ali ibn Abi Talib (r.a.) était à la fois le cousin du Prophète Muhammad (paix et bénédictions sur lui) et l'époux de sa fille Fatima.",
+    "dogruMu": true,
+    "aciklama": "Il compta parmi les premiers croyants dès sa jeunesse et fut le quatrième calife.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'israf (gaspillage) se limite uniquement au fait de jeter de la nourriture et des boissons.",
+    "dogruMu": false,
+    "aciklama": "Gaspiller le temps, l'eau, l'énergie ou tout autre bienfait sans mesure relève de l'israf.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Ikhlas est un chapitre de quatre versets résumant l'unicité pure d'Allah (Tawhid).",
+    "dogruMu": true,
+    "aciklama": "Son nom provient d'ikhlas, qui signifie la sincérité et la dévotion pure.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Lors de la bataille d'Ouhoud, les musulmans remportèrent une victoire décisive sans subir aucune perte.",
+    "dogruMu": false,
+    "aciklama": "Après que des archers eurent quitté leurs postes, les musulmans subirent de lourdes pertes, dont le martyre de Hamza (r.a.).",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La Chahada, la Salat, le Sawm, la Zakat et le Hajj constituent les cinq piliers de l'Islam.",
+    "dogruMu": true,
+    "aciklama": "Ces cinq fondements sont établis dans les hadiths authentiques comme les piliers de l'Islam.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Mous'ab ibn Oumayr (r.a.) fut nommé gouverneur du Yémen après la conquête de La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Mous'ab ibn Oumayr (r.a.) fut envoyé à Médine avant l'Hégire comme premier enseignant de l'Islam.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le tawadou (humilité) signifie ne pas se considérer supérieur aux autres et agir avec modestie.",
+    "dogruMu": true,
+    "aciklama": "Le Coran interdit de marcher sur terre avec arrogance.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "L'expression coranique As-Sab al-Mathani désigne la sourate Al-Baqara.",
+    "dogruMu": false,
+    "aciklama": "Mentionnée dans la sourate Al-Hijr 87, elle désigne la sourate Al-Fatiha (les sept versets souvent répétés).",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Bay'at ar-Ridwan fut le serment d'allégeance prêté par les compagnons sous un arbre à Al-Houdaybiya.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Fath, verset 18 déclare qu'Allah fut satisfait des croyants qui prêtèrent ce serment.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La Zakat al-Fitr est une aumône qui doit être versée avant l'Aïd al-Adha.",
+    "dogruMu": false,
+    "aciklama": "La Zakat al-Fitr est versée pendant le Ramadan avant la prière de l'Aïd al-Fitr.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Housn adh-dhann signifie avoir une bonne opinion de ses frères croyants tant que le contraire n'est pas prouvé.",
+    "dogruMu": true,
+    "aciklama": "Éviter les mauvais soupçons est ordonné dans la sourate Al-Houjourat, verset 12.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran est divisé en un total de 30 jouz (parties).",
+    "dogruMu": true,
+    "aciklama": "Chaque jouz compte environ 20 pages, ce qui facilite la lecture régulière et complète du Coran.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le Prophète Muhammad (paix et bénédictions sur lui) est né dans la ville de Médine.",
+    "dogruMu": false,
+    "aciklama": "Le Prophète Muhammad (paix et bénédictions sur lui) est né à La Mecque en 571.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Dans le sacrifice (Oudhiya/Qourban), ce qui parvient à Allah n'est ni la viande ni le sang, mais la piété (taqwa) du croyant.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Hajj, verset 37 indique clairement que seule la piété atteint Allah.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Khalid ibn al-Walid (r.a.) figurait parmi les tout premiers compagnons à embrasser l'Islam à La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Khalid ibn al-Walid (r.a.) embrassa l'Islam durant la période médinoise, après le traité d'Al-Houdaybiya.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Dans l'éthique islamique, maîtriser sa colère et pardonner aux gens est une vertu louée.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Imran, verset 134 fait l'éloge des croyants qui dominent leur rage et pardonnent à autrui.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Jibril (Gabriel) est le seul ange explicitement nommé dans le Saint Coran.",
+    "dogruMu": false,
+    "aciklama": "Outre Jibril, le Coran cite également des anges tels que Mikaïl, Malik, Harout et Marout.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le père du Prophète Muhammad, Abdallah, est décédé avant même la naissance du Prophète.",
+    "dogruMu": true,
+    "aciklama": "Sa mère Amina est décédée plus tard, lorsqu'il avait six ans.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Il existe cinq piliers de la foi (Iman), et la croyance au destin (Qadar) n'en fait pas partie.",
+    "dogruMu": false,
+    "aciklama": "Il existe six piliers de la foi : croire en Allah, aux anges, aux livres, aux messagers, au Jour dernier et au Qadar.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abou Bakr (r.a.) reçut le surnom d'As-Siddiq pour avoir confirmé l'événement du Mi'raj sans hésitation.",
+    "dogruMu": true,
+    "aciklama": "Ce titre reflète sa loyauté indéfectible et son adhésion immédiate à la véracité du Prophète.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'Islam ordonne la miséricorde uniquement envers les humains et ne fixe aucune règle concernant les animaux.",
+    "dogruMu": false,
+    "aciklama": "Les hadiths authentiques interdisent de maltraiter les animaux et comptent même le fait d'abreuver un animal assoiffé comme une aumône.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Les sourates et versets révélés avant l'Hégire sont dits mecquois (Makki), et ceux révélés après sont dits médinois (Madani).",
+    "dogruMu": true,
+    "aciklama": "Le critère principal de cette distinction est le moment de l'Hégire et non le lieu.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le miracle d'Al-Isra et Al-Mi'raj eut lieu durant les dernières années de la période médinoise.",
+    "dogruMu": false,
+    "aciklama": "Le miracle d'Al-Isra et Al-Mi'raj eut lieu à La Mecque avant l'Hégire.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Être en état d'ablution, s'orienter vers la Qibla et l'entrée de l'heure sont des conditions unanimes de la Salat.",
+    "dogruMu": true,
+    "aciklama": "Une prière obligatoire n'est pas valide sans l'accomplissement de ces conditions fondamentales.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Fatima (r.a.) fut l'unique enfant du Prophète Muhammad (paix et bénédictions sur lui).",
+    "dogruMu": false,
+    "aciklama": "Le Prophète eut trois fils (Qasim, Abdallah, Ibrahim) et quatre filles (Zaynab, Rouqayya, Oumm Koulthoum, Fatima).",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La namima (colportage malveillant) consiste à rapporter des propos pour semer la discorde entre les gens, et elle est interdite.",
+    "dogruMu": true,
+    "aciklama": "Un hadith authentique interdit sévèrement ce comportement en avertissant que le colporteur n'entrera pas au Paradis.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Zabour (Psaumes), l'un des quatre grands livres révélés, fut révélé au prophète Moussa.",
+    "dogruMu": false,
+    "aciklama": "Le Zabour fut révélé au prophète Dawoud, tandis que la Tawrat (Torah) fut révélée au prophète Moussa.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Avant même la prophétie, Muhammad (paix et bénédictions sur lui) était surnommé Al-Amin par les Mecquois pour son honnêteté.",
+    "dogruMu": true,
+    "aciklama": "Toutes les tribus firent confiance à sa justice lors de l'arbitrage de la Pierre noire à la Kaaba.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Un musulman est autorisé à verser sa Zakat obligatoire à ses propres parents et enfants.",
+    "dogruMu": false,
+    "aciklama": "On ne peut verser la Zakat ni à ses ascendants (parents, grands-parents) ni à ses descendants (enfants, petits-enfants) dont on a la charge.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Omar ibn al-Khattab (r.a.) était connu sous le nom d'Al-Farouq pour sa distinction nette entre le vrai et le faux.",
+    "dogruMu": true,
+    "aciklama": "Sa conversion à l'Islam apporta une grande force et assurance aux musulmans de La Mecque.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le tawakkoul consiste à s'en remettre uniquement à Allah sans prendre de précautions ni fournir d'effort.",
+    "dogruMu": false,
+    "aciklama": "Le tawakkoul consiste à mobiliser tous les moyens nécessaires, faire de son mieux, puis confier le résultat à Allah.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran comporte des versets de prosternation (Sajda) dont la récitation ou l'écoute donne lieu à la Sajdat at-Tilawa.",
+    "dogruMu": true,
+    "aciklama": "La prosternation de récitation exprime la révérence et la soumission envers la Parole d'Allah.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La première mosquée construite près de Médine lors de l'Hégire fut la mosquée Al-Aqsa.",
+    "dogruMu": false,
+    "aciklama": "La première mosquée édifiée lors de l'Hégire fut la mosquée de Qouba.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Celui qui ne peut jeûner le Ramadan pour cause de maladie ou de voyage rattrape les jours manqués ultérieurement.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Baqara, verset 184 accorde explicitement cette facilité.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Hassan et Houssayn (r.a.) étaient les fils d'Othman ibn Affan (r.a.).",
+    "dogruMu": false,
+    "aciklama": "Hassan et Houssayn étaient les fils d'Ali et de Fatima ainsi que les petits-fils du Prophète.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le choukr (gratitude) ne se limite pas aux louanges verbales, mais implique d'utiliser les bienfaits d'une manière qui plaît à Allah.",
+    "dogruMu": true,
+    "aciklama": "La vraie gratitude unit la reconnaissance du cœur, la louange par la langue et les actes pieux.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le nom de la ville de La Mecque n'apparaît nulle part dans le Saint Coran.",
+    "dogruMu": false,
+    "aciklama": "Elle est citée sous le nom de Makka dans la sourate Al-Fath 24 et de Bakka dans la sourate Al-Imran 96.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Dans sa petite enfance, le Prophète Muhammad (paix et bénédictions sur lui) passa quelque temps dans le désert auprès de sa nourrice Halima.",
+    "dogruMu": true,
+    "aciklama": "C'était une coutume arabe répandue pour que les enfants acquièrent un arabe pur et grandissent en bonne santé.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La retraite spirituelle de l'I'tikaf ne peut être pratiquée qu'à la Kaaba durant la saison du Hajj.",
+    "dogruMu": false,
+    "aciklama": "L'I'tikaf se pratique dans les mosquées de prière en commun, en particulier durant les dix derniers jours du Ramadan.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Othman ibn Affan (r.a.) fit copier des exemplaires unifiés du Saint Coran et les envoya vers les grands centres islamiques.",
+    "dogruMu": true,
+    "aciklama": "Cette initiative préserva l'unité du texte et de la récitation coraniques au sein de la communauté.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'ostentation (Riya) est encouragée en Islam car elle rend les actes d'adoration plus visibles aux autres.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Ma'oun blâme ceux qui prient par ostentation, et l'Islam ordonne la sincérité pure (ikhlas).",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Kahf relate les récits des Gens de la Caverne et de Dhoul-Qarnayn.",
+    "dogruMu": true,
+    "aciklama": "Elle rapporte également le voyage du prophète Moussa avec le serviteur vertueux en quête de savoir.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La conquête de Khaybar eut lieu durant la période mecquoise, avant l'Hégire.",
+    "dogruMu": false,
+    "aciklama": "La conquête de Khaybar eut lieu en l'an 7 de l'Hégire, après le traité d'Al-Houdaybiya.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Tandis que la Oumra n'est pas limitée à une saison précise, le Hajj s'accomplit uniquement durant certains jours de Dhoul-Hijja.",
+    "dogruMu": true,
+    "aciklama": "La période déterminée et la station à Arafat sont des différences majeures entre le Hajj et la Oumra.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Khadija (r.a.) reçut le surnom de Dhat an-Nitaqayn (Celle aux deux ceintures) pour avoir apporté secrètement des vivres à la grotte de Thawr.",
+    "dogruMu": false,
+    "aciklama": "Ce surnom fut attribué à Asma bint Abi Bakr (r.a.), qui apportait des provisions lors de l'Hégire.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La justice en Islam exige de défendre la vérité même si cela va à l'encontre de soi-même ou de ses proches.",
+    "dogruMu": true,
+    "aciklama": "La sourate An-Nisa, verset 135 ordonne d'observer strictement la justice même contre soi-même ou ses proches.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le mot Allah n'apparaît dans le Saint Coran que dans les sourates Al-Fatiha et Al-Ikhlas.",
+    "dogruMu": false,
+    "aciklama": "Le nom Allah apparaît plus de 2 600 fois dans le Coran, y compris dans chaque verset de la sourate Al-Moujadila.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "As-Souffa était un espace abrité attenant à la mosquée du Prophète où des compagnons résidaient et étudiaient l'Islam.",
+    "dogruMu": true,
+    "aciklama": "Les Gens de la Souffa constituèrent le premier cercle d'enseignement organisé de l'histoire islamique.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "L'inclinaison (Roukou) et la prosternation (Soujoud) dans la prière sont de simples actes surérogatoires dont l'omission n'invalide pas la Salat.",
+    "dogruMu": false,
+    "aciklama": "Le Roukou et le Soujoud sont des piliers obligatoires de la prière ; les omettre invalide la Salat.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Soumayya (r.a.) est connue comme la toute première martyre de l'histoire islamique.",
+    "dogruMu": true,
+    "aciklama": "Elle demeura ferme dans sa foi malgré de graves tortures à La Mecque jusqu'à son martyre.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le mauvais soupçon (Sou adh-dhann) est permis pour mettre en doute les intentions d'autrui même sans preuve.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Houjourat, verset 12 ordonne explicitement d'éviter une grande part de la suspicion.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Louqman renferme les conseils de Louqman à son fils sur le monothéisme, la bonté envers les parents et l'humilité.",
+    "dogruMu": true,
+    "aciklama": "Les versets 13 à 19 de la sourate Louqman exposent ces enseignements moraux essentiels.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La Constitution de Médine fut conclue uniquement entre tribus musulmanes et excluait les tribus juives.",
+    "dogruMu": false,
+    "aciklama": "La Constitution de Médine définissait les droits et devoirs entre musulmans, tribus juives et autres groupes.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Le Saint Coran précise explicitement huit catégories de personnes pouvant recevoir la Zakat.",
+    "dogruMu": true,
+    "aciklama": "La sourate At-Tawba, verset 60 énumère ces huit catégories, dont les pauvres, les nécessiteux et les endettés.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abou Ayyoub al-Ansari (r.a.) comptait parmi les chefs éminents de Qouraysh à La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Abou Ayyoub al-Ansari était un compagnon des Ansar de Médine qui accueillit le Prophète chez lui à son arrivée.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Le hilm (longanimité) signifie rester doux, patient et maître de soi même lorsqu'on a le pouvoir de riposter.",
+    "dogruMu": true,
+    "aciklama": "Le Coran fait l'éloge du prophète Ibrahim en le qualifiant de halim (plein de mansuétude).",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Abou Bakr (r.a.) est le seul compagnon explicitement mentionné par son nom dans le Saint Coran.",
+    "dogruMu": false,
+    "aciklama": "Le seul compagnon explicitement nommé dans le Coran est Zayd ibn Haritha dans la sourate Al-Ahzab, verset 37.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Après le décès de ses parents, le Prophète Muhammad (paix et bénédictions sur lui) fut élevé d'abord par son grand-père Abd al-Mouttalib puis par son oncle Abou Talib.",
+    "dogruMu": true,
+    "aciklama": "Abou Talib continua de protéger son neveu à La Mecque même après le début de la prophétie.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Dans la prière funéraire (Janaza), on accomplit une inclinaison (roukou) et deux prosternations (soujoud) par unité.",
+    "dogruMu": false,
+    "aciklama": "La prière funéraire est une invocation accomplie debout avec quatre takbirs, sans roukou ni soujoud.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ja'far ibn Abi Talib (r.a.) fut le porte-parole des musulmans devant le roi Négus d'Abyssinie.",
+    "dogruMu": true,
+    "aciklama": "Il récita des versets de la sourate Maryam pour exposer la croyance islamique concernant Jésus et Marie.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La calomnie (Bouhtan) consiste à mentionner en l'absence d'une personne un défaut qu'elle possède réellement.",
+    "dogruMu": false,
+    "aciklama": "Citer un défaut réel derrière le dos est la médisance (ghiba) ; attribuer un tort inexistant est la calomnie (bouhtan).",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Les deux dernières sourates du Coran, Al-Falaq et An-Nas, sont appelées Al-Mou'awwidhatayn (les deux sourates protectrices).",
+    "dogruMu": true,
+    "aciklama": "Le Prophète les récitait régulièrement pour chercher refuge auprès d'Allah contre tout mal.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "L'expédition de Tabouk opposa les musulmans aux polythéistes de Qouraysh près de La Mecque.",
+    "dogruMu": false,
+    "aciklama": "L'expédition de Tabouk eut lieu en l'an 9 de l'Hégire vers le nord suite aux nouvelles d'une mobilisation byzantine.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "En jurisprudence islamique, en cas de nécessité vitale (daroura), consommer un aliment interdit à hauteur de ce qui sauve la vie est permis.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Baqara, verset 173 précise qu'il n'y a aucun péché sur celui qui y est contraint sans excès.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Anas ibn Malik (r.a.) n'accompagna le Prophète que durant la toute dernière année de sa vie.",
+    "dogruMu": false,
+    "aciklama": "Confié dès son enfance, Anas ibn Malik servit le Prophète pendant dix années complètes.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La choura (consultation) consiste à solliciter l'avis de personnes compétentes et expérimentées pour les décisions importantes.",
+    "dogruMu": true,
+    "aciklama": "La sourate Ach-Choura, verset 38 décrit les croyants comme gérant leurs affaires par consultation mutuelle.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le nom du mois de Ramadan n'est jamais mentionné directement dans aucune sourate du Saint Coran.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Baqara, verset 185 cite explicitement le mois de Ramadan comme le mois où le Coran fut révélé.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Dans sa jeunesse, le Prophète Muhammad (paix et bénédictions sur lui) rejoignit le pacte Hilf al-Foudoul, formé à La Mecque pour défendre les opprimés.",
+    "dogruMu": true,
+    "aciklama": "Même après la prophétie, il fit un grand éloge de ce pacte de vertu.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "L'Islam n'autorise que le jeûne du Ramadan, et tout jeûne surérogatoire (nafila) en dehors de ce mois est interdit.",
+    "dogruMu": false,
+    "aciklama": "Les jeûnes surérogatoires tels que les lundis et jeudis, Achoura, Arafa et six jours de Chawwal sont encouragés dans la Sounna authentique.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdallah ibn Mas'oud (r.a.) comptait parmi les compagnons les plus éminents en récitation et en exégèse (tafsir) du Coran.",
+    "dogruMu": true,
+    "aciklama": "Il fut le premier compagnon à réciter le Coran à voix haute près de la Kaaba devant les Qouraysh.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'orgueil (Kibr) signifie porter des vêtements propres et soigner son apparence.",
+    "dogruMu": false,
+    "aciklama": "Selon un hadith authentique, l'orgueil consiste à rejeter la vérité et mépriser les gens, non à s'habiller proprement.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran compte des sourates portant des noms d'animaux comme An-Nahl (L'Abeille), Al-Ankabout (L'Araignée) et An-Naml (Les Fourmis).",
+    "dogruMu": true,
+    "aciklama": "Les sourates Al-Baqara (La Vache) et Al-Fil (L'Éléphant) portent également des noms d'animaux.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La bataille de Mou'ta fut dirigée personnellement sur le champ de bataille par le Prophète Muhammad (paix et bénédictions sur lui).",
+    "dogruMu": false,
+    "aciklama": "Mou'ta fut une expédition (sariyya) confiée à Zayd ibn Haritha, Ja'far ibn Abi Talib et Abdallah ibn Rawaha.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La Sadaqa Jariya désigne une aumône continue et un savoir utile dont la récompense perdure après le décès.",
+    "dogruMu": true,
+    "aciklama": "Un hadith authentique mentionne l'aumône continue, le savoir bénéfique et l'enfant pieux qui invoque pour le défunt.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Salman al-Farisi (r.a.) était un compagnon arabe né et élevé à Médine.",
+    "dogruMu": false,
+    "aciklama": "Salman al-Farisi était d'origine perse et embrassa l'Islam à Médine après une longue quête de vérité.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Selon la définition du Prophète, le musulman accompli est celui dont les autres musulmans sont à l'abri de la langue et de la main.",
+    "dogruMu": true,
+    "aciklama": "Cette définition figure dans un hadith authentique rapporté par Al-Boukhari et Mouslim.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le prophète Moussa (Moïse) est le prophète le plus fréquemment cité par son nom dans le Saint Coran.",
+    "dogruMu": true,
+    "aciklama": "Le nom du prophète Moussa est mentionné 136 fois dans le Saint Coran.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le Prophète Muhammad (paix et bénédictions sur lui) reçut la mission prophétique à l'âge de 25 ans.",
+    "dogruMu": false,
+    "aciklama": "Le Prophète Muhammad (paix et bénédictions sur lui) devint prophète à 40 ans ; à 25 ans, il épousa Khadija.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Lors des grandes ablutions (ghousl), il est obligatoire de laver tout le corps à l'eau sans laisser de zone sèche.",
+    "dogruMu": true,
+    "aciklama": "Laver l'ensemble du corps est le pilier fondamental du ghousl reconnu à l'unanimité par les savants.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Othman ibn Affan (r.a.) fut le deuxième des quatre califes bien-guidés.",
+    "dogruMu": false,
+    "aciklama": "Othman (r.a.) fut le troisième calife ; Omar ibn al-Khattab (r.a.) fut le deuxième calife.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Ne pas même dire 'fi' à ses parents et leur adresser des paroles nobles est un commandement coranique.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Isra, verset 23 ordonne explicitement la bonté et le respect dans les paroles envers les parents.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Selon l'ordre chronologique de la révélation, la sourate Al-Fatiha fut la toute première sourate révélée.",
+    "dogruMu": false,
+    "aciklama": "Al-Fatiha est première dans l'ordre du Moushaf, tandis que les premiers versets révélés appartiennent à la sourate Al-Alaq.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "L'Année de la Tristesse (Am al-Houzn) porte ce nom car Khadija (r.a.) et l'oncle Abou Talib décédèrent la même année.",
+    "dogruMu": true,
+    "aciklama": "Survenues en la 10e année de prophétie, ces pertes marquèrent la période la plus éprouvante à La Mecque.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Pour que la Zakat soit obligatoire, les biens doivent être détenus pendant au moins deux années lunaires complètes.",
+    "dogruMu": false,
+    "aciklama": "La détention d'un patrimoine atteignant le seuil du nisab durant une seule année lunaire (hawl) suffit pour la Zakat.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Hamza (r.a.) tomba en martyr à la bataille d'Ouhoud et fut surnommé Sayyid ach-Chouhada (Maître des martyrs).",
+    "dogruMu": true,
+    "aciklama": "Il était un compagnon valeureux, à la fois oncle et frère de lait du Prophète.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Donner des surnoms injurieux aux gens n'est interdit dans le Coran que lors d'une dispute.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Houjourat, verset 11 interdit en toute circonstance de s'injurier par des sobriquets.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran relate en détail la naissance miraculeuse du prophète Issa (Jésus) et la chasteté de Maryam (Marie).",
+    "dogruMu": true,
+    "aciklama": "Ce récit figure clairement dans les sourates Al-Imran et Maryam.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le nom préislamique de la ville de Médine était Taïf.",
+    "dogruMu": false,
+    "aciklama": "Le nom de Médine avant l'Hégire était Yathrib.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La prière du vendredi (Joumou'a) s'accomplit à l'heure du Dhuhr et requiert un sermon (khoutba) préalable.",
+    "dogruMu": true,
+    "aciklama": "Le sermon prononcé avant les deux unités obligatoires est une condition essentielle de la Joumou'a.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Oumm Salama (r.a.) fut le premier enfant musulman né à Médine après l'Hégire.",
+    "dogruMu": false,
+    "aciklama": "Oumm Salama était l'une des Mères des croyants ; le premier enfant Mouhajir né à Médine fut Abdallah ibn az-Zoubayr.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "L'éthique islamique ordonne fermement de protéger les biens de l'orphelin et de le traiter avec compassion.",
+    "dogruMu": true,
+    "aciklama": "La sourate Ad-Douha, verset 9 et la sourate An-Nisa, verset 2 soulignent la sauvegarde des droits de l'orphelin.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Fil relate la noyade de l'armée de Pharaon à l'époque du prophète Moussa.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Fil relate le sort de l'armée des éléphants d'Abraha venue détruire la Kaaba.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Après l'Hégire à Médine, le Prophète Muhammad (paix et bénédictions sur lui) instaura la fraternisation (Mou'akhat) entre les Mouhajiroun et les Ansar.",
+    "dogruMu": true,
+    "aciklama": "Ce pacte de fraternité posa les fondations de la solidarité sociale au sein de la communauté musulmane.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La partie obligatoire (fard) de la prière du Maghrib se compose de quatre unités (rak'ahs).",
+    "dogruMu": false,
+    "aciklama": "La partie obligatoire de la prière du Maghrib se compose de trois unités (rak'ahs).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abou Oubayda ibn al-Jarrah (r.a.) fut qualifié par le Prophète d'homme de confiance (Amin) de cette Oumma.",
+    "dogruMu": true,
+    "aciklama": "Il figurait parmi les Dix promis au Paradis et était célèbre pour son intégrité.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "En Islam, adresser le salut de paix (salam) est une politesse réservée uniquement aux personnes que l'on connaît déjà.",
+    "dogruMu": false,
+    "aciklama": "Un hadith authentique compte le fait de saluer ceux qu'on connaît et ceux qu'on ne connaît pas parmi les meilleures œuvres.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran fut révélé au Prophète Muhammad (paix et bénédictions sur lui) en arabe par l'intermédiaire de l'ange Jibril.",
+    "dogruMu": true,
+    "aciklama": "La sourate Ach-Chou'ara, versets 193 à 195 affirment explicitement ce fait.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Durant les trois premières années de l'Islam, l'appel fut mené tout à fait ouvertement dans les rues de La Mecque.",
+    "dogruMu": false,
+    "aciklama": "L'appel à l'Islam fut mené discrètement pendant les trois premières années avant l'ordre de prêcher ouvertement.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Le musulman accomplissant le Hajj ou la Oumra effectue le Tawaf en tournant sept fois autour de la Kaaba.",
+    "dogruMu": true,
+    "aciklama": "Chaque tour s'appelle un chawt, et sept tours forment un Tawaf complet.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ammar ibn Yasir (r.a.) décéda avant la bataille de Badr et ne put participer à aucune bataille.",
+    "dogruMu": false,
+    "aciklama": "Ammar ibn Yasir combattit à Badr et dans bien d'autres batailles après avoir enduré de graves tortures à La Mecque.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Tricher dans les poids et mesures est strictement interdit en Islam.",
+    "dogruMu": true,
+    "aciklama": "Les premiers versets de la sourate Al-Moutaffifin adressent un avertissement sévère aux fraudeurs.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Les messagers doués de ferme résolution (Ouloul-Azm) ne comptent que trois prophètes.",
+    "dogruMu": false,
+    "aciklama": "Les Ouloul-Azm sont au nombre de cinq : Nouh, Ibrahim, Moussa, Issa et Muhammad (paix sur eux tous).",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Lors de l'arbitrage de la Kaaba, le Prophète Muhammad (paix et bénédictions sur lui) plaça la Pierre noire sur un tissu afin que tous les chefs de tribus la soulèvent ensemble.",
+    "dogruMu": true,
+    "aciklama": "Cette solution pleine de sagesse évita un grave conflit entre les tribus mecquoises.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La partie obligatoire (fard) de la prière du Fajr (aube) se compose de trois unités (rak'ahs).",
+    "dogruMu": false,
+    "aciklama": "La partie obligatoire de la prière du Fajr se compose de deux unités (rak'ahs).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abd ar-Rahman ibn Awf (r.a.) comptait parmi les Dix promis au Paradis et était réputé pour son commerce et sa générosité.",
+    "dogruMu": true,
+    "aciklama": "Après son arrivée à Médine, il travailla dans le commerce et dépensa généreusement en aumônes.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "En Islam, éviter les grands péchés suffit et persister dans les petits péchés n'entraîne aucun dommage spirituel.",
+    "dogruMu": false,
+    "aciklama": "Dans l'éthique islamique, persister dans les petits péchés noircit le cœur et nécessite un repentir sincère.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Ma'ida, verset 3 annonce que la religion de l'Islam a été parachevée et le bienfait d'Allah complété.",
+    "dogruMu": true,
+    "aciklama": "Ce verset fut révélé à Arafat durant le Pèlerinage d'adieu.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le tout premier appel à la prière (adhan) de l'histoire islamique fut lancé depuis le toit de la Kaaba à La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Le premier adhan fut lancé après l'Hégire à la mosquée du Prophète à Médine.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Effectuer sept trajets entre les collines de Safa et Marwa s'appelle le Sa'y.",
+    "dogruMu": true,
+    "aciklama": "Le Sa'y commémore la recherche d'eau de Hajar pour son fils Ismaïl durant le Hajj et la Oumra.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Mou'adh ibn Jabal (r.a.) était un compagnon Mouhajir ayant émigré de La Mecque vers Médine.",
+    "dogruMu": false,
+    "aciklama": "Mou'adh ibn Jabal était un compagnon des Ansar de Médine, éminent en fiqh et envoyé comme juge au Yémen.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Dissimuler les fautes privées d'autrui et ne pas exposer ses défauts est une vertu louée en Islam.",
+    "dogruMu": true,
+    "aciklama": "Un hadith authentique promet qu'Allah couvrira au Jour dernier les défauts de celui qui couvre ceux d'un croyant.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Ya-Sin est la toute dernière sourate du Saint Coran.",
+    "dogruMu": false,
+    "aciklama": "La sourate Ya-Sin est la 36e sourate ; la dernière sourate du Coran est la 114e, An-Nas.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le Prophète Muhammad (paix et bénédictions sur lui) décéda à Médine en 632, à l'âge de 63 ans.",
+    "dogruMu": true,
+    "aciklama": "Sa sépulture se trouve dans la Chambre bénie à l'intérieur de la mosquée du Prophète.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Le musulman en voyage (mousafir) ne bénéficie d'aucune dispense pour raccourcir les prières obligatoires de quatre unités à deux unités.",
+    "dogruMu": false,
+    "aciklama": "Selon la sourate An-Nisa 101 et la Sounna authentique, raccourcir les prières de quatre unités en voyage (qasr) est permis.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sa'd ibn Abi Waqqas (r.a.) fut le premier compagnon à tirer une flèche sur la voie de l'Islam et commanda la victoire d'Al-Qadisiyya.",
+    "dogruMu": true,
+    "aciklama": "Il faisait également partie des Dix compagnons promis au Paradis (Al-Achara Al-Moubachchara).",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "La patience (Sabr) en Islam signifie seulement garder le silence dans l'épreuve et n'inclut ni la constance dans l'adoration ni l'abstention du péché.",
+    "dogruMu": false,
+    "aciklama": "La patience comporte trois volets : endurer les épreuves, persévérer dans l'obéissance et s'abstenir des péchés.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Hijr, verset 9 affirme qu'Allah Lui-même préservera le Saint Coran de toute altération.",
+    "dogruMu": true,
+    "aciklama": "Le Coran a été préservé lettre par lettre depuis le jour de sa révélation.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La bataille de Hounayn eut lieu avant la bataille de Badr.",
+    "dogruMu": false,
+    "aciklama": "La bataille de Hounayn eut lieu en l'an 8 de l'Hégire, juste après la conquête de La Mecque.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Parler volontairement d'affaires profanes pendant la Salat annule la prière.",
+    "dogruMu": true,
+    "aciklama": "La Salat est un entretien intime avec Allah ; toute parole humaine intentionnelle l'invalide.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Az-Zoubayr ibn al-Awwam (r.a.) exerça les fonctions de cinquième calife de l'histoire islamique.",
+    "dogruMu": false,
+    "aciklama": "Az-Zoubayr ibn al-Awwam figurait parmi les Dix promis au Paradis et fut surnommé l'apôtre du Prophète, mais il ne fut jamais calife.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Ordonner le bien et interdire le blâmable (Al-Amr bil-Ma'rouf wan-Nahy anil-Mounkar) est une responsabilité collective de la communauté.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Imran, verset 104 établit clairement cette responsabilité commune.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "L'Évangile (Injil) est l'un des quatre grands livres révélés et fut révélé au prophète Ibrahim.",
+    "dogruMu": false,
+    "aciklama": "L'Injil fut révélé au prophète Issa, tandis que le prophète Ibrahim reçut des feuillets (Souhouf).",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Lors de l'Hégire, le Prophète Muhammad (paix et bénédictions sur lui) et Abou Bakr restèrent trois jours dans la grotte de Thawr pour échapper aux poursuivants.",
+    "dogruMu": true,
+    "aciklama": "Pendant ce temps, Ali (r.a.) dormit dans le lit du Prophète à La Mecque afin de restituer les dépôts à leurs propriétaires.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "La Zakat ne porte strictement que sur l'or et l'argent et ne concerne ni les marchandises ni les récoltes agricoles.",
+    "dogruMu": false,
+    "aciklama": "La Zakat concerne également les marchandises, les liquidités, le bétail et les récoltes agricoles atteignant les seuils requis.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Talha ibn Oubaydallah (r.a.) protégea le Prophète de son propre corps à la bataille d'Ouhoud et figure parmi les Dix promis au Paradis.",
+    "dogruMu": true,
+    "aciklama": "Malgré de graves blessures au combat, il ne quitta pas les côtés du Prophète.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "En Islam, la personne la plus forte est définie comme le lutteur qui terrasse ses adversaires au sol.",
+    "dogruMu": false,
+    "aciklama": "Un hadith authentique enseigne que l'homme fort n'est pas le meilleur lutteur, mais celui qui se maîtrise dans la colère.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "L'histoire du déluge et de l'arche du prophète Nouh est relatée dans plusieurs sourates du Coran, notamment Houd et Nouh.",
+    "dogruMu": true,
+    "aciklama": "Selon la sourate Al-Ankabout 14, le prophète Nouh appela son peuple à la foi pendant 950 ans.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "La première prière du vendredi en congrégation de l'Islam fut accomplie à l'intérieur de la Kaaba à La Mecque.",
+    "dogruMu": false,
+    "aciklama": "La première prière du vendredi fut accomplie durant l'Hégire dans la vallée de Ranouna, près de Médine.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Les boissons enivrantes (alcool) et les jeux de hasard sont explicitement interdits en Islam par le Coran.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Ma'ida, verset 90 qualifie l'alcool et le jeu de hasard d'œuvres diaboliques et ordonne de s'en écarter.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sa'id ibn Zayd (r.a.) compta parmi les compagnons qui n'embrassèrent l'Islam qu'après la conquête de La Mecque.",
+    "dogruMu": false,
+    "aciklama": "Sa'id ibn Zayd compta parmi les tout premiers musulmans et parmi les Dix compagnons promis au Paradis.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Se moquer des autres et les rabaisser est explicitement interdit dans le Saint Coran.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Houjourat, verset 11 ordonne qu'aucun groupe ne se moque d'un autre.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "La sourate Al-Qadr indique que la Nuit du Destin (Laylat al-Qadr) est meilleure que cent mois.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Qadr, verset 3 indique que Laylat al-Qadr est meilleure que mille mois.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Lors de la construction de la mosquée du Prophète, Muhammad (paix et bénédictions sur lui) porta lui-même des briques aux côtés des compagnons.",
+    "dogruMu": true,
+    "aciklama": "Cette attitude illustra l'humilité et la solidarité dans le leadership en Islam.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Le pèlerinage du Hajj devient obligatoire chaque année pour tout musulman qui en a les moyens financiers et physiques.",
+    "dogruMu": false,
+    "aciklama": "Le Hajj n'est obligatoire qu'une seule fois dans la vie pour quiconque en réunit les conditions.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdallah ibn Abbas (r.a.) était surnommé Tarjouman al-Qour'an (L'Interprète du Coran) pour sa science profonde de l'exégèse.",
+    "dogruMu": true,
+    "aciklama": "Le Prophète invoqua spécialement pour qu'il reçoive la compréhension de la religion et de l'interprétation du Coran.",
+    "kategori": "Compagnons"
+  },
+  {
+    "ifade": "Rappeler ses aumônes aux bénéficiaires est bien vu en Islam car cela souligne la valeur du bienfait.",
+    "dogruMu": false,
+    "aciklama": "La sourate Al-Baqara, verset 264 ordonne de ne pas annuler ses aumônes par un rappel humiliant ou un tort.",
+    "kategori": "Éthique"
+  },
+  {
+    "ifade": "Le Saint Coran mentionne que le prophète Soulayman (Salomon) apprit le langage des oiseaux et que le vent fut soumis à son ordre.",
+    "dogruMu": true,
+    "aciklama": "Ces miracles sont explicitement cités dans la sourate An-Naml 16 et la sourate Al-Anbiya 81.",
+    "kategori": "Coran"
+  },
+  {
+    "ifade": "Le calendrier hégirien fut officiellement institué du vivant même du Prophète Muhammad (paix et bénédictions sur lui).",
+    "dogruMu": false,
+    "aciklama": "Le calendrier hégirien fut instauré sous le deuxième calife Omar (r.a.) après consultation, en prenant l'année de l'Hégire comme départ.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "L'intérêt usuraire (Riba) fait partie des grands péchés explicitement interdits dans le Saint Coran.",
+    "dogruMu": true,
+    "aciklama": "La sourate Al-Baqara, verset 275 déclare qu'Allah a rendu licite le commerce et interdit l'usure (riba).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "En Islam, chacun n'est responsable que de sa propre faim et dormir rassasié pendant que son voisin a faim ne pose aucun problème religieux.",
+    "dogruMu": false,
+    "aciklama": "Un hadith authentique affirme que n'a pas une foi complète celui qui dort rassasié alors que son voisin a faim.",
+    "kategori": "Éthique"
   }
 ]

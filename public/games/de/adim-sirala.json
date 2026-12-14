@@ -1175,5 +1175,882 @@
       "Hände erneut auf reine Erde legen und abklopfen",
       "Rechten und linken Arm bis zu den Ellenbogen abstreichen"
     ]
+  },
+  {
+    "baslik": "Große Meilensteine von Badr bis zur Eroberung Mekkas",
+    "aciklama": "Ordne die Meilensteine der Medina-Zeit chronologisch.",
+    "adimlar": [
+      "Schlacht von Badr (2 n. H.)",
+      "Schlacht von Uhud (3 n. H.)",
+      "Grabenschlacht (5 n. H.)",
+      "Vertrag von Hudaybiya (6 n. H.)",
+      "Eroberung Mekkas (8 n. H.)"
+    ]
+  },
+  {
+    "baslik": "Die Treuegelöbnisse von Aqaba und die Hidschra",
+    "aciklama": "Ordne die Ereignisse vor der Hidschra nach Medina.",
+    "adimlar": [
+      "Erstes Gelöbnis von Aqaba (12 Personen)",
+      "Entsendung von Mus'ab ibn Umayr als Lehrer",
+      "Zweites Gelöbnis von Aqaba (75 Personen)",
+      "Auswanderung (Hidschra) nach Medina"
+    ]
+  },
+  {
+    "baslik": "Der Beginn der Offenbarung",
+    "aciklama": "Ordne die Ereignisse zu Beginn der Offenbarung.",
+    "adimlar": [
+      "Nachdenken und Rückzug in der Höhle Hira",
+      "Engel Dschibril bringt die erste Offenbarung: 'Lies!'",
+      "Trost und Unterstützung durch Chadidscha (ra)",
+      "Treffen mit Waraqa ibn Nawfal"
+    ]
+  },
+  {
+    "baslik": "Frühe Phasen der Verkündigung",
+    "aciklama": "Ordne die Phasen der frühen Jahre der Einladung zum Islam.",
+    "adimlar": [
+      "Geheime Einladung (Dar al-Arqam)",
+      "Auftrag zur Einladung der nahen Verwandten",
+      "Öffentliche Verkündigung auf dem Hügel Safa",
+      "Erste Auswanderung nach Abessinien"
+    ]
+  },
+  {
+    "baslik": "Das Jahr der Trauer und danach",
+    "aciklama": "Ordne diese schwierige Phase der mekkanischen Zeit.",
+    "adimlar": [
+      "Ende des dreijährigen Boykotts",
+      "Tod von Abu Talib und Chadidscha (Jahr der Trauer)",
+      "Reise nach Ta'if und das Bittgebet",
+      "Wunder von Isra und Mi'radsch"
+    ]
+  },
+  {
+    "baslik": "Von Hudaybiya bis Chaybar",
+    "aciklama": "Ordne die Ereignisse des 6. und 7. Jahres nach der Hidschra.",
+    "adimlar": [
+      "Ankunft in Hudaybiya zur Umra",
+      "Treuegelöbnis von Ridwan",
+      "Friedensvertrag von Hudaybiya",
+      "Eroberung von Chaybar"
+    ]
+  },
+  {
+    "baslik": "Tag der Eroberung Mekkas",
+    "aciklama": "Ordne den Ablauf der Eroberung Mekkas (8 n. H.).",
+    "adimlar": [
+      "Lagerung des Heeres in Marr az-Zahran",
+      "Friedlicher Einzug von vier Seiten",
+      "Reinigung der Kaaba von Götzen",
+      "Verkündung der allgemeinen Amnestie"
+    ]
+  },
+  {
+    "baslik": "Abschiedspilgerfahrt und letzte Tage",
+    "aciklama": "Ordne die Ereignisse im letzten Jahr des Propheten (s.a.w.).",
+    "adimlar": [
+      "Aufbruch von Medina zur Abschiedspilgerfahrt",
+      "Abschiedspredigt auf dem Berg Arafat",
+      "Rückkehr nach Medina und Erkrankung",
+      "Übergang ins Jenseits (11 n. H.)"
+    ]
+  },
+  {
+    "baslik": "Brüderlichkeit und Ordnung in Medina",
+    "aciklama": "Ordne die ersten Schritte in Medina nach der Hidschra.",
+    "adimlar": [
+      "Bau der Quba-Moschee",
+      "Bau der Prophetenmoschee",
+      "Verbrüderung von Ansar und Muhadschirun",
+      "Verfassung von Medina"
+    ]
+  },
+  {
+    "baslik": "Verlauf der Schlacht von Uhud",
+    "aciklama": "Ordne die Ereignisse der Schlacht von Uhud.",
+    "adimlar": [
+      "Aufstellung der Bogenschützen auf dem Hügel Aynayn",
+      "Anfängliche Überlegenheit der Muslime",
+      "Verlassen des Postens durch einige Bogenschützen",
+      "Neusammeln am Berghang"
+    ]
+  },
+  {
+    "baslik": "Geschichte des Propheten Adam (as)",
+    "aciklama": "Ordne die Ereignisse in der Geschichte von Adam (as).",
+    "adimlar": [
+      "Erschaffung aus Lehm und Einhauchen des Geistes",
+      "Niederwerfung der Engel vor Adam",
+      "Herabsendung vom Paradies auf die Erde",
+      "Annahme seiner Reue"
+    ]
+  },
+  {
+    "baslik": "Geschichte des Propheten Nuh (as) und die Flut",
+    "aciklama": "Ordne die Geschichte von Nuh (as).",
+    "adimlar": [
+      "Jahrelanger Ruf seines Volkes zum Eingottglauben",
+      "Bau der Arche nach Offenbarung",
+      "Beginn der Flut und Besteigen der Arche",
+      "Landung der Arche auf dem Berg Dschudi"
+    ]
+  },
+  {
+    "baslik": "Geschichte des Propheten Yunus (as)",
+    "aciklama": "Ordne die Prüfung des Propheten Yunus (as).",
+    "adimlar": [
+      "Einladung der Bewohner von Ninive zum Glauben",
+      "Besteigen eines Schiffes und Sturz ins Meer",
+      "Lobpreisung Allahs im Bauch des großen Fisches",
+      "Glaube und Rettung seines Volkes"
+    ]
+  },
+  {
+    "baslik": "Geschichte der Geduld von Ayyub (as)",
+    "aciklama": "Ordne die Geduldsprüfung des Propheten Ayyub (as).",
+    "adimlar": [
+      "Dankbarkeit inmitten großer Segnungen",
+      "Prüfung durch Krankheit und Verlust",
+      "Heilung nach seinem aufrichtigen Bittgebet",
+      "Vielfache Rückgabe seiner Segnungen"
+    ]
+  },
+  {
+    "baslik": "Die Propheten Dawud und Sulayman (as)",
+    "aciklama": "Ordne die Ereignisse von Dawud und Sulayman (as).",
+    "adimlar": [
+      "Sieg Dawuds über Dschalut",
+      "Offenbarung des Zabur an Dawud",
+      "Thronbesteigung Sulaymans (as)",
+      "Unterwerfung der Königin von Saba (Bilqis) unter die Wahrheit"
+    ]
+  },
+  {
+    "baslik": "Die Propheten Zakariya und Yahya (as)",
+    "aciklama": "Ordne die Geschichte dieser beiden Propheten.",
+    "adimlar": [
+      "Zakariya übernimmt die Obhut über Maryam",
+      "Bittgebet im hohen Alter um ein rechtschaffenes Kind",
+      "Frohe Botschaft und Geburt von Yahya (as)",
+      "Verleihung der Weisheit an Yahya in der Kindheit"
+    ]
+  },
+  {
+    "baslik": "Geschichte des Propheten Isa (as)",
+    "aciklama": "Ordne das wundersame Leben von Isa (as).",
+    "adimlar": [
+      "Verkündigung durch den Engel an Maryam",
+      "Wundersame Geburt von Isa (as)",
+      "Sprechen in der Wiege zur Verteidigung seiner Mutter",
+      "Verkündigung mit den Jüngern"
+    ]
+  },
+  {
+    "baslik": "Prophet Ismail (as) und Zamzam",
+    "aciklama": "Ordne die gesegneten Ereignisse bei der Gründung Mekkas.",
+    "adimlar": [
+      "Ibrahim lässt Hadschar und Ismail im Tal von Mekka",
+      "Hadschar läuft zwischen Safa und Marwa (Sa'y)",
+      "Hervorsprudeln des Zamzam-Wassers",
+      "Vater und Sohn errichten die Grundmauern der Kaaba"
+    ]
+  },
+  {
+    "baslik": "Prophet Schu'ayb (as) und Madyan",
+    "aciklama": "Ordne die Ereignisse um den Propheten Schu'ayb (as).",
+    "adimlar": [
+      "Betrug bei Maß und Gewicht in Madyan",
+      "Schu'aybs Ruf zu Gerechtigkeit und Glauben",
+      "Ankunft Musas in Madyan und Begegnung mit Schu'ayb",
+      "Musas jahrelanger Dienst in Madyan"
+    ]
+  },
+  {
+    "baslik": "Prophet Salih (as) und die Thamud",
+    "aciklama": "Ordne die Geschichte des Propheten Salih (as).",
+    "adimlar": [
+      "Das Volk Thamud meißelt Häuser in Felsen",
+      "Salih verkündet den Eingottglauben",
+      "Wundersames Erscheinen der Kamelstute",
+      "Strafe nach Verletzung der Kamelstute"
+    ]
+  },
+  {
+    "baslik": "Lange Suren in Muschaf-Reihenfolge (2–5)",
+    "aciklama": "Ordne diese vier Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-Baqara (2)",
+      "Al-Imran (3)",
+      "An-Nisa (4)",
+      "Al-Ma'ida (5)"
+    ]
+  },
+  {
+    "baslik": "Suren 6 bis 9 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-An'am (6)",
+      "Al-A'raf (7)",
+      "Al-Anfal (8)",
+      "At-Tauba (9)"
+    ]
+  },
+  {
+    "baslik": "Nach Propheten benannte Suren (10–14)",
+    "aciklama": "Ordne diese nach Propheten benannten Suren.",
+    "adimlar": [
+      "Yunus (10)",
+      "Hud (11)",
+      "Yusuf (12)",
+      "Ibrahim (14)"
+    ]
+  },
+  {
+    "baslik": "Suren 16 bis 19 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "An-Nahl (16)",
+      "Al-Isra (17)",
+      "Al-Kahf (18)",
+      "Maryam (19)"
+    ]
+  },
+  {
+    "baslik": "Suren 23 bis 25 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese drei Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-Mu'minun (23)",
+      "An-Nur (24)",
+      "Al-Furqan (25)"
+    ]
+  },
+  {
+    "baslik": "Ya-Sin und benachbarte Suren (36–39)",
+    "aciklama": "Ordne diese Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Ya-Sin (36)",
+      "As-Saffat (37)",
+      "Sad (38)",
+      "Az-Zumar (39)"
+    ]
+  },
+  {
+    "baslik": "Suren 48 bis 50 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese drei Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-Fath (48)",
+      "Al-Hudschurat (49)",
+      "Qaf (50)"
+    ]
+  },
+  {
+    "baslik": "Ar-Rahman bis Al-Hadid (55–57)",
+    "aciklama": "Ordne diese drei Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Ar-Rahman (55)",
+      "Al-Waqi'a (56)",
+      "Al-Hadid (57)"
+    ]
+  },
+  {
+    "baslik": "Erste Suren von Dschuz Tabarak (67–69)",
+    "aciklama": "Ordne diese Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-Mulk (67)",
+      "Al-Qalam (68)",
+      "Al-Haqqa (69)"
+    ]
+  },
+  {
+    "baslik": "Erste Suren von Dschuz Amma (78–81)",
+    "aciklama": "Ordne diese Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "An-Naba (78)",
+      "An-Nazi'at (79)",
+      "Abasa (80)",
+      "At-Takwir (81)"
+    ]
+  },
+  {
+    "baslik": "Kurze Suren 87 bis 91 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese kurzen Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-A'la (87)",
+      "Al-Ghaschiya (88)",
+      "Al-Fadschr (89)",
+      "Asch-Schams (91)"
+    ]
+  },
+  {
+    "baslik": "Kurze Suren 93 bis 97 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese Suren von Ad-Duha bis Al-Qadr.",
+    "adimlar": [
+      "Ad-Duha (93)",
+      "Asch-Scharh (94)",
+      "At-Tin (95)",
+      "Al-Alaq (96)",
+      "Al-Qadr (97)"
+    ]
+  },
+  {
+    "baslik": "Kurze Suren 99 bis 102 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Az-Zalzala (99)",
+      "Al-Adiyat (100)",
+      "Al-Qari'a (101)",
+      "At-Takathur (102)"
+    ]
+  },
+  {
+    "baslik": "Kurze Suren 103 bis 106 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese vier Suren nach ihrer Reihenfolge im Koran.",
+    "adimlar": [
+      "Al-Asr (103)",
+      "Al-Humaza (104)",
+      "Al-Fil (105)",
+      "Quraisch (106)"
+    ]
+  },
+  {
+    "baslik": "Kurze Suren 107 bis 111 in Muschaf-Reihenfolge",
+    "aciklama": "Ordne diese Suren von Al-Ma'un bis Al-Masad.",
+    "adimlar": [
+      "Al-Ma'un (107)",
+      "Al-Kauthar (108)",
+      "Al-Kafirun (109)",
+      "An-Nasr (110)",
+      "Al-Masad (111)"
+    ]
+  },
+  {
+    "baslik": "Die Zeit des Kalifen Uthman (ra)",
+    "aciklama": "Ordne die Ereignisse unter Kalif Uthman (ra).",
+    "adimlar": [
+      "Wahl zum Kalifen durch den Schura-Rat",
+      "Vervielfältigung und Versendung der Koran-Exemplare",
+      "Gründung der ersten islamischen Flotte",
+      "Eroberung Zyperns"
+    ]
+  },
+  {
+    "baslik": "Die Zeit des Kalifen Ali (ra)",
+    "aciklama": "Ordne die Ereignisse unter Kalif Ali (ra).",
+    "adimlar": [
+      "Treuegelöbnis in Medina",
+      "Verlegung des Zentrums nach Kufa",
+      "Das Schiedsgericht",
+      "Märtyrertod in der Moschee von Kufa"
+    ]
+  },
+  {
+    "baslik": "Die vier großen Rechtsgelehrten (Geburt)",
+    "aciklama": "Ordne die vier Imame chronologisch nach Geburt.",
+    "adimlar": [
+      "Imam Abu Hanifa (80 n. H.)",
+      "Imam Malik (93 n. H.)",
+      "Imam Asch-Schafi'i (150 n. H.)",
+      "Imam Ahmad ibn Hanbal (164 n. H.)"
+    ]
+  },
+  {
+    "baslik": "Große Hadith-Gelehrte (Todesjahr)",
+    "aciklama": "Ordne diese Hadith-Gelehrten chronologisch.",
+    "adimlar": [
+      "Imam al-Buchari (256 n. H.)",
+      "Imam Muslim (261 n. H.)",
+      "Abu Dawud (275 n. H.)",
+      "Imam at-Tirmidhi (279 n. H.)"
+    ]
+  },
+  {
+    "baslik": "Historische Moscheen in Anatolien (Bauzeit)",
+    "aciklama": "Ordne diese historischen Moscheen chronologisch.",
+    "adimlar": [
+      "Große Moschee von Diyarbakir (Seldschuken)",
+      "Große Moschee von Bursa (Frühosmanisch)",
+      "Süleymaniye-Moschee (Klassisch Osmanisch)",
+      "Selimiye-Moschee (1575)"
+    ]
+  },
+  {
+    "baslik": "Islamische Gelehrte (Chronologisch)",
+    "aciklama": "Ordne diese Gelehrten nach ihrer historischen Epoche.",
+    "adimlar": [
+      "Al-Chwarizmi (9. Jh.)",
+      "Ibn Sina (11. Jh.)",
+      "Imam al-Ghazali (11.–12. Jh.)",
+      "Ibn Chaldun (14. Jh.)"
+    ]
+  },
+  {
+    "baslik": "Eroberung und Staatsbildung in Anatolien",
+    "aciklama": "Ordne diese historischen Meilensteine in Anatolien.",
+    "adimlar": [
+      "Schlacht von Manzikert (1071)",
+      "Gründung des Anatolischen Seldschukenstaates",
+      "Gründung des Osmanischen Fürstentums (1299)",
+      "Eroberung Istanbuls (1453)"
+    ]
+  },
+  {
+    "baslik": "Jerusalem in der islamischen Geschichte",
+    "aciklama": "Ordne diese Ereignisse um Jerusalem chronologisch.",
+    "adimlar": [
+      "Eroberung Jerusalems unter Kalif Umar",
+      "Bau des Felsendoms",
+      "Befreiung Jerusalems durch Saladin (1187)",
+      "Beginn der osmanischen Herrschaft unter Selim I."
+    ]
+  },
+  {
+    "baslik": "Hauptstädte des Osmanischen Reiches",
+    "aciklama": "Ordne die Hauptstädte des Osmanischen Reiches chronologisch.",
+    "adimlar": [
+      "Söğüt",
+      "Bursa",
+      "Edirne",
+      "Istanbul"
+    ]
+  },
+  {
+    "baslik": "Große Bibliotheken der islamischen Welt",
+    "aciklama": "Ordne diese Zentren der Wissenschaft historisch.",
+    "adimlar": [
+      "Haus der Weisheit in Bagdad",
+      "Al-Azhar in Kairo",
+      "Bibliotheken von Cordoba",
+      "Fatih-Medresen in Istanbul"
+    ]
+  },
+  {
+    "baslik": "Die Pflichtteile des Wudu (Al-Ma'ida 6)",
+    "aciklama": "Ordne die 4 Pflichtteile des Wudu nach dem Koran.",
+    "adimlar": [
+      "Das Gesicht waschen",
+      "Die Arme bis einschließlich der Ellbogen waschen",
+      "Über den Kopf streichen (Masah)",
+      "Die Füße bis einschließlich der Knöchel waschen"
+    ]
+  },
+  {
+    "baslik": "Die Säulen innerhalb des Gebets",
+    "aciklama": "Ordne die inneren Säulen des Gebets der Reihe nach.",
+    "adimlar": [
+      "Eröffnungs-Takbir und Stehen (Qiyam)",
+      "Koranrezitation (Qira'a)",
+      "Verbeugung (Ruku)",
+      "Niederwerfung (Sudschud)",
+      "Letztes Sitzen (Qa'da)"
+    ]
+  },
+  {
+    "baslik": "Voraussetzungen des Gebets",
+    "aciklama": "Ordne die Voraussetzungen vor Beginn des Gebets.",
+    "adimlar": [
+      "Reinheit von Unreinheit",
+      "Bedeckung der Blöße (Awra)",
+      "Ausrichtung zur Qibla",
+      "Eintritt der Gebetszeit",
+      "Absicht (Niyya)"
+    ]
+  },
+  {
+    "baslik": "Iqama und Beginn des Pflichtgebets",
+    "aciklama": "Ordne den Ablauf zu Beginn eines Pflichtgebets.",
+    "adimlar": [
+      "Ausrufen der Iqama",
+      "Fassen der Absicht",
+      "Eröffnungs-Takbir (Allahu Akbar)",
+      "Eröffnungsbittgebet und Al-Fatiha"
+    ]
+  },
+  {
+    "baslik": "Ablauf des Freitagsgebets (Dschum'a)",
+    "aciklama": "Ordne den Ablauf des Freitagsgebets.",
+    "adimlar": [
+      "Gebetsruf zur Mittagszeit",
+      "Vorgehendes Sunna-Gebet vor der Predigt",
+      "Zweiteilige Predigt (Chutba) des Imams",
+      "Zwei Rakaat Pflichtgebet in der Gemeinschaft"
+    ]
+  },
+  {
+    "baslik": "Ablauf des Festgebets (Eid)",
+    "aciklama": "Ordne die Schritte des Festgebets.",
+    "adimlar": [
+      "Absicht fassen und Eröffnungs-Takbir",
+      "Drei zusätzliche Takbire und Rezitation in der 1. Raka",
+      "Rezitation, drei zusätzliche Takbire und Ruku in der 2. Raka",
+      "Anhören der Festpredigt nach dem Gebet"
+    ]
+  },
+  {
+    "baslik": "Ablauf des Totengebets (Dschanaza)",
+    "aciklama": "Ordne die Schritte des Totengebets.",
+    "adimlar": [
+      "Absicht, 1. Takbir und Lobpreisung",
+      "2. Takbir und Segenswünsche für den Propheten",
+      "3. Takbir und Bittgebet für den Verstorbenen",
+      "4. Takbir und Friedensgruß (Salam)"
+    ]
+  },
+  {
+    "baslik": "Witr-Gebet (Qunut in der 3. Raka)",
+    "aciklama": "Ordne den Ablauf des Qunut im Witr-Gebet.",
+    "adimlar": [
+      "Al-Fatiha und eine Sure in der 3. Raka lesen",
+      "Hände heben und Allahu Akbar sagen",
+      "Das Qunut-Bittgebet sprechen",
+      "Mit Ruku und Sudschud das Gebet beenden"
+    ]
+  },
+  {
+    "baslik": "Durchführung der Niederwerfung der Vergesslichkeit",
+    "aciklama": "Ordne die Schritte des Sudschud as-Sahw.",
+    "adimlar": [
+      "Taschahhud im letzten Sitzen und Salam nach rechts",
+      "Zwei Niederwerfungen und Wiederaufsetzen",
+      "Taschahhud, Salawat und Bittgebete lesen",
+      "Salam nach rechts und links zum Abschluss"
+    ]
+  },
+  {
+    "baslik": "Regeln für das Überstreichen von Ledersocken (Mest)",
+    "aciklama": "Ordne die Regeln zum Überstreichen der Mest.",
+    "adimlar": [
+      "Anziehen der Mest im Zustand des vollständigen Wudu",
+      "Überstreichen der Oberseite bei erneutem Wudu",
+      "Beachtung der Frist: 24 Std. ansässig, 72 Std. auf Reisen",
+      "Füße waschen, wenn die Mest ausgezogen werden"
+    ]
+  },
+  {
+    "baslik": "Tarawih und Ramadan-Abend",
+    "aciklama": "Ordne den abendlichen Gottesdienst im Ramadan.",
+    "adimlar": [
+      "Fastenbrechen und Abendgebet (Maghrib)",
+      "Nachtgebet (Ischa) Pflicht- und Sunna-Teil",
+      "Verrichten des Tarawih-Gebets",
+      "Abschluss mit dem Witr-Gebet"
+    ]
+  },
+  {
+    "baslik": "Zakat al-Fitr (Fitra)",
+    "aciklama": "Ordne die Schritte der Fitra-Abgabe.",
+    "adimlar": [
+      "Betrag für jedes Familienmitglied berechnen",
+      "Im Ramadan oder vor dem Festgebet entrichten",
+      "An Bedürftige übergeben",
+      "Die Festfreude miteinander teilen"
+    ]
+  },
+  {
+    "baslik": "Empfänger der Zakat (At-Tauba 60)",
+    "aciklama": "Ordne die ersten vier Gruppen der Zakat-Empfänger im Koran.",
+    "adimlar": [
+      "Die Armen (Fuqara)",
+      "Die Bedürftigen (Masakin)",
+      "Die Zakat-Verwalter",
+      "Diejenige, deren Herzen gewonnen werden sollen"
+    ]
+  },
+  {
+    "baslik": "Ihram, Mina und Arafat beim Hadsch",
+    "aciklama": "Ordne den 8. und 9. Dhul-Hidscha beim Hadsch.",
+    "adimlar": [
+      "Eintritt in den Ihram am Miqat",
+      "Aufbruch nach Mina am 8. Dhul-Hidscha",
+      "Stehen in Arafat am 9. Dhul-Hidscha",
+      "Weiterzug nach Muzdalifa nach Sonnenuntergang"
+    ]
+  },
+  {
+    "baslik": "Hadsch-Rituale am 10. Dhul-Hidscha",
+    "aciklama": "Ordne die Rituale am ersten Tag des Opferfestes.",
+    "adimlar": [
+      "Steinigung der Dschamarat al-Aqaba in Mina",
+      "Darbringen des Opfertieres",
+      "Haareschneiden und Austritt aus dem Ihram",
+      "Vollzug des Tawaf al-Ifada in Mekka"
+    ]
+  },
+  {
+    "baslik": "Ablauf des Sa'y zwischen Safa und Marwa",
+    "aciklama": "Ordne die Schritte des Sa'y.",
+    "adimlar": [
+      "Aufstieg zum Hügel Safa nach dem Tawaf",
+      "Ausrichtung zur Kaaba, Bittgebet und Losgehen",
+      "7 Durchgänge zwischen Safa und Marwa vollenden",
+      "Abschluss mit Bittgebet auf dem Hügel Marwa"
+    ]
+  },
+  {
+    "baslik": "Ablauf des Tayammum (Trockenreinigung)",
+    "aciklama": "Ordne die Schritte des Tayammum.",
+    "adimlar": [
+      "Absicht fassen und Hände auf saubere Erde legen",
+      "Staub abschütteln und einmal über das Gesicht streichen",
+      "Hände erneut auf saubere Erde legen",
+      "Zuerst rechten, dann linken Arm bis zum Ellbogen bestreichen"
+    ]
+  },
+  {
+    "baslik": "Schlussteil des Gebetsrufs (Adhan)",
+    "aciklama": "Ordne die abschließenden Sätze des Adhan.",
+    "adimlar": [
+      "Hayya 'ala-l-falah (2-mal)",
+      "Allahu Akbar (2-mal)",
+      "La ilaha illallah (1-mal)"
+    ]
+  },
+  {
+    "baslik": "Ablauf des Opferns (Qurbani)",
+    "aciklama": "Ordne die Schritte beim Schächten des Opfertieres.",
+    "adimlar": [
+      "Tier sanft auf die linke Seite Richtung Qibla legen",
+      "Takbir und 'Bismillahi Allahu Akbar' sprechen",
+      "Zügig und ohne Tierquälerei schächten",
+      "Das Fleisch in drei Teile aufteilen und teilen"
+    ]
+  },
+  {
+    "baslik": "Etikette beim vollständigen Koranlesen (Chatm)",
+    "aciklama": "Ordne den Ablauf einer vollständigen Koranlesung.",
+    "adimlar": [
+      "Wudu nehmen und sich zur Qibla wenden",
+      "Mit Ta'awwudh und Basmala beginnen",
+      "Der Reihe nach von Al-Fatiha bis An-Nas lesen",
+      "Mit dem Chatm-Bittgebet danken"
+    ]
+  },
+  {
+    "baslik": "Etikette des Friedensgrußes (Salam)",
+    "aciklama": "Ordne die Reihenfolge beim Grüßen nach dem Hadith.",
+    "adimlar": [
+      "Der Reitende grüßt den Gehenden",
+      "Der Gehende grüßt den Sitzenden",
+      "Die kleinere Gruppe grüßt die größere Gruppe"
+    ]
+  },
+  {
+    "baslik": "Ehrung der Eltern und Güte",
+    "aciklama": "Ordne die Rangfolge der Güte nach Koran und Sunna.",
+    "adimlar": [
+      "Allah dienen ohne Beigesellung",
+      "Den Eltern gegenüber gütig sein",
+      "Verwandten und Waisen helfen",
+      "Nachbarn und Reisenden Gutes tun"
+    ]
+  },
+  {
+    "baslik": "Etikette beim Gehen und Umweltschutz",
+    "aciklama": "Ordne die islamische Etikette im öffentlichen Raum.",
+    "adimlar": [
+      "Mit Würde und Bescheidenheit gehen",
+      "Mitmenschen freundlich grüßen",
+      "Hindernisse und Gefahren vom Weg entfernen",
+      "Hilfesuchenden freundlich den Weg zeigen"
+    ]
+  },
+  {
+    "baslik": "Sunna des Schenkens",
+    "aciklama": "Ordne die Etikette des Schenkens.",
+    "adimlar": [
+      "Mit aufrichtiger Absicht ein Geschenk auswählen",
+      "Mit einem freundlichen Lächeln überreichen",
+      "Dankbar annehmen ohne es geringzuschätzen",
+      "Bei Gelegenheit ebenfalls freundlich erwidern"
+    ]
+  },
+  {
+    "baslik": "Nachdenken (Tafakkur) und Naturbewusstsein",
+    "aciklama": "Ordne die Schritte der Betrachtung der Schöpfung.",
+    "adimlar": [
+      "Himmel und Erde aufmerksam betrachten",
+      "Über Ordnung und Weisheit in der Natur nachdenken",
+      "Den Schöpfer mit 'SubhanAllah' preisen",
+      "Die Umwelt als anvertrautes Gut schützen"
+    ]
+  },
+  {
+    "baslik": "Sunna-Bräuche für Neugeborene",
+    "aciklama": "Ordne die Sunna-Handlungen bei einem Neugeborenen.",
+    "adimlar": [
+      "Adhan ins rechte und Iqama ins linke Ohr flüstern",
+      "Tahnik mit einer Dattel durchführen",
+      "Einen schönen und sinnvollen Namen geben",
+      "Am 7. Tag Aqiqa-Opfer und Spende darbringen"
+    ]
+  },
+  {
+    "baslik": "Ethik des erlaubten Handels (Halal)",
+    "aciklama": "Ordne die Grundregeln der islamischen Handelsethik.",
+    "adimlar": [
+      "Auf Wahrhaftigkeit und Ehrlichkeit aufbauen",
+      "Mängel an der Ware offen mitteilen",
+      "Maß und Gewicht genau und gerecht einhalten",
+      "Zins, Täuschung und Horten vermeiden"
+    ]
+  },
+  {
+    "baslik": "Einhalten von Versprechen",
+    "aciklama": "Ordne die Schritte der Verlässlichkeit im Islam.",
+    "adimlar": [
+      "Kein Versprechen geben, das man nicht halten kann",
+      "Beim Versprechen 'Inschallah' sagen",
+      "Das Versprechen pünktlich und vollständig erfüllen",
+      "Bei Verhinderung rechtzeitig Bescheid geben"
+    ]
+  },
+  {
+    "baslik": "Etikette des Bittgebets (Dua)",
+    "aciklama": "Ordne die Sunna-Etikette des Bittgebets.",
+    "adimlar": [
+      "Herz mit reinem Lebensunterhalt und Reue vorbereiten",
+      "Mit Lobpreis Allahs und Segenswünschen beginnen",
+      "Aufrichtig und beharrlich bitten",
+      "Mit Amin und Vertrauen auf Erhörung schließen"
+    ]
+  },
+  {
+    "baslik": "Etikette des Wissenserwerbs",
+    "aciklama": "Ordne die klassischen Schritte des Lernens.",
+    "adimlar": [
+      "Absicht läutern (um Allahs willen lernen)",
+      "Dem Lehrer mit Respekt aufmerksam zuhören",
+      "Gelerntes aufschreiben und wiederholen",
+      "Danach handeln und es weitergeben"
+    ]
+  },
+  {
+    "baslik": "Prozess der Beratung (Schura)",
+    "aciklama": "Ordne die Schritte einer Beratung nach der Sunna.",
+    "adimlar": [
+      "Kompetente und vertrauenswürdige Berater wählen",
+      "Das Anliegen klar und sachlich darlegen",
+      "Verschiedene Meinungen geduldig anhören",
+      "Nach der Entscheidung auf Allah vertrauen und handeln"
+    ]
+  },
+  {
+    "baslik": "Schutz vor übler Nachrede (Ghiba)",
+    "aciklama": "Ordne die Schritte zum Schutz vor übler Nachrede.",
+    "adimlar": [
+      "Abwesende nicht schlecht reden",
+      "In Gesprächen freundlich ablenken oder ermahnen",
+      "Auf das Gute statt auf Fehler achten",
+      "Bei Fehltritt bereuen und für die Person beten"
+    ]
+  },
+  {
+    "baslik": "Die letzten zehn Nächte des Ramadan",
+    "aciklama": "Ordne die gottesdienstliche Routine der letzten zehn Nächte.",
+    "adimlar": [
+      "Beginn der letzten zehn Tage des Ramadan",
+      "Weltliche Ablenkungen reduzieren und sich der Moschee zuwenden",
+      "In den ungeraden Nächten nach Laylat al-Qadr suchen",
+      "Bei Sichtung des Neumonds dankbar Takbir sprechen"
+    ]
+  },
+  {
+    "baslik": "Etikette der Versöhnung",
+    "aciklama": "Ordne die Schritte zur Versöhnung zweier Gläubiger.",
+    "adimlar": [
+      "Mit der Absicht des Friedens unter Geschwistern handeln",
+      "Beide Seiten anhören und Gutes übermitteln",
+      "Bei einem Treffen die Herzen behutsam besänftigen",
+      "Den Streit mit Handschlag und Salam beenden"
+    ]
+  },
+  {
+    "baslik": "Etikette beim Anhören der Freitagspredigt",
+    "aciklama": "Ordne die Regeln während der Freitagspredigt.",
+    "adimlar": [
+      "Schweigen, sobald der Imam die Kanzel betritt",
+      "Aufmerksam und gesammelt zuhören",
+      "Beim Bittgebet des Imams im Herzen 'Amin' sagen",
+      "Bei der Iqama die Reihen für das Gebet schließen"
+    ]
+  },
+  {
+    "baslik": "Mittlere vier Hidschri-Monate (5–8)",
+    "aciklama": "Ordne diese vier islamischen Monate der Reihe nach.",
+    "adimlar": [
+      "Dschumada al-ula (5.)",
+      "Dschumada al-achira (6.)",
+      "Radschab (7.)",
+      "Scha'ban (8.)"
+    ]
+  },
+  {
+    "baslik": "Die vier heiligen Monate",
+    "aciklama": "Ordne die vier heiligen Monate im islamischen Jahr.",
+    "adimlar": [
+      "Muharram (1.)",
+      "Radschab (7.)",
+      "Dhul-Qa'da (11.)",
+      "Dhul-Hidscha (12.)"
+    ]
+  },
+  {
+    "baslik": "Geschichte der Qibla",
+    "aciklama": "Ordne die historische Entwicklung der Gebetsrichtung.",
+    "adimlar": [
+      "Ausrichtung nach Al-Aqsa in Mekka",
+      "Ausrichtung nach Jerusalem in den ersten 16–17 Monaten in Medina",
+      "Wendung der Qibla zur Kaaba durch Sure Al-Baqara 144"
+    ]
+  },
+  {
+    "baslik": "Große Epochen der göttlichen Offenbarung",
+    "aciklama": "Ordne die historische Kette der Offenbarungen.",
+    "adimlar": [
+      "Erstes Prophetentum mit Adam (as)",
+      "Zeit von Nuh und Ibrahim (as)",
+      "Tora für Musa und Evangelium für Isa (as)",
+      "Herabsendung des Korans als letztes Buch an Muhammad (s.a.w.)"
+    ]
+  },
+  {
+    "baslik": "Handeln und Gottvertrauen (Tawakkul)",
+    "aciklama": "Ordne den islamischen Ablauf von Anstrengung und Tawakkul.",
+    "adimlar": [
+      "Ein gutes und erlaubtes Ziel setzen",
+      "Alle nötigen Vorkehrungen treffen und sein Bestes geben",
+      "Das Ergebnis Allah anvertrauen (Tawakkul)",
+      "Zufriedenheit und Dankbarkeit für das Ergebnis zeigen"
+    ]
+  },
+  {
+    "baslik": "Anzahl der Pflicht-Rakaat der Tagesgebete",
+    "aciklama": "Ordne die Gebete von den wenigsten zu den meisten Pflicht-Rakaat.",
+    "adimlar": [
+      "Fadschr-Gebet (2 Rakaat)",
+      "Maghrib-Gebet (3 Rakaat)",
+      "Dhuhr, Asr und Ischa (je 4 Rakaat)"
+    ]
+  },
+  {
+    "baslik": "Gesegnete Nächte und Tage im Jahr",
+    "aciklama": "Ordne diese besonderen Tage ab dem Monat Scha'ban.",
+    "adimlar": [
+      "Nacht von Bara'a (15. Scha'ban)",
+      "Laylat al-Qadr (im Ramadan)",
+      "Tag von Arafat (9. Dhul-Hidscha)",
+      "Aschura-Tag (10. Muharram)"
+    ]
+  },
+  {
+    "baslik": "Achtsamkeit bei Halal und Haram",
+    "aciklama": "Ordne das Vorgehen bei zweifelhaften Angelegenheiten.",
+    "adimlar": [
+      "Klare Regeln in Koran und Sunna prüfen",
+      "Das eindeutig Erlaubte wählen",
+      "Zweifelhaftes aus Gottesfurcht meiden",
+      "Bei Unklarheit Gelehrte befragen"
+    ]
   }
 ]

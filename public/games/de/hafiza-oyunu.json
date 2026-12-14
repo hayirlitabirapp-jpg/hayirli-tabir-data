@@ -748,5 +748,1280 @@
     "id": "91",
     "kavram": "TAFSIR",
     "ikon": "📜"
+  },
+  {
+    "id": "182",
+    "kavram": "IMSAK",
+    "ikon": "🌌"
+  },
+  {
+    "id": "183",
+    "kavram": "MORGENDÄMMERUNG",
+    "ikon": "🌅"
+  },
+  {
+    "id": "184",
+    "kavram": "MITTAGSGEBET",
+    "ikon": "☀️"
+  },
+  {
+    "id": "185",
+    "kavram": "NACHMITTAGSGEBET",
+    "ikon": "🌤️"
+  },
+  {
+    "id": "186",
+    "kavram": "ABENDGEBET",
+    "ikon": "🌇"
+  },
+  {
+    "id": "187",
+    "kavram": "NACHTGEBET",
+    "ikon": "🌙"
+  },
+  {
+    "id": "188",
+    "kavram": "WITR-GEBET",
+    "ikon": "🕯️"
+  },
+  {
+    "id": "189",
+    "kavram": "FREITAGSGEBET",
+    "ikon": "🕌"
+  },
+  {
+    "id": "190",
+    "kavram": "CHUTBA",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "191",
+    "kavram": "IQAMA",
+    "ikon": "📢"
+  },
+  {
+    "id": "192",
+    "kavram": "MUEZZIN",
+    "ikon": "📣"
+  },
+  {
+    "id": "193",
+    "kavram": "GEMEINSCHAFT",
+    "ikon": "👥"
+  },
+  {
+    "id": "194",
+    "kavram": "TAYAMMUM",
+    "ikon": "🪨"
+  },
+  {
+    "id": "195",
+    "kavram": "GHUSL",
+    "ikon": "💧"
+  },
+  {
+    "id": "196",
+    "kavram": "FARD",
+    "ikon": "📜"
+  },
+  {
+    "id": "197",
+    "kavram": "WADSCHIB",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "198",
+    "kavram": "HALAL",
+    "ikon": "✅"
+  },
+  {
+    "id": "199",
+    "kavram": "MUSTAHAB",
+    "ikon": "🌿"
+  },
+  {
+    "id": "200",
+    "kavram": "NISAB",
+    "ikon": "🪙"
+  },
+  {
+    "id": "201",
+    "kavram": "USCHR",
+    "ikon": "🌾"
+  },
+  {
+    "id": "202",
+    "kavram": "FIDYA",
+    "ikon": "🍞"
+  },
+  {
+    "id": "203",
+    "kavram": "SÜHNE",
+    "ikon": "🤲"
+  },
+  {
+    "id": "204",
+    "kavram": "AQIQA",
+    "ikon": "🐑"
+  },
+  {
+    "id": "205",
+    "kavram": "GELÜBDE",
+    "ikon": "🎗️"
+  },
+  {
+    "id": "206",
+    "kavram": "UMRA",
+    "ikon": "🕋"
+  },
+  {
+    "id": "207",
+    "kavram": "MIQAT",
+    "ikon": "📍"
+  },
+  {
+    "id": "208",
+    "kavram": "TALBIYA",
+    "ikon": "🗣️"
+  },
+  {
+    "id": "209",
+    "kavram": "WUQUF",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "210",
+    "kavram": "MUZDALIFA",
+    "ikon": "⛺"
+  },
+  {
+    "id": "211",
+    "kavram": "MINA",
+    "ikon": "🏕️"
+  },
+  {
+    "id": "212",
+    "kavram": "SAFA UND MARWA",
+    "ikon": "🏃"
+  },
+  {
+    "id": "213",
+    "kavram": "TASCHRIQ-TAKBIR",
+    "ikon": "🔊"
+  },
+  {
+    "id": "214",
+    "kavram": "FESTGEBET",
+    "ikon": "🎉"
+  },
+  {
+    "id": "215",
+    "kavram": "TOTENGEBET",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "216",
+    "kavram": "MONDFINSTERNIS-GEBET",
+    "ikon": "🌑"
+  },
+  {
+    "id": "217",
+    "kavram": "SONNENFINSTERNIS-GEBET",
+    "ikon": "🌒"
+  },
+  {
+    "id": "218",
+    "kavram": "REGENGEBET",
+    "ikon": "🌧️"
+  },
+  {
+    "id": "219",
+    "kavram": "AWWABIN",
+    "ikon": "🌆"
+  },
+  {
+    "id": "220",
+    "kavram": "MOSCHEE-BEGRÜSSUNGSGEBET",
+    "ikon": "🕌"
+  },
+  {
+    "id": "221",
+    "kavram": "NIEDERWERFUNG BEIM LESEN",
+    "ikon": "📖"
+  },
+  {
+    "id": "222",
+    "kavram": "VERGESSLICHKEITS-NIEDERWERFUNG",
+    "ikon": "🙇"
+  },
+  {
+    "id": "223",
+    "kavram": "ERÖFFNUNGS-TAKBIR",
+    "ikon": "🙌"
+  },
+  {
+    "id": "224",
+    "kavram": "KORANREZITATION",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "225",
+    "kavram": "LETZTES SITZEN",
+    "ikon": "🧘"
+  },
+  {
+    "id": "226",
+    "kavram": "QUNUT-BITTGEBET",
+    "ikon": "🤲"
+  },
+  {
+    "id": "227",
+    "kavram": "AL-FATIHA",
+    "ikon": "📖"
+  },
+  {
+    "id": "228",
+    "kavram": "AL-BAQARA",
+    "ikon": "🐄"
+  },
+  {
+    "id": "229",
+    "kavram": "AL-IMRAN",
+    "ikon": "🌳"
+  },
+  {
+    "id": "230",
+    "kavram": "AN-NISA",
+    "ikon": "👩"
+  },
+  {
+    "id": "231",
+    "kavram": "AL-MA'IDA",
+    "ikon": "🍽️"
+  },
+  {
+    "id": "232",
+    "kavram": "AL-AN'AM",
+    "ikon": "🐪"
+  },
+  {
+    "id": "233",
+    "kavram": "AL-A'RAF",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "234",
+    "kavram": "AL-ANFAL",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "235",
+    "kavram": "AT-TAUBA",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "236",
+    "kavram": "SURA YUNUS",
+    "ikon": "🐋"
+  },
+  {
+    "id": "237",
+    "kavram": "SURA HUD",
+    "ikon": "🌩️"
+  },
+  {
+    "id": "238",
+    "kavram": "SURA YUSUF",
+    "ikon": "🌟"
+  },
+  {
+    "id": "239",
+    "kavram": "AR-RA'D",
+    "ikon": "⚡"
+  },
+  {
+    "id": "240",
+    "kavram": "SURA IBRAHIM",
+    "ikon": "🔥"
+  },
+  {
+    "id": "241",
+    "kavram": "AL-HIDSCHR",
+    "ikon": "🪨"
+  },
+  {
+    "id": "242",
+    "kavram": "AN-NAHL",
+    "ikon": "🐝"
+  },
+  {
+    "id": "243",
+    "kavram": "AL-ISRA",
+    "ikon": "🌌"
+  },
+  {
+    "id": "244",
+    "kavram": "AL-KAHF",
+    "ikon": "🕳️"
+  },
+  {
+    "id": "245",
+    "kavram": "SURA MARYAM",
+    "ikon": "🌴"
+  },
+  {
+    "id": "246",
+    "kavram": "TA-HA",
+    "ikon": "📜"
+  },
+  {
+    "id": "247",
+    "kavram": "AL-ANBIYA",
+    "ikon": "🌿"
+  },
+  {
+    "id": "248",
+    "kavram": "AL-MU'MINUN",
+    "ikon": "💎"
+  },
+  {
+    "id": "249",
+    "kavram": "AN-NUR",
+    "ikon": "💡"
+  },
+  {
+    "id": "250",
+    "kavram": "AL-FURQAN",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "251",
+    "kavram": "ASCH-SCHU'ARA",
+    "ikon": "✒️"
+  },
+  {
+    "id": "252",
+    "kavram": "AN-NAML",
+    "ikon": "🐜"
+  },
+  {
+    "id": "253",
+    "kavram": "AL-QASAS",
+    "ikon": "📖"
+  },
+  {
+    "id": "254",
+    "kavram": "AL-ANKABUT",
+    "ikon": "🕸️"
+  },
+  {
+    "id": "255",
+    "kavram": "AR-RUM",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "256",
+    "kavram": "LUQMAN",
+    "ikon": "🦉"
+  },
+  {
+    "id": "257",
+    "kavram": "AL-AHZAB",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "258",
+    "kavram": "YA-SIN",
+    "ikon": "💚"
+  },
+  {
+    "id": "259",
+    "kavram": "AS-SAFFAT",
+    "ikon": "🪶"
+  },
+  {
+    "id": "260",
+    "kavram": "AZ-ZUMAR",
+    "ikon": "🚪"
+  },
+  {
+    "id": "261",
+    "kavram": "FUSSILAT",
+    "ikon": "📜"
+  },
+  {
+    "id": "262",
+    "kavram": "ASCH-SCHURA",
+    "ikon": "🤝"
+  },
+  {
+    "id": "263",
+    "kavram": "AD-DUCHAN",
+    "ikon": "🌫️"
+  },
+  {
+    "id": "264",
+    "kavram": "SURA MUHAMMAD",
+    "ikon": "🌹"
+  },
+  {
+    "id": "265",
+    "kavram": "AL-HUDJURAAT",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "266",
+    "kavram": "QAF",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "267",
+    "kavram": "ADH-DHARIYAT",
+    "ikon": "💨"
+  },
+  {
+    "id": "268",
+    "kavram": "AT-TUR",
+    "ikon": "🏔️"
+  },
+  {
+    "id": "269",
+    "kavram": "AN-NADSCHN",
+    "ikon": "⭐"
+  },
+  {
+    "id": "270",
+    "kavram": "AL-QAMAR",
+    "ikon": "🌕"
+  },
+  {
+    "id": "271",
+    "kavram": "AR-RAHMAN",
+    "ikon": "🌸"
+  },
+  {
+    "id": "272",
+    "kavram": "AL-WAQI'A",
+    "ikon": "⏳"
+  },
+  {
+    "id": "273",
+    "kavram": "AL-HADID",
+    "ikon": "⛓️"
+  },
+  {
+    "id": "274",
+    "kavram": "AL-HASCHR",
+    "ikon": "🌿"
+  },
+  {
+    "id": "275",
+    "kavram": "AL-MUMTAHANA",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "276",
+    "kavram": "AS-SAFF",
+    "ikon": "🧱"
+  },
+  {
+    "id": "277",
+    "kavram": "AL-DSCHUMU'A",
+    "ikon": "🕌"
+  },
+  {
+    "id": "278",
+    "kavram": "AL-MULK",
+    "ikon": "👑"
+  },
+  {
+    "id": "279",
+    "kavram": "AL-QALAM",
+    "ikon": "🖋️"
+  },
+  {
+    "id": "280",
+    "kavram": "SURA NUH",
+    "ikon": "⛵"
+  },
+  {
+    "id": "281",
+    "kavram": "AL-MUZZAMMIL",
+    "ikon": "🧣"
+  },
+  {
+    "id": "282",
+    "kavram": "AL-MUDDATHTHIR",
+    "ikon": "🧥"
+  },
+  {
+    "id": "283",
+    "kavram": "AL-INSAN",
+    "ikon": "🧍"
+  },
+  {
+    "id": "284",
+    "kavram": "AN-NABA",
+    "ikon": "📣"
+  },
+  {
+    "id": "285",
+    "kavram": "ABASA",
+    "ikon": "👁️"
+  },
+  {
+    "id": "286",
+    "kavram": "AT-TAKWIR",
+    "ikon": "☀️"
+  },
+  {
+    "id": "287",
+    "kavram": "AL-BURUDSCH",
+    "ikon": "🌌"
+  },
+  {
+    "id": "288",
+    "kavram": "AT-TARIQ",
+    "ikon": "🌠"
+  },
+  {
+    "id": "289",
+    "kavram": "AL-A'LA",
+    "ikon": "✨"
+  },
+  {
+    "id": "290",
+    "kavram": "AL-FADSCHR",
+    "ikon": "🌅"
+  },
+  {
+    "id": "291",
+    "kavram": "AL-BALAD",
+    "ikon": "🏙️"
+  },
+  {
+    "id": "292",
+    "kavram": "ASCH-SCHAMS",
+    "ikon": "☀️"
+  },
+  {
+    "id": "293",
+    "kavram": "AL-LAIL",
+    "ikon": "🌃"
+  },
+  {
+    "id": "294",
+    "kavram": "AD-DUHA",
+    "ikon": "🌤️"
+  },
+  {
+    "id": "295",
+    "kavram": "ASCH-SCHARH",
+    "ikon": "💚"
+  },
+  {
+    "id": "296",
+    "kavram": "AT-TIN",
+    "ikon": "🫒"
+  },
+  {
+    "id": "297",
+    "kavram": "AL-'ALAQ",
+    "ikon": "📖"
+  },
+  {
+    "id": "298",
+    "kavram": "AZ-ZALZALA",
+    "ikon": "🌍"
+  },
+  {
+    "id": "299",
+    "kavram": "AL-FIL",
+    "ikon": "🐘"
+  },
+  {
+    "id": "300",
+    "kavram": "QURAISCH",
+    "ikon": "🐪"
+  },
+  {
+    "id": "301",
+    "kavram": "AL-FALAQ & AN-NAS",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "302",
+    "kavram": "TAUHID",
+    "ikon": "☝️"
+  },
+  {
+    "id": "303",
+    "kavram": "PROPHETENTUM",
+    "ikon": "📜"
+  },
+  {
+    "id": "304",
+    "kavram": "JENSEITS",
+    "ikon": "🌅"
+  },
+  {
+    "id": "305",
+    "kavram": "SCHICKSAL",
+    "ikon": "✒️"
+  },
+  {
+    "id": "306",
+    "kavram": "SIRAT-BRÜCKE",
+    "ikon": "🌉"
+  },
+  {
+    "id": "307",
+    "kavram": "TEICH AL-KAUTHAR",
+    "ikon": "🌊"
+  },
+  {
+    "id": "308",
+    "kavram": "TAG DER VERSAMMLUNG",
+    "ikon": "👥"
+  },
+  {
+    "id": "309",
+    "kavram": "BARZACH",
+    "ikon": "⏳"
+  },
+  {
+    "id": "310",
+    "kavram": "DSCHIBRIL",
+    "ikon": "🪽"
+  },
+  {
+    "id": "311",
+    "kavram": "MIKAIL",
+    "ikon": "🌧️"
+  },
+  {
+    "id": "312",
+    "kavram": "ISRAFIL",
+    "ikon": "📯"
+  },
+  {
+    "id": "313",
+    "kavram": "AZRAIL",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "314",
+    "kavram": "EDLE SCHREIBER",
+    "ikon": "✍️"
+  },
+  {
+    "id": "315",
+    "kavram": "WOHLBEWAHRTE TAFEL",
+    "ikon": "📜"
+  },
+  {
+    "id": "316",
+    "kavram": "SIDRAT AL-MUNTAHA",
+    "ikon": "🌳"
+  },
+  {
+    "id": "317",
+    "kavram": "DER GROSSE THRON",
+    "ikon": "👑"
+  },
+  {
+    "id": "318",
+    "kavram": "TUBA-BAUM",
+    "ikon": "🌴"
+  },
+  {
+    "id": "319",
+    "kavram": "HAMDALA",
+    "ikon": "🤲"
+  },
+  {
+    "id": "320",
+    "kavram": "SALAWAT-SEGENSWUNSCH",
+    "ikon": "🌹"
+  },
+  {
+    "id": "321",
+    "kavram": "ZUFLUCHTSUCHE",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "322",
+    "kavram": "HAUQALA",
+    "ikon": "💪"
+  },
+  {
+    "id": "323",
+    "kavram": "TAHLIL",
+    "ikon": "☝️"
+  },
+  {
+    "id": "324",
+    "kavram": "TAHMID",
+    "ikon": "🙏"
+  },
+  {
+    "id": "325",
+    "kavram": "TAMDSCHID",
+    "ikon": "✨"
+  },
+  {
+    "id": "326",
+    "kavram": "TÄGLICHE GEBETE",
+    "ikon": "📿"
+  },
+  {
+    "id": "327",
+    "kavram": "SELBSTBEOBACHTUNG",
+    "ikon": "👁️"
+  },
+  {
+    "id": "328",
+    "kavram": "SELBSTPRÜFUNG",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "329",
+    "kavram": "GEISTIGES STREBEN",
+    "ikon": "🔥"
+  },
+  {
+    "id": "331",
+    "kavram": "FRÖMMIGKEIT",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "333",
+    "kavram": "MÄSSIGUNG",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "334",
+    "kavram": "SANFTMUT",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "335",
+    "kavram": "FREUNDLICHKEIT",
+    "ikon": "🌸"
+  },
+  {
+    "id": "337",
+    "kavram": "EDELMUT",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "338",
+    "kavram": "RITTERLICHKEIT",
+    "ikon": "🤝"
+  },
+  {
+    "id": "339",
+    "kavram": "SELBSTLOSIGKEIT",
+    "ikon": "🎁"
+  },
+  {
+    "id": "341",
+    "kavram": "GUTES ENDE",
+    "ikon": "🌟"
+  },
+  {
+    "id": "342",
+    "kavram": "ERKENNTNIS ALLAHS",
+    "ikon": "💡"
+  },
+  {
+    "id": "343",
+    "kavram": "EHRFURCHT",
+    "ikon": "🤲"
+  },
+  {
+    "id": "345",
+    "kavram": "GEWISSHEIT",
+    "ikon": "💎"
+  },
+  {
+    "id": "346",
+    "kavram": "EINSICHT",
+    "ikon": "👁️"
+  },
+  {
+    "id": "348",
+    "kavram": "ISLAMISCHES RECHT",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "349",
+    "kavram": "ISLAMISCHE THEOLOGIE",
+    "ikon": "📜"
+  },
+  {
+    "id": "350",
+    "kavram": "HADITH",
+    "ikon": "📖"
+  },
+  {
+    "id": "351",
+    "kavram": "PROPHETENBIOGRAFIE",
+    "ikon": "🕌"
+  },
+  {
+    "id": "352",
+    "kavram": "GLAUBENSLEHRE",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "353",
+    "kavram": "LEHRBEFUGNIS",
+    "ikon": "🎓"
+  },
+  {
+    "id": "354",
+    "kavram": "MADRASA",
+    "ikon": "🏫"
+  },
+  {
+    "id": "355",
+    "kavram": "MOSCHEEKOMPLEX",
+    "ikon": "🏛️"
+  },
+  {
+    "id": "356",
+    "kavram": "ARMENKÜCHE",
+    "ikon": "🍲"
+  },
+  {
+    "id": "357",
+    "kavram": "KRANKENHAUS",
+    "ikon": "🏥"
+  },
+  {
+    "id": "358",
+    "kavram": "TRINKBRUNNEN",
+    "ikon": "🚰"
+  },
+  {
+    "id": "359",
+    "kavram": "KARAWANSEREI",
+    "ikon": "🐪"
+  },
+  {
+    "id": "360",
+    "kavram": "PREDIGT",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "361",
+    "kavram": "MUFTI",
+    "ikon": "📜"
+  },
+  {
+    "id": "362",
+    "kavram": "GELEHRTER",
+    "ikon": "👨‍🏫"
+  },
+  {
+    "id": "364",
+    "kavram": "WEISER",
+    "ikon": "🕯️"
+  },
+  {
+    "id": "365",
+    "kavram": "GOTTESFÜRCHTIG",
+    "ikon": "🌿"
+  },
+  {
+    "id": "366",
+    "kavram": "WOHLTÄTER",
+    "ikon": "🤍"
+  },
+  {
+    "id": "367",
+    "kavram": "MÄRTYRER",
+    "ikon": "🌹"
+  },
+  {
+    "id": "368",
+    "kavram": "NACHFOLGER",
+    "ikon": "👥"
+  },
+  {
+    "id": "369",
+    "kavram": "HADITH-GELEHRTER",
+    "ikon": "📖"
+  },
+  {
+    "id": "370",
+    "kavram": "KORANEXEGESE-GELEHRTER",
+    "ikon": "✒️"
+  },
+  {
+    "id": "371",
+    "kavram": "RECHTSGELEHRTER",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "372",
+    "kavram": "HAFIZ",
+    "ikon": "🧠"
+  },
+  {
+    "id": "373",
+    "kavram": "MEISTERREZITATOR",
+    "ikon": "🎙️"
+  },
+  {
+    "id": "374",
+    "kavram": "PROPHET ADAM",
+    "ikon": "🌱"
+  },
+  {
+    "id": "375",
+    "kavram": "PROPHET IDRIS",
+    "ikon": "✒️"
+  },
+  {
+    "id": "376",
+    "kavram": "PROPHET NUH",
+    "ikon": "⛵"
+  },
+  {
+    "id": "377",
+    "kavram": "PROPHET HUD",
+    "ikon": "💨"
+  },
+  {
+    "id": "378",
+    "kavram": "PROPHET SALIH",
+    "ikon": "🐪"
+  },
+  {
+    "id": "379",
+    "kavram": "PROPHET IBRAHIM",
+    "ikon": "🔥"
+  },
+  {
+    "id": "380",
+    "kavram": "PROPHET ISMAIL",
+    "ikon": "💧"
+  },
+  {
+    "id": "381",
+    "kavram": "PROPHET ISHAQ",
+    "ikon": "🌟"
+  },
+  {
+    "id": "382",
+    "kavram": "PROPHET YAQUB",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "383",
+    "kavram": "PROPHET YUSUF",
+    "ikon": "🌾"
+  },
+  {
+    "id": "384",
+    "kavram": "PROPHET AYYUB",
+    "ikon": "🤲"
+  },
+  {
+    "id": "385",
+    "kavram": "PROPHET SCHUAIB",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "386",
+    "kavram": "PROPHET MUSA",
+    "ikon": "🌊"
+  },
+  {
+    "id": "387",
+    "kavram": "PROPHET HARUN",
+    "ikon": "🗣️"
+  },
+  {
+    "id": "388",
+    "kavram": "PROPHET DAWUD",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "389",
+    "kavram": "PROPHET SULAYMAN",
+    "ikon": "🐦"
+  },
+  {
+    "id": "390",
+    "kavram": "PROPHET YUNUS",
+    "ikon": "🐋"
+  },
+  {
+    "id": "391",
+    "kavram": "PROPHET ZAKARIYYA",
+    "ikon": "🕌"
+  },
+  {
+    "id": "392",
+    "kavram": "PROPHET YAHYA",
+    "ikon": "📜"
+  },
+  {
+    "id": "393",
+    "kavram": "PROPHET ISA",
+    "ikon": "✨"
+  },
+  {
+    "id": "394",
+    "kavram": "PROPHET MUHAMMAD",
+    "ikon": "🌹"
+  },
+  {
+    "id": "395",
+    "kavram": "ABU BAKR",
+    "ikon": "🤝"
+  },
+  {
+    "id": "396",
+    "kavram": "UMAR IBN AL-CHATTAB",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "397",
+    "kavram": "UTHMAN IBN AFFAN",
+    "ikon": "📖"
+  },
+  {
+    "id": "398",
+    "kavram": "ALI IBN ABI TALIB",
+    "ikon": "🦁"
+  },
+  {
+    "id": "399",
+    "kavram": "CHADIDSCHA",
+    "ikon": "💎"
+  },
+  {
+    "id": "400",
+    "kavram": "AISCHA",
+    "ikon": "📚"
+  },
+  {
+    "id": "401",
+    "kavram": "FATIMA",
+    "ikon": "🌸"
+  },
+  {
+    "id": "402",
+    "kavram": "AL-HASAN",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "403",
+    "kavram": "AL-HUSAIN",
+    "ikon": "🌹"
+  },
+  {
+    "id": "404",
+    "kavram": "HAMZA",
+    "ikon": "🦁"
+  },
+  {
+    "id": "405",
+    "kavram": "BILAL AL-HABASCHI",
+    "ikon": "📢"
+  },
+  {
+    "id": "406",
+    "kavram": "SALMAN AL-FARISI",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "407",
+    "kavram": "MUS'AB IBN UMAIR",
+    "ikon": "🏴"
+  },
+  {
+    "id": "408",
+    "kavram": "CHALID IBN AL-WALID",
+    "ikon": "⚔️"
+  },
+  {
+    "id": "409",
+    "kavram": "ABU AYYUB AL-ANSARI",
+    "ikon": "🕌"
+  },
+  {
+    "id": "410",
+    "kavram": "ABU HURAIRA",
+    "ikon": "🐱"
+  },
+  {
+    "id": "411",
+    "kavram": "ZAID IBN THABIT",
+    "ikon": "✍️"
+  },
+  {
+    "id": "412",
+    "kavram": "ANAS IBN MALIK",
+    "ikon": "🤲"
+  },
+  {
+    "id": "413",
+    "kavram": "IBN ABBAS",
+    "ikon": "🌊"
+  },
+  {
+    "id": "414",
+    "kavram": "IBN MAS'UD",
+    "ikon": "📖"
+  },
+  {
+    "id": "415",
+    "kavram": "TALHA",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "416",
+    "kavram": "AZ-ZUBAIR",
+    "ikon": "🐎"
+  },
+  {
+    "id": "417",
+    "kavram": "SA'D IBN ABI WAQQAS",
+    "ikon": "🏹"
+  },
+  {
+    "id": "418",
+    "kavram": "ABDURRAHMAN IBN AUF",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "419",
+    "kavram": "ABU UBAIDA",
+    "ikon": "🤝"
+  },
+  {
+    "id": "420",
+    "kavram": "UWAIS AL-QARANI",
+    "ikon": "🧥"
+  },
+  {
+    "id": "421",
+    "kavram": "MEKKA",
+    "ikon": "🕋"
+  },
+  {
+    "id": "422",
+    "kavram": "MEDINA",
+    "ikon": "🕌"
+  },
+  {
+    "id": "423",
+    "kavram": "JERUSALEM",
+    "ikon": "🕌"
+  },
+  {
+    "id": "424",
+    "kavram": "PROPHETENMOSCHEE",
+    "ikon": "💚"
+  },
+  {
+    "id": "425",
+    "kavram": "HEILIGE MOSCHEE",
+    "ikon": "🕋"
+  },
+  {
+    "id": "426",
+    "kavram": "AL-AQSA-MOSCHEE",
+    "ikon": "🕌"
+  },
+  {
+    "id": "427",
+    "kavram": "FELSENDOM",
+    "ikon": "🌟"
+  },
+  {
+    "id": "428",
+    "kavram": "QUBA-MOSCHEE",
+    "ikon": "🕌"
+  },
+  {
+    "id": "429",
+    "kavram": "MOSCHEE DER ZWEI QIBLAS",
+    "ikon": "🧭"
+  },
+  {
+    "id": "430",
+    "kavram": "UHUD",
+    "ikon": "⛰️"
+  },
+  {
+    "id": "431",
+    "kavram": "GRABENSCHLACHT",
+    "ikon": "🛡️"
+  },
+  {
+    "id": "432",
+    "kavram": "CHAIBAR",
+    "ikon": "🏰"
+  },
+  {
+    "id": "433",
+    "kavram": "ABSCHIEDSPREDIGT",
+    "ikon": "📜"
+  },
+  {
+    "id": "434",
+    "kavram": "TREUEEIDE VON AQABA",
+    "ikon": "🤝"
+  },
+  {
+    "id": "435",
+    "kavram": "TREUEEID UNTER DEM BAUM",
+    "ikon": "🌳"
+  },
+  {
+    "id": "436",
+    "kavram": "BUND DER TUGENDHAFTEN",
+    "ikon": "⚖️"
+  },
+  {
+    "id": "437",
+    "kavram": "HAUS VON AL-ARQAM",
+    "ikon": "🏠"
+  },
+  {
+    "id": "438",
+    "kavram": "AS-SUFFA",
+    "ikon": "📚"
+  },
+  {
+    "id": "439",
+    "kavram": "DSCHANNAT AL-BAQI",
+    "ikon": "🕊️"
+  },
+  {
+    "id": "440",
+    "kavram": "RABI AL-AWWAL",
+    "ikon": "🌙"
+  },
+  {
+    "id": "441",
+    "kavram": "MUHARRAM",
+    "ikon": "📅"
+  },
+  {
+    "id": "442",
+    "kavram": "RAMADAN",
+    "ikon": "🌙"
+  },
+  {
+    "id": "443",
+    "kavram": "SCHAWWAL",
+    "ikon": "🎉"
   }
 ]

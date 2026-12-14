@@ -1155,5 +1155,882 @@
       "Striking hands on clean earth again and dusting off",
       "Wiping the right and left arms up to the elbows"
     ]
+  },
+  {
+    "baslik": "Major Milestones from Badr to the Conquest of Makkah",
+    "aciklama": "Order the milestones of the Madinah period chronologically.",
+    "adimlar": [
+      "Battle of Badr (2 AH)",
+      "Battle of Uhud (3 AH)",
+      "Battle of the Trench (5 AH)",
+      "Treaty of Hudaybiyyah (6 AH)",
+      "Conquest of Makkah (8 AH)"
+    ]
+  },
+  {
+    "baslik": "Pledges of Aqabah and the Hijrah",
+    "aciklama": "Order the developments that paved the way for the Hijrah to Madinah.",
+    "adimlar": [
+      "First Pledge of Aqabah (12 people)",
+      "Sending Mus'ab ibn Umayr as teacher to Madinah",
+      "Second Pledge of Aqabah (75 people)",
+      "Migration (Hijrah) from Makkah to Madinah"
+    ]
+  },
+  {
+    "baslik": "The Beginning of Revelation",
+    "aciklama": "Order the events at the start of the revelation.",
+    "adimlar": [
+      "Reflection and solitude in the Cave of Hira",
+      "Angel Jibril bringing the first revelation: 'Read!'",
+      "Comfort and support from Khadijah (ra)",
+      "Meeting with Waraqah ibn Nawfal"
+    ]
+  },
+  {
+    "baslik": "Early Phases of the Call to Islam",
+    "aciklama": "Order the stages of the early years of Da'wah.",
+    "adimlar": [
+      "Secret invitation period (Dar al-Arqam)",
+      "Command to invite close relatives",
+      "Open call at Mount Safa",
+      "First migration to Abyssinia"
+    ]
+  },
+  {
+    "baslik": "The Year of Sorrow and Aftermath",
+    "aciklama": "Order this challenging period of the Makkan era.",
+    "adimlar": [
+      "End of the three-year boycott",
+      "Passing of Abu Talib and Khadijah (Year of Sorrow)",
+      "Journey to Ta'if and the Prophet's prayer",
+      "Miracle of Al-Isra wal-Mi'raj"
+    ]
+  },
+  {
+    "baslik": "From Hudaybiyyah to Khaybar",
+    "aciklama": "Order the events of the 6th and 7th Hijri years.",
+    "adimlar": [
+      "Arriving at Hudaybiyyah with intention of Umrah",
+      "Pledge of Ridwan",
+      "Treaty of Hudaybiyyah",
+      "Conquest of Khaybar"
+    ]
+  },
+  {
+    "baslik": "Day of the Conquest of Makkah",
+    "aciklama": "Order the steps of the Conquest of Makkah in 8 AH.",
+    "adimlar": [
+      "Army camping at Marr az-Zahran",
+      "Entering Makkah peacefully from four directions",
+      "Clearing the Ka'bah of idols",
+      "Declaring general amnesty for Makkans"
+    ]
+  },
+  {
+    "baslik": "Farewell Pilgrimage and Final Days",
+    "aciklama": "Order the events of the Prophet's (pbuh) final year.",
+    "adimlar": [
+      "Setting out from Madinah for Farewell Pilgrimage",
+      "Delivering the Farewell Sermon at Arafat",
+      "Returning to Madinah and falling ill",
+      "Passing away to the Highest Companion (11 AH)"
+    ]
+  },
+  {
+    "baslik": "Brotherhood and Social Order in Madinah",
+    "aciklama": "Order the first steps taken in Madinah after the Hijrah.",
+    "adimlar": [
+      "Building Masjid Quba",
+      "Construction of Al-Masjid an-Nabawi",
+      "Brotherhood between Ansar and Muhajirun",
+      "Drafting the Constitution of Madinah"
+    ]
+  },
+  {
+    "baslik": "Course of the Battle of Uhud",
+    "aciklama": "Order the events during the Battle of Uhud.",
+    "adimlar": [
+      "Positioning archers on Mount Aynayn",
+      "Muslims gaining the upper hand initially",
+      "Some archers leaving their posts",
+      "Muslims regrouping along the mountain slope"
+    ]
+  },
+  {
+    "baslik": "Story of Prophet Adam (as)",
+    "aciklama": "Order the events in the story of Prophet Adam (as).",
+    "adimlar": [
+      "Creation from clay and breathing of the spirit",
+      "Angels prostrating before Adam",
+      "Descent from Paradise to Earth",
+      "Acceptance of his repentance"
+    ]
+  },
+  {
+    "baslik": "Story of Prophet Nuh (as) and the Flood",
+    "aciklama": "Order the events in the story of Prophet Nuh (as).",
+    "adimlar": [
+      "Calling his people to Tawhid for many years",
+      "Building the Ark by divine revelation",
+      "The Flood beginning and believers boarding",
+      "The Ark resting on Mount Judi"
+    ]
+  },
+  {
+    "baslik": "Story of Prophet Yunus (as)",
+    "aciklama": "Order the trial of Prophet Yunus (as).",
+    "adimlar": [
+      "Calling the people of Nineveh to Tawhid",
+      "Boarding a ship and being cast into the sea",
+      "Glorifying Allah inside the great fish",
+      "His people believing and being saved"
+    ]
+  },
+  {
+    "baslik": "Story of Prophet Ayyub's (as) Patience",
+    "aciklama": "Order the trial of patience of Prophet Ayyub (as).",
+    "adimlar": [
+      "Being grateful amidst great blessings and wealth",
+      "Being tested with illness and loss",
+      "Being healed after his sincere supplication",
+      "Receiving his blessings multiplied"
+    ]
+  },
+  {
+    "baslik": "Prophets Dawud and Sulayman (as)",
+    "aciklama": "Order the events of the father-and-son prophets.",
+    "adimlar": [
+      "Prophet Dawud defeating Jalut (Goliath)",
+      "Revelation of the Zabur and wisdom to Dawud",
+      "Prophet Sulayman ascending the throne",
+      "Queen of Sheba (Bilqis) submitting to the truth"
+    ]
+  },
+  {
+    "baslik": "Prophets Zakariyya and Yahya (as)",
+    "aciklama": "Order the story of these two blessed prophets.",
+    "adimlar": [
+      "Zakariyya taking care of Maryam",
+      "Praying in old age for a righteous child",
+      "Glad tidings and birth of Yahya (as)",
+      "Yahya being granted wisdom in childhood"
+    ]
+  },
+  {
+    "baslik": "Story of Prophet Isa (as)",
+    "aciklama": "Order the miraculous life of Prophet Isa (as).",
+    "adimlar": [
+      "Angel giving glad tidings to Maryam",
+      "Miraculous birth of Prophet Isa",
+      "Speaking in the cradle to defend his mother",
+      "Preaching the Gospel message with his disciples"
+    ]
+  },
+  {
+    "baslik": "Prophet Ismail (as) and Zamzam",
+    "aciklama": "Order the blessed events in the founding of Makkah.",
+    "adimlar": [
+      "Ibrahim leaving Hajar and Ismail in the valley of Makkah",
+      "Hajar running between Safa and Marwah (Sa'y)",
+      "Springing forth of Zamzam water",
+      "Father and son raising the foundations of the Ka'bah"
+    ]
+  },
+  {
+    "baslik": "Prophet Shu'ayb (as) and Madyan",
+    "aciklama": "Order the events around Prophet Shu'ayb (as).",
+    "adimlar": [
+      "People of Madyan cheating in weights and measures",
+      "Shu'ayb calling them to justice and Tawhid",
+      "Musa arriving in Madyan and meeting Shu'ayb",
+      "Musa serving in Madyan for years"
+    ]
+  },
+  {
+    "baslik": "Prophet Salih (as) and Thamud",
+    "aciklama": "Order the story of Prophet Salih (as).",
+    "adimlar": [
+      "People of Thamud carving homes out of mountains",
+      "Salih delivering the message of Tawhid",
+      "Miraculous appearance of the she-camel",
+      "Punishment of the people after harming the camel"
+    ]
+  },
+  {
+    "baslik": "Long Surahs in Mushaf Order (2–5)",
+    "aciklama": "Order these four major Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Al-Baqarah (2)",
+      "Ali 'Imran (3)",
+      "An-Nisa (4)",
+      "Al-Ma'idah (5)"
+    ]
+  },
+  {
+    "baslik": "Surahs 6 to 9 in Mushaf Order",
+    "aciklama": "Order these Surahs by their sequence in the Quran.",
+    "adimlar": [
+      "Al-An'am (6)",
+      "Al-A'raf (7)",
+      "Al-Anfal (8)",
+      "At-Tawbah (9)"
+    ]
+  },
+  {
+    "baslik": "Prophet-Named Surahs (10–14)",
+    "aciklama": "Order these Surahs named after prophets by Mushaf order.",
+    "adimlar": [
+      "Yunus (10)",
+      "Hud (11)",
+      "Yusuf (12)",
+      "Ibrahim (14)"
+    ]
+  },
+  {
+    "baslik": "Middle Surahs in Mushaf Order (16–19)",
+    "aciklama": "Order these Surahs by their Quranic sequence.",
+    "adimlar": [
+      "An-Nahl (16)",
+      "Al-Isra (17)",
+      "Al-Kahf (18)",
+      "Maryam (19)"
+    ]
+  },
+  {
+    "baslik": "Surahs 23 to 25 in Mushaf Order",
+    "aciklama": "Order these three Surahs by their Quranic sequence.",
+    "adimlar": [
+      "Al-Mu'minun (23)",
+      "An-Nur (24)",
+      "Al-Furqan (25)"
+    ]
+  },
+  {
+    "baslik": "Ya-Sin and Surrounding Surahs (36–39)",
+    "aciklama": "Order these Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Ya-Sin (36)",
+      "As-Saffat (37)",
+      "Sad (38)",
+      "Az-Zumar (39)"
+    ]
+  },
+  {
+    "baslik": "Surahs 48 to 50 in Mushaf Order",
+    "aciklama": "Order these three Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Al-Fath (48)",
+      "Al-Hujurat (49)",
+      "Qaf (50)"
+    ]
+  },
+  {
+    "baslik": "Ar-Rahman to Al-Hadid (55–57)",
+    "aciklama": "Order these three Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Ar-Rahman (55)",
+      "Al-Waqi'ah (56)",
+      "Al-Hadid (57)"
+    ]
+  },
+  {
+    "baslik": "Opening Surahs of Juz Tabarak (67–69)",
+    "aciklama": "Order these Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Al-Mulk (67)",
+      "Al-Qalam (68)",
+      "Al-Haqqah (69)"
+    ]
+  },
+  {
+    "baslik": "Opening Surahs of Juz Amma (78–81)",
+    "aciklama": "Order these Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "An-Naba (78)",
+      "An-Nazi'at (79)",
+      "Abasa (80)",
+      "At-Takwir (81)"
+    ]
+  },
+  {
+    "baslik": "Short Surahs 87 to 91 in Mushaf Order",
+    "aciklama": "Order these short Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Al-A'la (87)",
+      "Al-Ghashiyah (88)",
+      "Al-Fajr (89)",
+      "Ash-Shams (91)"
+    ]
+  },
+  {
+    "baslik": "Short Surahs 93 to 97 in Mushaf Order",
+    "aciklama": "Order these Surahs from Ad-Duha to Al-Qadr.",
+    "adimlar": [
+      "Ad-Duha (93)",
+      "Ash-Sharh (94)",
+      "At-Tin (95)",
+      "Al-Alaq (96)",
+      "Al-Qadr (97)"
+    ]
+  },
+  {
+    "baslik": "Short Surahs 99 to 102 in Mushaf Order",
+    "aciklama": "Order these Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Az-Zalzalah (99)",
+      "Al-Adiyat (100)",
+      "Al-Qari'ah (101)",
+      "At-Takathur (102)"
+    ]
+  },
+  {
+    "baslik": "Short Surahs 103 to 106 in Mushaf Order",
+    "aciklama": "Order these four Surahs by their Mushaf sequence.",
+    "adimlar": [
+      "Al-Asr (103)",
+      "Al-Humazah (104)",
+      "Al-Fil (105)",
+      "Quraysh (106)"
+    ]
+  },
+  {
+    "baslik": "Short Surahs 107 to 111 in Mushaf Order",
+    "aciklama": "Order these Surahs from Al-Ma'un to Al-Masad.",
+    "adimlar": [
+      "Al-Ma'un (107)",
+      "Al-Kawthar (108)",
+      "Al-Kafirun (109)",
+      "An-Nasr (110)",
+      "Al-Masad (111)"
+    ]
+  },
+  {
+    "baslik": "Era of Caliph Uthman (ra)",
+    "aciklama": "Order the developments during Caliph Uthman's era.",
+    "adimlar": [
+      "Selection as caliph by the Shura council",
+      "Copying and distributing standard Quranic Mushafs",
+      "Establishing the first Muslim navy",
+      "Conquest of Cyprus"
+    ]
+  },
+  {
+    "baslik": "Era of Caliph Ali (ra)",
+    "aciklama": "Order the events of Caliph Ali's (ra) era.",
+    "adimlar": [
+      "Receiving the pledge of allegiance in Madinah",
+      "Moving the capital to Kufah",
+      "The arbitration event",
+      "Martyrdom in the mosque of Kufah"
+    ]
+  },
+  {
+    "baslik": "Four Great Fiqh Imams (By Birth)",
+    "aciklama": "Order the four Imams chronologically by birth.",
+    "adimlar": [
+      "Imam Abu Hanifah (80 AH)",
+      "Imam Malik (93 AH)",
+      "Imam Ash-Shafi'i (150 AH)",
+      "Imam Ahmad ibn Hanbal (164 AH)"
+    ]
+  },
+  {
+    "baslik": "Great Hadith Scholars (By Passing)",
+    "aciklama": "Order these Hadith compilers chronologically.",
+    "adimlar": [
+      "Imam al-Bukhari (256 AH)",
+      "Imam Muslim (261 AH)",
+      "Abu Dawud (275 AH)",
+      "Imam at-Tirmidhi (279 AH)"
+    ]
+  },
+  {
+    "baslik": "Historic Mosques in Anatolia (Construction)",
+    "aciklama": "Order these historic mosques chronologically.",
+    "adimlar": [
+      "Diyarbakir Grand Mosque (Seljuk)",
+      "Bursa Grand Mosque (Early Ottoman)",
+      "Suleymaniye Mosque (Classical Ottoman)",
+      "Selimiye Mosque (1575)"
+    ]
+  },
+  {
+    "baslik": "Islamic Scholars (Chronological)",
+    "aciklama": "Order these renowned scholars by their historical era.",
+    "adimlar": [
+      "Al-Khwarizmi (9th century)",
+      "Ibn Sina (11th century)",
+      "Imam al-Ghazali (11th–12th century)",
+      "Ibn Khaldun (14th century)"
+    ]
+  },
+  {
+    "baslik": "Conquest and Statehood in Anatolia",
+    "aciklama": "Order these key milestones in Anatolian history.",
+    "adimlar": [
+      "Battle of Manzikert (1071)",
+      "Founding of the Anatolian Seljuk State",
+      "Founding of the Ottoman Principality (1299)",
+      "Conquest of Istanbul (1453)"
+    ]
+  },
+  {
+    "baslik": "Jerusalem in Islamic History",
+    "aciklama": "Order these milestones of Jerusalem chronologically.",
+    "adimlar": [
+      "Conquest of Jerusalem under Caliph Umar",
+      "Construction of the Dome of the Rock",
+      "Saladin liberating Jerusalem (1187)",
+      "Entering Ottoman rule under Selim I"
+    ]
+  },
+  {
+    "baslik": "Early Capitals of the Ottoman State",
+    "aciklama": "Order the capitals of the Ottoman State chronologically.",
+    "adimlar": [
+      "Sögüt",
+      "Bursa",
+      "Edirne",
+      "Istanbul"
+    ]
+  },
+  {
+    "baslik": "Great Libraries of Islamic Civilization",
+    "aciklama": "Order these centers of learning historically.",
+    "adimlar": [
+      "House of Wisdom in Baghdad",
+      "Al-Azhar in Cairo",
+      "Libraries of Cordoba in Al-Andalus",
+      "Fatih Complex Madrasas in Istanbul"
+    ]
+  },
+  {
+    "baslik": "Obligatory Acts of Wudu (Al-Ma'idah 6)",
+    "aciklama": "Order the 4 obligatory acts of Wudu as mentioned in the Quran.",
+    "adimlar": [
+      "Washing the face",
+      "Washing the arms up to and including the elbows",
+      "Wiping (masah) the head",
+      "Washing the feet up to and including the ankles"
+    ]
+  },
+  {
+    "baslik": "Pillars Inside Prayer (Arkan)",
+    "aciklama": "Order the internal pillars of Salah in sequence.",
+    "adimlar": [
+      "Opening Takbir and Standing (Qiyam)",
+      "Recitation (Qira'ah)",
+      "Bowing (Ruku)",
+      "Prostration (Sujud)",
+      "Final Sitting (Qa'dah Akhirah)"
+    ]
+  },
+  {
+    "baslik": "Preconditions of Prayer (Shurut)",
+    "aciklama": "Order the preconditions before starting Salah.",
+    "adimlar": [
+      "Purification from impurity",
+      "Covering the awrah",
+      "Facing the Qiblah",
+      "Entry of the prayer time",
+      "Intention (Niyyah)"
+    ]
+  },
+  {
+    "baslik": "Iqamah and Starting the Obligatory Prayer",
+    "aciklama": "Order the flow of starting an obligatory prayer.",
+    "adimlar": [
+      "Calling the Iqamah",
+      "Making the intention",
+      "Opening Takbir (Allahu Akbar)",
+      "Reciting opening supplication and Al-Fatihah"
+    ]
+  },
+  {
+    "baslik": "Order of Jumu'ah Prayer",
+    "aciklama": "Order the sequence of the Friday congregational prayer.",
+    "adimlar": [
+      "Call to prayer at Dhuhr time",
+      "Praying the initial Sunnah before the sermon",
+      "Imam delivering the two Khutbahs from the minbar",
+      "Praying the two-rak'ah Jumu'ah Fard in congregation"
+    ]
+  },
+  {
+    "baslik": "How Eid Prayer is Performed",
+    "aciklama": "Order the steps of the Eid prayer.",
+    "adimlar": [
+      "Making intention and opening Takbir",
+      "Three extra Takbirs and recitation in first rak'ah",
+      "Recitation, three extra Takbirs, and Ruku in second rak'ah",
+      "Listening to the Eid Khutbah after the prayer"
+    ]
+  },
+  {
+    "baslik": "Steps of the Funeral Prayer (Janazah)",
+    "aciklama": "Order the steps of the Janazah prayer.",
+    "adimlar": [
+      "Intention, 1st Takbir and opening praise",
+      "2nd Takbir followed by Salawat upon the Prophet",
+      "3rd Takbir followed by supplication for the deceased",
+      "4th Takbir followed by Salam"
+    ]
+  },
+  {
+    "baslik": "Witr Prayer (Final Rak'ah Qunut)",
+    "aciklama": "Order the steps of the Qunut in Witr prayer.",
+    "adimlar": [
+      "Reciting Al-Fatihah and a Surah in the 3rd rak'ah",
+      "Raising hands and saying Allahu Akbar",
+      "Reciting the Qunut supplication",
+      "Proceeding to Ruku and Sujud to complete prayer"
+    ]
+  },
+  {
+    "baslik": "Performing Prostration of Forgetfulness (Sahw)",
+    "aciklama": "Order the steps of Sujud as-Sahw.",
+    "adimlar": [
+      "Reciting Tashahhud in final sitting and giving Salam to the right",
+      "Performing two prostrations and sitting",
+      "Reciting Tashahhud, Salawat, and closing supplications",
+      "Giving Salam right and left to finish"
+    ]
+  },
+  {
+    "baslik": "Rules of Wiping Over Leather Socks (Khuff)",
+    "aciklama": "Order the sequence of wiping over khuffain.",
+    "adimlar": [
+      "Putting on khuffain while in complete Wudu",
+      "Wiping over the top of khuffain during subsequent Wudu",
+      "Observing the 24h resident / 72h traveler limit",
+      "Washing the feet if the khuffain are removed"
+    ]
+  },
+  {
+    "baslik": "Tarawih and Ramadan Night Routine",
+    "aciklama": "Order the evening worship routine in Ramadan.",
+    "adimlar": [
+      "Breaking fast at Maghrib and praying Maghrib",
+      "Praying Isha Fard and its Sunnah",
+      "Praying Tarawih prayer",
+      "Concluding with Witr prayer"
+    ]
+  },
+  {
+    "baslik": "Zakat al-Fitr (Fitrah) Worship",
+    "aciklama": "Order the steps of giving Zakat al-Fitr.",
+    "adimlar": [
+      "Calculating the amount for each household member",
+      "Giving it during Ramadan or before Eid prayer",
+      "Delivering it to those truly in need",
+      "Sharing the joy of Eid with everyone"
+    ]
+  },
+  {
+    "baslik": "Recipients of Zakat (At-Tawbah 60)",
+    "aciklama": "Order the first four categories of Zakat recipients in the Quran.",
+    "adimlar": [
+      "The poor (Fuqara)",
+      "The needy (Masakin)",
+      "Zakat administrators",
+      "Those whose hearts are to be reconciled"
+    ]
+  },
+  {
+    "baslik": "Ihram, Mina, and Arafat in Hajj",
+    "aciklama": "Order the 8th and 9th of Dhul-Hijjah during Hajj.",
+    "adimlar": [
+      "Entering Ihram at the Miqat boundary",
+      "Heading to Mina on 8th Dhul-Hijjah (Tarwiyah)",
+      "Standing at Arafat on 9th Dhul-Hijjah",
+      "Moving to Muzdalifah after sunset"
+    ]
+  },
+  {
+    "baslik": "Pilgrim Duties on 10th Dhul-Hijjah",
+    "aciklama": "Order the rituals performed on the Day of Sacrifice.",
+    "adimlar": [
+      "Stoning Jamrat al-Aqabah in Mina",
+      "Offering the sacrifice (Hady)",
+      "Shaving or trimming hair to exit Ihram",
+      "Performing Tawaf al-Ifadah in Makkah"
+    ]
+  },
+  {
+    "baslik": "Performing Sa'y Between Safa and Marwah",
+    "aciklama": "Order the steps of Sa'y.",
+    "adimlar": [
+      "Heading to Mount Safa after Tawaf",
+      "Facing the Ka'bah, making dua, and starting to walk",
+      "Completing 7 laps between Safa and Marwah",
+      "Ending at Mount Marwah with supplication"
+    ]
+  },
+  {
+    "baslik": "Detailed Steps of Tayammum",
+    "aciklama": "Order the steps of dry ablution (Tayammum).",
+    "adimlar": [
+      "Making intention and striking clean earth with palms",
+      "Shaking off excess dust and wiping the face once",
+      "Striking clean earth a second time",
+      "Wiping the right arm then left arm up to elbows"
+    ]
+  },
+  {
+    "baslik": "Final Part of the Adhan",
+    "aciklama": "Order the closing phrases of the Adhan.",
+    "adimlar": [
+      "Hayya 'ala-l-falah (2 times)",
+      "Allahu Akbar (2 times)",
+      "La ilaha illallah (1 time)"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Qurbani (Udhiyah)",
+    "aciklama": "Order the steps of performing the sacrifice.",
+    "adimlar": [
+      "Laying the animal gently on its left side facing Qiblah",
+      "Saying Takbir and 'Bismillahi Allahu Akbar'",
+      "Performing the slaughter swiftly without cruelty",
+      "Dividing and sharing the meat in three parts"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Completing the Quran (Khatm)",
+    "aciklama": "Order the etiquette of completing a full reading of the Quran.",
+    "adimlar": [
+      "Performing Wudu and facing the Qiblah",
+      "Beginning with Ta'awwudh and Basmalah",
+      "Reading in order from Al-Fatihah to An-Nas",
+      "Making the Khatm supplication in gratitude"
+    ]
+  },
+  {
+    "baslik": "Prophetic Etiquette of Greeting",
+    "aciklama": "Order the priority in giving Salam according to Hadith.",
+    "adimlar": [
+      "The rider greets the one walking",
+      "The one walking greets the one sitting",
+      "The smaller group greets the larger group"
+    ]
+  },
+  {
+    "baslik": "Honoring Parents and Kinship (Al-Isra 23)",
+    "aciklama": "Order the hierarchy of goodness in Quran and Sunnah.",
+    "adimlar": [
+      "Worshipping Allah without associating partners",
+      "Treating parents with utmost kindness",
+      "Helping close relatives and orphans",
+      "Being kind to neighbors and travelers"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Walking and Environment",
+    "aciklama": "Order the Islamic etiquette of walking in public.",
+    "adimlar": [
+      "Walking with dignity and humility",
+      "Greeting fellow believers with Salam",
+      "Removing harmful obstacles from the path",
+      "Guiding those in need with a pleasant face"
+    ]
+  },
+  {
+    "baslik": "Sunnah of Exchanging Gifts",
+    "aciklama": "Order the etiquette of giving and receiving gifts.",
+    "adimlar": [
+      "Choosing a gift with sincere intention",
+      "Presenting it with a warm smile",
+      "Accepting it gratefully without belittling it",
+      "Responding with kindness or a gift when able"
+    ]
+  },
+  {
+    "baslik": "Contemplation (Tafakkur) and Nature",
+    "aciklama": "Order the steps of Islamic contemplation on creation.",
+    "adimlar": [
+      "Observing the creation of heavens and earth",
+      "Reflecting on the order and wisdom in every creature",
+      "Remembering the Creator by saying SubhanAllah",
+      "Protecting the environment as a trust (Amanah)"
+    ]
+  },
+  {
+    "baslik": "Sunnahs for a Newborn Baby",
+    "aciklama": "Order the Sunnah practices for a newborn in Islam.",
+    "adimlar": [
+      "Reciting Adhan in right ear and Iqamah in left ear",
+      "Performing Tahnik with something sweet like a date",
+      "Giving a good and meaningful name",
+      "Offering Aqiqah and charity on the 7th day"
+    ]
+  },
+  {
+    "baslik": "Ethics of Halal Trade",
+    "aciklama": "Order the core principles of Islamic business ethics.",
+    "adimlar": [
+      "Basing trade on truthfulness and honesty",
+      "Disclosing any defect in the goods openly",
+      "Giving full and fair weight and measure",
+      "Avoiding interest, deception, and hoarding"
+    ]
+  },
+  {
+    "baslik": "Keeping Promises (Wafa bil-Ahd)",
+    "aciklama": "Order the steps of fulfilling promises in Islam.",
+    "adimlar": [
+      "Not making a promise unless able to fulfill it",
+      "Saying 'InshaAllah' when making a commitment",
+      "Fulfilling the promise completely when the time comes",
+      "Informing the other party early if an excuse arises"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Accepted Supplication (Dua)",
+    "aciklama": "Order the Sunnah etiquette of making Dua.",
+    "adimlar": [
+      "Preparing the heart with halal earnings and repentance",
+      "Starting with praise of Allah and Salawat",
+      "Asking earnestly with sincerity and persistence",
+      "Ending with Amin and trust in Allah's response"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Seeking Knowledge",
+    "aciklama": "Order the classical steps of seeking knowledge.",
+    "adimlar": [
+      "Purifying intention (learning for Allah's sake)",
+      "Listening to the teacher with humility and respect",
+      "Recording and reviewing what is learned",
+      "Acting upon knowledge and teaching others"
+    ]
+  },
+  {
+    "baslik": "Process of Consultation (Shura)",
+    "aciklama": "Order the Sunnah steps of making a decision through consultation.",
+    "adimlar": [
+      "Choosing knowledgeable and trustworthy advisors",
+      "Presenting the matter clearly and objectively",
+      "Listening patiently to different viewpoints",
+      "Trusting in Allah (Tawakkul) once decided and acting"
+    ]
+  },
+  {
+    "baslik": "Guarding the Tongue from Backbiting",
+    "aciklama": "Order the steps of protecting oneself from backbiting.",
+    "adimlar": [
+      "Refraining from speaking ill of an absent brother/sister",
+      "Changing the topic or advising gently if backbiting occurs",
+      "Focusing on people's good qualities instead of faults",
+      "Repenting and praying for the person if one slipped"
+    ]
+  },
+  {
+    "baslik": "Last Ten Nights of Ramadan & I'tikaf",
+    "aciklama": "Order the spiritual routine of the last ten nights.",
+    "adimlar": [
+      "Entering the last ten days of Ramadan",
+      "Reducing worldly distractions and focusing on worship",
+      "Seeking Laylat al-Qadr in the odd nights",
+      "Saying Takbir in gratitude upon sighting the Eid crescent"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Reconciliation",
+    "aciklama": "Order the steps of reconciling two believers.",
+    "adimlar": [
+      "Intending peace knowing believers are brothers",
+      "Listening to both sides and conveying good words",
+      "Bringing hearts together gently in a meeting",
+      "Ending the dispute with a handshake and Salam"
+    ]
+  },
+  {
+    "baslik": "Etiquette of Listening to the Friday Khutbah",
+    "aciklama": "Order the etiquette during the Friday sermon.",
+    "adimlar": [
+      "Staying completely silent once the Imam ascends the minbar",
+      "Listening attentively with a focused heart",
+      "Saying 'Amin' silently when the Imam supplicates",
+      "Straightening the rows at Iqamah for the Fard prayer"
+    ]
+  },
+  {
+    "baslik": "Middle Four Hijri Months (5–8)",
+    "aciklama": "Order these four Hijri months sequentially.",
+    "adimlar": [
+      "Jumada al-Awwal (5th)",
+      "Jumada al-Akhirah (6th)",
+      "Rajab (7th)",
+      "Sha'ban (8th)"
+    ]
+  },
+  {
+    "baslik": "The Four Sacred Months (Al-Ashhur al-Hurum)",
+    "aciklama": "Order the four sacred months in sequence within the Hijri year.",
+    "adimlar": [
+      "Muharram (1st)",
+      "Rajab (7th)",
+      "Dhul-Qi'dah (11th)",
+      "Dhul-Hijjah (12th)"
+    ]
+  },
+  {
+    "baslik": "History of the Qiblah",
+    "aciklama": "Order the historical sequence of the Qiblah in Islam.",
+    "adimlar": [
+      "Facing Al-Aqsa while aligned with the Ka'bah in Makkah",
+      "Facing Jerusalem during the first 16–17 months in Madinah",
+      "Turning the Qiblah to the Ka'bah by Surah Al-Baqarah 144"
+    ]
+  },
+  {
+    "baslik": "Major Eras of Divine Revelation",
+    "aciklama": "Order the historical chain of prophethood and revelation.",
+    "adimlar": [
+      "First prophethood with Adam (as)",
+      "Era of Nuh and Ibrahim (as)",
+      "Torah given to Musa and Gospel to Isa (as)",
+      "Final Book, the Quran, revealed to Muhammad (pbuh)"
+    ]
+  },
+  {
+    "baslik": "Action and Trust in Allah (Tawakkul)",
+    "aciklama": "Order the Islamic sequence of effort and Tawakkul.",
+    "adimlar": [
+      "Setting a righteous and halal goal",
+      "Taking all necessary precautions and doing one's best",
+      "Entrusting the outcome to Allah with Dua (Tawakkul)",
+      "Showing contentment and gratitude for the result"
+    ]
+  },
+  {
+    "baslik": "Fard Rak'ah Counts of Daily Prayers",
+    "aciklama": "Order the daily prayers from fewest to most Fard rak'ahs.",
+    "adimlar": [
+      "Fajr Prayer (2 rak'ahs)",
+      "Maghrib Prayer (3 rak'ahs)",
+      "Dhuhr, Asr, and Isha Prayers (4 rak'ahs each)"
+    ]
+  },
+  {
+    "baslik": "Blessed Nights and Days in the Hijri Year",
+    "aciklama": "Order these blessed occasions within a Hijri year starting from Sha'ban.",
+    "adimlar": [
+      "Night of Bara'ah (15th Sha'ban)",
+      "Laylat al-Qadr (last 10 nights of Ramadan)",
+      "Day of Arafah (9th Dhul-Hijjah)",
+      "Day of Ashura (10th Muharram)"
+    ]
+  },
+  {
+    "baslik": "Mindfulness of Halal and Haram",
+    "aciklama": "Order the believer's approach when facing doubtful matters.",
+    "adimlar": [
+      "Checking clear rulings in Quran and Sunnah",
+      "Choosing what is clearly permissible (Halal)",
+      "Avoiding doubtful matters out of piety (Taqwa)",
+      "Consulting knowledgeable scholars when unsure"
+    ]
   }
 ]

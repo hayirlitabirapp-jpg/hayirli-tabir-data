@@ -1942,5 +1942,1169 @@
     "dogruMu": true,
     "aciklama": "Er wird im Koran gelobt, weil er trotz schwerer Krankheit und Verluste dankbar blieb.",
     "kategori": "Prophetengeschichten"
+  },
+  {
+    "ifade": "Der Heilige Koran besteht aus insgesamt 114 Suren (Kapiteln).",
+    "dogruMu": true,
+    "aciklama": "Der Koran beginnt mit der Sure Al-Fatiha und endet mit der Sure An-Nas.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die längste Sure im Heiligen Koran ist die Sure Ya-Sin.",
+    "dogruMu": false,
+    "aciklama": "Die längste Sure im Koran ist die Sure Al-Baqara mit 286 Versen.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Hidschra in der islamischen Geschichte fand im Jahr 622 n. Chr. von Mekka nach Medina statt.",
+    "dogruMu": true,
+    "aciklama": "Die Hidschra markiert den Beginn des islamischen Hidschri-Kalenders.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Witr-Gebet gehört zu den fünf täglichen Pflichtgebeten (Fard).",
+    "dogruMu": false,
+    "aciklama": "Die fünf Pflichtgebete sind Fadschr, Dhuhr, Asr, Maghrib und Ischa; Witr ist kein Fard.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) begleitete den Propheten Muhammad (Friede sei mit ihm) auf der Hidschra-Reise.",
+    "dogruMu": true,
+    "aciklama": "Diese Gefährtenschaft wird in Sure At-Tauba, Vers 40 erwähnt.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Ghiba (üble Nachrede) bedeutet, einer Person ihre Fehler direkt ins Gesicht zu sagen.",
+    "dogruMu": false,
+    "aciklama": "Ghiba bedeutet, hinter dem Rücken eines Gläubigen über etwas zu sprechen, das ihm missfällt.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die einzige Frau, die im Heiligen Koran namentlich erwähnt wird, ist Maryam (Maria).",
+    "dogruMu": true,
+    "aciklama": "Maryam wird im Koran 34-mal erwähnt und hat eine nach ihr benannte Sure.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Schlacht von Badr war die zweite große Schlacht zwischen Muslimen und Polytheisten.",
+    "dogruMu": false,
+    "aciklama": "Die Schlacht von Badr im Jahr 2 n. H. war die erste große Schlacht in der islamischen Geschichte.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Fasten dauert von der Morgendämmerung (Fadschr) bis zum Sonnenuntergang (Maghrib).",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Baqara, Vers 187 legt Beginn und Ende des Fastens klar fest.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umar ibn Al-Chattab (r.a.) war der erste Kalif in der islamischen Geschichte.",
+    "dogruMu": false,
+    "aciklama": "Abu Bakr (r.a.) war der erste Kalif; Umar (r.a.) war der zweite Kalif.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Silat ar-Rahim bedeutet, verwandtschaftliche Bande zu pflegen und sich um Angehörige zu kümmern.",
+    "dogruMu": true,
+    "aciklama": "Die Pflege verwandtschaftlicher Beziehungen wird im Koran und in authentischen Hadithen geboten.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Im Heiligen Koran werden insgesamt 20 Propheten namentlich erwähnt.",
+    "dogruMu": false,
+    "aciklama": "Im Heiligen Koran werden insgesamt 25 Propheten ausdrücklich namentlich genannt.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die erste Offenbarung erfolgte im Ramadan in der Höhle Hira auf dem Berg Nur.",
+    "dogruMu": true,
+    "aciklama": "Die ersten offenbarten Verse waren die ersten fünf Verse der Sure Al-Alaq.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Freitagsgebet (Dschumua) ist auch für Reisende verpflichtend.",
+    "dogruMu": false,
+    "aciklama": "Dschumua ist für Ansässige verpflichtend; Reisende sind davon befreit.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Bilal ibn Rabah (r.a.) war der erste Muezzin im Islam.",
+    "dogruMu": true,
+    "aciklama": "Er wurde persönlich vom Propheten (Friede sei mit ihm) zum Gebetsruf in Medina bestimmt.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Der Islam gebietet nur Güte gegenüber den Eltern und erwähnt keine Nachbarschaftsrechte.",
+    "dogruMu": false,
+    "aciklama": "Sure An-Nisa, Vers 36 und zahlreiche authentische Hadithe gebieten Güte gegenüber Nachbarn.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Al-Kauthar ist die kürzeste Sure im Heiligen Koran.",
+    "dogruMu": true,
+    "aciklama": "Die Sure Al-Kauthar besteht aus nur 3 Versen.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der Vertrag von Hudaibiya wurde nach der Eroberung Mekkas unterzeichnet.",
+    "dogruMu": false,
+    "aciklama": "Der Vertrag von Hudaibiya wurde 6 n. H., zwei Jahre vor der Eroberung Mekkas, geschlossen.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Tayammum ist die rituelle Trockenreinigung mit sauberer Erde, wenn kein Wasser verfügbar ist oder schadet.",
+    "dogruMu": true,
+    "aciklama": "Die Regelung des Tayammum ist in Sure Al-Maida, Vers 6 klar dargelegt.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Uthman ibn Affan (r.a.) war der Gefährte mit dem Beinamen Asadullah (Löwe Allahs).",
+    "dogruMu": false,
+    "aciklama": "Asadullah war der Beiname von Ali und Hamza; Uthman (r.a.) war als Dhun-Nurain bekannt.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Tadschassus bedeutet das Ausspionieren privater Angelegenheiten und Fehler anderer und ist im Koran verboten.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Hudschurat, Vers 12 verbietet ausdrücklich das Spionieren (Tadschassus).",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure At-Tauba beginnt wie jede andere Sure im Koran mit der Basmala.",
+    "dogruMu": false,
+    "aciklama": "Die Sure At-Tauba ist die einzige Sure im Koran, die nicht mit der Basmala beginnt.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Eroberung Mekkas fand im 8. Jahr nach der Hidschra (630 n. Chr.) statt.",
+    "dogruMu": true,
+    "aciklama": "Nach der Eroberung wurde die Kaaba von Götzen befreit und eine allgemeine Amnestie verkündet.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Zakat ist für jeden Muslim unabhängig von Reichtum oder Armut verpflichtend.",
+    "dogruMu": false,
+    "aciklama": "Zakat ist nur für Muslime verpflichtend, deren Vermögen die Nisab-Grenze übersteigt.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Chadidscha (r.a.) war der allererste Mensch, der an den Propheten Muhammad (Friede sei mit ihm) glaubte.",
+    "dogruMu": true,
+    "aciklama": "Sie tröstete und unterstützte den Propheten unmittelbar nach der ersten Offenbarung.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Lügen ist im Islam völlig erlaubt, wenn es als Scherz gemeint ist.",
+    "dogruMu": false,
+    "aciklama": "Authentische Hadithe verbieten das Lügen selbst dann, wenn man Menschen zum Lachen bringen möchte.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure An-Naml enthält zwei Basmalas: eine am Anfang und eine im Brief des Propheten Sulaiman.",
+    "dogruMu": true,
+    "aciklama": "Die zweite Basmala erscheint im Text von Sure An-Naml, Vers 30.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) schlug in der Grabenschlacht vor, einen Graben um Medina auszuheben.",
+    "dogruMu": false,
+    "aciklama": "Die Strategie des Grabens wurde von Salman Al-Farisi (r.a.) vorgeschlagen.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Die Festgebete (Eid) und das Totengebet (Dschanaza) werden in der Gemeinschaft verrichtet.",
+    "dogruMu": true,
+    "aciklama": "Diese Gebete werden gemeinschaftlich und nicht allein verrichtet.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umar ibn Al-Chattab (r.a.) überlieferte die meisten Hadithe unter den Gefährten.",
+    "dogruMu": false,
+    "aciklama": "Abu Huraira (r.a.) überlieferte mit 5.374 Überlieferungen die meisten Hadithe.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Ithar bedeutet, den Glaubensbruder trotz eigener Bedürftigkeit sich selbst vorzuziehen.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Haschr, Vers 9 lobt die Ansar für diese edle Tugend.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Ayat al-Kursi ist ein Vers, der in der Sure Al-Imran steht.",
+    "dogruMu": false,
+    "aciklama": "Ayat al-Kursi ist Vers 255 der Sure Al-Baqara.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Auswanderung nach Abessinien war die erste kollektive Auswanderung in der islamischen Geschichte.",
+    "dogruMu": true,
+    "aciklama": "Angesichts der Verfolgung in Mekka wanderte eine Gruppe von Muslimen 615 n. Chr. nach Abessinien aus.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Lailat al-Qadr ist endgültig auf die allererste Nacht des Ramadan festgelegt.",
+    "dogruMu": false,
+    "aciklama": "Gläubigen wird empfohlen, Lailat al-Qadr in den ungeraden Nächten der letzten zehn Tage des Ramadan zu suchen.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Zaid ibn Thabit (r.a.) leitete das Gremium zur Zusammenstellung und Vervielfältigung des Heiligen Korans.",
+    "dogruMu": true,
+    "aciklama": "Er leitete diese Aufgabe unter den Kalifaten von Abu Bakr und Uthman (r.a.).",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Wortbruch gilt im Islam nur bei großen Staatsverträgen als Sünde.",
+    "dogruMu": false,
+    "aciklama": "Jedes rechtmäßige Versprechen einzuhalten ist eine grundlegende moralische Pflicht eines Gläubigen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Vers 282 der Sure Al-Baqara ist der längste Vers im Heiligen Koran.",
+    "dogruMu": true,
+    "aciklama": "Bekannt als Ayat al-Mudayana, regelt er die schriftliche Festlegung von Schulden.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Reise des Propheten nach Taif fand unmittelbar nach der Eroberung Mekkas statt.",
+    "dogruMu": false,
+    "aciklama": "Die Reise nach Taif fand im Jahr der Trauer vor der Hidschra statt.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Eintreten in den Ihram, das Stehen in Arafat und der Tawaf al-Ifada sind wesentliche Säulen des Haddsch.",
+    "dogruMu": true,
+    "aciklama": "Ohne die Erfüllung dieser Grundpfeiler ist der Haddsch unvollständig.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Al-Aschara Al-Mubaschschara bezeichnet zehn Heerführer, die in der Schlacht von Badr kämpften.",
+    "dogruMu": false,
+    "aciklama": "Al-Aschara Al-Mubaschschara bezeichnet die zehn Gefährten, denen zu Lebzeiten das Paradies verheißen wurde.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Das Wahren von Anvertrautem (Amana) umfasst neben materiellen Dingen auch Geheimnisse und Aufgaben.",
+    "dogruMu": true,
+    "aciklama": "Sure An-Nisa, Vers 58 gebietet, anvertraute Güter ihren Berechtigten zurückzugeben.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran wurde schrittweise über einen Zeitraum von etwa 10 Jahren offenbart.",
+    "dogruMu": false,
+    "aciklama": "Der Heilige Koran wurde schrittweise über einen Zeitraum von etwa 23 Jahren offenbart.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Abschiedspredigt wurde vom Propheten Muhammad (Friede sei mit ihm) im Jahr 10 n. H. (632 n. Chr.) gehalten.",
+    "dogruMu": true,
+    "aciklama": "Sie betonte die Unantastbarkeit von Leben und Eigentum, Frauenrechte und Gleichheit.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Essen oder Trinken aus Vergesslichkeit im Ramadan macht das Fasten ungültig und erfordert ein Nachholen.",
+    "dogruMu": false,
+    "aciklama": "Laut authentischem Hadith bricht versehentliches Essen oder Trinken das Fasten nicht.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Aischa (r.a.) gehörte zu den führenden Gefährtinnen in Rechtswissenschaft (Fiqh) und Hadith-Gelehrsamkeit.",
+    "dogruMu": true,
+    "aciklama": "Viele Gefährten befragten Aischa (r.a.) zu religiösen Rechtsfragen.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Hasad (Neid) bedeutet, den Segen eines anderen zu bewundern, ohne dessen Verlust zu wünschen.",
+    "dogruMu": false,
+    "aciklama": "Das ist Ghibta; Hasad ist der Wunsch, dass einem anderen ein Segen entzogen wird.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Yusuf erzählt die Geschichte eines einzigen Propheten von Anfang bis Ende.",
+    "dogruMu": true,
+    "aciklama": "Der Koran beschreibt diese Erzählung als Ahsan al-Qasas (die schönste der Geschichten).",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Qibla wurde bereits vor der Hidschra in Mekka von Al-Aqsa zur Kaaba geändert.",
+    "dogruMu": false,
+    "aciklama": "Die Qibla wurde in Medina etwa 16-17 Monate nach der Hidschra durch Sure Al-Baqara 144 geändert.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Waschen des Gesichts, der Arme bis zu den Ellbogen, das Streichen über den Kopf und das Waschen der Füße bis zu den Knöcheln sind Pflicht im Wudu.",
+    "dogruMu": true,
+    "aciklama": "Diese vier Pflichthandlungen des Wudu sind in Sure Al-Maida, Vers 6 festgelegt.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Die Ansar waren die Muslime, die von Mekka nach Medina auswanderten.",
+    "dogruMu": false,
+    "aciklama": "Die Auswanderer aus Mekka waren die Muhadschirun; die einheimischen Helfer in Medina waren die Ansar.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Iffa (Keuschheit und Sittsamkeit) bedeutet, sich vom Verbotenen fernzuhalten und die Würde zu wahren.",
+    "dogruMu": true,
+    "aciklama": "Sie ist eine zentrale islamische Tugend für Männer und Frauen gleichermaßen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Al-Fatiha besteht aus sieben Versen und wurde in Medina offenbart.",
+    "dogruMu": false,
+    "aciklama": "Die Sure Al-Fatiha besteht aus sieben Versen, wurde aber in Mekka offenbart.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Treueide von Aqaba waren Abkommen, bei denen Muslime aus Medina dem Propheten Treue schworen.",
+    "dogruMu": true,
+    "aciklama": "Der erste und zweite Treueid von Aqaba ebneten den Weg für die Hidschra nach Medina.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Tarawih-Gebet ist ein verpflichtendes Gebet (Fard) im Monat Ramadan.",
+    "dogruMu": false,
+    "aciklama": "Tarawih ist kein Fard, sondern ein stark empfohlenes Sunna-Gebet in den Ramadan-Nächten.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ali ibn Abi Talib (r.a.) war sowohl der Cousin des Propheten Muhammad (Friede sei mit ihm) als auch der Ehemann seiner Tochter Fatima.",
+    "dogruMu": true,
+    "aciklama": "Er gehörte in jungen Jahren zu den ersten Gläubigen und war der vierte Kalif.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Israf (Verschwendung) beschränkt sich ausschließlich auf das Wegwerfen von Speisen und Getränken.",
+    "dogruMu": false,
+    "aciklama": "Das maßlose Verschwenden von Zeit, Wasser, Energie und jeder Gabe fällt unter Israf.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Al-Ichlas ist ein vier Verse umfassendes Kapitel über die reine Einheit Allahs (Tauhid).",
+    "dogruMu": true,
+    "aciklama": "Ihr Name leitet sich von Ichlas ab, was Aufrichtigkeit und reine Hingabe bedeutet.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "In der Schlacht von Uhud errangen die Muslime einen entscheidenden Sieg ohne jegliche Verluste.",
+    "dogruMu": false,
+    "aciklama": "Nachdem Bogenschützen ihre Posten verließen, erlitten die Muslime schwere Verluste, darunter den Tod Hamzas (r.a.).",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Die Schahada, Salah, Sawm, Zakat und Haddsch bilden die fünf Säulen des Islam.",
+    "dogruMu": true,
+    "aciklama": "Diese fünf Grundlagen sind in authentischen Hadithen als Säulen des Islam überliefert.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Mus'ab ibn Umair (r.a.) wurde nach der Eroberung Mekkas zum Statthalter des Jemen ernannt.",
+    "dogruMu": false,
+    "aciklama": "Mus'ab ibn Umair (r.a.) wurde vor der Hidschra als erster Lehrer des Islam nach Medina gesandt.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Tawadu (Bescheidenheit) bedeutet, sich nicht über andere zu erheben und demütig zu handeln.",
+    "dogruMu": true,
+    "aciklama": "Der Koran verbietet es, hochmütig auf der Erde umherzugehen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der koranische Ausdruck As-Sab al-Mathani bezieht sich auf die Sure Al-Baqara.",
+    "dogruMu": false,
+    "aciklama": "Erwähnt in Sure Al-Hidschr 87, bezieht er sich auf die Sure Al-Fatiha (die sieben oft wiederholten Verse).",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Bai'at ar-Ridwan war der Treueid der Gefährten unter einem Baum bei Hudaibiya.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Fath, Vers 18 erklärt, dass Allah an den Gläubigen Wohlgefallen fand, die den Eid leisteten.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Zakat al-Fitr ist eine Abgabe, die vor dem Opferfest (Eid al-Adha) entrichtet werden muss.",
+    "dogruMu": false,
+    "aciklama": "Zakat al-Fitr wird im Ramadan vor dem Festgebet von Eid al-Fitr entrichtet.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Husn adh-Dhann bedeutet, eine gute und positive Meinung über Mitgläubige zu hegen, sofern nichts Gegenteiliges erwiesen ist.",
+    "dogruMu": true,
+    "aciklama": "Das Vermeiden schlechten Argwohns wird in Sure Al-Hudschurat, Vers 12 geboten.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran ist in insgesamt 30 Dschuz (Teile) unterteilt.",
+    "dogruMu": true,
+    "aciklama": "Jeder Dschuz umfasst etwa 20 Seiten und erleichtert das regelmäßige Lesen des Korans.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der Prophet Muhammad (Friede sei mit ihm) wurde in der Stadt Medina geboren.",
+    "dogruMu": false,
+    "aciklama": "Der Prophet Muhammad (Friede sei mit ihm) wurde im Jahr 571 n. Chr. in Mekka geboren.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Beim Opfer (Qurban) erreicht Allah nicht das Fleisch oder Blut, sondern die Gottesfurcht (Taqwa) des Gläubigen.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Haddsch, Vers 37 erklärt ausdrücklich, dass allein die Gottesfurcht Allah erreicht.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Chalid ibn al-Walid (r.a.) gehörte zu den allerersten Gefährten, die in Mekka den Islam annahmen.",
+    "dogruMu": false,
+    "aciklama": "Chalid ibn al-Walid (r.a.) nahm den Islam in der medinensischen Zeit nach dem Vertrag von Hudaibiya an.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "In der islamischen Ethik sind das Beherrschen des Zorns und das Vergeben eine gepriesene Tugend.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Imran, Vers 134 lobt Gläubige, die ihren Groll unterdrücken und den Menschen verzeihen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Dschibril (Gabriel) ist der einzige Engel, der im Heiligen Koran ausdrücklich namentlich erwähnt wird.",
+    "dogruMu": false,
+    "aciklama": "Neben Dschibril nennt der Koran auch Engel wie Mikail, Malik, Harut und Marut.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der Vater des Propheten Muhammad, Abdullah, verstarb noch vor der Geburt des Propheten.",
+    "dogruMu": true,
+    "aciklama": "Seine Mutter Amina verstarb später, als er sechs Jahre alt war.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Es gibt fünf Glaubensartikel (Iman), und der Glaube an die göttliche Vorherbestimmung (Qadar) gehört nicht dazu.",
+    "dogruMu": false,
+    "aciklama": "Es gibt sechs Glaubensartikel: Glaube an Allah, Engel, Schriften, Gesandte, den Jüngsten Tag und Qadar.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) erhielt den Beinamen As-Siddiq, weil er das Miradsch-Ereignis ohne Zögern bestätigte.",
+    "dogruMu": true,
+    "aciklama": "Dieser Beiname spiegelt seine unerschütterliche Treue und sofortige Bestätigung der Wahrhaftigkeit wider.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Der Islam gebietet nur Barmherzigkeit gegenüber Menschen und setzt keinen Maßstab für den Umgang mit Tieren.",
+    "dogruMu": false,
+    "aciklama": "Authentische Hadithe verbieten Tierquälerei und werten selbst das Tränken eines durstigen Tieres als Almosen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Vor der Hidschra offenbarte Suren und Verse gelten als mekkanisch (Makki), danach offenbarte als medinensisch (Madani).",
+    "dogruMu": true,
+    "aciklama": "Das Hauptkriterium für diese Einteilung ist der Zeitpunkt der Hidschra, nicht der Ort.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Das Wunder von Isra und Miradsch ereignete sich in den letzten Jahren der medinensischen Zeit.",
+    "dogruMu": false,
+    "aciklama": "Das Wunder von Isra und Miradsch ereignete sich vor der Hidschra in der mekkanischen Zeit.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Im Zustand des Wudu zu sein, sich der Qibla zuzuwenden und der Eintritt der Gebetszeit sind anerkannte Bedingungen für das Gebet.",
+    "dogruMu": true,
+    "aciklama": "Ohne die Erfüllung dieser Grundvoraussetzungen ist ein Pflichtgebet nicht gültig.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Fatima (r.a.) war das einzige Kind des Propheten Muhammad (Friede sei mit ihm).",
+    "dogruMu": false,
+    "aciklama": "Der Prophet hatte drei Söhne (Qasim, Abdullah, Ibrahim) und vier Töchter (Zainab, Ruqayya, Umm Kulthum, Fatima).",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Namima (Üble Zuträgerei) bedeutet, Worte weiterzutragen, um Zwietracht zwischen Menschen zu säen, und ist verboten.",
+    "dogruMu": true,
+    "aciklama": "Ein authentischer Hadith verbietet dies streng und warnt, dass ein Zuträger das Paradies nicht betreten wird.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Zabur (die Psalmen), eine der vier großen offenbarten Schriften, wurde dem Propheten Musa offenbart.",
+    "dogruMu": false,
+    "aciklama": "Der Zabur wurde dem Propheten Dawud offenbart, die Thora (Taurat) hingegen dem Propheten Musa.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Schon vor dem Prophetentum wurde Muhammad (Friede sei mit ihm) wegen seiner Ehrlichkeit von den Mekkanern Al-Amin genannt.",
+    "dogruMu": true,
+    "aciklama": "Alle Stämme vertrauten seiner Gerechtigkeit auch beim Schiedsspruch an der Kaaba.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Ein Muslim darf seine verpflichtende Zakat an seine eigenen Eltern und Kinder entrichten.",
+    "dogruMu": false,
+    "aciklama": "Man darf keine Zakat an Vorfahren (Eltern, Großeltern) oder Nachkommen (Kinder, Enkel) zahlen, für die man unterhaltspflichtig ist.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umar ibn al-Chattab (r.a.) war als Al-Faruq bekannt, weil er Wahrheit und Falschheit klar voneinander schied.",
+    "dogruMu": true,
+    "aciklama": "Seine Annahme des Islam verlieh den Muslimen in Mekka große Stärke und Zuversicht.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Tawakkul bedeutet, das Ergebnis allein Allah zu überlassen, ohne Vorkehrungen zu treffen oder sich anzustrengen.",
+    "dogruMu": false,
+    "aciklama": "Tawakkul bedeutet, alle nötigen Mittel zu ergreifen, sein Bestes zu geben und das Ergebnis dann Allah anzuvertrauen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran enthält Niederwerfungsverse (Sadschda), bei deren Rezitation oder Anhören die Sadschdat at-Tilawa vollzogen wird.",
+    "dogruMu": true,
+    "aciklama": "Die Rezitationsniederwerfung drückt Ehrfurcht und Hingabe vor dem Wort Allahs aus.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die erste Moschee, die während der Hidschra nahe Medina erbaut wurde, war die Al-Aqsa-Moschee.",
+    "dogruMu": false,
+    "aciklama": "Die erste während der Hidschra erbaute Moschee war die Quba-Moschee.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Wer im Ramadan wegen Krankheit oder Reise nicht fasten kann, holt die versäumten Tage an anderen Tagen nach.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Baqara, Vers 184 gewährt diese Erleichterung ausdrücklich.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Hasan und Husain (r.a.) waren die Söhne von Uthman ibn Affan (r.a.).",
+    "dogruMu": false,
+    "aciklama": "Hasan und Husain waren die Söhne von Ali und Fatima sowie die Enkel des Propheten.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Schukr (Dankbarkeit) besteht nicht nur im Lob mit der Zunge, sondern auch darin, Gaben im Sinne Allahs zu nutzen.",
+    "dogruMu": true,
+    "aciklama": "Wahre Dankbarkeit vereint Erkenntnis im Herzen, Lob mit der Zunge und rechtschaffenes Handeln.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Name der Stadt Mekka kommt nirgendwo im Heiligen Koran vor.",
+    "dogruMu": false,
+    "aciklama": "Sie wird in Sure Al-Fath 24 als Mekka und in Sure Al-Imran 96 als Bakka erwähnt.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "In seiner frühen Kindheit verbrachte der Prophet Muhammad (Friede sei mit ihm) einige Jahre bei seiner Amme Halima in der Wüste.",
+    "dogruMu": true,
+    "aciklama": "Dies war ein verbreiteter arabischer Brauch, damit Kinder reines Arabisch lernten und gesund heranwuchsen.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Die Andachtsform Itikaf darf ausschließlich während der Haddsch-Zeit in der Kaaba vollzogen werden.",
+    "dogruMu": false,
+    "aciklama": "Itikaf wird in Gemeinschaftsmoscheen vollzogen, besonders in den letzten zehn Tagen des Ramadan.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Uthman ibn Affan (r.a.) veranlasste die Vervielfältigung verbindlicher Koran-Exemplare und deren Versand in wichtige Zentren.",
+    "dogruMu": true,
+    "aciklama": "Diese Maßnahme bewahrte die Einheit des Korantextes und der Rezitation in der Gemeinschaft.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Riya (Augendienerei) wird im Islam gefördert, weil es Gottesdienste für andere sichtbarer macht.",
+    "dogruMu": false,
+    "aciklama": "Sure Al-Ma'un tadelt jene, die zur Schau beten, und der Islam gebietet reine Aufrichtigkeit (Ichlas).",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Al-Kahf erzählt die Geschichten der Gefährten der Höhle und von Dhul-Qarnain.",
+    "dogruMu": true,
+    "aciklama": "Zudem schildert sie die Reise des Propheten Musa mit dem rechtschaffenen Diener auf der Suche nach Wissen.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Eroberung von Chaibar fand in der mekkanischen Zeit vor der Hidschra statt.",
+    "dogruMu": false,
+    "aciklama": "Die Eroberung von Chaibar fand im Jahr 7 n. H. nach dem Vertrag von Hudaibiya statt.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Während die Umra nicht an eine bestimmte Jahreszeit gebunden ist, findet der Haddsch nur an bestimmten Tagen im Dhul-Hiddscha statt.",
+    "dogruMu": true,
+    "aciklama": "Der festgelegte Zeitraum und das Stehen in Arafat sind zentrale Unterschiede zwischen Haddsch und Umra.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Chadidscha (r.a.) erhielt den Beinamen Dhat an-Nitaqain (Die mit den zwei Gürteln), weil sie heimlich Essen zur Höhle Thaur brachte.",
+    "dogruMu": false,
+    "aciklama": "Dieser Beiname wurde Asma bint Abi Bakr (r.a.) verliehen, die während der Hidschra Proviant brachte.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Gerechtigkeit im Islam verlangt, für die Wahrheit einzustehen, selbst wenn es gegen sich selbst oder Verwandte geht.",
+    "dogruMu": true,
+    "aciklama": "Sure An-Nisa, Vers 135 gebietet, selbst gegen sich selbst oder Angehörige für Gerechtigkeit einzutreten.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Das Wort Allah erscheint im Heiligen Koran nur in den Suren Al-Fatiha und Al-Ichlas.",
+    "dogruMu": false,
+    "aciklama": "Der Name Allah erscheint über 2.600-mal im Koran, unter anderem in jedem einzelnen Vers der Sure Al-Mudschadila.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "As-Suffa war ein überdachter Bereich an der Prophetenmoschee, in dem Gefährten lebten und den Islam lernten.",
+    "dogruMu": true,
+    "aciklama": "Die Gefährten der Suffa bildeten den ersten geordneten Bildungskreis der islamischen Geschichte.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Verbeugung (Ruku) und Niederwerfung (Sadschda) im Gebet sind bloß freiwillige Sunna-Handlungen, deren Auslassen das Gebet nicht ungültig macht.",
+    "dogruMu": false,
+    "aciklama": "Ruku und Sadschda sind verpflichtende Säulen des Gebets; ihr Auslassen macht das Gebet ungültig.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sumayya (r.a.) gilt als die allererste Märtyrerin in der islamischen Geschichte.",
+    "dogruMu": true,
+    "aciklama": "Sie blieb trotz schwerer Folter in Mekka standhaft im Glauben bis zu ihrem Märtyrertod.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Su adh-Dhann (schlechter Argwohn) ist erlaubt, um ohne Beweise die Absichten anderer zu hinterfragen.",
+    "dogruMu": false,
+    "aciklama": "Sure Al-Hudschurat, Vers 12 gebietet ausdrücklich, viel Argwohn zu meiden.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Luqman enthält Luqmans Ratschläge an seinen Sohn über Monotheismus, Güte zu den Eltern und Bescheidenheit.",
+    "dogruMu": true,
+    "aciklama": "Die Verse 13 bis 19 der Sure Luqman enthalten diese grundlegenden ethischen Lehren.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Verfassung von Medina wurde ausschließlich zwischen muslimischen Stämmen geschlossen und schloss jüdische Stämme aus.",
+    "dogruMu": false,
+    "aciklama": "Die Verfassung von Medina regelte Rechte und Pflichten zwischen Muslimen, jüdischen Stämmen und weiteren Gruppen.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Der Heilige Koran legt ausdrücklich acht Gruppen von Menschen fest, die Anspruch auf Zakat haben.",
+    "dogruMu": true,
+    "aciklama": "Sure At-Tauba, Vers 60 zählt alle acht Gruppen auf, darunter Arme, Bedürftige und Verschuldete.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Ayyub al-Ansari (r.a.) gehörte zu den führenden Quraisch-Oberhäuptern in Mekka.",
+    "dogruMu": false,
+    "aciklama": "Abu Ayyub al-Ansari war ein Gefährte der Ansar aus Medina, der den Propheten bei seiner Ankunft beherbergte.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Hilm (Langmut) bedeutet, sanftmütig, geduldig und besonnen zu bleiben, selbst wenn man Macht zur Vergeltung hätte.",
+    "dogruMu": true,
+    "aciklama": "Der Koran lobt den Propheten Ibrahim mit der Eigenschaft halim (langmütig).",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) ist der einzige Gefährte, der im Heiligen Koran ausdrücklich namentlich genannt wird.",
+    "dogruMu": false,
+    "aciklama": "Der einzige namentlich genannte Gefährte im Koran ist Zaid ibn Haritha in Sure Al-Ahzab, Vers 37.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Nach dem Tod seiner Eltern wuchs der Prophet Muhammad (Friede sei mit ihm) zunächst bei seinem Großvater Abd al-Muttalib und dann bei seinem Onkel Abu Talib auf.",
+    "dogruMu": true,
+    "aciklama": "Abu Talib beschützte seinen Neffen in Mekka auch nach Beginn des Prophetentums.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Beim Totengebet (Dschanaza) werden in jeder Einheit eine Verbeugung (Ruku) und zwei Niederwerfungen (Sadschda) verrichtet.",
+    "dogruMu": false,
+    "aciklama": "Das Totengebet ist ein stehendes Bittgebet mit vier Takbirs ohne Ruku und ohne Sadschda.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Dscha'far ibn Abi Talib (r.a.) fungierte vor dem König Negus von Abessinien als Sprecher der Muslime.",
+    "dogruMu": true,
+    "aciklama": "Er rezitierte Verse aus der Sure Maryam, um den islamischen Glauben über Jesus und Maria zu erläutern.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Verleumdung (Buhtan) bedeutet, hinter dem Rücken eines Menschen einen tatsächlich vorhandenen Fehler zu erwähnen.",
+    "dogruMu": false,
+    "aciklama": "Einen echten Fehler hinter dem Rücken zu nennen ist Ghiba; jemandem etwas Falsches zu unterstellen ist Buhtan.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die letzten beiden Suren des Korans, Al-Falaq und An-Nas, sind als Al-Mu'awwidhatain (die beiden Schutzsuren) bekannt.",
+    "dogruMu": true,
+    "aciklama": "Der Prophet rezitierte sie regelmäßig, um bei Allah Zuflucht vor allem Übel zu suchen.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der Feldzug von Tabuk fand nahe Mekka zwischen den Muslimen und den Polytheisten der Quraisch statt.",
+    "dogruMu": false,
+    "aciklama": "Der Feldzug von Tabuk erfolgte 9 n. H. nach Norden aufgrund von Berichten über byzantinische Rüstungen.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Im islamischen Recht ist es in lebensbedrohlicher Notlage (Darura) erlaubt, so viel von verbotener Nahrung zu essen, wie zum Überleben nötig ist.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Baqara, Vers 173 erklärt, dass den aus Not Gezwungenen ohne Maßlosigkeit keine Sünde trifft.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Anas ibn Malik (r.a.) begleitete den Propheten lediglich im letzten Jahr seines Lebens.",
+    "dogruMu": false,
+    "aciklama": "Als Junge anvertraut, diente Anas ibn Malik dem Propheten volle zehn Jahre lang.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Schura (Beratung) bedeutet, bei wichtigen Entscheidungen den Rat wissender und erfahrener Menschen einzuholen.",
+    "dogruMu": true,
+    "aciklama": "Sure Asch-Schura, Vers 38 beschreibt die Gläubigen so, dass sie ihre Angelegenheiten durch Beratung regeln.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Name des Monats Ramadan wird in keiner Sure des Heiligen Korans direkt genannt.",
+    "dogruMu": false,
+    "aciklama": "Sure Al-Baqara, Vers 185 nennt den Monat Ramadan ausdrücklich als den Monat der Koranoffenbarung.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "In seiner Jugend trat der Prophet Muhammad (Friede sei mit ihm) dem Bündnis Hilf al-Fudul bei, das in Mekka zum Schutz der Unterdrückten gegründet wurde.",
+    "dogruMu": true,
+    "aciklama": "Auch nach Beginn des Prophetentums sprach er voller Lob über diesen Tugendbund.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Der Islam erlaubt ausschließlich das Ramadan-Fasten; freiwilliges Fasten (Nafila) außerhalb davon ist verboten.",
+    "dogruMu": false,
+    "aciklama": "Freiwillige Fastentage wie Montag und Donnerstag, Aschura, Arafa und sechs Tage im Schawwal werden in der Sunna empfohlen.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdullah ibn Mas'ud (r.a.) gehörte zu den führenden Gefährten in Koranrezitation und Koranauslegung (Tafsir).",
+    "dogruMu": true,
+    "aciklama": "Er war der erste Gefährte, der den Koran nahe der Kaaba laut vor den Quraisch rezitierte.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Hochmut (Kibr) bedeutet, saubere Kleidung zu tragen und ein gepflegtes Erscheinungsbild zu wahren.",
+    "dogruMu": false,
+    "aciklama": "Laut authentischem Hadith ist Hochmut das Ablehnen der Wahrheit und das Herabsehen auf Menschen, nicht gepflegte Kleidung.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran enthält Suren mit Tiernamen wie An-Nahl (Die Biene), Al-Ankabut (Die Spinne) und An-Naml (Die Ameise).",
+    "dogruMu": true,
+    "aciklama": "Auch die Suren Al-Baqara (Die Kuh) und Al-Fil (Der Elefant) tragen Tiernamen.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Schlacht von Mu'ta wurde vom Propheten Muhammad (Friede sei mit ihm) persönlich auf dem Schlachtfeld angeführt.",
+    "dogruMu": false,
+    "aciklama": "Mu'ta war ein Entsendungszug (Sariyya) unter der Führung von Zaid ibn Haritha, Dscha'far ibn Abi Talib und Abdullah ibn Rawaha.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Sadaqa Dschariya bezeichnet fortdauernde Wohltätigkeit und nützliches Wissen, deren Lohn nach dem Tod weiterbesteht.",
+    "dogruMu": true,
+    "aciklama": "Ein authentischer Hadith nennt fortdauernde Wohltätigkeit, nützliches Wissen und ein rechtschaffenes Kind, das für einen betet.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Salman al-Farisi (r.a.) war ein gebürtiger arabischer Gefährte aus Medina.",
+    "dogruMu": false,
+    "aciklama": "Salman al-Farisi war persischer Herkunft und nahm nach langer Wahrheitssuche in Medina den Islam an.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Nach der Definition des Propheten ist ein vollkommener Muslim derjenige, vor dessen Zunge und Hand andere Muslime sicher sind.",
+    "dogruMu": true,
+    "aciklama": "Diese Definition ist in einem authentischen Hadith bei Buchari und Muslim überliefert.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Prophet Musa (Moses) ist der am häufigsten namentlich erwähnte Prophet im Heiligen Koran.",
+    "dogruMu": true,
+    "aciklama": "Der Name des Propheten Musa wird im Heiligen Koran 136-mal erwähnt.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der Prophet Muhammad (Friede sei mit ihm) erhielt den Auftrag des Prophetentums im Alter von 25 Jahren.",
+    "dogruMu": false,
+    "aciklama": "Der Prophet Muhammad (Friede sei mit ihm) wurde mit 40 Jahren Prophet; mit 25 Jahren heiratete er Chadidscha.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Bei der rituellen Ganzkörperwaschung (Ghusl) muss der gesamte Körper mit Wasser gewaschen werden, ohne dass eine Stelle trocken bleibt.",
+    "dogruMu": true,
+    "aciklama": "Das Waschen des gesamten Körpers ist die von allen Gelehrten einhellig anerkannte Hauptpflicht des Ghusl.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Uthman ibn Affan (r.a.) diente als zweiter der vier rechtgeleiteten Kalifen.",
+    "dogruMu": false,
+    "aciklama": "Uthman (r.a.) war der dritte Kalif; Umar ibn al-Chattab (r.a.) war der zweite Kalif.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Zu den Eltern nicht einmal 'Pfui' zu sagen und freundlich mit ihnen zu sprechen ist ein koranisches Gebot.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Isra, Vers 23 gebietet ausdrücklich Güte und respektvolle Worte gegenüber den Eltern.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "In der zeitlichen Reihenfolge der Offenbarung war die Sure Al-Fatiha die allererste offenbarte Sure.",
+    "dogruMu": false,
+    "aciklama": "Al-Fatiha steht im Mushaf an erster Stelle, doch die zuerst offenbarten Verse gehören zur Sure Al-Alaq.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Das Jahr der Trauer (Am al-Huzn) heißt so, weil Chadidscha (r.a.) und der Onkel Abu Talib im selben Jahr verstarben.",
+    "dogruMu": true,
+    "aciklama": "Diese Verluste im 10. Jahr des Prophetentums markierten die schwerste Phase in Mekka.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Damit Zakat fällig wird, muss das Vermögen mindestens zwei volle Mondjahre im Besitz sein.",
+    "dogruMu": false,
+    "aciklama": "Für die Zakat genügt der Besitz eines Vermögens über der Nisab-Grenze für ein volles Mondjahr (Haul).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Hamza (r.a.) fiel in der Schlacht von Uhud als Märtyrer und wurde als Sayyid asch-Schuhada (Herr der Märtyrer) bekannt.",
+    "dogruMu": true,
+    "aciklama": "Er war ein tapferer Gefährte, der sowohl Onkel als auch Milchbruder des Propheten war.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Das Belegen anderer mit kränkenden Spitznamen ist im Koran nur während eines Streits verboten.",
+    "dogruMu": false,
+    "aciklama": "Sure Al-Hudschurat, Vers 11 verbietet ausnahmslos, einander mit schlechten Spitznamen zu rufen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran schildert ausführlich die wundersame Geburt des Propheten Isa (Jesus) und die Keuschheit Maryams (Maria).",
+    "dogruMu": true,
+    "aciklama": "Diese Begebenheit wird in den Suren Al-Imran und Maryam deutlich dargestellt.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der vorislamische Name der Stadt Medina lautete Taif.",
+    "dogruMu": false,
+    "aciklama": "Der Name Medinas vor der Hidschra lautete Yathrib.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das Freitagsgebet (Dschumua) wird zur Dhuhr-Zeit verrichtet und erfordert eine vorherige Predigt (Chutba).",
+    "dogruMu": true,
+    "aciklama": "Die Predigt vor den beiden Pflicht-Gebetseinheiten ist eine wesentliche Bedingung des Freitagsgebets.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umm Salama (r.a.) war das erste muslimische Kind, das nach der Hidschra in Medina geboren wurde.",
+    "dogruMu": false,
+    "aciklama": "Umm Salama war eine der Mütter der Gläubigen; das erste nach der Hidschra geborene Muhadschir-Kind war Abdullah ibn az-Zubair.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Die islamische Ethik gebietet nachdrücklich, das Vermögen von Waisen zu schützen und sie barmherzig zu behandeln.",
+    "dogruMu": true,
+    "aciklama": "Sure Ad-Duha, Vers 9 und Sure An-Nisa, Vers 2 betonen die Wahrung der Rechte von Waisen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Al-Fil erzählt vom Ertrinken des Heeres des Pharao zur Zeit des Propheten Musa.",
+    "dogruMu": false,
+    "aciklama": "Die Sure Al-Fil erzählt vom Schicksal von Abrahas Elefantenheer, das auszog, um die Kaaba zu zerstören.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Nach der Auswanderung nach Medina stiftete der Prophet Muhammad (Friede sei mit ihm) eine Verbrüderung (Mu'achat) zwischen Muhadschirun und Ansar.",
+    "dogruMu": true,
+    "aciklama": "Dieser Bruderbund bildete das Fundament des sozialen Zusammenhalts in der frühen muslimischen Gemeinschaft.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Der verpflichtende (Fard) Teil des Maghrib-Gebets besteht aus vier Gebetseinheiten (Raka).",
+    "dogruMu": false,
+    "aciklama": "Der verpflichtende Teil des Maghrib-Gebets besteht aus drei Gebetseinheiten (Raka).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Ubaida ibn al-Dscharrah (r.a.) wurde vom Propheten als 'der Vertrauenswürdige (Amin) dieser Umma' bezeichnet.",
+    "dogruMu": true,
+    "aciklama": "Er gehörte zu den Zehn, denen das Paradies verheißen wurde, und war für seine Redlichkeit bekannt.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Im Islam ist der Friedensgruß (Salam) eine Anstandsregel, die ausschließlich Bekannten vorbehalten ist.",
+    "dogruMu": false,
+    "aciklama": "Ein authentischer Hadith zählt das Grüßen von Bekannten wie Unbekannten zu den besten Taten im Islam.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran wurde dem Propheten Muhammad (Friede sei mit ihm) durch den Offenbarungsengel Dschibril auf Arabisch offenbart.",
+    "dogruMu": true,
+    "aciklama": "Sure Asch-Schu'ara, Verse 193-195 bestätigen diesen Sachverhalt ausdrücklich.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "In den ersten drei Jahren des Islam wurde der Ruf zum Islam völlig öffentlich auf den Straßen Mekkas verkündet.",
+    "dogruMu": false,
+    "aciklama": "Der Ruf zum Islam erfolgte in den ersten drei Jahren im Verborgenen, bis das Gebot zur öffentlichen Verkündung kam.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Ein Muslim, der Haddsch oder Umra vollzieht, erfüllt den Tawaf, indem er die Kaaba siebenmal umrundet.",
+    "dogruMu": true,
+    "aciklama": "Jede Umrundung heißt Schaut, und sieben Umrundungen zusammen bilden einen Tawaf.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ammar ibn Yasir (r.a.) verstarb vor der Schlacht von Badr und konnte an keiner Schlacht teilnehmen.",
+    "dogruMu": false,
+    "aciklama": "Ammar ibn Yasir kämpfte in Badr und vielen weiteren Schlachten, nachdem er in Mekka schwere Folter ertragen hatte.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Betrug bei Maß und Gewicht ist im Islam streng verboten.",
+    "dogruMu": true,
+    "aciklama": "Die ersten Verse der Sure Al-Mutaffifin sprechen eine ernste Warnung gegen jene aus, die beim Messen verkürzen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die 'Ulul-Azm' (Gesandte fester Entschlossenheit) bestehen aus lediglich drei Propheten.",
+    "dogruMu": false,
+    "aciklama": "Es gibt fünf Ulul-Azm-Gesandte: Nuh, Ibrahim, Musa, Isa und Muhammad (Friede sei mit ihnen allen).",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Beim Schiedsspruch an der Kaaba legte der Prophet Muhammad (Friede sei mit ihm) den Schwarzen Stein auf ein Tuch, damit alle Stammesführer ihn gemeinsam tragen konnten.",
+    "dogruMu": true,
+    "aciklama": "Diese weise Lösung verhinderte einen großen Konflikt zwischen den mekkanischen Stämmen.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Der verpflichtende (Fard) Teil des Fadschr-Gebets (Morgengebet) besteht aus drei Gebetseinheiten (Raka).",
+    "dogruMu": false,
+    "aciklama": "Der verpflichtende Teil des Fadschr-Gebets besteht aus zwei Gebetseinheiten (Raka).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdur-Rahman ibn Auf (r.a.) gehörte zu den Zehn Paradiesverheißenen und war für seinen Handel und seine Großzügigkeit berühmt.",
+    "dogruMu": true,
+    "aciklama": "Nach der Hidschra nach Medina verdiente er seinen Unterhalt durch Handel und spendete großzügig.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Im Islam reicht es aus, große Sünden zu meiden; das Beharren auf kleinen Sünden hat keine geistigen Folgen.",
+    "dogruMu": false,
+    "aciklama": "In der islamischen Ethik verhärtet das Beharren auf kleinen Sünden das Herz, weshalb stete Reue nötig ist.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Sure Al-Maida, Vers 3 verkündet, dass die Religion des Islam vervollkommnet und Allahs Gnade vollendet wurde.",
+    "dogruMu": true,
+    "aciklama": "Dieser Vers wurde während der Abschiedswallfahrt in Arafat offenbart.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der allererste Gebetsruf (Adhan) der islamischen Geschichte ertönte vom Dach der Kaaba in Mekka.",
+    "dogruMu": false,
+    "aciklama": "Der erste Adhan ertönte nach der Hidschra an der Prophetenmoschee in Medina.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Das siebenmalige Gehen zwischen den Hügeln Safa und Marwa wird Sa'y genannt.",
+    "dogruMu": true,
+    "aciklama": "Sa'y erinnert im Haddsch und in der Umra an Hadschars Suche nach Wasser für ihren Sohn Ismail.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Mu'adh ibn Dschabal (r.a.) war ein Muhadschir-Gefährte, der von Mekka nach Medina auswanderte.",
+    "dogruMu": false,
+    "aciklama": "Mu'adh ibn Dschabal war ein Ansari aus Medina, berühmt für sein Fiqh-Wissen und als Richter in den Jemen entsandt.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Die privaten Fehler eines Menschen zu bedecken und seine Mängel nicht bloßzustellen ist im Islam eine gelobte Tugend.",
+    "dogruMu": true,
+    "aciklama": "Ein authentischer Hadith verheißt, dass Allah am Jüngsten Tag die Fehler dessen bedeckt, der die Fehler eines Gläubigen bedeckt.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Ya-Sin ist die allerletzte Sure im Heiligen Koran.",
+    "dogruMu": false,
+    "aciklama": "Die Sure Ya-Sin ist die 36. Sure; die letzte Sure des Korans ist die 114. Sure An-Nas.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der Prophet Muhammad (Friede sei mit ihm) verstarb im Jahr 632 n. Chr. im Alter von 63 Jahren in Medina.",
+    "dogruMu": true,
+    "aciklama": "Seine Grabstätte befindet sich in der Edlen Kammer innerhalb der Prophetenmoschee.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Ein muslimischer Reisender (Musafir) hat keine Erleichterung, vier Raka umfassende Pflichtgebete auf zwei Raka zu verkürzen.",
+    "dogruMu": false,
+    "aciklama": "Gemäß Sure An-Nisa 101 und authentischer Sunna ist das Verkürzen (Qasr) viergliedriger Pflichtgebete auf Reisen legitim.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sa'd ibn Abi Waqqas (r.a.) war der erste Gefährte, der auf dem Weg des Islam einen Pfeil abschoss, und befehligte den Sieg von Qadisiya.",
+    "dogruMu": true,
+    "aciklama": "Er gehörte zudem zu den zehn Gefährten, denen das Paradies verheißen wurde.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Geduld (Sabr) bedeutet im Islam nur Schweigen im Unglück und umfasst weder Ausdauer im Gottesdienst noch das Meiden von Sünden.",
+    "dogruMu": false,
+    "aciklama": "Geduld hat drei Arten: Standhaftigkeit bei Prüfungen, Beharrlichkeit im Gehorsam und Zurückhaltung vor Sünden.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Sure Al-Hidschr, Vers 9 versichert, dass Allah selbst den Heiligen Koran vor Verfälschung bewahren wird.",
+    "dogruMu": true,
+    "aciklama": "Der Koran ist seit dem Tag seiner Offenbarung Buchstabe für Buchstabe unverändert erhalten geblieben.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Die Schlacht von Hunain fand vor der Schlacht von Badr statt.",
+    "dogruMu": false,
+    "aciklama": "Die Schlacht von Hunain fand im Jahr 8 n. H. unmittelbar nach der Eroberung Mekkas statt.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Absichtliches weltliches Sprechen während des Gebets (Salah) macht das Gebet ungültig.",
+    "dogruMu": true,
+    "aciklama": "Das Gebet ist eine innige Zwiesprache mit Allah; absichtliches Reden beendet dessen Gültigkeit.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Az-Zubair ibn al-Awwam (r.a.) amtierte als fünfter Kalif der islamischen Geschichte.",
+    "dogruMu": false,
+    "aciklama": "Az-Zubair ibn al-Awwam gehörte zu den Zehn Paradiesverheißenen und galt als Jünger des Propheten, war jedoch kein Kalif.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Das Gebieten des Rechten und Verbieten des Verwerflichen ist eine gemeinsame Verantwortung der muslimischen Gemeinschaft.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Imran, Vers 104 legt diese gemeinsame Verantwortung ausdrücklich fest.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Das Indschil (Evangelium) ist eine der vier großen offenbarten Schriften und wurde dem Propheten Ibrahim offenbart.",
+    "dogruMu": false,
+    "aciklama": "Das Indschil wurde dem Propheten Isa offenbart; dem Propheten Ibrahim wurden Schriftrollen (Suhuf) gegeben.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Während der Hidschra blieben der Prophet Muhammad (Friede sei mit ihm) und Abu Bakr drei Tage in der Höhle Thaur zum Schutz vor den Verfolgern.",
+    "dogruMu": true,
+    "aciklama": "Währenddessen schlief Ali (r.a.) im Bett des Propheten in Mekka, um anvertraute Güter ihren Besitzern zurückzugeben.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Zakat wird ausschließlich auf Gold und Silber erhoben und gilt nicht für Handelswaren oder landwirtschaftliche Erträge.",
+    "dogruMu": false,
+    "aciklama": "Zakat gilt auch für Handelswaren, Bargeld, Viehbestände und landwirtschaftliche Erträge ab den jeweiligen Freigrenzen.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Talha ibn Ubaidullah (r.a.) schützte den Propheten in der Schlacht von Uhud mit seinem eigenen Körper und zählt zu den Zehn Paradiesverheißenen.",
+    "dogruMu": true,
+    "aciklama": "Trotz schwerer Verletzungen im Kampf wich er nicht von der Seite des Propheten.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Im Islam wird der stärkste Mensch als der Ringer definiert, der seine Gegner zu Boden wirft.",
+    "dogruMu": false,
+    "aciklama": "Ein authentischer Hadith erklärt, dass der wahrhaft Starke nicht der beste Ringer ist, sondern der, der sich im Zorn beherrscht.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Geschichte der Sintflut und der Arche des Propheten Nuh wird in mehreren Suren des Korans erzählt, besonders in den Suren Hud und Nuh.",
+    "dogruMu": true,
+    "aciklama": "Laut Sure Al-Ankabut 14 rief der Prophet Nuh sein Volk 950 Jahre lang zum Glauben auf.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Das erste gemeinschaftliche Freitagsgebet im Islam wurde im Inneren der Kaaba in Mekka verrichtet.",
+    "dogruMu": false,
+    "aciklama": "Das erste Freitagsgebet wurde während der Hidschra im Ranuna-Tal nahe Medina verrichtet.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Berauschende Getränke (Alkohol) und Glücksspiel sind im Islam durch den Koran ausdrücklich verboten.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Maida, Vers 90 bezeichnet Alkohol und Glücksspiel als Werk Satans und gebietet, sie zu meiden.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sa'id ibn Zaid (r.a.) gehörte zu den Gefährten, die den Islam erst nach der Eroberung Mekkas annahmen.",
+    "dogruMu": false,
+    "aciklama": "Sa'id ibn Zaid gehörte zu den allerersten Muslimen und zu den zehn Gefährten, denen das Paradies verheißen wurde.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Andere zu verspotten und herabzusetzen ist im Heiligen Koran ausdrücklich verboten.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Hudschurat, Vers 11 gebietet, dass keine Gemeinschaft über eine andere spotten darf.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Die Sure Al-Qadr verkündet, dass die Nacht der Bestimmung (Lailat al-Qadr) besser ist als hundert Monate.",
+    "dogruMu": false,
+    "aciklama": "Sure Al-Qadr, Vers 3 verkündet, dass Lailat al-Qadr besser ist als tausend Monate.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Beim Bau der Prophetenmoschee trug der Prophet Muhammad (Friede sei mit ihm) persönlich gemeinsam mit den Gefährten Lehmziegel.",
+    "dogruMu": true,
+    "aciklama": "Diese Haltung war ein vorbildliches Zeichen für Demut und Zusammenhalt in der islamischen Führung.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Die Pilgerfahrt Haddsch wird für jeden finanziell und körperlich fähigen Muslim jedes Jahr erneut zur Pflicht.",
+    "dogruMu": false,
+    "aciklama": "Der Haddsch ist für jene, die seine Bedingungen erfüllen, nur einmal im Leben verpflichtend.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdullah ibn Abbas (r.a.) war wegen seines tiefen Wissens in der Koranauslegung als Tardschuman al-Quran (Deuter des Korans) bekannt.",
+    "dogruMu": true,
+    "aciklama": "Der Prophet betete eigens für ihn um tiefes Verständnis der Religion und der Auslegung des Korans.",
+    "kategori": "Gefährten"
+  },
+  {
+    "ifade": "Jemandem eine Spende vorzuhalten ist im Islam erwünscht, weil es an den Wert der Wohltat erinnert.",
+    "dogruMu": false,
+    "aciklama": "Sure Al-Baqara, Vers 264 gebietet, Almosen nicht durch Vorhaltungen und Kränkungen zunichtezumachen.",
+    "kategori": "Ethik"
+  },
+  {
+    "ifade": "Der Heilige Koran erwähnt, dass dem Propheten Sulaiman (Salomo) die Sprache der Vögel gelehrt und der Wind ihm dienstbar gemacht wurde.",
+    "dogruMu": true,
+    "aciklama": "Diese Wunder werden in Sure An-Naml 16 und Sure Al-Anbiya 81 ausdrücklich berichtet.",
+    "kategori": "Koran"
+  },
+  {
+    "ifade": "Der islamische Hidschri-Kalender wurde bereits zu Lebzeiten des Propheten Muhammad (Friede sei mit ihm) offiziell eingeführt.",
+    "dogruMu": false,
+    "aciklama": "Der Hidschri-Kalender wurde erst unter dem zweiten Kalifen Umar (r.a.) nach Beratung mit dem Hidschra-Jahr als Beginn eingeführt.",
+    "kategori": "Sira"
+  },
+  {
+    "ifade": "Zinsen bzw. Wucher (Riba) zählen zu den großen Sünden, die im Heiligen Koran ausdrücklich verboten sind.",
+    "dogruMu": true,
+    "aciklama": "Sure Al-Baqara, Vers 275 erklärt, dass Allah den Handel erlaubt und Zinsen (Riba) verboten hat.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Im Islam ist jeder nur dafür verantwortlich, selbst satt zu werden; satt zu schlafen, während der Nachbar hungert, ist religiös unbedenklich.",
+    "dogruMu": false,
+    "aciklama": "Ein authentischer Hadith besagt, dass derjenige keinen vollkommenen Glauben hat, der satt schläft, während sein Nachbar hungert.",
+    "kategori": "Ethik"
   }
 ]

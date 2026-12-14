@@ -758,5 +758,937 @@
   {
     "kelime": "QANAAH",
     "ipucu": "Contentment and gratitude with lawful provision"
+  },
+  {
+    "kelime": "BAQARA",
+    "ipucu": "The longest surah of the Quran"
+  },
+  {
+    "kelime": "NISA",
+    "ipucu": "Surah addressing family and inheritance law"
+  },
+  {
+    "kelime": "MAIDA",
+    "ipucu": "Surah meaning 'The Table Spread' with legal rulings"
+  },
+  {
+    "kelime": "ANAM",
+    "ipucu": "Meccan surah focusing on monotheism and livestock"
+  },
+  {
+    "kelime": "ARAF",
+    "ipucu": "Surah named after the elevated barrier between Paradise and Hell"
+  },
+  {
+    "kelime": "ANFAL",
+    "ipucu": "Surah detailing the Battle of Badr and spoils"
+  },
+  {
+    "kelime": "MARYAM",
+    "ipucu": "Surah named after the mother of Prophet Jesus"
+  },
+  {
+    "kelime": "TAHA",
+    "ipucu": "Surah recounting Moses' story and the Quran as mercy"
+  },
+  {
+    "kelime": "ANBIYA",
+    "ipucu": "Surah titled 'The Prophets'"
+  },
+  {
+    "kelime": "MUMINUN",
+    "ipucu": "Surah describing the qualities of successful believers"
+  },
+  {
+    "kelime": "FURQAN",
+    "ipucu": "Surah meaning 'The Criterion' between truth and falsehood"
+  },
+  {
+    "kelime": "NAML",
+    "ipucu": "Surah meaning 'The Ant' containing two Bismillahs"
+  },
+  {
+    "kelime": "QASAS",
+    "ipucu": "Surah narrating the life of Moses in detail"
+  },
+  {
+    "kelime": "ANKABUT",
+    "ipucu": "Surah 'The Spider' highlighting the fragility of false trusts"
+  },
+  {
+    "kelime": "LUQMAN",
+    "ipucu": "Surah containing a wise father's advice to his son"
+  },
+  {
+    "kelime": "AHZAB",
+    "ipucu": "Surah covering the Battle of the Trench"
+  },
+  {
+    "kelime": "SABA",
+    "ipucu": "Surah recounting the story of the people of Sheba"
+  },
+  {
+    "kelime": "FATIR",
+    "ipucu": "Surah meaning 'The Originator' of heavens and earth"
+  },
+  {
+    "kelime": "SAFFAT",
+    "ipucu": "Surah beginning with angels ranged in ranks"
+  },
+  {
+    "kelime": "ZUMAR",
+    "ipucu": "Surah titled 'The Groups' or 'The Throngs'"
+  },
+  {
+    "kelime": "FUSSILAT",
+    "ipucu": "Surah meaning 'Explained in Detail'"
+  },
+  {
+    "kelime": "ZUKHRUF",
+    "ipucu": "Surah meaning 'Ornaments of Gold'"
+  },
+  {
+    "kelime": "DUKHAN",
+    "ipucu": "Meccan surah meaning 'The Smoke'"
+  },
+  {
+    "kelime": "JATHIYA",
+    "ipucu": "Surah meaning 'The Crouching'"
+  },
+  {
+    "kelime": "AHQAF",
+    "ipucu": "Surah meaning 'The Wind-Curved Sandhills'"
+  },
+  {
+    "kelime": "FATH",
+    "ipucu": "Surah 'The Victory' revealed after Hudaybiyyah"
+  },
+  {
+    "kelime": "HUJURAT",
+    "ipucu": "Surah teaching brotherhood and social ethics"
+  },
+  {
+    "kelime": "QAF",
+    "ipucu": "Surah strongly reminding of resurrection"
+  },
+  {
+    "kelime": "DHARIYAT",
+    "ipucu": "Surah starting with the winnowing winds"
+  },
+  {
+    "kelime": "TUR",
+    "ipucu": "Surah beginning with an oath by Mount Sinai"
+  },
+  {
+    "kelime": "NAJM",
+    "ipucu": "Surah 'The Star' referencing the Heavenly Ascent"
+  },
+  {
+    "kelime": "QAMAR",
+    "ipucu": "Surah 'The Moon' referring to its splitting"
+  },
+  {
+    "kelime": "RAHMAN",
+    "ipucu": "Surah 'The Most Merciful' repeating the blessing refrain"
+  },
+  {
+    "kelime": "WAQIA",
+    "ipucu": "Surah 'The Inevitable' describing three groups on Judgment Day"
+  },
+  {
+    "kelime": "HADID",
+    "ipucu": "Surah 'The Iron' encouraging charity"
+  },
+  {
+    "kelime": "HASHR",
+    "ipucu": "Surah ending with the Beautiful Names of Allah"
+  },
+  {
+    "kelime": "SAFF",
+    "ipucu": "Surah 'The Ranks' urging unity in faith"
+  },
+  {
+    "kelime": "JUMUA",
+    "ipucu": "Surah commanding attendance at Friday prayer"
+  },
+  {
+    "kelime": "TAGHABUN",
+    "ipucu": "Surah 'Mutual Loss and Gain'"
+  },
+  {
+    "kelime": "TALAQ",
+    "ipucu": "Surah outlining family law and divorce rules"
+  },
+  {
+    "kelime": "QALAM",
+    "ipucu": "Surah 'The Pen' praising the Prophet's noble character"
+  },
+  {
+    "kelime": "HAQQA",
+    "ipucu": "Surah 'The Inevitable Reality'"
+  },
+  {
+    "kelime": "MAARIJ",
+    "ipucu": "Surah 'The Ascending Stairways'"
+  },
+  {
+    "kelime": "NUH",
+    "ipucu": "Surah dedicated to Prophet Noah's call"
+  },
+  {
+    "kelime": "JINN",
+    "ipucu": "Surah about jinn listening to the Quran"
+  },
+  {
+    "kelime": "MUZZAMMIL",
+    "ipucu": "Surah advising night prayer"
+  },
+  {
+    "kelime": "QIYAMA",
+    "ipucu": "Surah 'The Resurrection'"
+  },
+  {
+    "kelime": "INSAN",
+    "ipucu": "Surah 'Man' describing creation and rewards"
+  },
+  {
+    "kelime": "MURSALAT",
+    "ipucu": "Surah 'Those Sent Forth'"
+  },
+  {
+    "kelime": "NABA",
+    "ipucu": "First surah of Juz Amma meaning 'The Tidings'"
+  },
+  {
+    "kelime": "NAZIAT",
+    "ipucu": "Surah 'Those Who Pull Out'"
+  },
+  {
+    "kelime": "ABASA",
+    "ipucu": "Surah 'He Frowned'"
+  },
+  {
+    "kelime": "TAKWIR",
+    "ipucu": "Surah 'The Overthrowing'"
+  },
+  {
+    "kelime": "INFITAR",
+    "ipucu": "Surah 'The Cleaving' of 19 verses"
+  },
+  {
+    "kelime": "BURUJ",
+    "ipucu": "Surah 'The Constellations'"
+  },
+  {
+    "kelime": "TARIQ",
+    "ipucu": "Surah 'The Nightcomer'"
+  },
+  {
+    "kelime": "ALA",
+    "ipucu": "Surah 'The Most High'"
+  },
+  {
+    "kelime": "GHASHIYA",
+    "ipucu": "Surah 'The Overwhelming'"
+  },
+  {
+    "kelime": "FAJR",
+    "ipucu": "Surah 'The Dawn'"
+  },
+  {
+    "kelime": "BALAD",
+    "ipucu": "Surah 'The City' referring to Mecca"
+  },
+  {
+    "kelime": "SHAMS",
+    "ipucu": "Surah 'The Sun'"
+  },
+  {
+    "kelime": "LAYL",
+    "ipucu": "Surah 'The Night'"
+  },
+  {
+    "kelime": "SHARH",
+    "ipucu": "Surah 'The Relief' promising ease with hardship"
+  },
+  {
+    "kelime": "TIN",
+    "ipucu": "Surah 'The Fig'"
+  },
+  {
+    "kelime": "ALAQ",
+    "ipucu": "Surah containing the first revealed command 'Read'"
+  },
+  {
+    "kelime": "BAYYINA",
+    "ipucu": "Surah 'The Clear Proof'"
+  },
+  {
+    "kelime": "ZALZALA",
+    "ipucu": "Surah 'The Earthquake' noting even an atom's weight of deeds"
+  },
+  {
+    "kelime": "ADIYAT",
+    "ipucu": "Surah 'The Courser'"
+  },
+  {
+    "kelime": "QARIA",
+    "ipucu": "Surah 'The Calamity'"
+  },
+  {
+    "kelime": "TAKATHUR",
+    "ipucu": "Surah warning against worldly rivalry"
+  },
+  {
+    "kelime": "ASR",
+    "ipucu": "Three-verse surah swearing by time"
+  },
+  {
+    "kelime": "HUMAZA",
+    "ipucu": "Surah 'The Traducer' condemning slander"
+  },
+  {
+    "kelime": "FIL",
+    "ipucu": "Surah 'The Elephant' recounting Abraha's defeat"
+  },
+  {
+    "kelime": "QURAISH",
+    "ipucu": "Surah reminding the tribe of Mecca to worship Allah"
+  },
+  {
+    "kelime": "MAUN",
+    "ipucu": "Surah 'Small Kindnesses' condemning hypocrisy"
+  },
+  {
+    "kelime": "MASAD",
+    "ipucu": "Surah 'The Palm Fiber'"
+  },
+  {
+    "kelime": "NAS",
+    "ipucu": "Final surah of the Quran seeking refuge in Allah"
+  },
+  {
+    "kelime": "ADAM",
+    "ipucu": "The first human and first prophet"
+  },
+  {
+    "kelime": "IDRIS",
+    "ipucu": "Prophet known for writing with the pen and elevated station"
+  },
+  {
+    "kelime": "HUD",
+    "ipucu": "Prophet sent to the people of Ad"
+  },
+  {
+    "kelime": "SALIH",
+    "ipucu": "Prophet sent to Thamud with the miracle of the she-camel"
+  },
+  {
+    "kelime": "LOT",
+    "ipucu": "Prophet and nephew of Abraham"
+  },
+  {
+    "kelime": "JACOB",
+    "ipucu": "Prophet and father of Prophet Joseph"
+  },
+  {
+    "kelime": "SHUAYB",
+    "ipucu": "Prophet sent to Midian teaching fair weights"
+  },
+  {
+    "kelime": "AARON",
+    "ipucu": "Prophet and brother who assisted Moses"
+  },
+  {
+    "kelime": "ELIJAH",
+    "ipucu": "Prophet who called his people away from idols"
+  },
+  {
+    "kelime": "ELISHA",
+    "ipucu": "Prophet who succeeded Elijah"
+  },
+  {
+    "kelime": "DHULKIFL",
+    "ipucu": "Prophet praised in the Quran for steadfast patience"
+  },
+  {
+    "kelime": "JOHN",
+    "ipucu": "Prophet son of Zechariah given wisdom in youth"
+  },
+  {
+    "kelime": "JESUS",
+    "ipucu": "Prophet to whom the Gospel was revealed"
+  },
+  {
+    "kelime": "MUHAMMAD",
+    "ipucu": "The final Messenger sent as a mercy to the worlds"
+  },
+  {
+    "kelime": "ABUBAKR",
+    "ipucu": "The first Caliph of Islam known as Al-Siddiq"
+  },
+  {
+    "kelime": "UMAR",
+    "ipucu": "The second Caliph known as Al-Farooq for justice"
+  },
+  {
+    "kelime": "UTHMAN",
+    "ipucu": "The third Caliph who standardized copies of the Quran"
+  },
+  {
+    "kelime": "ALI",
+    "ipucu": "The fourth Caliph and cousin of the Prophet"
+  },
+  {
+    "kelime": "KHADIJA",
+    "ipucu": "The first believer and first Mother of the Believers"
+  },
+  {
+    "kelime": "AISHA",
+    "ipucu": "Mother of the Believers renowned in hadith and fiqh"
+  },
+  {
+    "kelime": "FATIMA",
+    "ipucu": "Daughter of the Prophet and mother of Hasan and Husayn"
+  },
+  {
+    "kelime": "HAMZA",
+    "ipucu": "Uncle of the Prophet martyred at Uhud"
+  },
+  {
+    "kelime": "BILAL",
+    "ipucu": "The first muezzin in Islam"
+  },
+  {
+    "kelime": "SALMAN",
+    "ipucu": "Companion who suggested digging the trench"
+  },
+  {
+    "kelime": "MUSAB",
+    "ipucu": "First teacher sent to Medina before the Hijrah"
+  },
+  {
+    "kelime": "ZAYD",
+    "ipucu": "Chief scribe who compiled the Quran"
+  },
+  {
+    "kelime": "ANAS",
+    "ipucu": "Companion who served the Prophet for ten years"
+  },
+  {
+    "kelime": "MUADH",
+    "ipucu": "Companion sent as judge and teacher to Yemen"
+  },
+  {
+    "kelime": "KHALID",
+    "ipucu": "Renowned commander titled Sword of Allah"
+  },
+  {
+    "kelime": "AMMAR",
+    "ipucu": "Early companion who endured severe persecution"
+  },
+  {
+    "kelime": "SUMAYYA",
+    "ipucu": "The first martyr in Islamic history"
+  },
+  {
+    "kelime": "HASAN",
+    "ipucu": "Grandson of the Prophet known for peacemaking"
+  },
+  {
+    "kelime": "HUSAYN",
+    "ipucu": "Beloved grandson of the Prophet martyred at Karbala"
+  },
+  {
+    "kelime": "TALHA",
+    "ipucu": "Companion who shielded the Prophet at Uhud"
+  },
+  {
+    "kelime": "ZUBAYR",
+    "ipucu": "Companion known as the disciple of the Prophet"
+  },
+  {
+    "kelime": "JAFAR",
+    "ipucu": "Companion who recited Surah Maryam before the Negus"
+  },
+  {
+    "kelime": "ASMA",
+    "ipucu": "Companion who carried provisions to Cave Thawr"
+  },
+  {
+    "kelime": "BUKHARI",
+    "ipucu": "Compiler of the most authentic hadith collection Sahih al-Bukhari"
+  },
+  {
+    "kelime": "MUSLIM",
+    "ipucu": "Renowned hadith scholar author of Sahih Muslim"
+  },
+  {
+    "kelime": "TIRMIDHI",
+    "ipucu": "Hadith scholar famous for his Sunan and Shamail"
+  },
+  {
+    "kelime": "NASAI",
+    "ipucu": "Author of Sunan al-Nasai in the six major collections"
+  },
+  {
+    "kelime": "GHAZALI",
+    "ipucu": "Great Islamic scholar author of Ihya Ulum al-Din"
+  },
+  {
+    "kelime": "SHAFII",
+    "ipucu": "Founder of the Shafii school and usul al-fiqh"
+  },
+  {
+    "kelime": "MALIK",
+    "ipucu": "Imam of Medina and author of Al-Muwatta"
+  },
+  {
+    "kelime": "HANBAL",
+    "ipucu": "Imam and compiler of the encyclopedic Musnad"
+  },
+  {
+    "kelime": "MATURIDI",
+    "ipucu": "Great Sunni theologian founder of the Maturidi school"
+  },
+  {
+    "kelime": "ASHARI",
+    "ipucu": "Prominent Sunni theologian of the Ashari school"
+  },
+  {
+    "kelime": "SINAN",
+    "ipucu": "Master Ottoman architect of Selimiye and Suleymaniye"
+  },
+  {
+    "kelime": "RECITATION",
+    "ipucu": "Reciting verses of the Quran during prayer"
+  },
+  {
+    "kelime": "SITTING",
+    "ipucu": "Final sitting posture in prayer to recite Tashahhud"
+  },
+  {
+    "kelime": "TAKBEER",
+    "ipucu": "Opening Takbir that initiates the prayer"
+  },
+  {
+    "kelime": "WITR",
+    "ipucu": "Odd-numbered prayer performed after Isha"
+  },
+  {
+    "kelime": "FUNERAL",
+    "ipucu": "Congregational prayer for a deceased Muslim"
+  },
+  {
+    "kelime": "EID",
+    "ipucu": "Festive congregational prayer on Eid mornings"
+  },
+  {
+    "kelime": "ECLIPSE",
+    "ipucu": "Special prayer offered during a solar eclipse"
+  },
+  {
+    "kelime": "LUNAR",
+    "ipucu": "Special prayer performed during a lunar eclipse"
+  },
+  {
+    "kelime": "SAAY",
+    "ipucu": "Walking seven times between Safa and Marwa"
+  },
+  {
+    "kelime": "MIQAT",
+    "ipucu": "Designated boundary stations for entering Ihram"
+  },
+  {
+    "kelime": "JAMARAT",
+    "ipucu": "Pillars in Mina where pilgrims cast pebbles"
+  },
+  {
+    "kelime": "SAFA",
+    "ipucu": "Hill where the Sa'y ritual begins in Mecca"
+  },
+  {
+    "kelime": "MARWA",
+    "ipucu": "Hill where the seventh lap of Sa'y concludes"
+  },
+  {
+    "kelime": "OBLIGATORY",
+    "ipucu": "Religious duty strictly commanded by clear proof"
+  },
+  {
+    "kelime": "WAJIB",
+    "ipucu": "Necessary duty supported by strong evidence"
+  },
+  {
+    "kelime": "RECOMMENDED",
+    "ipucu": "Virtuous act encouraged and rewarded in Islam"
+  },
+  {
+    "kelime": "PERMISSIBLE",
+    "ipucu": "Neutral lawful action neither commanded nor forbidden"
+  },
+  {
+    "kelime": "DISLIKED",
+    "ipucu": "Act that is discouraged though not strictly forbidden"
+  },
+  {
+    "kelime": "FORBIDDEN",
+    "ipucu": "Action strictly prohibited by Islamic law"
+  },
+  {
+    "kelime": "HALAL",
+    "ipucu": "Lawful and permitted according to Islamic guidance"
+  },
+  {
+    "kelime": "USURY",
+    "ipucu": "Interest and unjust gain strictly prohibited in Islam"
+  },
+  {
+    "kelime": "LOAN",
+    "ipucu": "Benevolent interest-free loan given for Allah's sake"
+  },
+  {
+    "kelime": "EXPIATION",
+    "ipucu": "Atonement for a broken oath or missed obligation"
+  },
+  {
+    "kelime": "WIPING",
+    "ipucu": "Passing wet hands over the head or leather socks"
+  },
+  {
+    "kelime": "PURITY",
+    "ipucu": "Ritual and spiritual cleanliness before worship"
+  },
+  {
+    "kelime": "IMPURITY",
+    "ipucu": "Physical impurity that must be removed before prayer"
+  },
+  {
+    "kelime": "MENSTRUAL",
+    "ipucu": "Monthly natural cycle exempting women from prayer"
+  },
+  {
+    "kelime": "HYPOCRISY",
+    "ipucu": "Outwardly showing faith while concealing disbelief"
+  },
+  {
+    "kelime": "TAWHID",
+    "ipucu": "Absolute oneness and uniqueness of Allah"
+  },
+  {
+    "kelime": "LEADERSHIP",
+    "ipucu": "Leading the congregation in ritual prayer"
+  },
+  {
+    "kelime": "FORBEARANCE",
+    "ipucu": "Gentleness and self-restraint despite having power"
+  },
+  {
+    "kelime": "ALTRUISM",
+    "ipucu": "Preferring others over oneself even when in need"
+  },
+  {
+    "kelime": "SCRUPULOUS",
+    "ipucu": "Avoiding even doubtful matters out of reverence"
+  },
+  {
+    "kelime": "SERENITY",
+    "ipucu": "Divine tranquility sent down into believers' hearts"
+  },
+  {
+    "kelime": "AFFECTION",
+    "ipucu": "Deep spiritual love for Allah and His creation"
+  },
+  {
+    "kelime": "CHASTITY",
+    "ipucu": "Modesty and preserving personal honor from sin"
+  },
+  {
+    "kelime": "COURAGE",
+    "ipucu": "Moral bravery in standing up for truth and justice"
+  },
+  {
+    "kelime": "TRUTHFUL",
+    "ipucu": "Being truthful in speech, intention, and action"
+  },
+  {
+    "kelime": "REFLECTION",
+    "ipucu": "Deep contemplation upon Allah's creation and signs"
+  },
+  {
+    "kelime": "REMEMBRANCE",
+    "ipucu": "Heeding reminders and taking spiritual lessons"
+  },
+  {
+    "kelime": "VIGILANCE",
+    "ipucu": "Mindfulness that Allah is always watching"
+  },
+  {
+    "kelime": "INTROSPECT",
+    "ipucu": "Daily self-reckoning of one's deeds and intentions"
+  },
+  {
+    "kelime": "SHOWINGOFF",
+    "ipucu": "Performing worship to seek people's praise"
+  },
+  {
+    "kelime": "ARROGANCE",
+    "ipucu": "Rejecting truth and looking down on others"
+  },
+  {
+    "kelime": "ENVY",
+    "ipucu": "Wishing that another person loses their blessing"
+  },
+  {
+    "kelime": "ADMIRATION",
+    "ipucu": "Wishing for a blessing like someone else's without malice"
+  },
+  {
+    "kelime": "TALEBEAR",
+    "ipucu": "Carrying gossip to cause discord between people"
+  },
+  {
+    "kelime": "SLANDER",
+    "ipucu": "Falsely accusing someone of a fault they do not have"
+  },
+  {
+    "kelime": "SPYING",
+    "ipucu": "Prying into people's private affairs and faults"
+  },
+  {
+    "kelime": "MODERATION",
+    "ipucu": "Balanced spending avoiding waste and miserliness"
+  },
+  {
+    "kelime": "RESOLVE",
+    "ipucu": "Firm determination to pursue a righteous goal"
+  },
+  {
+    "kelime": "STEADFAST",
+    "ipucu": "Remaining firm upon the straight path"
+  },
+  {
+    "kelime": "CONTENT",
+    "ipucu": "Heartfelt acceptance of Allah's decree"
+  },
+  {
+    "kelime": "TAHLIL",
+    "ipucu": "Declaring there is no god worthy of worship except Allah"
+  },
+  {
+    "kelime": "TAHMID",
+    "ipucu": "Saying Alhamdulillah in gratitude to Allah"
+  },
+  {
+    "kelime": "REFUGE",
+    "ipucu": "Seeking Allah's protection from evil and Satan"
+  },
+  {
+    "kelime": "JABALNUR",
+    "ipucu": "Mountain near Mecca housing the Cave of Hira"
+  },
+  {
+    "kelime": "HUNAYN",
+    "ipucu": "Valley battle shortly after the Conquest of Mecca"
+  },
+  {
+    "kelime": "MUTAH",
+    "ipucu": "Expedition where three Muslim commanders were martyred"
+  },
+  {
+    "kelime": "TAIF",
+    "ipucu": "City visited by the Prophet during the Year of Sorrow"
+  },
+  {
+    "kelime": "AQABA",
+    "ipucu": "Pass near Mina where Medinan pledges occurred"
+  },
+  {
+    "kelime": "RIDWAN",
+    "ipucu": "Pledge under the tree praised in Surah Al-Fath"
+  },
+  {
+    "kelime": "BROTHER",
+    "ipucu": "Brotherhood pact between Muhajirun and Ansar"
+  },
+  {
+    "kelime": "CALIPHATE",
+    "ipucu": "Institution of leadership after the Prophet"
+  },
+  {
+    "kelime": "STRIVING",
+    "ipucu": "Inner spiritual struggle against one's lower desires"
+  },
+  {
+    "kelime": "COUNSEL",
+    "ipucu": "Mutual consultation with knowledgeable people"
+  },
+  {
+    "kelime": "HOUSEHOLD",
+    "ipucu": "The blessed family and household of the Prophet"
+  },
+  {
+    "kelime": "KARBALA",
+    "ipucu": "Place where Husayn and companions were martyred"
+  },
+  {
+    "kelime": "TENBLESSED",
+    "ipucu": "The ten companions promised Paradise in their lifetime"
+  },
+  {
+    "kelime": "HAGAR",
+    "ipucu": "Mother of Ishmael who ran between Safa and Marwa"
+  },
+  {
+    "kelime": "ASIYA",
+    "ipucu": "Righteous believer in Pharaoh's palace praised in the Quran"
+  },
+  {
+    "kelime": "BILQIS",
+    "ipucu": "Queen of Sheba who accepted truth through Solomon"
+  },
+  {
+    "kelime": "MUDDATHIR",
+    "ipucu": "Surah commanding the Prophet to arise and warn"
+  },
+  {
+    "kelime": "SHIRK",
+    "ipucu": "Associating partners with Allah"
+  },
+  {
+    "kelime": "ZUHUD",
+    "ipucu": "Detaching the heart from worldly excess"
+  },
+  {
+    "kelime": "ARCH",
+    "ipucu": "Traditional arch form in mosque architecture"
+  },
+  {
+    "kelime": "SUPPLICATE",
+    "ipucu": "Heartfelt supplication and humble entreaty"
+  },
+  {
+    "kelime": "REUNION",
+    "ipucu": "Spiritual reunion with the Beloved Creator"
+  },
+  {
+    "kelime": "BLESSING",
+    "ipucu": "Spiritual abundance and inner illumination"
+  },
+  {
+    "kelime": "DUTY",
+    "ipucu": "Essential moral or religious obligation"
+  },
+  {
+    "kelime": "TASAWWUF",
+    "ipucu": "Islamic spiritual science of purifying the heart"
+  },
+  {
+    "kelime": "GNOSIS",
+    "ipucu": "Deep spiritual knowledge of Allah"
+  },
+  {
+    "kelime": "CERTAINTY",
+    "ipucu": "Unshakeable certainty and conviction in faith"
+  },
+  {
+    "kelime": "INSIGHT",
+    "ipucu": "Deep spiritual wisdom and inner discernment"
+  },
+  {
+    "kelime": "GLADNEWS",
+    "ipucu": "Joyful good tidings given to believers"
+  },
+  {
+    "kelime": "ZEAL",
+    "ipucu": "Noble spiritual aspiration and endeavor"
+  },
+  {
+    "kelime": "REGARD",
+    "ipucu": "Careful observance of rights and trusts"
+  },
+  {
+    "kelime": "AFFINITY",
+    "ipucu": "Warm fellowship and harmony among believers"
+  },
+  {
+    "kelime": "GRACE",
+    "ipucu": "Allah's gentle favor and unmerited kindness"
+  },
+  {
+    "kelime": "GENEROUS",
+    "ipucu": "Nobility of character and generosity"
+  },
+  {
+    "kelime": "MEEKNESS",
+    "ipucu": "Gentle temperament and patient restraint"
+  },
+  {
+    "kelime": "CHASTE",
+    "ipucu": "Pure and honorable person avoiding sin"
+  },
+  {
+    "kelime": "TRUSTY",
+    "ipucu": "Trustworthy person of complete integrity"
+  },
+  {
+    "kelime": "GENTLE",
+    "ipucu": "Mild-mannered and forbearing character"
+  },
+  {
+    "kelime": "GODFEAR",
+    "ipucu": "God-conscious person mindful of Allah"
+  },
+  {
+    "kelime": "GRATEFUL",
+    "ipucu": "Thankful believer who appreciates blessings"
+  },
+  {
+    "kelime": "PATIENT",
+    "ipucu": "Steadfast person enduring trials patiently"
+  },
+  {
+    "kelime": "MINDFUL",
+    "ipucu": "Believer who remembers Allah abundantly"
+  },
+  {
+    "kelime": "DEVOUT",
+    "ipucu": "Devoted worshipper committed to prayer"
+  },
+  {
+    "kelime": "SCHOLAR",
+    "ipucu": "Learned scholar of Islamic sciences"
+  },
+  {
+    "kelime": "DISCREET",
+    "ipucu": "Giving charity quietly without seeking attention"
+  },
+  {
+    "kelime": "FAVOR",
+    "ipucu": "Every material and spiritual gift from Allah"
+  },
+  {
+    "kelime": "PARABLE",
+    "ipucu": "Meaningful narrative told for moral reflection"
+  },
+  {
+    "kelime": "DISPUTE",
+    "ipucu": "Avoiding futile arguments and quarrels"
+  },
+  {
+    "kelime": "SEEKING",
+    "ipucu": "Drawing near to Allah through righteous deeds"
+  },
+  {
+    "kelime": "ORATORY",
+    "ipucu": "Art of delivering impactful sermons in the mosque"
+  },
+  {
+    "kelime": "CALLIGRAPH",
+    "ipucu": "Islamic art of sacred Arabic calligraphy"
+  },
+  {
+    "kelime": "RIBAT",
+    "ipucu": "Historic Islamic center for learning and hospitality"
   }
 ]

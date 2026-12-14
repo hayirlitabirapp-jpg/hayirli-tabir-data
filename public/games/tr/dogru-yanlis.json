@@ -1954,5 +1954,1169 @@
     "dogruMu": true,
     "aciklama": "Ağır hastalık ve kayıplara rağmen şükrünü koruduğu için Kur’an’da övülmüştür.",
     "kategori": "Kıssalar"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de toplam 114 sure bulunmaktadır.",
+    "dogruMu": true,
+    "aciklama": "Kur'an Fatiha suresi ile başlar ve Nas suresi ile sona erer.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'in en uzun suresi Yasin suresidir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an'ın en uzun suresi 286 ayetten oluşan Bakara suresidir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "İslam tarihinde Hicret, 622 yılında Mekke'den Medine'ye gerçekleşmiştir.",
+    "dogruMu": true,
+    "aciklama": "Hicret olayı Hicri takvimin başlangıcı kabul edilir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Vitir namazı beş vakit farz namazdan biridir.",
+    "dogruMu": false,
+    "aciklama": "Beş vakit farz namaz sabah, öğle, ikindi, akşam ve yatsıdır; vitir farz değildir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ebubekir, Hicret yolculuğunda Hz. Muhammed'e (s.a.v.) yol arkadaşlığı yapmıştır.",
+    "dogruMu": true,
+    "aciklama": "Bu yol arkadaşlığı Tevbe suresi 40. ayette zikredilir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Gıybet, bir kimsenin yüzüne karşı kusurunu söylemektir.",
+    "dogruMu": false,
+    "aciklama": "Gıybet, bir müminin arkasından hoşlanmayacağı bir özelliğini konuşmaktır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı açıkça geçen tek kadın Hz. Meryem'dir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Meryem'in adı Kur'an'da 34 kez geçer ve onun adını taşıyan bir sure vardır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Bedir Savaşı, Müslümanların müşriklerle yaptığı ikinci büyük savaştır.",
+    "dogruMu": false,
+    "aciklama": "Hicri 2. yılda gerçekleşen Bedir Savaşı, Müslümanların ilk büyük savaşıdır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Oruç ibadeti, tan yerinin ağarmasından (imsak) güneş batıncaya kadar sürer.",
+    "dogruMu": true,
+    "aciklama": "Bakara suresi 187. ayette orucun vakit sınırları açıkça bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ömer, İslam tarihinin ilk halifesidir.",
+    "dogruMu": false,
+    "aciklama": "İslam'ın ilk halifesi Hz. Ebubekir'dir; Hz. Ömer ikinci halifedir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Sıla-i rahim, akraba ve yakınlarla bağı koparmayıp onları gözetmek demektir.",
+    "dogruMu": true,
+    "aciklama": "Kur'an ve sahih hadislerde sıla-i rahim önemle emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de toplam 20 peygamberin ismi geçmektedir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'de toplam 25 peygamberin ismi açıkça zikredilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "İlk vahiy, Ramazan ayında Nur Dağı'ndaki Hira Mağarası'nda inmiştir.",
+    "dogruMu": true,
+    "aciklama": "İnen ilk ayetler Alak suresinin ilk beş ayetidir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Cuma namazı yolculukta olan seferi kimselere de farzdır.",
+    "dogruMu": false,
+    "aciklama": "Cuma namazı mukim olanlara farzdır; yolcu olan seferilere farz değildir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Bilal-i Habeşi, İslam'ın ilk müezzinidir.",
+    "dogruMu": true,
+    "aciklama": "Mescid-i Nebevi'de ezan okumak üzere bizzat Hz. Peygamber tarafından görevlendirilmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da sadece anne ve babaya iyilik emredilmiş, komşu hakkından bahsedilmemiştir.",
+    "dogruMu": false,
+    "aciklama": "Nisa suresi 36. ayette ve pek çok sahih hadiste komşuya iyilik emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kevser suresi, Kur'an-ı Kerim'in en kısa suresidir.",
+    "dogruMu": true,
+    "aciklama": "Kevser suresi yalnızca 3 ayetten oluşur.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hudeybiye Antlaşması Mekke'nin fethinden sonra imzalanmıştır.",
+    "dogruMu": false,
+    "aciklama": "Hudeybiye Antlaşması Hicri 6. yılda, Mekke'nin fethinden iki yıl önce imzalanmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Teyemmüm, su bulunmadığında veya suyu kullanmaya engel olduğunda temiz toprakla alınan abdesttir.",
+    "dogruMu": true,
+    "aciklama": "Maide suresi 6. ayette teyemmüm hükmü açıkça bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Osman, Esedullah (Allah'ın Aslanı) lakabıyla tanınan sahabidir.",
+    "dogruMu": false,
+    "aciklama": "Esedullah lakabı Hz. Ali ve Hz. Hamza'ya verilmiştir; Hz. Osman Zinnureyn lakabıyla bilinir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Tecessüs, insanların gizli hallerini ve ayıplarını araştırmak demektir ve Kur'an'da yasaklanmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hucurat suresi 12. ayette tecessüs açıkça yasaklanmıştır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Tevbe suresinin başında diğer tüm sureler gibi Besmele yer alır.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'de başında Besmele bulunmayan tek sure Tevbe suresidir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Mekke'nin Fethi, Hicretin 8. yılında (630) gerçekleşmiştir.",
+    "dogruMu": true,
+    "aciklama": "Fetihten sonra Kabe putlardan temizlenmiş ve genel af ilan edilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Zekat ibadeti zengin fakir ayrımı olmaksızın her Müslümana farzdır.",
+    "dogruMu": false,
+    "aciklama": "Zekat, temel ihtiyaçlarının dışında nisap miktarı mala sahip Müslümanlara farzdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Hatice, Hz. Muhammed'e (s.a.v.) ilk iman eden kişidir.",
+    "dogruMu": true,
+    "aciklama": "İlk vahiy geldiğinde Hz. Peygamber'i teselli etmiş ve desteklemiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Yalan söylemek şaka amacıyla yapıldığında İslam'da serbest bırakılmıştır.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadislerde insanları güldürmek için bile yalan söylemek yasaklanmıştır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Neml suresinde biri surenin başında, diğeri Süleyman Peygamber'in mektubunda olmak üzere iki Besmele bulunur.",
+    "dogruMu": true,
+    "aciklama": "Neml suresi 30. ayette Besmele ayet metni içinde yer alır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hendek Savaşı'nda Medine'nin etrafına hendek kazılması fikrini Hz. Ebubekir önermiştir.",
+    "dogruMu": false,
+    "aciklama": "Hendek kazma fikrini sahabi Selman-ı Farisi önermiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Bayram namazları ve cenaze namazı cemaatle kılınan namazlardandır.",
+    "dogruMu": true,
+    "aciklama": "Bu namazlar tek başına değil cemaatle eda edilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "En fazla hadis rivayet eden sahabi Hz. Ömer'dir.",
+    "dogruMu": false,
+    "aciklama": "En çok hadis rivayet eden sahabi 5374 hadisle Ebu Hureyre'dir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İsar, kendisi ihtiyaç içinde olduğu halde din kardeşini kendisine tercih etmek demektir.",
+    "dogruMu": true,
+    "aciklama": "Haşr suresi 9. ayette Ensar'ın bu üstün ahlakı övülmüştür.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Ayetel Kürsi, Kur'an'ın Al-i İmran suresinde yer alan bir ayettir.",
+    "dogruMu": false,
+    "aciklama": "Ayetel Kürsi, Bakara suresinin 255. ayetidir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Habeşistan'a yapılan hicret, İslam tarihindeki ilk toplu hicrettir.",
+    "dogruMu": true,
+    "aciklama": "Müşriklerin baskısı üzerine bir grup Müslüman 615 yılında Habeşistan'a hicret etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kadir Gecesi Ramazan ayının ilk gecesinde kesin olarak sabitlenmiştir.",
+    "dogruMu": false,
+    "aciklama": "Kadir Gecesi'nin Ramazan'ın son on günündeki tek gecelerde aranması tavsiye edilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Zeyd bin Sabit, Kur'an-ı Kerim'in mushaf haline getirilmesi ve çoğaltılması heyetine başkanlık etmiştir.",
+    "dogruMu": true,
+    "aciklama": "Hem Hz. Ebubekir hem de Hz. Osman döneminde bu görevi yürütmüştür.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da ahde vefasızlık yalnızca büyük devlet antlaşmalarında günah sayılır.",
+    "dogruMu": false,
+    "aciklama": "Verilen her meşru söze sadık kalmak müminin temel ahlak ilkelerindendir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Bakara suresi 282. ayet, Kur'an-ı Kerim'in en uzun ayetidir.",
+    "dogruMu": true,
+    "aciklama": "Müdayene ayeti olarak bilinen bu ayet borçlanmaların yazılmasını düzenler.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Taif yolculuğu, Mekke'nin fethinden hemen sonra gerçekleşmiştir.",
+    "dogruMu": false,
+    "aciklama": "Taif yolculuğu, Hüzün Yılı'nda ve Hicret'ten önce gerçekleşmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İhrama girmek, Arafat vakfesi ve Kabe'yi ziyaret tavafı haccın temel farzlarındandır.",
+    "dogruMu": true,
+    "aciklama": "Bu üç temel rükün yerine getirilmeden hac ibadeti tamamlanmış olmaz.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Aşere-i Mübeşşere, Bedir Savaşı'na katılan on komutan anlamına gelir.",
+    "dogruMu": false,
+    "aciklama": "Aşere-i Mübeşşere, hayattayken cennetle müjdelenen on sahabi demektir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Emanete riayet etmek, maddi eşyaların yanında verilen sırları ve görevleri de korumayı kapsar.",
+    "dogruMu": true,
+    "aciklama": "Nisa suresi 58. ayette emanetlerin ehline verilmesi emredilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim yaklaşık 10 yıllık bir sürede parça parça indirilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim yaklaşık 23 yıllık bir süreçte ayet ayet ve sure sure indirilmiştir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Veda Hutbesi, Hz. Muhammed (s.a.v.) tarafından Hicretin 10. yılında (632) irad edilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Hutbede can ve mal dokunulmazlığı, kadın hakları ve eşitlik ilkeleri vurgulanmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Ramazan ayında unutarak bir şey yemek veya içmek orucu bozar ve kaza gerektirir.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadise göre unutarak yiyip içen kimsenin orucu bozulmaz, hatırladığı an bırakıp devam eder.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Aişe, fıkıh ve hadis ilminde derin bilgi sahibi olan sahabi hanımların başında gelir.",
+    "dogruMu": true,
+    "aciklama": "Pek çok sahabi dini meselelerde Hz. Aişe'nin bilgisine başvurmuştur.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Haset, başkasının sahip olduğu nimetin elinden gitmesini istemeden gıpta etmek demektir.",
+    "dogruMu": false,
+    "aciklama": "Gıpta başkasındaki iyiliğin kendisinde de olmasını istemektir; haset ise o nimetin yok olmasını arzulamaktır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Yusuf suresi, başından sonuna kadar tek bir peygamberin kıssasını anlatan suredir.",
+    "dogruMu": true,
+    "aciklama": "Kur'an'da bu kıssa kıssaların en güzeli (Ahsenü'l-Kasas) olarak nitelendirilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Kıble, Hicret'ten önce Mekke döneminde Mescid-i Aksa'dan Kabe'ye çevrilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Kıble, Hicret'ten yaklaşık 16-17 ay sonra Medine'de Bakara suresi 144. ayetle Kabe'ye çevrilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Abdest alırken yüzü, kolları dirseklerle birlikte ve ayakları topuklarla birlikte yıkamak ile başı mesh etmek farzdır.",
+    "dogruMu": true,
+    "aciklama": "Abdestin bu dört farzı Maide suresi 6. ayette açıkça bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Ensar, Mekke'den Medine'ye göç eden Müslümanlara verilen isimdir.",
+    "dogruMu": false,
+    "aciklama": "Mekke'den göç edenlere Muhacir, onları Medine'de karşılayıp yardım edenlere Ensar denir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İffet, haramlardan uzak durmak ve nefsin aşırı arzularına karşı onuru korumak anlamına gelir.",
+    "dogruMu": true,
+    "aciklama": "Hem erkekler hem de kadınlar için temel bir İslam ahlakı ilkesidir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Fatiha suresi yedi ayetten oluşur ve Medine döneminde indirilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Fatiha suresi yedi ayetten oluşur ancak Mekke döneminde indirilmiştir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Akabe Biatları, Medineli Müslümanların Hz. Peygamber'e bağlılık sözü verdikleri görüşmelerdir.",
+    "dogruMu": true,
+    "aciklama": "Birinci ve İkinci Akabe Biatları Medine'ye Hicret'in zeminini hazırlamıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Teravih namazı Ramazan ayında kılınması farz olan bir namazdır.",
+    "dogruMu": false,
+    "aciklama": "Teravih namazı farz değil, Ramazan gecelerine mahsus müekked bir sünnettir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ali, Hz. Muhammed'in (s.a.v.) hem amcasının oğlu hem de kızı Hz. Fatıma'nın eşidir.",
+    "dogruMu": true,
+    "aciklama": "Çocuk yaşta iman eden ilk kişilerden ve İslam'ın dördüncü halifesidir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İsraf yalnızca yiyecek ve içecekleri çöpe atmakla sınırlıdır.",
+    "dogruMu": false,
+    "aciklama": "Zamanı, suyu, enerjiyi ve her türlü nimeti gereksiz tüketmek israf kapsamına girer.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "İhlas suresi, Allah'ın birliğini (tevhid inancını) özlü biçimde anlatan dört ayetlik bir suredir.",
+    "dogruMu": true,
+    "aciklama": "Surenin adı samimiyet ve arınmış inanç anlamına gelen ihlastan gelir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Uhud Savaşı'nda Müslümanlar hiçbir kayıp vermeden kesin bir zafer kazanmıştır.",
+    "dogruMu": false,
+    "aciklama": "Okçuların yerlerini terk etmesi sonucu Müslümanlar ağır kayıplar vermiş ve Hz. Hamza şehit olmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kelime-i Şehadet getirmek, namaz kılmak, oruç tutmak, zekat vermek ve hacca gitmek İslam'ın beş temel şartıdır.",
+    "dogruMu": true,
+    "aciklama": "Bu beş esas sahih hadislerde İslam'ın temel direkleri olarak bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Mus'ab bin Umeyr, Mekke'nin fethinden sonra Yemen'e vali olarak gönderilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Mus'ab bin Umeyr, Hicret'ten önce Medine'ye İslam'ı öğretmek üzere gönderilen ilk muallimdir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Tevazu, insanın kendini başkalarından üstün görmemesi ve alçakgönüllü davranmasıdır.",
+    "dogruMu": true,
+    "aciklama": "Kur'an'da yeryüzünde kibirle yürümemek emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de geçen es-Sab'u'l-Mesani ifadesi Bakara suresini ifade eder.",
+    "dogruMu": false,
+    "aciklama": "Hicr suresi 87. ayette geçen bu ifade tekrarlanan yedi ayet anlamına gelen Fatiha suresidir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Rıdvan Biatı, Hudeybiye'de bir ağacın altında sahabilerin Hz. Peygamber'e bağlılık sözü vermesidir.",
+    "dogruMu": true,
+    "aciklama": "Fetih suresi 18. ayette Allah'ın bu biat edenlerden razı olduğu bildirilmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Fıtır sadakası (fitre), Kurban Bayramı'ndan önce verilmesi gereken bir sadakadır.",
+    "dogruMu": false,
+    "aciklama": "Fıtır sadakası Ramazan ayı içinde, Ramazan Bayramı namazından önce verilmesi gereken bir sadakadır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hüsn-i zan, mümin kardeşler hakkında aksi kesinleşmedikçe iyi ve olumlu düşünmektir.",
+    "dogruMu": true,
+    "aciklama": "Su-i zandan kaçınmak Hucurat suresi 12. ayette emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de toplam 30 cüz bulunmaktadır.",
+    "dogruMu": true,
+    "aciklama": "Her cüz yaklaşık 20 sayfadan oluşur ve Kur'an'ın düzenli okunmasını kolaylaştırır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) Medine şehrinde dünyaya gelmiştir.",
+    "dogruMu": false,
+    "aciklama": "Hz. Muhammed (s.a.v.) 571 yılında Mekke'de dünyaya gelmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kurban ibadetinde Allah'a ulaşan asıl şey kesilen hayvanların etleri ve kanları değil, kulun takvasıdır.",
+    "dogruMu": true,
+    "aciklama": "Hac suresi 37. ayette Allah'a ulaşanın yalnızca takva olduğu açıkça bildirilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Halid bin Velid, Mekke döneminin ilk yıllarında Müslüman olan sahabilerdendir.",
+    "dogruMu": false,
+    "aciklama": "Hz. Halid bin Velid, Hudeybiye Antlaşması'ndan sonra Medine döneminde Müslüman olmuştur.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam ahlakında öfkeyi kontrol altına almak ve insanları affetmek övülen bir erdemdir.",
+    "dogruMu": true,
+    "aciklama": "Al-i İmran suresi 134. ayette öfkelerini yutan ve insanları affeden müminler övülür.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de ismi açıkça geçen tek melek Cebrail'dir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an'da Cebrail'in yanı sıra Mikail, Malik, Harut ve Marut gibi meleklerin isimleri de geçer.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed'in (s.a.v.) babası Abdullah, o henüz dünyaya gelmeden önce vefat etmiştir.",
+    "dogruMu": true,
+    "aciklama": "Annesi Amine ise Hz. Peygamber altı yaşındayken vefat etmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İman esasları beş tanedir ve kadere iman bunlar arasında yer almaz.",
+    "dogruMu": false,
+    "aciklama": "İman esasları altıdır: Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe ve kadere iman.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ebubekir, Miraç olayını duyduğunda tereddüt etmeden tasdik ettiği için es-Sıddık lakabıyla anılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Bu lakap onun Hz. Peygamber'e olan sarsılmaz sadakatini ve doğrulamasını ifade eder.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da sadece insanlara merhamet emredilmiş, hayvanlara muamele konusunda bir ölçü konulmamıştır.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadislerde hayvanlara eziyet yasaklanmış, susuz bir hayvana su vermek dahi sadaka sayılmıştır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Hicret'ten önce inen sure ve ayetlere Mekki, Hicret'ten sonra inenlere ise Medeni denir.",
+    "dogruMu": true,
+    "aciklama": "Mekki ve Medeni ayrımında temel ölçü mekan değil, Hicret zamanıdır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "İsra ve Miraç mucizesi, Medine döneminin son yıllarında gerçekleşmiştir.",
+    "dogruMu": false,
+    "aciklama": "İsra ve Miraç mucizesi Hicret'ten önce, Mekke döneminde gerçekleşmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Namaz kılarken abdestli olmak, kıbleye yönelmek ve vaktin girmiş olması tüm İslam alimlerinin ittifak ettiği şartlardandır.",
+    "dogruMu": true,
+    "aciklama": "Bu temel şartlar yerine getirilmeden farz namaz sahih olmaz.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Fatıma, Hz. Muhammed'in (s.a.v.) tek çocuğudur.",
+    "dogruMu": false,
+    "aciklama": "Hz. Peygamber'in Kasım, Abdullah ve İbrahim adlı üç oğlu ile Zeyneb, Rukiyye, Ümmü Gülsüm ve Fatıma adlı dört kızı olmuştur.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Nemime (koğuculuk), insanların arasını bozmak amacıyla birinin sözünü diğerine taşımaktır ve haramdır.",
+    "dogruMu": true,
+    "aciklama": "Sahih hadiste söz taşıyan koğucunun cennete giremeyeceği bildirilerek bu davranış şiddetle yasaklanmıştır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Dört büyük ilahi kitaptan biri olan Zebur, Hz. Musa'ya indirilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Zebur Hz. Davud'a, Tevrat ise Hz. Musa'ya indirilmiştir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) peygamberlikten önce de dürüstlüğü sebebiyle Mekkeliler tarafından el-Emin olarak anılırdı.",
+    "dogruMu": true,
+    "aciklama": "Kabe hakemliği olayında da tüm kabileler onun güvenilirliğine ve adaletine başvurmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kişi zekatını kendi anne, baba ve çocuklarına verebilir.",
+    "dogruMu": false,
+    "aciklama": "Kişi bakmakla yükümlü olduğu anne-babasına, dede-ninesine, çocuklarına ve torunlarına zekat veremez.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ömer, hakkı batıldan keskin biçimde ayırt etmesi sebebiyle el-Faruk lakabıyla tanınır.",
+    "dogruMu": true,
+    "aciklama": "Müslüman olmasıyla birlikte Mekke'deki Müslümanlar büyük bir güç ve özgüven kazanmıştır.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Tevekkül, hiçbir tedbir almadan ve çalışmadan sonucu yalnızca Allah'a bırakmak demektir.",
+    "dogruMu": false,
+    "aciklama": "Tevekkül, gerekli tüm sebeplere sarılıp elden gelen çabayı gösterdikten sonra sonucu Allah'a havale etmektir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de secde ayetleri bulunmaktadır ve bunların okunması veya dinlenmesiyle tilavet secdesi yapılır.",
+    "dogruMu": true,
+    "aciklama": "Tilavet secdesi Allah'ın kelamına saygının ve boyun eğmenin bir göstergesidir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hicret sırasında Medine yakınlarında inşa edilen ilk mescit Mescid-i Aksa'dır.",
+    "dogruMu": false,
+    "aciklama": "Hicret sırasında inşa edilen ilk mescit Kuba Mescidi'dir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Ramazan ayında hastalık veya yolculuk sebebiyle oruç tutamayan kişi, tutamadığı günleri başka günlerde kaza eder.",
+    "dogruMu": true,
+    "aciklama": "Bakara suresi 184. ayette bu kolaylık açıkça bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Hasan ve Hz. Hüseyin, Hz. Osman'ın oğullarıdır.",
+    "dogruMu": false,
+    "aciklama": "Hz. Hasan ve Hz. Hüseyin, Hz. Ali ile Hz. Fatıma'nın oğulları ve Hz. Peygamber'in torunlarıdır.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Şükür sadece dil ile hamdetmek değil, verilen nimetleri Allah'ın rızasına uygun kullanmaktır.",
+    "dogruMu": true,
+    "aciklama": "Kalp ile bilmek, dil ile söylemek ve amelle gereğini yapmak şükrün bütününü oluşturur.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Mekke şehrinin adı hiçbir ayette geçmemektedir.",
+    "dogruMu": false,
+    "aciklama": "Fetih suresi 24. ayette Mekke, Al-i İmran suresi 96. ayette ise Bekke şeklinde zikredilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) çocukluğunda sütannesi Halime'nin yanında bir süre çölde büyümüştür.",
+    "dogruMu": true,
+    "aciklama": "Bu dönem Arap toplumunda çocukların fasih Arapça öğrenmesi ve sağlıklı büyümesi için yaygın bir gelenekti.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İtikaf ibadeti yalnızca hac mevsiminde Kabe'de yapılabilir.",
+    "dogruMu": false,
+    "aciklama": "İtikaf, özellikle Ramazan ayının son on gününde cemaatle namaz kılınan camilerde yapılan bir ibadettir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Osman, Kur'an-ı Kerim nüshalarının çoğaltılıp başlıca İslam merkezlerine gönderilmesini sağlamıştır.",
+    "dogruMu": true,
+    "aciklama": "Bu çalışma sayesinde ümmet içinde Kur'an metni ve kıraat birliği korunmuştur.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da riyakarlık (gösteriş), ibadeti başkalarına görünür kıldığı için teşvik edilmiştir.",
+    "dogruMu": false,
+    "aciklama": "Maun suresinde gösteriş için namaz kılanlar kınanmış, ibadetlerde ihlas yani samimiyet emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kehf suresinde Ashab-ı Kehf (Mağara Arkadaşları) ve Zülkarneyn kıssaları anlatılmaktadır.",
+    "dogruMu": true,
+    "aciklama": "Ayrıca Hz. Musa ile salih bir kulun ilim yolculuğu da bu surede yer alır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hayber'in fethi, Hicret'ten önce Mekke döneminde gerçekleşmiştir.",
+    "dogruMu": false,
+    "aciklama": "Hayber'in fethi, Hudeybiye Antlaşması'ndan sonra Hicretin 7. yılında gerçekleşmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Umre ibadeti belirli bir mevsimle sınırlı değilken, Hac ibadeti yalnızca Zilhicce ayının belirli günlerinde yapılır.",
+    "dogruMu": true,
+    "aciklama": "Zaman şartı ve Arafat vakfesi, Hac ile Umre arasındaki en temel farklardandır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Sevr Mağarası'na gizlice yiyecek taşıdığı için Zatü'n-Nitakayn (İki Kuşaklı) lakabını alan sahabi hanım Hz. Hatice'dir.",
+    "dogruMu": false,
+    "aciklama": "Bu lakap Hicret sırasında Hz. Peygamber ve babasına azık taşıyan Hz. Ebubekir'in kızı Esma'ya verilmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da adalet, kişinin kendi aleyhine veya yakınlarının aleyhine bile olsa doğruluktan ayrılmamasını gerektirir.",
+    "dogruMu": true,
+    "aciklama": "Nisa suresi 135. ayet yakınların aleyhine dahi olsa adaleti ayakta tutmayı emreder.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Allah lafzı yalnızca Fatiha ve İhlas surelerinde geçer.",
+    "dogruMu": false,
+    "aciklama": "Kur'an-ı Kerim'de Allah ismi 2600'den fazla kez geçer; hatta Mücadele suresinin her ayetinde yer alır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Suffe, Mescid-i Nebevi'nin bitişiğinde ilim öğrenen ve barınan sahabiler için ayrılmış bir bölümdü.",
+    "dogruMu": true,
+    "aciklama": "Ashab-ı Suffe, İslam tarihinin ilk düzenli eğitim halkasını oluşturmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Namazda rüku ve secde yapmak sadece sünnettir, terk edilse de namaz geçerli olur.",
+    "dogruMu": false,
+    "aciklama": "Rüku ve secde namazın temel farz rükünlerindendir; terk edilirse namaz geçersiz olur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Sümeyye, İslam tarihinin ilk şehidi olarak bilinir.",
+    "dogruMu": true,
+    "aciklama": "Mekke'de ağır işkencelere rağmen imanından dönmeyerek şehit edilmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Su-i zan (kötü zanda bulunmak), delil olmasa bile başkalarının niyetini sorgulamak için serbest bırakılmıştır.",
+    "dogruMu": false,
+    "aciklama": "Hucurat suresi 12. ayette zannın çoğundan sakınılması açıkça emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Lokman suresinde Hz. Lokman'ın oğluna verdiği tevhid, ana-babaya iyilik ve tevazu öğütleri yer alır.",
+    "dogruMu": true,
+    "aciklama": "Lokman suresi 13-19. ayetler bu temel ahlaki tavsiyeleri içerir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Medine Sözleşmesi yalnızca Müslüman kabileler arasında yapılmış ve Yahudi kabileleri kapsamamıştır.",
+    "dogruMu": false,
+    "aciklama": "Medine Sözleşmesi şehirdeki Müslümanlar ile Yahudi ve diğer gruplar arasındaki hak ve sorumlulukları düzenlemiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de zekatın verilebileceği sekiz sınıf insan açıkça belirlenmiştir.",
+    "dogruMu": true,
+    "aciklama": "Tevbe suresi 60. ayette fakirler, miskinler ve borçlular dahil sekiz sınıf sayılmıştır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ebu Eyyub el-Ensari, Mekke'nin önde gelen Kureyş liderlerindendir.",
+    "dogruMu": false,
+    "aciklama": "Hz. Ebu Eyyub el-Ensari Medineli bir Ensar sahabisidir ve Hz. Peygamber'i Hicret'te evinde misafir etmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Hilm, öfkelenme gücü varken dahi yumuşak huylu, sabırlı ve ağırbaşlı davranmaktır.",
+    "dogruMu": true,
+    "aciklama": "Kur'an'da Hz. İbrahim'in halim (yumuşak huylu) sıfatıyla övüldüğü bildirilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de ismi açıkça geçen tek sahabi Hz. Ebubekir'dir.",
+    "dogruMu": false,
+    "aciklama": "Kur'an'da ismi açıkça zikredilen tek sahabi Ahzab suresi 37. ayette geçen Hz. Zeyd bin Harise'dir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) anne ve babasının vefatından sonra önce dedesi Abdülmuttalib'in, ardından amcası Ebu Talib'in himayesinde büyümüştür.",
+    "dogruMu": true,
+    "aciklama": "Ebu Talib, peygamberlik sonrasında da yeğenini Mekke'de korumuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Cenaze namazında her rekatta bir rüku ve iki secde yapılır.",
+    "dogruMu": false,
+    "aciklama": "Cenaze namazı rükusuz ve secdesiz olarak ayakta, dört tekbirle kılınan bir dua namazıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Cafer bin Ebi Talib, Habeşistan kralı Necaşi'nin huzurunda Müslümanların sözcülüğünü yapmıştır.",
+    "dogruMu": true,
+    "aciklama": "Meryem suresinden ayetler okuyarak İslam'ın Hz. İsa ve Hz. Meryem hakkındaki inancını anlatmıştır.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İftira (bühtan), bir kişide gerçekten bulunan bir kusuru arkasından söylemektir.",
+    "dogruMu": false,
+    "aciklama": "Gerçekten bulunan kusuru arkasından söylemek gıybet, onda bulunmayan bir suçu ona yakıştırmak ise iftiradır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'in son iki suresi olan Felak ve Nas surelerine Muavvizeteyn (koruyucu iki sure) denir.",
+    "dogruMu": true,
+    "aciklama": "Hz. Peygamber her türlü kötülükten Allah'a sığınmak için bu sureleri okumuştur.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Tebük Seferi, Müslümanlar ile Kureyşli müşrikler arasında Mekke yakınlarında yapılmıştır.",
+    "dogruMu": false,
+    "aciklama": "Tebük Seferi, Hicri 9. yılda Bizans ordusunun hazırlık yaptığı haberi üzerine kuzeye doğru düzenlenmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam fıkhında zaruret (hayati tehlike) durumunda, haram olan bir yiyecekten hayatı kurtaracak kadar yemek caizdir.",
+    "dogruMu": true,
+    "aciklama": "Bakara suresi 173. ayette çaresiz kalan kimseye aşırıya kaçmamak şartıyla günah olmadığı bildirilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Enes bin Malik, Hz. Peygamber'in sadece son bir yılında yanında bulunmuştur.",
+    "dogruMu": false,
+    "aciklama": "Hz. Enes bin Malik, çocuk yaşta emanet edilerek Hz. Peygamber'e on yıl boyunca hizmet etmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İstişare (danışma), önemli kararlarda bilgi ve tecrübe sahibi kimselerin görüşüne başvurmak demektir.",
+    "dogruMu": true,
+    "aciklama": "Şura suresi 38. ayette müminlerin işlerini aralarında danışarak yaptıkları belirtilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Ramazan ayının ismi hiçbir surede doğrudan zikredilmemiştir.",
+    "dogruMu": false,
+    "aciklama": "Bakara suresi 185. ayette Kur'an'ın indirildiği ay olarak Ramazan ayı ismiyle zikredilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) gençliğinde Mekke'de haksızlığa uğrayanları korumak amacıyla kurulan Hilfü'l-Fudul cemiyetine katılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Peygamberlikten sonra da bu erdemliler antlaşmasını övmüştür.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam'da sadece Ramazan orucu vardır; bunun dışında nafile oruç tutmak yasaklanmıştır.",
+    "dogruMu": false,
+    "aciklama": "Pazartesi-Perşembe, Aşure, Arefe ve Şevval oruçları gibi nafile oruçlar sahih sünnette teşvik edilmiştir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Abdullah bin Mesud, Kur'an'ı en güzel okuyan ve tefsir ilminde önde gelen sahabilerdendir.",
+    "dogruMu": true,
+    "aciklama": "Kabe'nin yanında müşriklere karşı Kur'an'ı ilk kez açıktan okuyan sahabidir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Kibir, insanın temiz giyinmesi ve düzenli görünmesi anlamına gelir.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadise göre kibir, hakkı inkar etmek ve insanları küçümsemektir; temiz giyinmek kibir değildir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Nahl (Bal Arısı), Ankebut (Örümcek) ve Neml (Karınca) gibi canlı isimlerini taşıyan sureler vardır.",
+    "dogruMu": true,
+    "aciklama": "Ayrıca Bakara ve Fil sureleri de hayvan isimlerini taşır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Mute Savaşı, Hz. Muhammed'in (s.a.v.) bizzat komuta ederek katıldığı bir savaştır.",
+    "dogruMu": false,
+    "aciklama": "Mute Savaşı bir seriyyedir; Hz. Peygamber orduyu Zeyd bin Harise, Cafer bin Ebi Talib ve Abdullah bin Revaha komutasında göndermiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Sadaka-i cariye, kişinin vefatından sonra da sevabı devam eden kalıcı hayır eserleri ve faydalı ilimdir.",
+    "dogruMu": true,
+    "aciklama": "Sahih hadiste faydalı ilim, kalıcı hayır ve dua eden hayırlı evlat zikredilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Selman-ı Farisi, doğuştan Medineli bir Arap sahabidir.",
+    "dogruMu": false,
+    "aciklama": "Hz. Selman-ı Farisi İran kökenlidir ve hakikati aramak için uzun yolculuklar yaptıktan sonra Medine'de Müslüman olmuştur.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Hz. Peygamber'in tanımına göre kamil Müslüman, elinden ve dilinden diğer Müslümanların güvende olduğu kişidir.",
+    "dogruMu": true,
+    "aciklama": "Bu tanım Buhari ve Müslim'de yer alan sahih bir hadis-i şerifte geçmektedir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de adı en çok geçen peygamber Hz. Musa'dır.",
+    "dogruMu": true,
+    "aciklama": "Hz. Musa'nın ismi Kur'an-ı Kerim'de 136 kez zikredilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) peygamberlik görevini 25 yaşındayken almıştır.",
+    "dogruMu": false,
+    "aciklama": "Hz. Muhammed (s.a.v.) 40 yaşındayken peygamber olmuştur; 25 yaşında Hz. Hatice ile evlenmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Gusül abdesti alırken vücudun tamamını kuru yer kalmayacak şekilde suyla yıkamak gerekir.",
+    "dogruMu": true,
+    "aciklama": "Tüm bedenin yıkanması, bütün İslam alimlerinin ittifak ettiği guslün temel farzıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Osman, dört halifenin ikincisi olarak görev yapmıştır.",
+    "dogruMu": false,
+    "aciklama": "Hz. Osman üçüncü halifedir; ikinci halife Hz. Ömer'dir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da anne ve babaya 'öf' bile dememek ve onlara güzel söz söylemek Kur'an emridir.",
+    "dogruMu": true,
+    "aciklama": "İsra suresi 23. ayette anne ve babaya ihsanla davranmak ve saygılı konuşmak emredilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'in indiriliş (nüzul) sırasına göre ilk suresi Fatiha suresidir.",
+    "dogruMu": false,
+    "aciklama": "Mushaf sırasına göre ilk sure Fatiha, indiriliş sırasına göre ilk inen ayetler ise Alak suresindedir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hüzün Yılı, Hz. Hatice ile amcası Ebu Talib'in aynı yıl içinde vefat etmesi sebebiyle bu adla anılır.",
+    "dogruMu": true,
+    "aciklama": "Peygamberliğin 10. yılında gerçekleşen bu kayıplar Mekke döneminin en zorlu sürecidir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Zekat verebilmek için malın üzerinden mutlaka iki tam kameri yıl geçmesi gerekir.",
+    "dogruMu": false,
+    "aciklama": "Nisap miktarı malın üzerinden bir kameri yıl (havl) geçmesi zekat için yeterlidir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Hamza, Uhud Savaşı'nda şehit olmuş ve 'Şehitlerin Efendisi' (Seyyidü'ş-Şüheda) lakabıyla anılmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hz. Peygamber'in hem amcası hem de sütkardeşi olan cesur bir sahabidir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "Kur'an'da insanların birbirine kötü lakaplar takması yalnızca kavga anında yasaklanmıştır.",
+    "dogruMu": false,
+    "aciklama": "Hucurat suresi 11. ayette insanları kötü lakaplarla çağırmak her halükarda yasaklanmıştır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Hz. İsa'nın mucizevi doğumu ve Hz. Meryem'in iffeti ayrıntılı biçimde anlatılır.",
+    "dogruMu": true,
+    "aciklama": "Al-i İmran ve Meryem surelerinde bu kıssa açıkça zikredilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Medine şehrinin İslam'dan önceki adı Taif'tir.",
+    "dogruMu": false,
+    "aciklama": "Medine şehrinin Hicret'ten önceki adı Yesrib'dir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Cuma namazı, öğle namazı vaktinde kılınır ve namazdan önce hutbe okunması şarttır.",
+    "dogruMu": true,
+    "aciklama": "İki rekat farzdan önce irad edilen hutbe Cuma namazının ayrılmaz bir parçasıdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ümmü Seleme, Hicret'ten sonra Medine'de doğan ilk Müslüman çocuktur.",
+    "dogruMu": false,
+    "aciklama": "Hz. Ümmü Seleme müminlerin annelerindendir; Hicret sonrası Medine'de doğan ilk Muhacir çocuk Abdullah bin Zübeyr'dir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam ahlakında yetimin malını korumak ve ona şefkatle davranmak önemle emredilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Duha suresi 9. ayet ve Nisa suresi 2. ayet yetim hakkına büyük önem verir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Fil suresi, Hz. Musa döneminde Firavun ordusunun denizde boğulmasını anlatır.",
+    "dogruMu": false,
+    "aciklama": "Fil suresi, Ebrehe'nin Kabe'yi yıkmak için fil ordusuyla yaptığı saldırının akıbetini anlatır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) Medine'ye hicret ettiğinde Muhacirler ile Ensar arasında kardeşlik (Muahat) tesis etmiştir.",
+    "dogruMu": true,
+    "aciklama": "Bu kardeşlik antlaşması İslam toplumunda sosyal dayanışmanın temelini oluşturmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Akşam namazının farzı dört rekattır.",
+    "dogruMu": false,
+    "aciklama": "Akşam namazının farzı üç rekattır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ebu Ubeyde bin Cerrah, Hz. Peygamber tarafından 'bu ümmetin emini (en güveniliri)' olarak nitelendirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Aşere-i Mübeşşere'den olan ve üstün güvenilirliğiyle tanınan büyük sahabilerdendir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da selam vermek yalnızca önceden tanınan kimselere özgü bir adab kuralıdır.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadiste tanıdık tanımadık herkese selam vermek İslam'ın en hayırlı amellerinden sayılmıştır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim, Hz. Muhammed'e (s.a.v.) vahiy meleği Cebrail aracılığıyla Arapça olarak indirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Şuara suresi 193-195. ayetlerde bu husus açıkça bildirilmiştir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "İslam'ın ilk üç yılında davet Mekke sokaklarında tamamen açıktan yürütülmüştür.",
+    "dogruMu": false,
+    "aciklama": "İslam daveti ilk üç yıl gizli olarak yürütülmüş, ardından açıktan davet emri inmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Hacca veya umreye giden bir Müslüman, Kabe'nin etrafında yedi kez dönerek tavaf ibadetini yerine getirir.",
+    "dogruMu": true,
+    "aciklama": "Her bir dönüşe şavt, yedi şavtın tamamına bir tavaf denir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Ammar bin Yasir, Bedir Savaşı'ndan önce vefat ettiği için hiçbir savaşa katılamamıştır.",
+    "dogruMu": false,
+    "aciklama": "Hz. Ammar bin Yasir Bedir dahil pek çok savaşa katılmış ve İslam'ın ilk yıllarında ağır işkencelere sabretmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da ölçü ve tartıda hile yapmak kesin olarak haram kılınmıştır.",
+    "dogruMu": true,
+    "aciklama": "Mutaffifin suresinin ilk ayetleri ölçü ve tartıda eksiltme yapanları şiddetle uyarır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de geçen 'Ulu'l-Azm' peygamberler yalnızca üç kişiden oluşur.",
+    "dogruMu": false,
+    "aciklama": "Ulu'l-Azm peygamberler beştir: Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Kabe hakemliği olayında Hz. Muhammed (s.a.v.), Hacerü'l-Esved'i bir örtü üzerine koyup tüm kabile reislerinin birlikte taşımasını sağlamıştır.",
+    "dogruMu": true,
+    "aciklama": "Bu hikmetli çözüm Mekke kabileleri arasında çıkabilecek büyük bir çatışmayı önlemiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Sabah namazının farzı üç rekattır.",
+    "dogruMu": false,
+    "aciklama": "Sabah namazının farzı iki rekattır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Abdurrahman bin Avf, ticareti ve cömertliğiyle tanınan Aşere-i Mübeşşere sahabilerindendir.",
+    "dogruMu": true,
+    "aciklama": "Medine'ye hicret ettiğinde kendi emeğiyle ticaret yapmış ve malını Allah yolunda infak etmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da sadece büyük günahlardan kaçınmak yeterlidir; küçük günahlarda ısrar etmenin bir sakıncası yoktur.",
+    "dogruMu": false,
+    "aciklama": "İslam ahlakında küçük günahlarda ısrar etmek kalbi karartır ve tövbe ile arınmak gerekir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Maide suresi 3. ayette İslam dininin kemale erdirildiği ve nimetin tamamlandığı bildirilir.",
+    "dogruMu": true,
+    "aciklama": "Bu ayet Veda Haccı sırasında Arafat'ta nazil olmuştur.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "İslam tarihinde ilk ezan Mekke'de Kabe'nin çatısında okunmuştur.",
+    "dogruMu": false,
+    "aciklama": "İlk ezan Hicret'ten sonra Medine'de Mescid-i Nebevi'de okunmuştur.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Safa ile Merve tepeleri arasında yedi kez gidip gelmeye Sa'y denir.",
+    "dogruMu": true,
+    "aciklama": "Sa'y, Hz. Hacer'in oğlu Hz. İsmail için su arayışının hatırasını yaşatan bir hac ve umre ibadetidir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Muaz bin Cebel, Mekke'den Medine'ye hicret eden Muhacir sahabilerdendir.",
+    "dogruMu": false,
+    "aciklama": "Hz. Muaz bin Cebel Medineli Ensar sahabilerindendir ve fıkıh ilminde öne çıkıp Yemen'e gönderilmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da bir kimsenin gizli kusurunu örtmek ve ayıplarını ifşa etmemek övülen bir davranıştır.",
+    "dogruMu": true,
+    "aciklama": "Sahih hadiste dünyada bir müminin ayıbını örtenin Allah'ın da ahirette ayıbını örteceği müjdelenmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Yasin suresi Kur'an-ı Kerim'in en son suresidir.",
+    "dogruMu": false,
+    "aciklama": "Yasin suresi 36. suredir; Kur'an'ın en son suresi 114. sure olan Nas suresidir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hz. Muhammed (s.a.v.) 632 yılında, 63 yaşındayken Medine'de vefat etmiştir.",
+    "dogruMu": true,
+    "aciklama": "Kabri Mescid-i Nebevi içindeki Hücre-i Saadet'te bulunmaktadır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Yolcu olan (seferi) bir Müslüman için dört rekatlı farz namazları iki rekat olarak kısaltma ruhsatı yoktur.",
+    "dogruMu": false,
+    "aciklama": "Nisa suresi 101. ayet ve sahih sünnet gereği yolculukta dört rekatlı farz namazların kısaltılarak kılınması meşrudur.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Sa'd bin Ebi Vakkas, İslam yolunda ilk ok atan sahabi ve Kadisiye zaferinin komutanıdır.",
+    "dogruMu": true,
+    "aciklama": "Hayattayken cennetle müjdelenen on sahabiden (Aşere-i Mübeşşere) biridir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da sabır yalnızca musibet anında sessiz kalmak demektir; ibadete devam ve günahtan kaçınma sabır kapsamına girmez.",
+    "dogruMu": false,
+    "aciklama": "Sabır üç türlüdür: musibetlere sabır, ibadetlere devamda sabır ve günahlardan kaçınmada sabır.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'in değiştirilmeden Allah tarafından korunacağı Hicr suresi 9. ayette bildirilmiştir.",
+    "dogruMu": true,
+    "aciklama": "Kur'an indirildiği günden bugüne tek bir harfi değişmeden ulaşmıştır.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Huneyn Savaşı, Bedir Savaşı'ndan önce gerçekleşmiştir.",
+    "dogruMu": false,
+    "aciklama": "Huneyn Savaşı Hicri 8. yılda, Mekke'nin fethinden hemen sonra gerçekleşmiştir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Namaz kılarken kasten dünya kelamı konuşmak namazı bozar.",
+    "dogruMu": true,
+    "aciklama": "Namaz Allah ile münacat halidir; namaz içinde kasten konuşmak namazın geçerliliğini sona erdirir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Zübeyr bin Avvam, İslam'ın beşinci halifesi olarak görev yapmıştır.",
+    "dogruMu": false,
+    "aciklama": "Hz. Zübeyr bin Avvam Aşere-i Mübeşşere'den olup Hz. Peygamber'in havarisi lakabıyla bilinir, ancak halifelik yapmamıştır.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da iyiliği emretmek ve kötülükten sakındırmak (emr-i bi'l-maruf nehy-i ani'l-münker) ümmetin ortak sorumluluğudur.",
+    "dogruMu": true,
+    "aciklama": "Al-i İmran suresi 104. ayette bu ortak sorumluluk açıkça belirtilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "İncil, dört büyük ilahi kitaptan biridir ve Hz. İbrahim'e indirilmiştir.",
+    "dogruMu": false,
+    "aciklama": "İncil Hz. İsa'ya indirilmiştir; Hz. İbrahim'e ise suhuf (sayfalar) verilmiştir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Hicret yolculuğunda Hz. Muhammed (s.a.v.) ve Hz. Ebubekir, Mekke müşriklerinden korunmak için üç gün Sevr Mağarası'nda kalmışlardır.",
+    "dogruMu": true,
+    "aciklama": "Bu esnada Hz. Ali, emanetleri sahiplerine iade etmek üzere Hz. Peygamber'in yatağında kalmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Zekat yalnızca altın ve gümüşten verilir; ticaret malları ve tarım ürünlerinden zekat gerekmez.",
+    "dogruMu": false,
+    "aciklama": "Nisap miktarına ulaşan ticaret malları, nakit para, büyükbaş ve küçükbaş hayvanlar ile tarım ürünlerinden de zekat verilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Talha bin Ubeydullah, Uhud Savaşı'nda Hz. Peygamber'i korumak için kendini siper etmiş ve Aşere-i Mübeşşere arasında yer almıştır.",
+    "dogruMu": true,
+    "aciklama": "Savaşta aldığı ağır yaralara rağmen Hz. Peygamber'in yanından ayrılmamıştır.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da en güçlü pehlivan, güreşte rakiplerini yere seren kişi olarak tanımlanmıştır.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadiste asıl pehlivanın güreşte rakibini yenen değil, öfke anında nefsine hakim olan kişi olduğu bildirilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Hz. Nuh'un tufan kıssası ve gemisi Hud ile Nuh sureleri başta olmak üzere pek çok surede anlatılır.",
+    "dogruMu": true,
+    "aciklama": "Ankebut suresi 14. ayete göre Hz. Nuh kavmi içinde 950 yıl tebliğde bulunmuştur.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Müslümanların ilk kez cemaatle kıldığı Cuma namazı Mekke'de Kabe'nin içinde kılınmıştır.",
+    "dogruMu": false,
+    "aciklama": "İlk Cuma namazı Hicret sırasında Medine yakınlarındaki Ranuna Vadisi'nde kılınmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam'da alkollü içkiler ve kumar, Kur'an ayetiyle kesin olarak haram kılınmıştır.",
+    "dogruMu": true,
+    "aciklama": "Maide suresi 90. ayette içki ve kumarın şeytan işi birer pislik olduğu ve bunlardan kaçınılması gerektiği emredilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Said bin Zeyd, İslam'a Mekke'nin fethinden sonra giren sahabilerdendir.",
+    "dogruMu": false,
+    "aciklama": "Hz. Said bin Zeyd ilk Müslümanlardandır ve hayattayken cennetle müjdelenen on sahabiden biridir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da insanlarla alay etmek ve onları küçümsemek Kur'an'da açıkça yasaklanmıştır.",
+    "dogruMu": true,
+    "aciklama": "Hucurat suresi 11. ayette hiçbir topluluğun diğer bir toplulukla alay etmemesi emredilir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kadir suresi, Kadir Gecesi'nin yüz aydan daha hayırlı olduğunu bildirir.",
+    "dogruMu": false,
+    "aciklama": "Kadir suresi 3. ayette Kadir Gecesi'nin bin aydan daha hayırlı olduğu bildirilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "Mescid-i Nebevi'nin inşasında bizzat Hz. Muhammed (s.a.v.) de sahabilerle birlikte kerpiç taşımıştır.",
+    "dogruMu": true,
+    "aciklama": "Bu tutum İslam'da liderlikte tevazu ve dayanışmanın en güzel örneklerindendir.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "Hac ibadeti maddi ve bedeni gücü yeten bir Müslümana her yıl tekrar farz olur.",
+    "dogruMu": false,
+    "aciklama": "Hac ibadeti, şartlarını taşıyan bir Müslümana ömründe yalnızca bir kez farzdır.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "Hz. Abdullah bin Abbas, Kur'an tefsirindeki derin bilgisi sebebiyle 'Tercümanü'l-Kur'an' (Kur'an'ın Tercümanı) lakabıyla tanınır.",
+    "dogruMu": true,
+    "aciklama": "Hz. Peygamber onun için dinde fakih olması ve tevil ilmini öğrenmesi yönünde dua etmiştir.",
+    "kategori": "Sahabe"
+  },
+  {
+    "ifade": "İslam'da sadaka verirken başa kakmak, yardımın değerini hatırlattığı için hoş görülür.",
+    "dogruMu": false,
+    "aciklama": "Bakara suresi 264. ayette sadakaları başa kakarak ve inciterek boşa çıkarmamak emredilmiştir.",
+    "kategori": "Ahlak"
+  },
+  {
+    "ifade": "Kur'an-ı Kerim'de Hz. Süleyman'a kuşların dilinin öğretildiği ve rüzgarın onun emrine verildiği anlatılır.",
+    "dogruMu": true,
+    "aciklama": "Neml suresi 16. ayet ve Enbiya suresi 81. ayette bu mucizeler açıkça bildirilir.",
+    "kategori": "Kuran"
+  },
+  {
+    "ifade": "İslam tarihinde Hicri Takvim, bizzat Hz. Muhammed (s.a.v.) döneminde resmi takvim olarak başlatılmıştır.",
+    "dogruMu": false,
+    "aciklama": "Hicri Takvim, ikinci halife Hz. Ömer döneminde istişare sonucu Hicret yılı esas alınarak resmiyet kazanmıştır.",
+    "kategori": "Siyer"
+  },
+  {
+    "ifade": "İslam'da faiz (riba), Kur'an-ı Kerim'de açıkça yasaklanan büyük günahlardandır.",
+    "dogruMu": true,
+    "aciklama": "Bakara suresi 275. ayette Allah'ın alışverişi helal, faizi ise haram kıldığı bildirilir.",
+    "kategori": "Fıkıh"
+  },
+  {
+    "ifade": "İslam'da kişi yalnızca kendi karnını doyurmakla sorumludur; komşusu açken tok yatmasında dini bir sakınca yoktur.",
+    "dogruMu": false,
+    "aciklama": "Sahih hadiste komşusu açken tok yatan kimsenin kamil anlamda iman etmiş sayılmayacağı belirtilir.",
+    "kategori": "Ahlak"
   }
 ]

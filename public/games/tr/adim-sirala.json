@@ -1195,5 +1195,882 @@
       "Elleri tekrar temiz toprağa sürüp silkelemek",
       "Sağ ve sol kolları dirseklere kadar meshetmek"
     ]
+  },
+  {
+    "baslik": "Bedir'den Mekke'nin Fethine Büyük Dönüm Noktaları",
+    "aciklama": "Medine döneminin dönüm noktalarını kronolojik sıraya diz.",
+    "adimlar": [
+      "Bedir Gazvesi (Hicri 2)",
+      "Uhud Gazvesi (Hicri 3)",
+      "Hendek Gazvesi (Hicri 5)",
+      "Hudeybiye Antlaşması (Hicri 6)",
+      "Mekke'nin Fethi (Hicri 8)"
+    ]
+  },
+  {
+    "baslik": "Akabe Biatları ve Hicret Süreci",
+    "aciklama": "Medine'ye hicretin önünü açan gelişmeleri sıraya diz.",
+    "adimlar": [
+      "Birinci Akabe Biatı (12 kişi)",
+      "Mus'ab b. Umeyr'in Medine'ye öğretmen gönderilmesi",
+      "İkinci Akabe Biatı (75 kişi)",
+      "Mekke'den Medine'ye Hicret"
+    ]
+  },
+  {
+    "baslik": "Vahyin Başlangıç Aşamaları",
+    "aciklama": "İlk vahiy sürecindeki olayları sıraya koy.",
+    "adimlar": [
+      "Hira Mağarası'nda tefekkür ve inziva",
+      "Cebrail'in (a.s.) 'Oku!' emriyle ilk vahyi getirmesi",
+      "Hz. Hatice'nin (r.anhâ) teselli ve desteği",
+      "Varaka b. Nevfel ile görüşme"
+    ]
+  },
+  {
+    "baslik": "Tebliğ Döneminin İlk Safhaları",
+    "aciklama": "İslam davetinin ilk yıllarındaki aşamaları sıraya diz.",
+    "adimlar": [
+      "Gizli davet dönemi (Darü'l-Erkam)",
+      "Yakın akrabaya davet emri",
+      "Safa Tepesi'nde açıktan davet",
+      "Habeşistan'a ilk hicret"
+    ]
+  },
+  {
+    "baslik": "Hüzün Yılı ve Sonrası",
+    "aciklama": "Mekke döneminin en zorlu sürecini sıraya koy.",
+    "adimlar": [
+      "Üç yıllık boykotun sona ermesi",
+      "Ebû Talib ve Hz. Hatice'nin vefatı (Hüzün Yılı)",
+      "Taif yolculuğu ve duası",
+      "İsra ve Miraç mucizesi"
+    ]
+  },
+  {
+    "baslik": "Hudeybiye'den Hayber'e",
+    "aciklama": "Hicri 6. ve 7. yıllardaki gelişmeleri sıraya diz.",
+    "adimlar": [
+      "Umre niyetiyle Hudeybiye'ye varış",
+      "Rıdvan Biatı",
+      "Hudeybiye Barış Antlaşması",
+      "Hayber'in Fethi"
+    ]
+  },
+  {
+    "baslik": "Mekke'nin Fethi Günü Akışı",
+    "aciklama": "Hicri 8. yıldaki fetih gününün adımlarını sıraya diz.",
+    "adimlar": [
+      "Ordunun Merru'z-Zahrân'da konaklaması",
+      "Mekke'ye kan dökülmeden dört koldan giriş",
+      "Kâbe'nin putlardan temizlenmesi",
+      "Mekkelilere genel af ilan edilmesi"
+    ]
+  },
+  {
+    "baslik": "Veda Haccı ve Son Günler",
+    "aciklama": "Peygamber Efendimizin (s.a.v.) son yılını sıraya koy.",
+    "adimlar": [
+      "Veda Haccı için Medine'den yola çıkış",
+      "Arafat'ta Veda Hutbesi'nin okunması",
+      "Medine'ye dönüş ve rahatsızlığın başlaması",
+      "Refîk-i A'lâ'ya irtihal (Hicri 11)"
+    ]
+  },
+  {
+    "baslik": "Medine'de Kardeşlik ve Toplumsal Düzen",
+    "aciklama": "Hicret sonrası Medine'de atılan ilk adımları sıraya diz.",
+    "adimlar": [
+      "Kuba Mescidi'nin inşası",
+      "Mescid-i Nebevî'nin yapımı",
+      "Ensar ve Muhacir arasında kardeşlik (Muâhât)",
+      "Medine Vesikası'nın hazırlanması"
+    ]
+  },
+  {
+    "baslik": "Uhud Gazvesi'nin Seyri",
+    "aciklama": "Uhud Savaşı'ndaki olayları kronolojik sıraya koy.",
+    "adimlar": [
+      "Okçuların Ayneyn Tepesi'ne yerleştirilmesi",
+      "İlk safhada Müslümanların üstünlüğü sağlaması",
+      "Bazı okçuların yerlerini terk etmesi",
+      "Müslümanların dağ eteklerinde yeniden toparlanması"
+    ]
+  },
+  {
+    "baslik": "Hz. Âdem (a.s.) Kıssası",
+    "aciklama": "İlk insan ve ilk peygamber Hz. Âdem'in kıssasını sıraya diz.",
+    "adimlar": [
+      "Topraktan yaratılması ve ruh üflenmesi",
+      "Meleklerin Hz. Âdem'e secde etmesi",
+      "Cennetten yeryüzüne indirilmesi",
+      "Tevbesinin kabul edilmesi"
+    ]
+  },
+  {
+    "baslik": "Hz. Nûh (a.s.) ve Tufan Kıssası",
+    "aciklama": "Hz. Nûh'un (a.s.) mücadelesini sıraya koy.",
+    "adimlar": [
+      "Kavmini uzun yıllar tevhide davet etmesi",
+      "Vahiy üzere gemiyi inşa etmesi",
+      "Tufanın başlaması ve inananların gemiye binmesi",
+      "Geminin Cûdî Dağı üzerine oturması"
+    ]
+  },
+  {
+    "baslik": "Hz. Yûnus (a.s.) Kıssası",
+    "aciklama": "Hz. Yûnus'un (a.s.) imtihanını sıraya diz.",
+    "adimlar": [
+      "Ninova halkını tevhide davet etmesi",
+      "Gemiye binip denize atılması",
+      "Büyük bir balığın karnında tesbih etmesi",
+      "Kavminin iman edip kurtulması"
+    ]
+  },
+  {
+    "baslik": "Hz. Eyyûb (a.s.) Sabır Kıssası",
+    "aciklama": "Hz. Eyyûb'un (a.s.) sabır imtihanını sıraya koy.",
+    "adimlar": [
+      "Büyük nimetler ve varlık içinde şükretmesi",
+      "Hastalık ve kayıplarla imtihan edilmesi",
+      "Samimi duası üzerine şifaya kavuşması",
+      "Nimetlerinin katlanarak geri verilmesi"
+    ]
+  },
+  {
+    "baslik": "Hz. Dâvûd ve Hz. Süleymân (a.s.)",
+    "aciklama": "Baba-oğul peygamberlerin kıssasını sıraya diz.",
+    "adimlar": [
+      "Hz. Dâvûd'un Calût'u yenmesi",
+      "Hz. Dâvûd'a Zebur'un ve hikmetin verilmesi",
+      "Hz. Süleymân'ın (a.s.) tahta geçmesi",
+      "Sebe Melikesi Belkıs'ın hakka tabi olması"
+    ]
+  },
+  {
+    "baslik": "Hz. Zekeriyyâ ve Hz. Yahyâ (a.s.)",
+    "aciklama": "İki mübarek peygamberin kıssasını sıraya koy.",
+    "adimlar": [
+      "Hz. Zekeriyyâ'nın Meryem'in bakımını üstlenmesi",
+      "İhtiyarlıkta salih bir evlat için dua etmesi",
+      "Hz. Yahyâ'nın (a.s.) müjdelenmesi ve doğumu",
+      "Hz. Yahyâ'ya çocuklukta hikmet verilmesi"
+    ]
+  },
+  {
+    "baslik": "Hz. Îsâ (a.s.) Kıssası",
+    "aciklama": "Hz. Îsâ'nın (a.s.) mucizevi hayatını sıraya diz.",
+    "adimlar": [
+      "Hz. Meryem'e meleğin müjde vermesi",
+      "Hz. Îsâ'nın mucizevi doğumu",
+      "Beşikteyken konuşarak annesini savunması",
+      "Havarileriyle İncil mesajını tebliğ etmesi"
+    ]
+  },
+  {
+    "baslik": "Hz. İsmâil (a.s.) ve Zemzem",
+    "aciklama": "Mekke'nin kuruluşundaki mübarek olayları sıraya koy.",
+    "adimlar": [
+      "Hz. İbrahim'in Hz. Hâcer ve İsmâil'i Mekke vadisine bırakması",
+      "Hz. Hâcer'in Safa ve Merve arasında koşması (Sa'y)",
+      "Zemzem suyunun fışkırması",
+      "Baba-oğlun Kâbe'nin temellerini yükseltmesi"
+    ]
+  },
+  {
+    "baslik": "Hz. Şuayb (a.s.) ve Medyen",
+    "aciklama": "Hz. Şuayb'ın (a.s.) ticari ahlak davetini sıraya diz.",
+    "adimlar": [
+      "Medyen halkının ölçü ve tartıda hile yapması",
+      "Hz. Şuayb'ın adalet ve tevhide çağırması",
+      "Hz. Musa'nın Medyen'e gelip Hz. Şuayb'la tanışması",
+      "Hz. Musa'nın Medyen'de yıllarca hizmet etmesi"
+    ]
+  },
+  {
+    "baslik": "Hz. Sâlih (a.s.) ve Semûd Kavmi",
+    "aciklama": "Hz. Sâlih'in (a.s.) kavmiyle imtihanını sıraya diz.",
+    "adimlar": [
+      "Semûd kavminin kayalardan evler yontması",
+      "Hz. Sâlih'in tevhid davetini iletmesi",
+      "Mucize olarak dişi devenin çıkarılması",
+      "Deveye zarar veren kavmin azaba uğraması"
+    ]
+  },
+  {
+    "baslik": "Mushaf Sırasıyla Uzun Sureler (2-5)",
+    "aciklama": "Kur'an'daki ilk dört uzun sureyi Mushaf sırasına diz.",
+    "adimlar": [
+      "Bakara Suresi (2)",
+      "Âl-i İmrân Suresi (3)",
+      "Nisâ Suresi (4)",
+      "Mâide Suresi (5)"
+    ]
+  },
+  {
+    "baslik": "Mekkî Büyük Sureler (6-9)",
+    "aciklama": "En'âm'dan Tevbe'ye sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "En'âm Suresi (6)",
+      "A'râf Suresi (7)",
+      "Enfâl Suresi (8)",
+      "Tevbe Suresi (9)"
+    ]
+  },
+  {
+    "baslik": "Peygamber İsimli Sureler (10-14)",
+    "aciklama": "Peygamber adlarını taşıyan bu sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Yûnus Suresi (10)",
+      "Hûd Suresi (11)",
+      "Yûsuf Suresi (12)",
+      "İbrâhîm Suresi (14)"
+    ]
+  },
+  {
+    "baslik": "Ortadaki Mübarek Sureler (16-19)",
+    "aciklama": "Nahl'dan Meryem'e sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Nahl Suresi (16)",
+      "İsrâ Suresi (17)",
+      "Kehf Suresi (18)",
+      "Meryem Suresi (19)"
+    ]
+  },
+  {
+    "baslik": "Mümin ve Nur Sureleri (23-25)",
+    "aciklama": "Mü'minûn'dan Furkan'a sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Mü'minûn Suresi (23)",
+      "Nûr Suresi (24)",
+      "Furkân Suresi (25)"
+    ]
+  },
+  {
+    "baslik": "Yâsîn ve Çevresindeki Sureler (36-39)",
+    "aciklama": "Yâsîn'den Zümer'e sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Yâsîn Suresi (36)",
+      "Sâffât Suresi (37)",
+      "Sâd Suresi (38)",
+      "Zümer Suresi (39)"
+    ]
+  },
+  {
+    "baslik": "Fetih'ten Kâf'a Sureler (48-50)",
+    "aciklama": "Medenî ve Mekkî bu üç sureyi Mushaf sırasına diz.",
+    "adimlar": [
+      "Fetih Suresi (48)",
+      "Hucurât Suresi (49)",
+      "Kâf Suresi (50)"
+    ]
+  },
+  {
+    "baslik": "Rahmân ve Vakıa Grubu (55-57)",
+    "aciklama": "Rahmân'dan Hadîd'e sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Rahmân Suresi (55)",
+      "Vâkıa Suresi (56)",
+      "Hadîd Suresi (57)"
+    ]
+  },
+  {
+    "baslik": "Tebâreke Cüzünün İlk Sureleri (67-69)",
+    "aciklama": "29. cüzün başındaki sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Mülk Suresi (67)",
+      "Kalem Suresi (68)",
+      "Hâkka Suresi (69)"
+    ]
+  },
+  {
+    "baslik": "Amme Cüzünün İlk Sureleri (78-81)",
+    "aciklama": "30. cüzün başlangıç surelerini Mushaf sırasına diz.",
+    "adimlar": [
+      "Nebe Suresi (78)",
+      "Nâziât Suresi (79)",
+      "Abese Suresi (80)",
+      "Tekvîr Suresi (81)"
+    ]
+  },
+  {
+    "baslik": "A'lâ'dan Leyl'e Kısa Sureler (87-92)",
+    "aciklama": "Kısa sureleri Mushaf sırasına göre diz.",
+    "adimlar": [
+      "A'lâ Suresi (87)",
+      "Ğâşiye Suresi (88)",
+      "Fecr Suresi (89)",
+      "Şems Suresi (91)"
+    ]
+  },
+  {
+    "baslik": "Duhâ'dan Kadir'e Kısa Sureler (93-97)",
+    "aciklama": "Duhâ'dan Kadir Suresine sıralamayı kur.",
+    "adimlar": [
+      "Duhâ Suresi (93)",
+      "İnşirâh Suresi (94)",
+      "Tîn Suresi (95)",
+      "Alak Suresi (96)",
+      "Kadir Suresi (97)"
+    ]
+  },
+  {
+    "baslik": "Zilzâl'den Tekâsür'e (99-102)",
+    "aciklama": "30. cüzdeki bu sureleri Mushaf sırasına diz.",
+    "adimlar": [
+      "Zilzâl Suresi (99)",
+      "Âdiyât Suresi (100)",
+      "Kâria Suresi (101)",
+      "Tekâsür Suresi (102)"
+    ]
+  },
+  {
+    "baslik": "Asr'dan Kureyş'e (103-106)",
+    "aciklama": "Namaz surelerinden bu dördünü Mushaf sırasına diz.",
+    "adimlar": [
+      "Asr Suresi (103)",
+      "Hümeze Suresi (104)",
+      "Fîl Suresi (105)",
+      "Kureyş Suresi (106)"
+    ]
+  },
+  {
+    "baslik": "Mâûn'dan Tebbet'e (107-111)",
+    "aciklama": "Mâûn Suresinden Tebbet Suresine sıralamayı diz.",
+    "adimlar": [
+      "Mâûn Suresi (107)",
+      "Kevser Suresi (108)",
+      "Kâfirûn Suresi (109)",
+      "Nasr Suresi (110)",
+      "Tebbet Suresi (111)"
+    ]
+  },
+  {
+    "baslik": "Hz. Osman (r.a.) Dönemi Gelişmeleri",
+    "aciklama": "Üçüncü Halife Hz. Osman dönemindeki olayları sıraya diz.",
+    "adimlar": [
+      "Şura heyetiyle halife seçilmesi",
+      "Kur'an nüshalarının çoğaltılıp merkezlere gönderilmesi",
+      "İlk İslam donanmasının kurulması",
+      "Kıbrıs'ın fethi"
+    ]
+  },
+  {
+    "baslik": "Hz. Ali (r.a.) Dönemi Kronolojisi",
+    "aciklama": "Dördüncü Halife Hz. Ali dönemindeki gelişmeleri sıraya diz.",
+    "adimlar": [
+      "Medine'de hilafet biatının alınması",
+      "Devlet merkezinin Kûfe'ye taşınması",
+      "Hakem olayının yaşanması",
+      "Kûfe mescidinde şehit edilmesi"
+    ]
+  },
+  {
+    "baslik": "Dört Büyük Fıkıh İmamı (Doğum Sırası)",
+    "aciklama": "Dört mezhep imamını doğum tarihlerine göre sıraya diz.",
+    "adimlar": [
+      "İmam Ebû Hanîfe (Hicri 80)",
+      "İmam Mâlik (Hicri 93)",
+      "İmam Şâfiî (Hicri 150)",
+      "İmam Ahmed b. Hanbel (Hicri 164)"
+    ]
+  },
+  {
+    "baslik": "Kütüb-i Sitte Müellifleri (Vefat Sırası)",
+    "aciklama": "Büyük hadis âlimlerini vefat tarihlerine göre sıraya diz.",
+    "adimlar": [
+      "İmam Buhârî (Hicri 256)",
+      "İmam Müslim (Hicri 261)",
+      "Ebû Dâvûd (Hicri 275)",
+      "İmam Tirmizî (Hicri 279)"
+    ]
+  },
+  {
+    "baslik": "Anadolu'daki Tarihi Camiler (İnşa Sırası)",
+    "aciklama": "Bu tarihi camileri inşa edildikleri döneme göre sıraya diz.",
+    "adimlar": [
+      "Diyarbakır Ulu Camii (Selçuklu)",
+      "Bursa Ulu Camii (Erken Osmanlı)",
+      "Süleymaniye Camii (Klasik Osmanlı)",
+      "Selimiye Camii (1575)"
+    ]
+  },
+  {
+    "baslik": "İslam Bilim Alimleri (Kronolojik)",
+    "aciklama": "İslam medeniyetinin büyük âlimlerini yaşadıkları çağa göre sıraya diz.",
+    "adimlar": [
+      "el-Hârizmî (9. yüzyıl)",
+      "İbn Sînâ (11. yüzyıl)",
+      "İmam Gazâlî (11–12. yüzyıl)",
+      "İbn Haldûn (14. yüzyıl)"
+    ]
+  },
+  {
+    "baslik": "Anadolu'nun Fethi ve Devletleşme",
+    "aciklama": "Anadolu tarihindeki önemli aşamaları sıraya diz.",
+    "adimlar": [
+      "Malazgirt Zaferi (1071)",
+      "Anadolu Selçuklu Devleti'nin kurulması",
+      "Osmanlı Beyliği'nin kurulması (1299)",
+      "İstanbul'un Fethi (1453)"
+    ]
+  },
+  {
+    "baslik": "Kudüs'ün İslam Tarihindeki Durakları",
+    "aciklama": "Kudüs ile ilgili önemli olayları kronolojik sıraya diz.",
+    "adimlar": [
+      "Hz. Ömer döneminde Kudüs'ün fethi",
+      "Kubbetü's-Sahra'nın inşa edilmesi",
+      "Selâhaddîn-i Eyyûbî'nin Kudüs'ü fethetmesi (1187)",
+      "Yavuz Sultan Selim döneminde Osmanlı idaresine girmesi"
+    ]
+  },
+  {
+    "baslik": "Osmanlı'nın İlk Başkentleri",
+    "aciklama": "Osmanlı Devleti'nin başkentlerini sıraya diz.",
+    "adimlar": [
+      "Söğüt",
+      "Bursa",
+      "Edirne",
+      "İstanbul"
+    ]
+  },
+  {
+    "baslik": "İslam Medeniyetinin Büyük Kütüphaneleri",
+    "aciklama": "Bilim ve kitap merkezlerini tarihsel sıraya diz.",
+    "adimlar": [
+      "Bağdat Beytü'l-Hikme",
+      "Kahire Ezher Medresesi",
+      "Kurtuba ve Endülüs kütüphaneleri",
+      "İstanbul Fatih Külliyesi Medreseleri"
+    ]
+  },
+  {
+    "baslik": "Abdestin Farzları (Mâide 6)",
+    "aciklama": "Kur'an'da bildirilen abdestin 4 farzını ayet sırasıyla diz.",
+    "adimlar": [
+      "Yüzü yıkamak",
+      "Elleri dirseklerle beraber yıkamak",
+      "Başın bir kısmını mesh etmek",
+      "Ayakları topuklarla beraber yıkamak"
+    ]
+  },
+  {
+    "baslik": "Namazın İçi (Rükünleri) Sırası",
+    "aciklama": "Namaza başladıktan sonraki rükünleri sıraya diz.",
+    "adimlar": [
+      "İftitah tekbiri ve Kıyam",
+      "Kıraat (Kur'an okuma)",
+      "Rükû",
+      "Secde",
+      "Ka'de-i Âhire (Son oturuş)"
+    ]
+  },
+  {
+    "baslik": "Namazın Dışındaki Şartların Tamamı",
+    "aciklama": "Namaza başlamadan önceki şartları mantıksal sıraya diz.",
+    "adimlar": [
+      "Hadesten ve necasetten taharet",
+      "Setr-i avret",
+      "İstikbal-i kıble",
+      "Vakit",
+      "Niyet"
+    ]
+  },
+  {
+    "baslik": "Kamet ve Farz Namaza Başlama",
+    "aciklama": "Cemaatle veya tek başına farz namaza başlama akışını diz.",
+    "adimlar": [
+      "Kamet getirilmesi",
+      "Niyet edilmesi",
+      "İftitah tekbiri (Allahu Ekber)",
+      "Sübhaneke ve Fâtiha okunması"
+    ]
+  },
+  {
+    "baslik": "Cuma Namazının Sırası",
+    "aciklama": "Cuma namazı vaktindeki ibadet akışını sıraya diz.",
+    "adimlar": [
+      "Öğle vaktinde iç ezanın okunması",
+      "Hutbeden önce ilk sünnetin kılınması",
+      "İmamın minberde iki hutbe okuması",
+      "İki rekât Cuma farzının cemaatle kılınması"
+    ]
+  },
+  {
+    "baslik": "Bayram Namazının Kılınışı",
+    "aciklama": "Bayram sabahı kılınan namazın adımlarını sıraya diz.",
+    "adimlar": [
+      "Niyet edip iftitah tekbiri almak",
+      "Birinci rekâtta 3 zait tekbir ve kıraat",
+      "İkinci rekâtta kıraattan sonra 3 zait tekbir ve rükû",
+      "Namazdan sonra bayram hutbesini dinlemek"
+    ]
+  },
+  {
+    "baslik": "Cenaze Namazının Adımları",
+    "aciklama": "Rükûsuz ve secdesiz kılınan cenaze namazını sıraya diz.",
+    "adimlar": [
+      "Niyet ve 1. tekbir ardından Sübhaneke",
+      "2. tekbir ardından Salli-Bârik duaları",
+      "3. tekbir ardından cenaze duası",
+      "4. tekbir ardından sağa ve sola selam"
+    ]
+  },
+  {
+    "baslik": "Vitir Namazı (3. Rekât Sonu)",
+    "aciklama": "Vitir namazının son rekâtındaki Kunut akışını sıraya diz.",
+    "adimlar": [
+      "3. rekâtta Fâtiha ve zamm-ı sure okumak",
+      "Allahu Ekber diyerek elleri kaldırıp tekbir almak",
+      "Kunut dualarını okumak",
+      "Rükû ve secdeye gidip namazı tamamlamak"
+    ]
+  },
+  {
+    "baslik": "Sehiv Secdesinin Yapılışı",
+    "aciklama": "Namazda yanılma halinde yapılan sehiv secdesini sıraya diz.",
+    "adimlar": [
+      "Son oturuşta Tahiyyat okuyup sağa selam vermek",
+      "İki defa secde yapıp oturmak",
+      "Tahiyyat, Salli-Bârik ve Rabbena dualarını okumak",
+      "Sağa ve sola selam verip namazı bitirmek"
+    ]
+  },
+  {
+    "baslik": "Mesh (Mest Üzerine) Kuralları",
+    "aciklama": "Mest üzerine mesh ibadetinin şartlarını sıraya diz.",
+    "adimlar": [
+      "Tam abdestli iken ayaklara mest giymek",
+      "Abdest bozulduğunda ayak yıkamak yerine mest üzerine mesh etmek",
+      "İkamette 24 saat, yolculukta 72 saat süreyi gözetmek",
+      "Mest çıkarıldığında ayakları yıkamak"
+    ]
+  },
+  {
+    "baslik": "Teravih ve Ramazan Gecesi",
+    "aciklama": "Ramazan akşamı ibadet düzenini sıraya diz.",
+    "adimlar": [
+      "Akşam ezanıyla orucu açmak ve akşam namazını kılmak",
+      "Yatsı namazının farz ve son sünnetini kılmak",
+      "Teravih namazını cemaatle veya tek başına kılmak",
+      "Vitir namazıyla geceyi tamamlamak"
+    ]
+  },
+  {
+    "baslik": "Fitre (Fıtır Sadakası) İbadeti",
+    "aciklama": "Ramazan'daki fitre ibadetini sıraya diz.",
+    "adimlar": [
+      "Ailedeki kişi sayısına göre miktarı hesaplamak",
+      "Ramazan içinde veya en geç bayram namazından önce vermek",
+      "Gerçek ihtiyaç sahiplerine ulaştırmak",
+      "Bayram sevincini paylaşmaya vesile olmak"
+    ]
+  },
+  {
+    "baslik": "Zekâtın Verileceği Sınıflardan İlk 4'ü (Tevbe 60)",
+    "aciklama": "Kur'an'da zekât verilecek sınıfların başlangıcını sıraya diz.",
+    "adimlar": [
+      "Fakirler (Fukarâ)",
+      "Yoksullar / Düşkünler (Mesâkîn)",
+      "Zekât memurları",
+      "Kalpleri İslam'a ısındırılacaklar"
+    ]
+  },
+  {
+    "baslik": "Hacda İhram ve Mina Süreci",
+    "aciklama": "Haccın 8. ve 9. Zilhicce günlerini sıraya diz.",
+    "adimlar": [
+      "Mîkât sınırında ihrama girmek",
+      "8 Zilhicce (Terviye günü) Mina'ya geçmek",
+      "9 Zilhicce (Arefe günü) Arafat'ta vakfe yapmak",
+      "Güneş batımından sonra Müzdelife'ye hareket etmek"
+    ]
+  },
+  {
+    "baslik": "Kurban Günleri Hac Görevleri (10 Zilhicce)",
+    "aciklama": "Bayramın ilk günü hacıların yaptığı sırayı diz.",
+    "adimlar": [
+      "Müzdelife'den Mina'ya gelip Büyük Şeytan'ı taşlamak",
+      "Hedy kurbanını kesmek",
+      "Saç tıraşı olup ihramdan çıkmak",
+      "Mekke'ye gidip Ziyaret Tavafı yapmak"
+    ]
+  },
+  {
+    "baslik": "Sa'y İbadetinin Yapılışı",
+    "aciklama": "Safa ve Merve arasındaki Sa'y ibadetini sıraya diz.",
+    "adimlar": [
+      "Hacerü'l-Esved'i selamlayıp Safa Tepesi'ne çıkmak",
+      "Kâbe'ye yönelip dua ederek yürüyüşe başlamak",
+      "Safa'dan Merve'ye ve Merve'den Safa'ya 7 şavt tamamlamak",
+      "Merve Tepesi'nde dua ile Sa'y'ı bitirmek"
+    ]
+  },
+  {
+    "baslik": "Teyemmümün Sırası (Detaylı)",
+    "aciklama": "Su bulunamadığında yapılan teyemmümü sıraya diz.",
+    "adimlar": [
+      "Niyet edip elleri temiz toprağa vurmak",
+      "Elleri silkeleyip yüzü bir kez mesh etmek",
+      "Elleri tekrar temiz toprağa vurmak",
+      "Önce sağ sonra sol kolu dirseklerle beraber mesh etmek"
+    ]
+  },
+  {
+    "baslik": "Ezanın Son Bölümü",
+    "aciklama": "Ezan cümlelerinin ikinci yarısını sıraya diz.",
+    "adimlar": [
+      "Hayye ale'l-felâh (2 kez)",
+      "Allahu Ekber (2 kez)",
+      "Lâ ilâhe illallah (1 kez)"
+    ]
+  },
+  {
+    "baslik": "Kurban Kesiminde Dikkat Edilecekler",
+    "aciklama": "Kurban ibadetinin uygulama sırasını diz.",
+    "adimlar": [
+      "Kurbanın kıbleye karşı sol yanı üzerine yatırılması",
+      "Tekbir ve 'Bismillahi Allahu Ekber' denmesi",
+      "Hayvana eziyet vermeden kesimin yapılması",
+      "Etin üç parçaya bölünüp paylaşılması"
+    ]
+  },
+  {
+    "baslik": "Mukabele ve Hatim Adabı",
+    "aciklama": "Kur'an'ı baştan sona okuma (hatim) sürecini sıraya diz.",
+    "adimlar": [
+      "Abdest alıp kıbleye yönelmek",
+      "Eûzü Besmele ile kıraate başlamak",
+      "Fâtiha'dan Nâs Suresine kadar tertiple okumak",
+      "Hatim duası yaparak şükretmek"
+    ]
+  },
+  {
+    "baslik": "Peygamber Efendimizin (s.a.v.) Selamlaşma Ölçüsü",
+    "aciklama": "Hadislerde bildirilen selamlaşma önceliğini sıraya diz.",
+    "adimlar": [
+      "Binekli olan yürüyene selam verir",
+      "Yürüyen oturana selam verir",
+      "Az olan grup çok olan gruba selam verir"
+    ]
+  },
+  {
+    "baslik": "Aile Büyüklerine ve Anne-Babaya Hürmet",
+    "aciklama": "Kur'an ve Sünnette iyilik sırasını diz.",
+    "adimlar": [
+      "Allah'a kulluk ve şirk koşmamak",
+      "Anne ve babaya güzel muamele (İsrâ 23)",
+      "Yakın akrabaya ve yetimlere yardım",
+      "Komşulara ve yolculara iyilik"
+    ]
+  },
+  {
+    "baslik": "Yolda Yürüme ve Çevre Adabı",
+    "aciklama": "İslam'ın sokak ve çevre adabını sıraya diz.",
+    "adimlar": [
+      "Vakarla ve mütevazı adımlarla yürümek",
+      "Karşılaşılan müminlere selam vermek",
+      "Yoldan eziyet veren bir taşı veya engeli kaldırmak",
+      "İhtiyaç sahibine güler yüzle yol göstermek"
+    ]
+  },
+  {
+    "baslik": "Hediyeleşme ve Gönül Alma Sünneti",
+    "aciklama": "Sünnette hediyeleşmenin adabını sıraya diz.",
+    "adimlar": [
+      "Halil niyetle küçük de olsa bir hediye seçmek",
+      "Güler yüzle ve teşekkür ederek takdim etmek",
+      "Hediyeyi küçümsemeyip memnuniyetle kabul etmek",
+      "Mümkün olduğunda güzel bir karşılık vermek"
+    ]
+  },
+  {
+    "baslik": "Tefekkür ve Doğa Bilinci",
+    "aciklama": "Kâinata bakış ve tefekkür adımlarını sıraya diz.",
+    "adimlar": [
+      "Göklerin ve yerin yaratılışına ibretle bakmak",
+      "Her varlıktaki düzen ve hikmeti düşünmek",
+      "Yaratan'ın kudretini 'Sübhanallah' diyerek anmak",
+      "Emanet olan çevreye zarar vermeden korumak"
+    ]
+  },
+  {
+    "baslik": "Yeni Doğan Bebek Sünnetleri",
+    "aciklama": "İslam'da yeni doğan bebek için yapılan sünnetleri sıraya diz.",
+    "adimlar": [
+      "Sağ kulağına ezan, sol kulağına kamet okumak",
+      "Hurma gibi tatlı bir şeyle tahnîk yapmak",
+      "Güzel ve anlamlı bir isim koymak",
+      "7. günde akîka kurbanı kesip sadaka vermek"
+    ]
+  },
+  {
+    "baslik": "Ticarette Helal Kazanç Adabı",
+    "aciklama": "İslam ticaret ahlakının temel adımlarını sıraya diz.",
+    "adimlar": [
+      "Alışverişte doğruluk ve dürüstlüğü esas almak",
+      "Malın varsa kusurunu müşteriye açıkça söylemek",
+      "Ölçü ve tartıyı tam ve adaletli yapmak",
+      "Faiz, aldatma ve stokçuluktan uzak durmak"
+    ]
+  },
+  {
+    "baslik": "Söz Verme ve Ahde Vefa",
+    "aciklama": "Verilen sözü tutma bilincinin adımlarını sıraya diz.",
+    "adimlar": [
+      "Tutabileceğinden emin olmadan söz vermemek",
+      "Söz verirken 'İnşallah' diyerek Allah'ı anmak",
+      "Vakti geldiğinde sözü eksiksiz yerine getirmek",
+      "Mücbir sebep olursa karşı tarafa önceden haber vermek"
+    ]
+  },
+  {
+    "baslik": "Dua Kabul Adabı ve Vakitleri",
+    "aciklama": "Sünnet üzere dua etme adabını sıraya diz.",
+    "adimlar": [
+      "Helal lokma ve samimi tövbe ile kalbi hazırlamak",
+      "Allah'a hamd ve Peygamber'e (s.a.v.) salavatla başlamak",
+      "İhtiyaçları ihlasla ve ısrarla istemek",
+      "Kabul edileceğine inanarak Âmin ile bitirmek"
+    ]
+  },
+  {
+    "baslik": "İlim Öğrenme Adabı",
+    "aciklama": "İmam Gazâlî ve İslam âlimlerinin ilim öğrenme sırasını diz.",
+    "adimlar": [
+      "Niyeti halis kılmak (Allah rızası için öğrenmek)",
+      "Hocasını ve dersi edep ile dinlemek",
+      "Öğrenilen bilgiyi yazıp tekrar etmek",
+      "İlmiyle amel edip başkalarına öğretmek"
+    ]
+  },
+  {
+    "baslik": "İstişare (Danışma) Süreci",
+    "aciklama": "Bir karar alırken sünnet üzere istişare adımlarını diz.",
+    "adimlar": [
+      "Konuyu iyi bilen ve güvenilir kişileri seçmek",
+      "Meseleyi açıkça ve tarafsız şekilde anlatmak",
+      "Farklı görüşleri sabırla dinleyip değerlendirmek",
+      "Karar verince Allah'a tevekkül edip harekete geçmek"
+    ]
+  },
+  {
+    "baslik": "Gıybetten Korunma ve Kalp Temizliği",
+    "aciklama": "Dili gıybetten koruma adımlarını sıraya diz.",
+    "adimlar": [
+      "Kardeşinin bulunmadığı ortamda onu kötü anmaktan sakınmak",
+      "Gıybet yapılan mecliste konuyu hayra çevirmek veya uyarmak",
+      "Kişinin kusurunu değil güzel yönlerini görmek",
+      "Gıybet edilmişse tövbe edip o kişi için dua etmek"
+    ]
+  },
+  {
+    "baslik": "Ramazan'ın Son On Günü ve İtikaf",
+    "aciklama": "Ramazan'ın en faziletli günlerini değerlendirme sırasını diz.",
+    "adimlar": [
+      "Ramazan'ın son on gününe girilmesi",
+      "Dünya meşgalelerini azaltıp mescide yönelmek",
+      "Tek gecelerde Kadir Gecesi'ni aramak",
+      "Bayram hilalini görünce şükürle tekbir getirmek"
+    ]
+  },
+  {
+    "baslik": "Kardeşlik ve Barıştırma Adabı",
+    "aciklama": "Dargın iki mümini barıştırma adımlarını sıraya diz.",
+    "adimlar": [
+      "Müminlerin ancak kardeş olduğu bilinciyle niyetlenmek",
+      "İki tarafı da ayrı ayrı dinleyip hayır konuşmak",
+      "Ortak bir buluşmada gönülleri yumuşatmak",
+      "Tokalaşıp selamlaşarak küskünlüğü bitirmek"
+    ]
+  },
+  {
+    "baslik": "Cuma Hutbesi Dinleme Adabı",
+    "aciklama": "Cuma hutbesi sırasındaki edep kurallarını sıraya diz.",
+    "adimlar": [
+      "İmam minbere çıktığında konuşmayı tamamen bırakmak",
+      "Hutbeyi dikkatle ve kalp huzuruyla dinlemek",
+      "İmam dua ettiğinde içtenlikle 'Âmin' demek",
+      "Kametle birlikte safları sıklaştırıp farza durmak"
+    ]
+  },
+  {
+    "baslik": "Hicri Ayların Ortadaki 4'ü (5-8)",
+    "aciklama": "Cemâziyelevvel'den Şâban'a Hicri ayları sıraya diz.",
+    "adimlar": [
+      "Cemâziyelevvel (5. ay)",
+      "Cemâziyelâhir (6. ay)",
+      "Receb (7. ay)",
+      "Şâban (8. ay)"
+    ]
+  },
+  {
+    "baslik": "Haram Ayların Sıralaması (Hicri Yıl İçinde)",
+    "aciklama": "Kur'an'da bildirilen 4 haram ayı yıl içi sırasıyla diz.",
+    "adimlar": [
+      "Muharrem (1. ay)",
+      "Receb (7. ay)",
+      "Zilkade (11. ay)",
+      "Zilhicce (12. ay)"
+    ]
+  },
+  {
+    "baslik": "İslam'da Kıblelerin Tarihi Sırası",
+    "aciklama": "Müslümanların namazda yöneldiği kıble sürecini sıraya diz.",
+    "adimlar": [
+      "Mekke'de Kâbe'ye doğru Mescid-i Aksâ'ya yönelme",
+      "Medine'nin ilk 16–17 ayında Kudüs'e yönelme",
+      "Bakara 144 ile kıblenin Kâbe'ye (Mescid-i Harâm) çevrilmesi"
+    ]
+  },
+  {
+    "baslik": "Vahiy Tarihinin Büyük Dönemleri",
+    "aciklama": "İlahi rehberliğin tarihsel akışını sıraya diz.",
+    "adimlar": [
+      "Hz. Âdem ile ilk peygamberlik",
+      "Hz. Nûh ve Hz. İbrâhîm dönemi",
+      "Hz. Mûsâ'ya Tevrat ve Hz. Îsâ'ya İncil verilmesi",
+      "Hz. Muhammed'e (s.a.v.) son kitap Kur'an'ın indirilmesi"
+    ]
+  },
+  {
+    "baslik": "Kader ve İrade Bilinci (Tevekkül Sırası)",
+    "aciklama": "Bir işte müminin izlemesi gereken tevekkül sırasını diz.",
+    "adimlar": [
+      "Doğru ve helal bir hedef belirlemek",
+      "Gerekli tüm tedbirleri alıp elinden geleni yapmak",
+      "Sonucu Allah'a bırakıp dua etmek (Tevekkül)",
+      "Ortaya çıkan sonuca rıza ve şükür göstermek"
+    ]
+  },
+  {
+    "baslik": "Beş Vakit Namazın Rekât Sayıları (Farzları)",
+    "aciklama": "Farz rekât sayısına göre vakit namazlarını en azdan en çoğa diz.",
+    "adimlar": [
+      "Sabah Namazı (2 rekât)",
+      "Akşam Namazı (3 rekât)",
+      "Öğle, İkindi ve Yatsı Namazları (4'er rekât)"
+    ]
+  },
+  {
+    "baslik": "Kur'an'daki Önemli Geceler ve Günler",
+    "aciklama": "Faziletli zamanların yıl içindeki sırasını diz.",
+    "adimlar": [
+      "Berat Gecesi (Şâban 15)",
+      "Kadir Gecesi (Ramazan 27. gece rivayeti)",
+      "Arefe Günü (Zilhicce 9)",
+      "Aşure Günü (Muharrem 10)"
+    ]
+  },
+  {
+    "baslik": "İslam'da Helal ve Haram Hassasiyeti",
+    "aciklama": "Şüpheli durumlarda müminin izleyeceği yolu sıraya diz.",
+    "adimlar": [
+      "Kur'an ve Sünnette açık hükmü araştırmak",
+      "Helal olduğu kesin olana yönelmek",
+      "Şüpheli şeylerden takva gereği uzak durmak",
+      "Bilmediği konuda ehl-i ilme danışmak"
+    ]
   }
 ]

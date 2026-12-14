@@ -758,5 +758,941 @@
   {
     "kelime": "QANAA",
     "ipucu": "Genügsamkeit und Dankbarkeit mit erlaubter Versorgung"
+  },
+  {
+    "kelime": "BAQARA",
+    "ipucu": "Die längste Sure des Korans"
+  },
+  {
+    "kelime": "NISA",
+    "ipucu": "Sure über Familien- und Erbrecht"
+  },
+  {
+    "kelime": "MAIDA",
+    "ipucu": "Sure 'Der gedeckte Tisch' mit Rechtsregeln"
+  },
+  {
+    "kelime": "ANAM",
+    "ipucu": "Mekkanische Sure über Monotheismus und Vieh"
+  },
+  {
+    "kelime": "ARAF",
+    "ipucu": "Sure benannt nach der Anhöhe zwischen Paradies und Hölle"
+  },
+  {
+    "kelime": "ANFAL",
+    "ipucu": "Sure über die Schlacht von Badr und Kriegsbeute"
+  },
+  {
+    "kelime": "MARYAM",
+    "ipucu": "Sure benannt nach der Mutter Jesu"
+  },
+  {
+    "kelime": "TAHA",
+    "ipucu": "Sure über Moses und den Koran als Barmherzigkeit"
+  },
+  {
+    "kelime": "ANBIYA",
+    "ipucu": "Sure mit dem Titel 'Die Propheten'"
+  },
+  {
+    "kelime": "MUMINUN",
+    "ipucu": "Sure über die Eigenschaften erfolgreicher Gläubiger"
+  },
+  {
+    "kelime": "FURQAN",
+    "ipucu": "Sure mit der Bedeutung 'Das Unterscheidungsmerkmal'"
+  },
+  {
+    "kelime": "NAML",
+    "ipucu": "Sure 'Die Ameise' mit zwei Bismillahs"
+  },
+  {
+    "kelime": "QASAS",
+    "ipucu": "Sure, die das Leben Moses detailliert erzählt"
+  },
+  {
+    "kelime": "ANKABUT",
+    "ipucu": "Sure 'Die Spinne' über falsches Vertrauen"
+  },
+  {
+    "kelime": "LUQMAN",
+    "ipucu": "Sure mit Ratschlägen eines weisen Vaters"
+  },
+  {
+    "kelime": "AHZAB",
+    "ipucu": "Sure über die Grabenschlacht"
+  },
+  {
+    "kelime": "SABA",
+    "ipucu": "Sure über das Volk von Saba im Jemen"
+  },
+  {
+    "kelime": "FATIR",
+    "ipucu": "Sure 'Der Schöpfer' der Himmel und der Erde"
+  },
+  {
+    "kelime": "SAFFAT",
+    "ipucu": "Sure, die mit in Reihen stehenden Engeln beginnt"
+  },
+  {
+    "kelime": "ZUMAR",
+    "ipucu": "Sure 'Die Scharen' über das Jenseits"
+  },
+  {
+    "kelime": "FUSSILAT",
+    "ipucu": "Sure mit der Bedeutung 'Ausführlich dargelegt'"
+  },
+  {
+    "kelime": "SHURA",
+    "ipucu": "Sure über gegenseitige Beratung"
+  },
+  {
+    "kelime": "ZUKHRUF",
+    "ipucu": "Sure mit der Bedeutung 'Goldschmuck'"
+  },
+  {
+    "kelime": "DUKHAN",
+    "ipucu": "Mekkanische Sure mit der Bedeutung 'Der Rauch'"
+  },
+  {
+    "kelime": "JATHIYA",
+    "ipucu": "Sure mit der Bedeutung 'Die Kniende'"
+  },
+  {
+    "kelime": "AHQAF",
+    "ipucu": "Sure mit der Bedeutung 'Die Sanddünen'"
+  },
+  {
+    "kelime": "FATH",
+    "ipucu": "Sure 'Der Sieg', offenbart nach Hudaibiya"
+  },
+  {
+    "kelime": "HUJURAT",
+    "ipucu": "Sure über Brüderlichkeit und soziale Ethik"
+  },
+  {
+    "kelime": "QAF",
+    "ipucu": "Sure, die eindringlich an die Auferstehung erinnert"
+  },
+  {
+    "kelime": "DHARIYAT",
+    "ipucu": "Sure über die aufwirbelnden Winde"
+  },
+  {
+    "kelime": "TUR",
+    "ipucu": "Sure, die mit dem Schwur beim Berg Sinai beginnt"
+  },
+  {
+    "kelime": "NAJM",
+    "ipucu": "Sure 'Der Stern' mit Hinweis auf die Himmelfahrt"
+  },
+  {
+    "kelime": "QAMAR",
+    "ipucu": "Sure 'Der Mond' über das Wunder seiner Spaltung"
+  },
+  {
+    "kelime": "RAHMAN",
+    "ipucu": "Sure 'Der Allerbarmer' über die Gaben Gottes"
+  },
+  {
+    "kelime": "WAQIA",
+    "ipucu": "Sure 'Das Ereignis' über das Jenseits"
+  },
+  {
+    "kelime": "HADID",
+    "ipucu": "Sure 'Das Eisen', die zu Spenden aufruft"
+  },
+  {
+    "kelime": "HASHR",
+    "ipucu": "Sure, die mit den Schönsten Namen Allahs endet"
+  },
+  {
+    "kelime": "SAFF",
+    "ipucu": "Sure 'Die Schlachtreihe' über Einheit im Glauben"
+  },
+  {
+    "kelime": "JUMUA",
+    "ipucu": "Sure mit dem Gebot zum Freitagsgebet"
+  },
+  {
+    "kelime": "TAGHABUN",
+    "ipucu": "Sure über den Tag der gegenseitigen Übervorteilung"
+  },
+  {
+    "kelime": "TALAQ",
+    "ipucu": "Sure über Familienrecht und Scheidungsregeln"
+  },
+  {
+    "kelime": "QALAM",
+    "ipucu": "Sure 'Die Schreibfeder' über den Charakter des Propheten"
+  },
+  {
+    "kelime": "HAQQA",
+    "ipucu": "Sure 'Die unweigerlich Eintretende'"
+  },
+  {
+    "kelime": "MAARIJ",
+    "ipucu": "Sure 'Die Aufstiegswege'"
+  },
+  {
+    "kelime": "NUH",
+    "ipucu": "Sure über den Ruf des Propheten Noah"
+  },
+  {
+    "kelime": "DSCHINN",
+    "ipucu": "Sure über die Dschinn, die dem Koran lauschen"
+  },
+  {
+    "kelime": "MUZZAMMIL",
+    "ipucu": "Sure, die zum Nachtgebet aufruft"
+  },
+  {
+    "kelime": "QIYAMA",
+    "ipucu": "Sure 'Die Auferstehung'"
+  },
+  {
+    "kelime": "INSAN",
+    "ipucu": "Sure 'Der Mensch' über Schöpfung und Lohn"
+  },
+  {
+    "kelime": "MURSALAT",
+    "ipucu": "Sure 'Die Entsandten'"
+  },
+  {
+    "kelime": "NABA",
+    "ipucu": "Erste Sure von Dschuz Amma: 'Die Kunde'"
+  },
+  {
+    "kelime": "NAZIAT",
+    "ipucu": "Sure 'Die Entreißenden'"
+  },
+  {
+    "kelime": "ABASA",
+    "ipucu": "Sure 'Er runzelte die Stirn'"
+  },
+  {
+    "kelime": "TAKWIR",
+    "ipucu": "Sure 'Das Einhüllen'"
+  },
+  {
+    "kelime": "INFITAR",
+    "ipucu": "Sure 'Das Zerbrechen'"
+  },
+  {
+    "kelime": "BURUJ",
+    "ipucu": "Sure 'Die Tierkreiszeichen'"
+  },
+  {
+    "kelime": "TARIQ",
+    "ipucu": "Sure 'Der Nachtstern'"
+  },
+  {
+    "kelime": "ALA",
+    "ipucu": "Sure 'Der Allerhöchste'"
+  },
+  {
+    "kelime": "GHASHIYA",
+    "ipucu": "Sure 'Die Überwältigende'"
+  },
+  {
+    "kelime": "FAJR",
+    "ipucu": "Sure 'Die Morgendämmerung'"
+  },
+  {
+    "kelime": "BALAD",
+    "ipucu": "Sure 'Die Stadt' (Mekka)"
+  },
+  {
+    "kelime": "SHAMS",
+    "ipucu": "Sure 'Die Sonne'"
+  },
+  {
+    "kelime": "LAIL",
+    "ipucu": "Sure 'Die Nacht'"
+  },
+  {
+    "kelime": "SCHARH",
+    "ipucu": "Sure 'Das Weiten' mit der Verheißung von Erleichterung"
+  },
+  {
+    "kelime": "TIN",
+    "ipucu": "Sure 'Der Feigenbaum'"
+  },
+  {
+    "kelime": "ALAQ",
+    "ipucu": "Sure mit dem ersten Offenbarungswort 'Lies'"
+  },
+  {
+    "kelime": "BAYYINA",
+    "ipucu": "Sure 'Der klare Beweis'"
+  },
+  {
+    "kelime": "ZALZALA",
+    "ipucu": "Sure 'Das Beben'"
+  },
+  {
+    "kelime": "ADIYAT",
+    "ipucu": "Sure 'Die Rennenden'"
+  },
+  {
+    "kelime": "QARIA",
+    "ipucu": "Sure 'Die Polternde'"
+  },
+  {
+    "kelime": "TAKATHUR",
+    "ipucu": "Sure, die vor weltlicher Rivalität warnt"
+  },
+  {
+    "kelime": "ASR",
+    "ipucu": "Sure mit drei Versen über den Wert der Zeit"
+  },
+  {
+    "kelime": "HUMAZA",
+    "ipucu": "Sure 'Der Stichler' gegen Verleumdung"
+  },
+  {
+    "kelime": "FIL",
+    "ipucu": "Sure 'Der Elefant'"
+  },
+  {
+    "kelime": "QURAISCH",
+    "ipucu": "Sure für den Stamm Quraisch"
+  },
+  {
+    "kelime": "MAUN",
+    "ipucu": "Sure 'Die Hilfeleistung'"
+  },
+  {
+    "kelime": "MASAD",
+    "ipucu": "Sure 'Die Palmfasern'"
+  },
+  {
+    "kelime": "NAS",
+    "ipucu": "Letzte Sure des Korans um Zuflucht"
+  },
+  {
+    "kelime": "ADAM",
+    "ipucu": "Der erste Mensch und erste Prophet"
+  },
+  {
+    "kelime": "IDRIS",
+    "ipucu": "Prophet, bekannt für das Schreiben mit der Feder"
+  },
+  {
+    "kelime": "HUD",
+    "ipucu": "Prophet, der zum Volk Ad gesandt wurde"
+  },
+  {
+    "kelime": "SALIH",
+    "ipucu": "Prophet für Thamud mit dem Wunder des Kamels"
+  },
+  {
+    "kelime": "LOT",
+    "ipucu": "Prophet und Neffe Abrahams"
+  },
+  {
+    "kelime": "JAKOB",
+    "ipucu": "Prophet und Vater des Propheten Josef"
+  },
+  {
+    "kelime": "SCHUAIB",
+    "ipucu": "Prophet von Midian für gerechte Maße"
+  },
+  {
+    "kelime": "AARON",
+    "ipucu": "Prophet und Bruder als Helfer von Moses"
+  },
+  {
+    "kelime": "ELIAS",
+    "ipucu": "Prophet, der vor Götzen warnte"
+  },
+  {
+    "kelime": "ELISCHA",
+    "ipucu": "Prophet, der auf Elias folgte"
+  },
+  {
+    "kelime": "DHULKIFL",
+    "ipucu": "Prophet, im Koran für Geduld gelobt"
+  },
+  {
+    "kelime": "JOHANNES",
+    "ipucu": "Prophet, Sohn des Zacharias"
+  },
+  {
+    "kelime": "JESUS",
+    "ipucu": "Prophet, dem das Evangelium offenbart wurde"
+  },
+  {
+    "kelime": "MUHAMMAD",
+    "ipucu": "Der letzte Gesandte als Barmherzigkeit für alle Welten"
+  },
+  {
+    "kelime": "ABUBAKR",
+    "ipucu": "Der erste Kalif des Islams, genannt Al-Siddiq"
+  },
+  {
+    "kelime": "UMAR",
+    "ipucu": "Der zweite Kalif, bekannt als Al-Faruq"
+  },
+  {
+    "kelime": "UTHMAN",
+    "ipucu": "Der dritte Kalif, der den Koran vervielfältigte"
+  },
+  {
+    "kelime": "ALI",
+    "ipucu": "Der vierte Kalif und Schwiegersohn des Propheten"
+  },
+  {
+    "kelime": "CHADIDSCHA",
+    "ipucu": "Die erste Gläubige und Mutter der Gläubigen"
+  },
+  {
+    "kelime": "AISCHA",
+    "ipucu": "Mutter der Gläubigen, berühmt für Hadith und Fiqh"
+  },
+  {
+    "kelime": "FATIMA",
+    "ipucu": "Tochter des Propheten"
+  },
+  {
+    "kelime": "HAMZA",
+    "ipucu": "Onkel des Propheten, Märtyrer von Uhud"
+  },
+  {
+    "kelime": "BILAL",
+    "ipucu": "Der erste Gebetsrufer des Islams"
+  },
+  {
+    "kelime": "SALMAN",
+    "ipucu": "Gefährte, der den Graben vorschlug"
+  },
+  {
+    "kelime": "MUSAB",
+    "ipucu": "Erster Lehrer des Islams in Medina"
+  },
+  {
+    "kelime": "ZAID",
+    "ipucu": "Leiter des Gremiums zur Zusammenstellung des Korans"
+  },
+  {
+    "kelime": "ANAS",
+    "ipucu": "Gefährte, der dem Propheten zehn Jahre diente"
+  },
+  {
+    "kelime": "MUADH",
+    "ipucu": "Gefährte, der als Richter nach Jemen gesandt wurde"
+  },
+  {
+    "kelime": "CHALID",
+    "ipucu": "Berühmter Feldherr mit dem Beinamen Schwert Allahs"
+  },
+  {
+    "kelime": "AMMAR",
+    "ipucu": "Früher Gefährte von großer Standhaftigkeit"
+  },
+  {
+    "kelime": "SUMAYYA",
+    "ipucu": "Die erste Märtyrerin in der Geschichte des Islams"
+  },
+  {
+    "kelime": "HASAN",
+    "ipucu": "Enkel des Propheten, bekannt als Friedensstifter"
+  },
+  {
+    "kelime": "HUSAIN",
+    "ipucu": "Geliebter Enkel des Propheten, Märtyrer von Kerbela"
+  },
+  {
+    "kelime": "TALHA",
+    "ipucu": "Gefährte, der den Propheten bei Uhud schützte"
+  },
+  {
+    "kelime": "ZUBAIR",
+    "ipucu": "Gefährte, bekannt als Jünger des Propheten"
+  },
+  {
+    "kelime": "DSCHAFAR",
+    "ipucu": "Gefährte, der vor dem Negus Sure Maryam rezitierte"
+  },
+  {
+    "kelime": "ASMA",
+    "ipucu": "Gefährtin, die Vorräte zur Höhle Thaur brachte"
+  },
+  {
+    "kelime": "BUCHARI",
+    "ipucu": "Verfasser der berühmtesten Hadith-Sammlung"
+  },
+  {
+    "kelime": "MUSLIM",
+    "ipucu": "Bedeutender Hadith-Gelehrter von Sahih Muslim"
+  },
+  {
+    "kelime": "TIRMIDHI",
+    "ipucu": "Hadith-Gelehrter berühmt für Sunan und Schamail"
+  },
+  {
+    "kelime": "NASAI",
+    "ipucu": "Verfasser von Sunan al-Nasai"
+  },
+  {
+    "kelime": "GHAZALI",
+    "ipucu": "Großer Gelehrter, Autor von Ihya Ulum ad-Din"
+  },
+  {
+    "kelime": "SCHAFII",
+    "ipucu": "Gründer der schafiitischen Rechtsschule"
+  },
+  {
+    "kelime": "MALIK",
+    "ipucu": "Imam von Medina und Verfasser des Muwatta"
+  },
+  {
+    "kelime": "HANBAL",
+    "ipucu": "Imam und Sammler des großen Musnad"
+  },
+  {
+    "kelime": "MATURIDI",
+    "ipucu": "Bedeutender sunnitischer Theologe der Maturidi-Schule"
+  },
+  {
+    "kelime": "ASCHARI",
+    "ipucu": "Bedeutender sunnitischer Theologe der Aschari-Schule"
+  },
+  {
+    "kelime": "SINAN",
+    "ipucu": "Großer osmanischer Baumeister der Selimiye-Moschee"
+  },
+  {
+    "kelime": "REZITATION",
+    "ipucu": "Das Rezitieren von Koranversen im Gebet"
+  },
+  {
+    "kelime": "SITZEN",
+    "ipucu": "Das abschließende Sitzen im Gebet für Taschahhud"
+  },
+  {
+    "kelime": "EROEFFNUNG",
+    "ipucu": "Der einleitende Takbir zu Beginn des Gebets"
+  },
+  {
+    "kelime": "WITR",
+    "ipucu": "Ungerades Gebet nach dem Nachtgebet"
+  },
+  {
+    "kelime": "TOTENGEBET",
+    "ipucu": "Gemeinschaftsgebet für einen Verstorbenen"
+  },
+  {
+    "kelime": "FESTTAG",
+    "ipucu": "Festliches Gemeinschaftsgebet am Festtag"
+  },
+  {
+    "kelime": "FINSTERNIS",
+    "ipucu": "Besonderes Gebet bei einer Sonnenfinsternis"
+  },
+  {
+    "kelime": "MOND",
+    "ipucu": "Gebet während einer Mondfinsternis"
+  },
+  {
+    "kelime": "SAAY",
+    "ipucu": "Das siebenmalige Gehen zwischen Safa und Marwa"
+  },
+  {
+    "kelime": "MIQAT",
+    "ipucu": "Festgelegte Grenzorte für den Eintritt in den Ihram"
+  },
+  {
+    "kelime": "DSCHAMARAT",
+    "ipucu": "Säulen in Mina für das Steinwerfen"
+  },
+  {
+    "kelime": "SAFA",
+    "ipucu": "Hügel in Mekka, an dem der Sa'y beginnt"
+  },
+  {
+    "kelime": "MARWA",
+    "ipucu": "Hügel, an dem die siebte Runde des Sa'y endet"
+  },
+  {
+    "kelime": "PFLICHT",
+    "ipucu": "Verbindliche religiöse Pflicht im Islam"
+  },
+  {
+    "kelime": "WADSCHIB",
+    "ipucu": "Notwendige Pflicht im islamischen Recht"
+  },
+  {
+    "kelime": "EMPFOHLEN",
+    "ipucu": "Empfohlene gute Tat im Islam"
+  },
+  {
+    "kelime": "ERLAUBT",
+    "ipucu": "Erlaubte Handlung ohne Gebot oder Verbot"
+  },
+  {
+    "kelime": "MISSBILLIGT",
+    "ipucu": "Unerwünschte Handlung im islamischen Recht"
+  },
+  {
+    "kelime": "VERBOTEN",
+    "ipucu": "Durch klare Gebote streng verbotene Tat"
+  },
+  {
+    "kelime": "HALAL",
+    "ipucu": "Nach islamischem Recht erlaubt und rein"
+  },
+  {
+    "kelime": "WUCHER",
+    "ipucu": "Zinsen und ungerechter Gewinn im Islam verboten"
+  },
+  {
+    "kelime": "DARLEHEN",
+    "ipucu": "Zinsloses Darlehen aus Wohlwollen"
+  },
+  {
+    "kelime": "SUEHNE",
+    "ipucu": "Sühneleistung für ein gebrochenes Gelübde"
+  },
+  {
+    "kelime": "STREICHEN",
+    "ipucu": "Das Überstreichen mit nassen Händen bei der Waschung"
+  },
+  {
+    "kelime": "REINHEIT",
+    "ipucu": "Rituelle und innere Reinheit vor dem Gebet"
+  },
+  {
+    "kelime": "UNREINHEIT",
+    "ipucu": "Unreinheit, die vor dem Gebet entfernt wird"
+  },
+  {
+    "kelime": "MENSTRUAL",
+    "ipucu": "Monatlicher Zyklus mit Befreiung vom Gebet"
+  },
+  {
+    "kelime": "HEUCHELEI",
+    "ipucu": "Äußerlicher Glaube bei innerer Ablehnung"
+  },
+  {
+    "kelime": "TAUHID",
+    "ipucu": "Die absolute Einheit und Einzigkeit Allahs"
+  },
+  {
+    "kelime": "VORBETERAMT",
+    "ipucu": "Leitung der Gemeinde im rituellen Gebet"
+  },
+  {
+    "kelime": "SANFTMUT",
+    "ipucu": "Sanftmut und Geduld trotz eigener Stärke"
+  },
+  {
+    "kelime": "ALTRUISMUS",
+    "ipucu": "Andere trotz eigener Bedürftigkeit vorziehen"
+  },
+  {
+    "kelime": "FRUMMHEIT",
+    "ipucu": "Meiden selbst zweifelhafter Dinge aus Ehrfurcht"
+  },
+  {
+    "kelime": "RUHE",
+    "ipucu": "Göttlicher innerer Frieden im Herzen"
+  },
+  {
+    "kelime": "ZUNEIGUNG",
+    "ipucu": "Tiefe geistige Liebe zu Allah und der Schöpfung"
+  },
+  {
+    "kelime": "KEUSCHHEIT",
+    "ipucu": "Sittsamkeit und Bewahrung der Ehre"
+  },
+  {
+    "kelime": "MUT",
+    "ipucu": "Moralische Tapferkeit für Wahrheit und Recht"
+  },
+  {
+    "kelime": "WAHRHAFTIG",
+    "ipucu": "Wahrhaftigkeit in Wort, Absicht und Tat"
+  },
+  {
+    "kelime": "BESINNUNG",
+    "ipucu": "Tiefes Nachdenken über die Schöpfung Allahs"
+  },
+  {
+    "kelime": "ERINNERUNG",
+    "ipucu": "Beherzigen von Ermahnungen und Lehren"
+  },
+  {
+    "kelime": "WACHSAMKEIT",
+    "ipucu": "Bewusstsein, dass Allah alles sieht"
+  },
+  {
+    "kelime": "SELBSTPRUEF",
+    "ipucu": "Tägliche Selbstprüfung der eigenen Taten"
+  },
+  {
+    "kelime": "AUGENDIENST",
+    "ipucu": "Handeln für das Lob der Menschen statt für Allah"
+  },
+  {
+    "kelime": "HOCHMUT",
+    "ipucu": "Wahrheit ablehnen und auf andere herabschauen"
+  },
+  {
+    "kelime": "NEID",
+    "ipucu": "Wunsch, dass ein anderer seinen Segen verliert"
+  },
+  {
+    "kelime": "WETTEIFER",
+    "ipucu": "Wunsch nach Gutem ohne Missgunst"
+  },
+  {
+    "kelime": "ZUTRAEGEREI",
+    "ipucu": "Klatsch verbreiten, um Zwietracht zu säen"
+  },
+  {
+    "kelime": "VERLEUMDUNG",
+    "ipucu": "Falsche Anschuldigung einer Unwahrheit"
+  },
+  {
+    "kelime": "AUSPIONIER",
+    "ipucu": "Ausspionieren der privaten Fehler anderer"
+  },
+  {
+    "kelime": "MASSVOLL",
+    "ipucu": "Ausgewogener Umgang zwischen Geiz und Prunk"
+  },
+  {
+    "kelime": "ENTSCHLOSS",
+    "ipucu": "Feste Entschlossenheit für ein gutes Ziel"
+  },
+  {
+    "kelime": "STANDHAFT",
+    "ipucu": "Beständigkeit auf dem geraden Weg"
+  },
+  {
+    "kelime": "ZUFRIEDEN",
+    "ipucu": "Herzliche Annahme von Allahs Bestimmung"
+  },
+  {
+    "kelime": "TAHLIL",
+    "ipucu": "Aussprechen des Bekenntnisses La ilaha illallah"
+  },
+  {
+    "kelime": "TAHMID",
+    "ipucu": "Aussprechen von Alhamdulillah aus Dankbarkeit"
+  },
+  {
+    "kelime": "ZUFLUCHT",
+    "ipucu": "Bei Allah Zuflucht vor dem Bösen suchen"
+  },
+  {
+    "kelime": "JABALNUR",
+    "ipucu": "Berg bei Mekka mit der Höhle Hira"
+  },
+  {
+    "kelime": "HUNAIN",
+    "ipucu": "Schlacht im Tal kurz nach der Eroberung Mekkas"
+  },
+  {
+    "kelime": "MUTA",
+    "ipucu": "Feldzug, bei dem drei Kommandeure fielen"
+  },
+  {
+    "kelime": "TAIF",
+    "ipucu": "Stadt, die der Prophet im Jahr der Trauer besuchte"
+  },
+  {
+    "kelime": "AQABA",
+    "ipucu": "Pass bei Mina, Ort der Treueide von Medina"
+  },
+  {
+    "kelime": "RIDWAN",
+    "ipucu": "Treueid unter dem Baum bei Hudaibiya"
+  },
+  {
+    "kelime": "BRUDER",
+    "ipucu": "Verbrüderung zwischen Auswanderern und Helfern"
+  },
+  {
+    "kelime": "KALIFAT",
+    "ipucu": "Nachfolge in der Leitung der muslimischen Gemeinde"
+  },
+  {
+    "kelime": "STREBEN",
+    "ipucu": "Inneres Ringen gegen niedere Begierden"
+  },
+  {
+    "kelime": "BERATUNG",
+    "ipucu": "Gegenseitige Beratung mit Sachkundigen"
+  },
+  {
+    "kelime": "FAMILIE",
+    "ipucu": "Die gesegnete Familie des Propheten"
+  },
+  {
+    "kelime": "KERBELA",
+    "ipucu": "Ort, an dem Husain und seine Gefährten fielen"
+  },
+  {
+    "kelime": "ZEHNGESEGN",
+    "ipucu": "Die zehn Gefährten mit Paradiesverheißung"
+  },
+  {
+    "kelime": "HAGAR",
+    "ipucu": "Mutter Ismaels, die zwischen Safa und Marwa lief"
+  },
+  {
+    "kelime": "ASIYA",
+    "ipucu": "Standhafte Gläubige im Palast des Pharao"
+  },
+  {
+    "kelime": "BILQIS",
+    "ipucu": "Königin von Saba, die durch Salomo zum Glauben fand"
+  },
+  {
+    "kelime": "MUDDATHIR",
+    "ipucu": "Sure, die zum Aufstehen und Warnen aufruft"
+  },
+  {
+    "kelime": "SCHIRK",
+    "ipucu": "Beigesellung von Partnern neben Allah"
+  },
+  {
+    "kelime": "ZUHUD",
+    "ipucu": "Innere Genügsamkeit gegenüber der Welt"
+  },
+  {
+    "kelime": "BOGEN",
+    "ipucu": "Traditioneller Bogen in der Moscheebaukunst"
+  },
+  {
+    "kelime": "FLEHEN",
+    "ipucu": "Inniges Bittgebet und demütiges Flehen"
+  },
+  {
+    "kelime": "VEREINUNG",
+    "ipucu": "Geistige Einkehr und Nähe zum Schöpfer"
+  },
+  {
+    "kelime": "SEGEN",
+    "ipucu": "Geistige Fülle und innere Erleuchtung"
+  },
+  {
+    "kelime": "AUFGABE",
+    "ipucu": "Wichtige moralische oder religiöse Pflicht"
+  },
+  {
+    "kelime": "TASAWWUF",
+    "ipucu": "Islamische Wissenschaft der Herzensreinigung"
+  },
+  {
+    "kelime": "ERKENNTNIS",
+    "ipucu": "Tiefe geistige Erkenntnis über Allah"
+  },
+  {
+    "kelime": "GEWISSHEIT",
+    "ipucu": "Unerschütterliche Gewissheit im Glauben"
+  },
+  {
+    "kelime": "WEISHEIT",
+    "ipucu": "Tiefe geistige Weisheit und Einsicht"
+  },
+  {
+    "kelime": "FROHBOT",
+    "ipucu": "Freudige Botschaft für die Gläubigen"
+  },
+  {
+    "kelime": "STREBSAM",
+    "ipucu": "Edles geistiges Streben für das Gute"
+  },
+  {
+    "kelime": "ACHTUNG",
+    "ipucu": "Sorgfältige Achtung von Rechten und Pflichten"
+  },
+  {
+    "kelime": "VERTRAUT",
+    "ipucu": "Herzliche Verbundenheit unter Gläubigen"
+  },
+  {
+    "kelime": "EDELMUT",
+    "ipucu": "Großzügigkeit und edle Gesinnung"
+  },
+  {
+    "kelime": "MILDE",
+    "ipucu": "Sanftmütigkeit und geduldige Besonnenheit"
+  },
+  {
+    "kelime": "KEUSCH",
+    "ipucu": "Reiner und ehrenhafter Mensch"
+  },
+  {
+    "kelime": "TREU",
+    "ipucu": "Vertrauenswürdiger und ehrlicher Mensch"
+  },
+  {
+    "kelime": "SANFT",
+    "ipucu": "Sanftmütiger und nachsichtiger Charakter"
+  },
+  {
+    "kelime": "GOTTESF",
+    "ipucu": "Gottesfürchtiger Mensch auf dem rechten Weg"
+  },
+  {
+    "kelime": "DANKBAR",
+    "ipucu": "Dankbarer Gläubiger für Allahs Gaben"
+  },
+  {
+    "kelime": "GEDULDIG",
+    "ipucu": "Geduldiger Mensch in schweren Zeiten"
+  },
+  {
+    "kelime": "GEDENKEND",
+    "ipucu": "Gläubiger, der Allahs häufig gedenkt"
+  },
+  {
+    "kelime": "ANDAECHTIG",
+    "ipucu": "Hingebungsvoller Beter im Gottesdienst"
+  },
+  {
+    "kelime": "GELEHRTER",
+    "ipucu": "Gelehrter der islamischen Wissenschaften"
+  },
+  {
+    "kelime": "DISKRET",
+    "ipucu": "Heimliches Spenden ohne Aufsehen"
+  },
+  {
+    "kelime": "GABE",
+    "ipucu": "Jede materielle und geistige Gabe Allahs"
+  },
+  {
+    "kelime": "ERBARMEN",
+    "ipucu": "Allahs alles umfassendes Erbarmen"
+  },
+  {
+    "kelime": "GLEICHNIS",
+    "ipucu": "Lehrreiche Erzählung zur Besinnung"
+  },
+  {
+    "kelime": "STREIT",
+    "ipucu": "Vermeiden unnötiger Streitigkeiten"
+  },
+  {
+    "kelime": "ANNAEHER",
+    "ipucu": "Nähe zu Allah durch gute Taten suchen"
+  },
+  {
+    "kelime": "REDEKUNST",
+    "ipucu": "Kunst der wirkungsvollen Predigt"
+  },
+  {
+    "kelime": "KALLIGRAF",
+    "ipucu": "Islamische Kunst der schönen Handschrift"
+  },
+  {
+    "kelime": "RIBAT",
+    "ipucu": "Historisches Zentrum für Wissen und Gastfreundschaft"
   }
 ]

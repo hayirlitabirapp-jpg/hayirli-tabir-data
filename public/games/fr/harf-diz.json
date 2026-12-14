@@ -758,5 +758,933 @@
   {
     "kelime": "QANAA",
     "ipucu": "Contentement et gratitude envers la subsistance licite"
+  },
+  {
+    "kelime": "BAQARA",
+    "ipucu": "La plus longue sourate du Coran"
+  },
+  {
+    "kelime": "NISA",
+    "ipucu": "Sourate traitant du droit familial et successoral"
+  },
+  {
+    "kelime": "MAIDA",
+    "ipucu": "Sourate 'La Table Servie' riche en règles"
+  },
+  {
+    "kelime": "ANAM",
+    "ipucu": "Sourate mecquoise sur l'unicité et les troupeaux"
+  },
+  {
+    "kelime": "ARAF",
+    "ipucu": "Sourate nommée d'après la muraille entre Paradis et Enfer"
+  },
+  {
+    "kelime": "ANFAL",
+    "ipucu": "Sourate sur la bataille de Badr et le butin"
+  },
+  {
+    "kelime": "MARYAM",
+    "ipucu": "Sourate portant le nom de la mère de Jésus"
+  },
+  {
+    "kelime": "TAHA",
+    "ipucu": "Sourate relatant l'histoire de Moïse"
+  },
+  {
+    "kelime": "ANBIYA",
+    "ipucu": "Sourate intitulée 'Les Prophètes'"
+  },
+  {
+    "kelime": "MOUMINOUN",
+    "ipucu": "Sourate décrivant les qualités des croyants"
+  },
+  {
+    "kelime": "FOURQAN",
+    "ipucu": "Sourate signifiant 'Le Discernement'"
+  },
+  {
+    "kelime": "NAML",
+    "ipucu": "Sourate 'La Fourmi' contenant deux Bismillahs"
+  },
+  {
+    "kelime": "QASAS",
+    "ipucu": "Sourate relatant en détail la vie de Moïse"
+  },
+  {
+    "kelime": "ANKABOUT",
+    "ipucu": "Sourate 'L'Araignée' sur la fragilité du faux"
+  },
+  {
+    "kelime": "LOUQMAN",
+    "ipucu": "Sourate contenant les conseils d'un père sage"
+  },
+  {
+    "kelime": "AHZAB",
+    "ipucu": "Sourate relatant la bataille de la Tranchée"
+  },
+  {
+    "kelime": "SABA",
+    "ipucu": "Sourate relatant l'histoire du peuple de Saba"
+  },
+  {
+    "kelime": "FATIR",
+    "ipucu": "Sourate signifiant 'Le Créateur'"
+  },
+  {
+    "kelime": "SAFFAT",
+    "ipucu": "Sourate commençant par les anges en rangs"
+  },
+  {
+    "kelime": "ZOUMAR",
+    "ipucu": "Sourate intitulée 'Les Groupes'"
+  },
+  {
+    "kelime": "FOUSSILAT",
+    "ipucu": "Sourate signifiant 'Les Versets détaillés'"
+  },
+  {
+    "kelime": "ZOUKHROUF",
+    "ipucu": "Sourate signifiant 'L'Ornement'"
+  },
+  {
+    "kelime": "DOUKHAN",
+    "ipucu": "Sourate mecquoise signifiant 'La Fumée'"
+  },
+  {
+    "kelime": "JATHIYA",
+    "ipucu": "Sourate signifiant 'L'Agenouillée'"
+  },
+  {
+    "kelime": "AHQAF",
+    "ipucu": "Sourate signifiant 'Les Dunes'"
+  },
+  {
+    "kelime": "FATH",
+    "ipucu": "Sourate 'La Victoire' révélée après Houdaybiya"
+  },
+  {
+    "kelime": "HOUJOURAT",
+    "ipucu": "Sourate enseignant la fraternité et l'éthique"
+  },
+  {
+    "kelime": "QAF",
+    "ipucu": "Sourate rappelant fortement la résurrection"
+  },
+  {
+    "kelime": "DHARIYAT",
+    "ipucu": "Sourate des vents qui éparpillent"
+  },
+  {
+    "kelime": "TOUR",
+    "ipucu": "Sourate commençant par le serment du mont Sinaï"
+  },
+  {
+    "kelime": "NAJM",
+    "ipucu": "Sourate 'L'Étoile' évoquant l'Ascension"
+  },
+  {
+    "kelime": "QAMAR",
+    "ipucu": "Sourate 'La Lune' évoquant son fendement"
+  },
+  {
+    "kelime": "RAHMAN",
+    "ipucu": "Sourate 'Le Tout Miséricordieux'"
+  },
+  {
+    "kelime": "WAQIA",
+    "ipucu": "Sourate 'L'Événement'"
+  },
+  {
+    "kelime": "HADID",
+    "ipucu": "Sourate 'Le Fer' encourageant l'aumône"
+  },
+  {
+    "kelime": "HACHR",
+    "ipucu": "Sourate se terminant par les Beaux Noms d'Allah"
+  },
+  {
+    "kelime": "SAFF",
+    "ipucu": "Sourate 'Le Rang' appelant à l'unité"
+  },
+  {
+    "kelime": "JOUMOUA",
+    "ipucu": "Sourate ordonnant la prière du vendredi"
+  },
+  {
+    "kelime": "TAGHABOUN",
+    "ipucu": "Sourate 'La Grande Perte'"
+  },
+  {
+    "kelime": "TALAQ",
+    "ipucu": "Sourate régissant le droit familial"
+  },
+  {
+    "kelime": "QALAM",
+    "ipucu": "Sourate 'La Plume' louant le caractère du Prophète"
+  },
+  {
+    "kelime": "HAQQA",
+    "ipucu": "Sourate 'Celle qui montre la vérité'"
+  },
+  {
+    "kelime": "MAARIJ",
+    "ipucu": "Sourate 'Les Voies d'ascension'"
+  },
+  {
+    "kelime": "NOUH",
+    "ipucu": "Sourate consacrée au prophète Noé"
+  },
+  {
+    "kelime": "DJINN",
+    "ipucu": "Sourate sur les djinns écoutant le Coran"
+  },
+  {
+    "kelime": "MOUZZAMMIL",
+    "ipucu": "Sourate recommandant la prière nocturne"
+  },
+  {
+    "kelime": "QIYAMA",
+    "ipucu": "Sourate 'La Résurrection'"
+  },
+  {
+    "kelime": "INSAN",
+    "ipucu": "Sourate 'L'Homme'"
+  },
+  {
+    "kelime": "MOURSALAT",
+    "ipucu": "Sourate 'Les Envoyés'"
+  },
+  {
+    "kelime": "NABA",
+    "ipucu": "Première sourate du Juz Amma: 'La Nouvelle'"
+  },
+  {
+    "kelime": "NAZIAT",
+    "ipucu": "Sourate 'Les Anges qui arrachent'"
+  },
+  {
+    "kelime": "ABASA",
+    "ipucu": "Sourate 'Il s'est renfrogné'"
+  },
+  {
+    "kelime": "TAKWIR",
+    "ipucu": "Sourate 'L'Obscurcissement'"
+  },
+  {
+    "kelime": "INFITAR",
+    "ipucu": "Sourate 'La Rupture'"
+  },
+  {
+    "kelime": "BOUROUJ",
+    "ipucu": "Sourate 'Les Constellations'"
+  },
+  {
+    "kelime": "TARIQ",
+    "ipucu": "Sourate 'L'Astre nocturne'"
+  },
+  {
+    "kelime": "ALA",
+    "ipucu": "Sourate 'Le Très-Haut'"
+  },
+  {
+    "kelime": "GHACHIYA",
+    "ipucu": "Sourate 'L'Enveloppante'"
+  },
+  {
+    "kelime": "FAJR",
+    "ipucu": "Sourate 'L'Aube'"
+  },
+  {
+    "kelime": "BALAD",
+    "ipucu": "Sourate 'La Cité' (La Mecque)"
+  },
+  {
+    "kelime": "CHAMS",
+    "ipucu": "Sourate 'Le Soleil'"
+  },
+  {
+    "kelime": "LAYL",
+    "ipucu": "Sourate 'La Nuit'"
+  },
+  {
+    "kelime": "CHARH",
+    "ipucu": "Sourate 'L'Ouverture' promettant la facilité"
+  },
+  {
+    "kelime": "TIN",
+    "ipucu": "Sourate 'Le Figuier'"
+  },
+  {
+    "kelime": "ALAQ",
+    "ipucu": "Sourate contenant le premier ordre 'Lis'"
+  },
+  {
+    "kelime": "BAYYINA",
+    "ipucu": "Sourate 'La Preuve'"
+  },
+  {
+    "kelime": "ZALZALA",
+    "ipucu": "Sourate 'La Secousse'"
+  },
+  {
+    "kelime": "ADIYAT",
+    "ipucu": "Sourate 'Les Coursiers'"
+  },
+  {
+    "kelime": "QARIA",
+    "ipucu": "Sourate 'Le Fracas'"
+  },
+  {
+    "kelime": "TAKATHOUR",
+    "ipucu": "Sourate mettant en garde contre la rivalité"
+  },
+  {
+    "kelime": "ASR",
+    "ipucu": "Sourate de trois versets jurant par le temps"
+  },
+  {
+    "kelime": "HOUMAZA",
+    "ipucu": "Sourate 'Les Calomniateurs'"
+  },
+  {
+    "kelime": "FIL",
+    "ipucu": "Sourate 'L'Éléphant'"
+  },
+  {
+    "kelime": "QOURAICH",
+    "ipucu": "Sourate dédiée à la tribu de Quraysh"
+  },
+  {
+    "kelime": "MAOUN",
+    "ipucu": "Sourate 'L'Ustensile'"
+  },
+  {
+    "kelime": "MASAD",
+    "ipucu": "Sourate 'Les Fibres'"
+  },
+  {
+    "kelime": "NAS",
+    "ipucu": "Dernière sourate du Coran"
+  },
+  {
+    "kelime": "ADAM",
+    "ipucu": "Le premier homme et premier prophète"
+  },
+  {
+    "kelime": "IDRIS",
+    "ipucu": "Prophète connu pour l'écriture à la plume"
+  },
+  {
+    "kelime": "HOUD",
+    "ipucu": "Prophète envoyé au peuple de Ad"
+  },
+  {
+    "kelime": "SALIH",
+    "ipucu": "Prophète envoyé aux Thamoud avec la chamelle"
+  },
+  {
+    "kelime": "LOTH",
+    "ipucu": "Prophète et neveu d'Abraham"
+  },
+  {
+    "kelime": "JACOB",
+    "ipucu": "Prophète et père du prophète Joseph"
+  },
+  {
+    "kelime": "CHOUAYB",
+    "ipucu": "Prophète envoyé à Madyan pour l'équité"
+  },
+  {
+    "kelime": "AARON",
+    "ipucu": "Prophète et frère assistant de Moïse"
+  },
+  {
+    "kelime": "ELIE",
+    "ipucu": "Prophète ayant mis en garde contre les idoles"
+  },
+  {
+    "kelime": "ELISEE",
+    "ipucu": "Prophète successeur d'Élie"
+  },
+  {
+    "kelime": "DHOULKIFL",
+    "ipucu": "Prophète loué dans le Coran pour sa patience"
+  },
+  {
+    "kelime": "JEAN",
+    "ipucu": "Prophète fils de Zacharie"
+  },
+  {
+    "kelime": "JESUS",
+    "ipucu": "Prophète à qui l'Évangile fut révélé"
+  },
+  {
+    "kelime": "MOUHAMMAD",
+    "ipucu": "Le dernier Messager envoyé comme miséricorde"
+  },
+  {
+    "kelime": "ABOUBAKR",
+    "ipucu": "Le premier Calife de l'Islam dit Al-Siddiq"
+  },
+  {
+    "kelime": "OUMAR",
+    "ipucu": "Le deuxième Calife célèbre pour sa justice"
+  },
+  {
+    "kelime": "OUTHMAN",
+    "ipucu": "Le troisième Calife qui diffusa le Coran"
+  },
+  {
+    "kelime": "ALI",
+    "ipucu": "Le quatrième Calife et gendre du Prophète"
+  },
+  {
+    "kelime": "KHADIJA",
+    "ipucu": "La première croyante et Mère des Croyants"
+  },
+  {
+    "kelime": "AICHA",
+    "ipucu": "Mère des Croyants savante en hadith et fiqh"
+  },
+  {
+    "kelime": "FATIMA",
+    "ipucu": "Fille du Prophète et mère de Hassan et Houssein"
+  },
+  {
+    "kelime": "HAMZA",
+    "ipucu": "Oncle du Prophète tombé en martyr à Ouhoud"
+  },
+  {
+    "kelime": "BILAL",
+    "ipucu": "Le premier muezzin de l'Islam"
+  },
+  {
+    "kelime": "SALMAN",
+    "ipucu": "Compagnon qui suggéra de creuser le fossé"
+  },
+  {
+    "kelime": "MOUSAB",
+    "ipucu": "Premier enseignant envoyé à Médine"
+  },
+  {
+    "kelime": "ZAYD",
+    "ipucu": "Scribe en chef qui compila le Coran"
+  },
+  {
+    "kelime": "ANAS",
+    "ipucu": "Compagnon ayant servi le Prophète dix ans"
+  },
+  {
+    "kelime": "MOUADH",
+    "ipucu": "Compagnon envoyé comme juge au Yémen"
+  },
+  {
+    "kelime": "KHALID",
+    "ipucu": "Célèbre commandant surnommé l'Épée d'Allah"
+  },
+  {
+    "kelime": "AMMAR",
+    "ipucu": "Compagnon des débuts d'une grande endurance"
+  },
+  {
+    "kelime": "SOUMAYYA",
+    "ipucu": "La première martyre de l'histoire islamique"
+  },
+  {
+    "kelime": "HASSAN",
+    "ipucu": "Petit-fils du Prophète artisan de paix"
+  },
+  {
+    "kelime": "HOUSSAYN",
+    "ipucu": "Petit-fils bien-aimé du Prophète tombé à Karbala"
+  },
+  {
+    "kelime": "TALHA",
+    "ipucu": "Compagnon qui protégea le Prophète à Ouhoud"
+  },
+  {
+    "kelime": "ZOUBAYR",
+    "ipucu": "Compagnon surnommé l'apôtre du Prophète"
+  },
+  {
+    "kelime": "JAFAR",
+    "ipucu": "Compagnon qui récita la sourate Maryam devant le Négus"
+  },
+  {
+    "kelime": "ASMA",
+    "ipucu": "Compagne qui apporta des vivres à la grotte de Thawr"
+  },
+  {
+    "kelime": "BOUKHARI",
+    "ipucu": "Compilateur du recueil Sahih al-Boukhari"
+  },
+  {
+    "kelime": "MOUSLIM",
+    "ipucu": "Éminent savant du hadith auteur du Sahih Mouslim"
+  },
+  {
+    "kelime": "TIRMIDHI",
+    "ipucu": "Savant du hadith célèbre pour son Sunan"
+  },
+  {
+    "kelime": "NASAI",
+    "ipucu": "Auteur du Sunan al-Nasa'i"
+  },
+  {
+    "kelime": "GHAZALI",
+    "ipucu": "Grand savant auteur de l'Ihya Ouloum ad-Din"
+  },
+  {
+    "kelime": "CHAFII",
+    "ipucu": "Fondateur de l'école chaféite"
+  },
+  {
+    "kelime": "MALIK",
+    "ipucu": "Imam de Médine et auteur du Mouwatta"
+  },
+  {
+    "kelime": "HANBAL",
+    "ipucu": "Imam et compilateur du célèbre Mousnad"
+  },
+  {
+    "kelime": "MATOURIDI",
+    "ipucu": "Grand théologien sunnite de l'école matouridite"
+  },
+  {
+    "kelime": "ACHARI",
+    "ipucu": "Éminent théologien sunnite de l'école acharite"
+  },
+  {
+    "kelime": "SINAN",
+    "ipucu": "Grand architecte ottoman de la mosquée Selimiye"
+  },
+  {
+    "kelime": "RECITATION",
+    "ipucu": "Récitation du Coran pendant la prière"
+  },
+  {
+    "kelime": "ASSISE",
+    "ipucu": "Position assise finale de la prière"
+  },
+  {
+    "kelime": "OUVERTURE",
+    "ipucu": "Takbir d'ouverture qui inaugure la prière"
+  },
+  {
+    "kelime": "WITR",
+    "ipucu": "Prière impaire accomplie après l'Isha"
+  },
+  {
+    "kelime": "FUNERAIRE",
+    "ipucu": "Prière funéraire pour un défunt musulman"
+  },
+  {
+    "kelime": "AID",
+    "ipucu": "Prière festive en congrégation le matin de l'Aïd"
+  },
+  {
+    "kelime": "ECLIPSE",
+    "ipucu": "Prière accomplie lors d'une éclipse solaire"
+  },
+  {
+    "kelime": "LUNAIRE",
+    "ipucu": "Prière accomplie lors d'une éclipse lunaire"
+  },
+  {
+    "kelime": "SAAY",
+    "ipucu": "Parcours sept fois entre Safa et Marwa"
+  },
+  {
+    "kelime": "MIQAT",
+    "ipucu": "Limites fixées pour entrer en état d'Ihram"
+  },
+  {
+    "kelime": "JAMARAT",
+    "ipucu": "Stèles à Mina pour le jet de cailloux"
+  },
+  {
+    "kelime": "SAFA",
+    "ipucu": "Colline à La Mecque où débute le Sa'y"
+  },
+  {
+    "kelime": "MARWA",
+    "ipucu": "Colline où s'achève le septième tour du Sa'y"
+  },
+  {
+    "kelime": "OBLIGATOIRE",
+    "ipucu": "Devoir religieux strictement prescrit"
+  },
+  {
+    "kelime": "WAJIB",
+    "ipucu": "Devoir nécessaire appuyé par des preuves solides"
+  },
+  {
+    "kelime": "RECOMMANDE",
+    "ipucu": "Acte méritoire encouragé en Islam"
+  },
+  {
+    "kelime": "PERMIS",
+    "ipucu": "Action licite neutre sans obligation"
+  },
+  {
+    "kelime": "DECONSEILLE",
+    "ipucu": "Acte réprouvé sans être strictement interdit"
+  },
+  {
+    "kelime": "INTERDIT",
+    "ipucu": "Acte strictement prohibé par la loi islamique"
+  },
+  {
+    "kelime": "HALAL",
+    "ipucu": "Licite et permis selon l'Islam"
+  },
+  {
+    "kelime": "USURE",
+    "ipucu": "Intérêt et gain injuste strictement interdits"
+  },
+  {
+    "kelime": "PRET",
+    "ipucu": "Prêt bienveillant sans intérêt"
+  },
+  {
+    "kelime": "EXPIATION",
+    "ipucu": "Compensation pour un serment rompu"
+  },
+  {
+    "kelime": "ESSUYAGE",
+    "ipucu": "Passage des mains humides sur la tête"
+  },
+  {
+    "kelime": "PURETE",
+    "ipucu": "Pureté rituelle et spirituelle"
+  },
+  {
+    "kelime": "IMPURETE",
+    "ipucu": "Impureté matérielle à nettoyer avant la prière"
+  },
+  {
+    "kelime": "MENSTRUEL",
+    "ipucu": "Cycle mensuel dispensant de la prière"
+  },
+  {
+    "kelime": "HYPOCRISIE",
+    "ipucu": "Apparence de foi dissimulant l'incrédulité"
+  },
+  {
+    "kelime": "TAWHID",
+    "ipucu": "Unicité absolue d'Allah"
+  },
+  {
+    "kelime": "IMAMAT",
+    "ipucu": "Direction de la prière en congrégation"
+  },
+  {
+    "kelime": "MANSUETUDE",
+    "ipucu": "Douceur et maîtrise de soi malgré le pouvoir"
+  },
+  {
+    "kelime": "ALTRUISME",
+    "ipucu": "Préférer autrui à soi-même malgré le besoin"
+  },
+  {
+    "kelime": "SCRUPULE",
+    "ipucu": "Prudence évitant même les choses douteuses"
+  },
+  {
+    "kelime": "SERENITE",
+    "ipucu": "Paix intérieure descendue dans les cœurs"
+  },
+  {
+    "kelime": "AFFECTION",
+    "ipucu": "Profond amour spirituel pour Allah"
+  },
+  {
+    "kelime": "CHASTETE",
+    "ipucu": "Pudeur et préservation de l'honneur"
+  },
+  {
+    "kelime": "COURAGE",
+    "ipucu": "Bravoure morale pour la vérité et la justice"
+  },
+  {
+    "kelime": "VERIDIQUE",
+    "ipucu": "Véracité en parole, intention et acte"
+  },
+  {
+    "kelime": "MEDITATION",
+    "ipucu": "Contemplation profonde de la création d'Allah"
+  },
+  {
+    "kelime": "RAPPEL",
+    "ipucu": "Mémorisation et méditation des rappels"
+  },
+  {
+    "kelime": "VIGILANCE",
+    "ipucu": "Conscience constante qu'Allah observe"
+  },
+  {
+    "kelime": "EXAMEN",
+    "ipucu": "Examen de conscience quotidien de ses actes"
+  },
+  {
+    "kelime": "OSTENTATION",
+    "ipucu": "Accomplir un acte pour être vu des gens"
+  },
+  {
+    "kelime": "ORGUEIL",
+    "ipucu": "Rejeter la vérité et mépriser autrui"
+  },
+  {
+    "kelime": "JALOUSIE",
+    "ipucu": "Souhaiter qu'autrui perde ses bienfaits"
+  },
+  {
+    "kelime": "EMULATION",
+    "ipucu": "Souhaiter un bienfait similaire sans malveillance"
+  },
+  {
+    "kelime": "COLPORTAGE",
+    "ipucu": "Rapporter des propos pour semer la discorde"
+  },
+  {
+    "kelime": "CALOMNIE",
+    "ipucu": "Accuser faussement quelqu'un d'un défaut"
+  },
+  {
+    "kelime": "ESPIONNAGE",
+    "ipucu": "Espionner les affaires privées d'autrui"
+  },
+  {
+    "kelime": "MODERATION",
+    "ipucu": "Juste milieu entre avarice et prodigalité"
+  },
+  {
+    "kelime": "FERMETE",
+    "ipucu": "Détermination ferme dans le bien"
+  },
+  {
+    "kelime": "DROITURE",
+    "ipucu": "Persévérance sur le droit chemin"
+  },
+  {
+    "kelime": "SATISFAIT",
+    "ipucu": "Acceptation sincère du décret divin"
+  },
+  {
+    "kelime": "TAHLIL",
+    "ipucu": "Proclamer qu'il n'y a de divinité qu'Allah"
+  },
+  {
+    "kelime": "TAHMID",
+    "ipucu": "Dire Alhamdulillah en signe de gratitude"
+  },
+  {
+    "kelime": "REFUGE",
+    "ipucu": "Chercher refuge auprès d'Allah contre le mal"
+  },
+  {
+    "kelime": "JABALNOUR",
+    "ipucu": "Montagne abritant la grotte de Hira"
+  },
+  {
+    "kelime": "HOUNAYN",
+    "ipucu": "Bataille survenue peu après la conquête de La Mecque"
+  },
+  {
+    "kelime": "MOUTAH",
+    "ipucu": "Expédition où trois commandants tombèrent martyrs"
+  },
+  {
+    "kelime": "TAIF",
+    "ipucu": "Ville visitée par le Prophète en l'Année du Chagrin"
+  },
+  {
+    "kelime": "AQABA",
+    "ipucu": "Col près de Mina lieu des serments d'allégeance"
+  },
+  {
+    "kelime": "RIDWAN",
+    "ipucu": "Serment sous l'arbre loué dans le Coran"
+  },
+  {
+    "kelime": "FRATERNITE",
+    "ipucu": "Pacte de fraternité entre Mouhajiroun et Ansar"
+  },
+  {
+    "kelime": "CALIFAT",
+    "ipucu": "Institution de direction après le Prophète"
+  },
+  {
+    "kelime": "EFFORT",
+    "ipucu": "Lutte intérieure contre ses propres passions"
+  },
+  {
+    "kelime": "CONSEIL",
+    "ipucu": "Consultation mutuelle des personnes avisées"
+  },
+  {
+    "kelime": "MAISONNEE",
+    "ipucu": "La famille bénie du Prophète"
+  },
+  {
+    "kelime": "KARBALA",
+    "ipucu": "Lieu du martyre d'Al-Houssayn"
+  },
+  {
+    "kelime": "DIXPROMIS",
+    "ipucu": "Les dix compagnons promis au Paradis"
+  },
+  {
+    "kelime": "AGAR",
+    "ipucu": "Mère d'Ismaël qui courut entre Safa et Marwa"
+  },
+  {
+    "kelime": "ASSIYA",
+    "ipucu": "Croyante exemplaire dans le palais de Pharaon"
+  },
+  {
+    "kelime": "BILQIS",
+    "ipucu": "Reine de Saba qui embrassa la foi avec Salomon"
+  },
+  {
+    "kelime": "MOUDDATHIR",
+    "ipucu": "Sourate ordonnant de se lever et d'avertir"
+  },
+  {
+    "kelime": "CHIRK",
+    "ipucu": "Fait d'associer des partenaires à Allah"
+  },
+  {
+    "kelime": "ZOUHD",
+    "ipucu": "Détachement du cœur des biens terrestres"
+  },
+  {
+    "kelime": "ARC",
+    "ipucu": "Arc traditionnel dans l'architecture sacrée"
+  },
+  {
+    "kelime": "SUPPLIQUE",
+    "ipucu": "Supplication sincère et humble prière"
+  },
+  {
+    "kelime": "REUNION",
+    "ipucu": "Rencontre spirituelle avec le Créateur"
+  },
+  {
+    "kelime": "EFFUSION",
+    "ipucu": "Abondance spirituelle et lumière intérieure"
+  },
+  {
+    "kelime": "DEVOIR",
+    "ipucu": "Obligation morale ou religieuse essentielle"
+  },
+  {
+    "kelime": "TASAWWOUF",
+    "ipucu": "Science spirituelle de purification du cœur"
+  },
+  {
+    "kelime": "GNOSE",
+    "ipucu": "Connaissance spirituelle profonde d'Allah"
+  },
+  {
+    "kelime": "CERTITUDE",
+    "ipucu": "Certitude inébranlable dans la foi"
+  },
+  {
+    "kelime": "SAGESSE",
+    "ipucu": "Sagesse spirituelle et discernement"
+  },
+  {
+    "kelime": "BONNENOUV",
+    "ipucu": "Heureuse nouvelle annoncée aux croyants"
+  },
+  {
+    "kelime": "ARDEUR",
+    "ipucu": "Noble aspiration et ardeur pour le bien"
+  },
+  {
+    "kelime": "RESPECT",
+    "ipucu": "Respect attentif des droits et des dépôts"
+  },
+  {
+    "kelime": "AFFINITE",
+    "ipucu": "Harmonie chaleureuse entre croyants"
+  },
+  {
+    "kelime": "GRACE",
+    "ipucu": "Faveur douce et bienveillance d'Allah"
+  },
+  {
+    "kelime": "DOUCEUR",
+    "ipucu": "Tempérament doux et patience"
+  },
+  {
+    "kelime": "CHASTE",
+    "ipucu": "Personne pure et honorable"
+  },
+  {
+    "kelime": "FIABLE",
+    "ipucu": "Personne digne de confiance et intègre"
+  },
+  {
+    "kelime": "INDULGENT",
+    "ipucu": "Caractère doux et indulgent"
+  },
+  {
+    "kelime": "PIEUX",
+    "ipucu": "Personne pieuse consciente d'Allah"
+  },
+  {
+    "kelime": "RECONNAIS",
+    "ipucu": "Croyant reconnaissant envers Allah"
+  },
+  {
+    "kelime": "PATIENT",
+    "ipucu": "Personne patiente face aux épreuves"
+  },
+  {
+    "kelime": "INVOCATEUR",
+    "ipucu": "Croyant qui se souvient souvent d'Allah"
+  },
+  {
+    "kelime": "DEVOT",
+    "ipucu": "Adorateur dévoué dans la prière"
+  },
+  {
+    "kelime": "SAVANT",
+    "ipucu": "Savant versé dans les sciences islamiques"
+  },
+  {
+    "kelime": "DISCRET",
+    "ipucu": "Donner l'aumône discrètement"
+  },
+  {
+    "kelime": "BIENFAIT",
+    "ipucu": "Tout don matériel et spirituel d'Allah"
+  },
+  {
+    "kelime": "PARABOLE",
+    "ipucu": "Récit édifiant destiné à la méditation"
+  },
+  {
+    "kelime": "DISPUTE",
+    "ipucu": "Éviter les querelles stériles"
+  },
+  {
+    "kelime": "APPROCHE",
+    "ipucu": "Rechercher la proximité d'Allah par le bien"
+  },
+  {
+    "kelime": "ELOQUENCE",
+    "ipucu": "Art du sermon éloquent à la mosquée"
+  },
+  {
+    "kelime": "CALLIGRAPH",
+    "ipucu": "Art islamique de la belle écriture"
+  },
+  {
+    "kelime": "RIBAT",
+    "ipucu": "Centre historique de savoir et d'hospitalité"
   }
 ]

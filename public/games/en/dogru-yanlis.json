@@ -1942,5 +1942,1169 @@
     "dogruMu": true,
     "aciklama": "He is praised in the Quran for maintaining gratitude despite severe illness and loss.",
     "kategori": "Stories of Prophets"
+  },
+  {
+    "ifade": "The Holy Quran consists of a total of 114 surahs (chapters).",
+    "dogruMu": true,
+    "aciklama": "The Quran begins with Surah Al-Fatihah and concludes with Surah An-Nas.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The longest surah in the Holy Quran is Surah Ya-Sin.",
+    "dogruMu": false,
+    "aciklama": "The longest surah in the Quran is Surah Al-Baqarah, consisting of 286 verses.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Hijrah in Islamic history took place in 622 CE from Makkah to Madinah.",
+    "dogruMu": true,
+    "aciklama": "The Hijrah marks the starting point of the Islamic Hijri calendar.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Witr prayer is one of the five daily obligatory (fard) prayers.",
+    "dogruMu": false,
+    "aciklama": "The five obligatory prayers are Fajr, Dhuhr, Asr, Maghrib, and Isha; Witr is not fard.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) accompanied Prophet Muhammad (peace be upon him) during the Hijrah journey.",
+    "dogruMu": true,
+    "aciklama": "This companionship is mentioned in Surah At-Tawbah, verse 40.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Gheebah (backbiting) means pointing out a person's flaw directly to their face.",
+    "dogruMu": false,
+    "aciklama": "Gheebah is speaking behind a believer's back about something they would dislike.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The only woman explicitly mentioned by name in the Holy Quran is Maryam (Mary).",
+    "dogruMu": true,
+    "aciklama": "Maryam is mentioned 34 times in the Quran and has a surah named after her.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Battle of Badr was the second major battle fought between Muslims and the polytheists.",
+    "dogruMu": false,
+    "aciklama": "Fought in 2 AH, the Battle of Badr was the first major battle in Islamic history.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Fasting lasts from dawn (Fajr) until sunset (Maghrib).",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Baqarah, verse 187 clearly defines the start and end times of the fast.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umar ibn Al-Khattab (r.a.) was the first caliph in Islamic history.",
+    "dogruMu": false,
+    "aciklama": "Abu Bakr (r.a.) was the first caliph; Umar (r.a.) was the second caliph.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Silat ar-rahim means maintaining ties of kinship and caring for relatives.",
+    "dogruMu": true,
+    "aciklama": "Maintaining family ties is strongly commanded in the Quran and authentic hadiths.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "A total of 20 prophets are mentioned by name in the Holy Quran.",
+    "dogruMu": false,
+    "aciklama": "A total of 25 prophets are explicitly mentioned by name in the Holy Quran.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The first revelation descended during Ramadan in the Cave of Hira on Mount Noor.",
+    "dogruMu": true,
+    "aciklama": "The first revealed verses were the opening five verses of Surah Al-Alaq.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Friday prayer (Jumu'ah) is obligatory even upon travelers.",
+    "dogruMu": false,
+    "aciklama": "Jumu'ah is obligatory upon residents, whereas travelers are exempt from it.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Bilal ibn Rabah (r.a.) was the first muezzin in Islam.",
+    "dogruMu": true,
+    "aciklama": "He was personally appointed by the Prophet (peace be upon him) to call the adhan in Madinah.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Islam only commands kindness to parents and does not mention the rights of neighbors.",
+    "dogruMu": false,
+    "aciklama": "Surah An-Nisa, verse 36 and numerous authentic hadiths command kindness to neighbors.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Kawthar is the shortest surah in the Holy Quran.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Kawthar consists of only 3 verses.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Treaty of Hudaybiyyah was signed after the Conquest of Makkah.",
+    "dogruMu": false,
+    "aciklama": "The Treaty of Hudaybiyyah was signed in 6 AH, two years before the Conquest of Makkah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Tayammum is dry ablution performed with clean earth when water is unavailable or harmful to use.",
+    "dogruMu": true,
+    "aciklama": "The ruling of tayammum is clearly stated in Surah Al-Ma'idah, verse 6.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Uthman ibn Affan (r.a.) was the companion known by the title Asadullah (Lion of Allah).",
+    "dogruMu": false,
+    "aciklama": "Asadullah was the title of Ali and Hamzah; Uthman (r.a.) was known as Dhun-Nurayn.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Tajassus means spying on people's private affairs and faults, and it is forbidden in the Quran.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Hujurat, verse 12 explicitly prohibits spying (tajassus).",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah At-Tawbah begins with the Basmalah just like every other surah in the Quran.",
+    "dogruMu": false,
+    "aciklama": "Surah At-Tawbah is the only surah in the Quran that does not begin with the Basmalah.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Conquest of Makkah took place in the 8th year after Hijrah (630 CE).",
+    "dogruMu": true,
+    "aciklama": "Following the conquest, the Kaaba was cleared of idols and a general amnesty was declared.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Zakat is obligatory upon every Muslim regardless of wealth or poverty.",
+    "dogruMu": false,
+    "aciklama": "Zakat is obligatory only upon Muslims possessing wealth above the nisab threshold.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Khadijah (r.a.) was the very first person to believe in Prophet Muhammad (peace be upon him).",
+    "dogruMu": true,
+    "aciklama": "She comforted and supported the Prophet immediately after the first revelation.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Telling lies is completely permissible in Islam when done as a joke.",
+    "dogruMu": false,
+    "aciklama": "Authentic hadiths prohibit lying even to make people laugh.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah An-Naml contains two Basmalahs: one at its opening and another inside Prophet Sulayman's letter.",
+    "dogruMu": true,
+    "aciklama": "The second Basmalah appears within the text of Surah An-Naml, verse 30.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) proposed the idea of digging a trench around Madinah in the Battle of the Trench.",
+    "dogruMu": false,
+    "aciklama": "The strategy of digging the trench was proposed by Salman Al-Farisi (r.a.).",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Eid prayers and the funeral prayer (Janazah) are performed in congregation.",
+    "dogruMu": true,
+    "aciklama": "These prayers are offered congregationally rather than individually.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umar ibn Al-Khattab (r.a.) narrated the highest number of hadiths among the companions.",
+    "dogruMu": false,
+    "aciklama": "Abu Hurayrah (r.a.) narrated the most hadiths, totaling 5,374 narrations.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Ithar means preferring one's fellow believer over oneself despite being in need.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Hashr, verse 9 praises the Ansar for this noble quality.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Ayat al-Kursi is a verse located in Surah Al-Imran.",
+    "dogruMu": false,
+    "aciklama": "Ayat al-Kursi is verse 255 of Surah Al-Baqarah.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The migration to Abyssinia was the first collective migration in Islamic history.",
+    "dogruMu": true,
+    "aciklama": "Facing persecution in Makkah, a group of Muslims migrated to Abyssinia in 615 CE.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Laylat al-Qadr is definitively fixed as the very first night of Ramadan.",
+    "dogruMu": false,
+    "aciklama": "Believers are advised to seek Laylat al-Qadr during the odd nights of the last ten days of Ramadan.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Zayd ibn Thabit (r.a.) headed the committee for compiling and copying the Holy Quran into a Mushaf.",
+    "dogruMu": true,
+    "aciklama": "He led this task under the caliphates of both Abu Bakr and Uthman (r.a.).",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Breaking promises in Islam is only considered a sin in major state treaties.",
+    "dogruMu": false,
+    "aciklama": "Fulfilling every legitimate promise is a fundamental moral duty of a believer.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Verse 282 of Surah Al-Baqarah is the longest verse in the Holy Quran.",
+    "dogruMu": true,
+    "aciklama": "Known as Ayat al-Mudayanah, it regulates recording financial debts in writing.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Prophet's journey to Ta'if occurred immediately after the Conquest of Makkah.",
+    "dogruMu": false,
+    "aciklama": "The journey to Ta'if occurred during the Year of Sorrow before the Hijrah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Entering Ihram, standing at Arafah, and performing Tawaf al-Ifadah are essential pillars of Hajj.",
+    "dogruMu": true,
+    "aciklama": "Hajj is incomplete without fulfilling these core pillars.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Al-Asharah Al-Mubashsharah refers to ten commanders who fought at the Battle of Badr.",
+    "dogruMu": false,
+    "aciklama": "Al-Asharah Al-Mubashsharah refers to the ten companions promised Paradise during their lifetime.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Fulfilling trusts (Amanah) includes safeguarding secrets and responsibilities, not just physical items.",
+    "dogruMu": true,
+    "aciklama": "Surah An-Nisa, verse 58 commands rendering trusts to those entitled to them.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran was revealed gradually over a period of approximately 10 years.",
+    "dogruMu": false,
+    "aciklama": "The Holy Quran was revealed gradually over a period of approximately 23 years.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Farewell Sermon was delivered by Prophet Muhammad (peace be upon him) in 10 AH (632 CE).",
+    "dogruMu": true,
+    "aciklama": "It emphasized the sanctity of life and property, women's rights, and human equality.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Eating or drinking out of forgetfulness during Ramadan invalidates the fast and requires making it up.",
+    "dogruMu": false,
+    "aciklama": "According to authentic hadith, eating or drinking forgetfully does not break the fast.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Aisha (r.a.) was among the foremost female companions in jurisprudence (fiqh) and hadith scholarship.",
+    "dogruMu": true,
+    "aciklama": "Many companions consulted Aisha (r.a.) on complex religious rulings.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Hasad (envy) means admiring someone's blessing without wishing for it to be taken away from them.",
+    "dogruMu": false,
+    "aciklama": "That is ghibtah; hasad is wishing for a blessing to be removed from another person.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Yusuf narrates the story of a single prophet from beginning to end.",
+    "dogruMu": true,
+    "aciklama": "The Quran describes this narrative as Ahsan al-Qasas (the best of stories).",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Qiblah was changed from Al-Aqsa to the Kaaba in Makkah prior to the Hijrah.",
+    "dogruMu": false,
+    "aciklama": "The Qiblah was changed in Madinah about 16-17 months after the Hijrah via Surah Al-Baqarah 144.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Washing the face, arms up to the elbows, wiping the head, and washing the feet up to the ankles are obligatory in wudu.",
+    "dogruMu": true,
+    "aciklama": "These four obligatory acts of wudu are specified in Surah Al-Ma'idah, verse 6.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "The Ansar were the Muslims who migrated from Makkah to Madinah.",
+    "dogruMu": false,
+    "aciklama": "The migrants from Makkah were the Muhajirun; the local helpers in Madinah were the Ansar.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Iffah (chastity and modesty) means abstaining from the unlawful and preserving dignity.",
+    "dogruMu": true,
+    "aciklama": "It is a core Islamic moral virtue required of both men and women.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Fatihah consists of seven verses and was revealed in Madinah.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Fatihah consists of seven verses, but it was revealed in Makkah.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Pledges of Aqabah were agreements in which Muslims of Madinah pledged loyalty to the Prophet.",
+    "dogruMu": true,
+    "aciklama": "The First and Second Pledges of Aqabah paved the way for the Hijrah to Madinah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Taraweeh prayer is an obligatory (fard) prayer during the month of Ramadan.",
+    "dogruMu": false,
+    "aciklama": "Taraweeh is not fard; it is a strongly emphasized Sunnah prayer specific to Ramadan nights.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ali ibn Abi Talib (r.a.) was both the cousin of Prophet Muhammad (peace be upon him) and husband of his daughter Fatimah.",
+    "dogruMu": true,
+    "aciklama": "He was among the earliest believers in youth and served as the fourth caliph.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Israf (extravagance) applies strictly to throwing away food and drink.",
+    "dogruMu": false,
+    "aciklama": "Wasting time, water, energy, and any blessing without measure falls under israf.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Ikhlas is a four-verse chapter summarizing the pure oneness of Allah (Tawhid).",
+    "dogruMu": true,
+    "aciklama": "Its name derives from ikhlas, meaning sincerity and pure devotion.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "At the Battle of Uhud, the Muslims achieved a decisive victory without suffering any losses.",
+    "dogruMu": false,
+    "aciklama": "After archers left their posts, Muslims suffered heavy losses, including the martyrdom of Hamzah (r.a.).",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "The Shahadah, Salah, Sawm, Zakat, and Hajj constitute the five pillars of Islam.",
+    "dogruMu": true,
+    "aciklama": "These five foundations are established in authentic hadiths as the pillars of Islam.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Mus'ab ibn Umayr (r.a.) was appointed governor of Yemen after the Conquest of Makkah.",
+    "dogruMu": false,
+    "aciklama": "Mus'ab ibn Umayr (r.a.) was sent to Madinah before the Hijrah as Islam's first ambassador and teacher.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Tawadu (humility) means not viewing oneself as superior to others and acting modestly.",
+    "dogruMu": true,
+    "aciklama": "The Quran forbids walking upon the earth with arrogance.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Quranic expression As-Sab' al-Mathani refers to Surah Al-Baqarah.",
+    "dogruMu": false,
+    "aciklama": "Mentioned in Surah Al-Hijr 87, it refers to Surah Al-Fatihah (the seven oft-repeated verses).",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Bay'at ar-Ridwan was the pledge of loyalty given by the companions under a tree at Hudaybiyyah.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Fath, verse 18 states that Allah was pleased with the believers who pledged allegiance.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Zakat al-Fitr is a charity that must be paid before Eid al-Adha.",
+    "dogruMu": false,
+    "aciklama": "Zakat al-Fitr is paid during Ramadan before the Eid al-Fitr prayer.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Husn adh-dhann means holding a good and positive assumption about fellow believers unless proven otherwise.",
+    "dogruMu": true,
+    "aciklama": "Avoiding negative suspicion is commanded in Surah Al-Hujurat, verse 12.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran is divided into a total of 30 juz (parts).",
+    "dogruMu": true,
+    "aciklama": "Each juz consists of roughly 20 pages, facilitating regular recitation and completion of the Quran.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Prophet Muhammad (peace be upon him) was born in the city of Madinah.",
+    "dogruMu": false,
+    "aciklama": "Prophet Muhammad (peace be upon him) was born in Makkah in 571 CE.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "In the sacrifice (Udhiyah/Qurbani), what reaches Allah is not the meat or blood, but the believer's taqwa (piety).",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Hajj, verse 37 explicitly states that only piety reaches Allah.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Khalid ibn al-Walid (r.a.) was among the earliest companions to embrace Islam in Makkah.",
+    "dogruMu": false,
+    "aciklama": "Khalid ibn al-Walid (r.a.) embraced Islam during the Madinan period after the Treaty of Hudaybiyyah.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "In Islamic ethics, controlling one's anger and pardoning people is a praised virtue.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Imran, verse 134 praises believers who restrain anger and forgive others.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Jibril (Gabriel) is the only angel explicitly mentioned by name in the Holy Quran.",
+    "dogruMu": false,
+    "aciklama": "Alongside Jibril, the Quran also names angels such as Mika'il, Malik, Harut, and Marut.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Prophet Muhammad's father, Abdullah, passed away before the Prophet was born.",
+    "dogruMu": true,
+    "aciklama": "His mother Aminah passed away later when he was six years old.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "There are five articles of faith (Iman), and belief in divine decree (Qadar) is not among them.",
+    "dogruMu": false,
+    "aciklama": "There are six articles of faith: belief in Allah, angels, scriptures, messengers, the Last Day, and Qadar.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) was given the title As-Siddiq because he affirmed the Miraj event without hesitation.",
+    "dogruMu": true,
+    "aciklama": "This title reflects his unwavering loyalty and immediate affirmation of the Prophet's truthfulness.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Islam only commands mercy toward humans and sets no standard for the treatment of animals.",
+    "dogruMu": false,
+    "aciklama": "Authentic hadiths forbid harming animals and even count giving water to a thirsty animal as charity.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surahs and verses revealed before the Hijrah are classified as Makki, while those revealed after the Hijrah are Madani.",
+    "dogruMu": true,
+    "aciklama": "The primary criterion distinguishing Makki from Madani revelations is the time of Hijrah, not location.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The miracle of Isra and Mi'raj took place during the final years of the Madinan period.",
+    "dogruMu": false,
+    "aciklama": "The miracle of Isra and Mi'raj took place in Makkah prior to the Hijrah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Being in a state of wudu, facing the Qiblah, and the entry of prayer time are agreed-upon conditions for Salah.",
+    "dogruMu": true,
+    "aciklama": "An obligatory prayer is not valid without fulfilling these fundamental prerequisites.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Fatimah (r.a.) was the only child of Prophet Muhammad (peace be upon him).",
+    "dogruMu": false,
+    "aciklama": "The Prophet had three sons (Qasim, Abdullah, Ibrahim) and four daughters (Zaynab, Ruqayyah, Umm Kulthum, Fatimah).",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Namimah (tale-bearing) is carrying someone's words to another to sow discord, and it is forbidden.",
+    "dogruMu": true,
+    "aciklama": "Authentic hadith strictly prohibits tale-bearing, warning that a tale-bearer will not enter Paradise.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Zabur (Psalms), one of the four major revealed scriptures, was revealed to Prophet Musa.",
+    "dogruMu": false,
+    "aciklama": "The Zabur was revealed to Prophet Dawud, while the Tawrat (Torah) was revealed to Prophet Musa.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Even before prophethood, Prophet Muhammad (peace be upon him) was called Al-Amin by the people of Makkah for his honesty.",
+    "dogruMu": true,
+    "aciklama": "All tribes trusted his fairness and integrity during the Kaaba arbitration incident.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "A Muslim is permitted to give their obligatory Zakat to their own parents and children.",
+    "dogruMu": false,
+    "aciklama": "One cannot give Zakat to ascendants (parents, grandparents) or descendants (children, grandchildren) whom one must support.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umar ibn al-Khattab (r.a.) was known as Al-Faruq for decisively distinguishing truth from falsehood.",
+    "dogruMu": true,
+    "aciklama": "His acceptance of Islam brought great strength and confidence to the Muslims in Makkah.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Tawakkul means leaving outcomes solely to Allah without taking any precautions or making effort.",
+    "dogruMu": false,
+    "aciklama": "Tawakkul means taking all necessary means and doing one's best, then entrusting the result to Allah.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran contains verses of prostration (Sajdah), upon reciting or hearing which Sajdat at-Tilawah is performed.",
+    "dogruMu": true,
+    "aciklama": "Prostration of recitation expresses reverence and submission to the Word of Allah.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The first mosque built near Madinah during the Hijrah was Masjid al-Aqsa.",
+    "dogruMu": false,
+    "aciklama": "The first mosque built during the Hijrah was Masjid Quba.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "A person who cannot fast in Ramadan due to illness or travel makes up the missed days later.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Baqarah, verse 184 clearly grants this concession.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Hasan and Husayn (r.a.) were the sons of Uthman ibn Affan (r.a.).",
+    "dogruMu": false,
+    "aciklama": "Hasan and Husayn were the sons of Ali and Fatimah and the grandsons of the Prophet.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Shukr (gratitude) is not merely praising with the tongue, but also using blessings in ways pleasing to Allah.",
+    "dogruMu": true,
+    "aciklama": "True gratitude combines recognition in the heart, praise on the tongue, and righteous action.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The name of the city of Makkah does not appear anywhere in the Holy Quran.",
+    "dogruMu": false,
+    "aciklama": "It is mentioned as Makkah in Surah Al-Fath 24 and as Bakkah in Surah Al-Imran 96.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "In early childhood, Prophet Muhammad (peace be upon him) spent time growing up in the desert with his wet nurse Halimah.",
+    "dogruMu": true,
+    "aciklama": "This was a common Arabian custom so children would acquire pure Arabic and grow up healthy.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "The act of worship known as I'tikaf can only be performed at the Kaaba during the Hajj season.",
+    "dogruMu": false,
+    "aciklama": "I'tikaf is performed in congregational mosques, especially during the last ten days of Ramadan.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Uthman ibn Affan (r.a.) oversaw the duplication of standardized Quran manuscripts and sent them to major Islamic centers.",
+    "dogruMu": true,
+    "aciklama": "This effort preserved textual and recitational unity across the Muslim community.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Riya (showing off) is encouraged in Islam because it makes acts of worship more visible to others.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Ma'un condemns those who pray to be seen, and Islam commands pure sincerity (ikhlas).",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Kahf narrates the stories of the Companions of the Cave and Dhul-Qarnayn.",
+    "dogruMu": true,
+    "aciklama": "It also relates the journey of Prophet Musa with the righteous servant in pursuit of knowledge.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Conquest of Khaybar occurred during the Makkan period before the Hijrah.",
+    "dogruMu": false,
+    "aciklama": "The Conquest of Khaybar took place in 7 AH after the Treaty of Hudaybiyyah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "While Umrah is not restricted to a specific season, Hajj is performed only on specific days of Dhul-Hijjah.",
+    "dogruMu": true,
+    "aciklama": "The designated timeframe and standing at Arafah are key distinctions between Hajj and Umrah.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Khadijah (r.a.) earned the title Dhat an-Nitaqayn (She of the Two Belts) for secretly bringing food to the Cave of Thawr.",
+    "dogruMu": false,
+    "aciklama": "That title was given to Asma bint Abi Bakr (r.a.), who brought provisions during the Hijrah.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Justice in Islam requires upholding truth even if it goes against oneself or close relatives.",
+    "dogruMu": true,
+    "aciklama": "Surah An-Nisa, verse 135 commands standing firmly for justice even against oneself or kin.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The word Allah appears in the Holy Quran only in Surah Al-Fatihah and Surah Al-Ikhlas.",
+    "dogruMu": false,
+    "aciklama": "The name Allah appears over 2,600 times in the Quran, including in every verse of Surah Al-Mujadilah.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "As-Suffah was a shaded section attached to Masjid an-Nabawi where companions lived and studied Islam.",
+    "dogruMu": true,
+    "aciklama": "The People of Suffah formed the first organized educational circle in Islamic history.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Bowing (Ruku) and prostrating (Sujud) in Salah are merely optional Sunnah acts, and omitting them does not invalidate prayer.",
+    "dogruMu": false,
+    "aciklama": "Ruku and Sujud are obligatory pillars of Salah; omitting them renders the prayer invalid.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sumayyah (r.a.) is known as the very first martyr in Islamic history.",
+    "dogruMu": true,
+    "aciklama": "She remained steadfast in faith despite severe torture in Makkah until her martyrdom.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Su' adh-dhann (harboring ill suspicion) is permitted for questioning others' intentions even without evidence.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Hujurat, verse 12 explicitly commands believers to avoid much suspicion.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Luqman contains Luqman's advice to his son on monotheism, kindness to parents, and humility.",
+    "dogruMu": true,
+    "aciklama": "Verses 13 to 19 of Surah Luqman present these foundational moral teachings.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Constitution of Madinah was concluded strictly among Muslim tribes and excluded Jewish tribes.",
+    "dogruMu": false,
+    "aciklama": "The Constitution of Madinah outlined mutual rights and duties among Muslims, Jewish tribes, and other groups.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "The Holy Quran explicitly specifies eight categories of people eligible to receive Zakat.",
+    "dogruMu": true,
+    "aciklama": "Surah At-Tawbah, verse 60 lists all eight categories, including the poor, the needy, and those in debt.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Ayyub al-Ansari (r.a.) was one of the prominent Qurayshi leaders of Makkah.",
+    "dogruMu": false,
+    "aciklama": "Abu Ayyub al-Ansari was a companion from the Ansar of Madinah who hosted the Prophet upon his arrival.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Hilm (forbearance) means remaining gentle, patient, and composed even when one has the power to retaliate.",
+    "dogruMu": true,
+    "aciklama": "The Quran praises Prophet Ibrahim with the attribute of halim (forbearing).",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Abu Bakr (r.a.) is the only companion mentioned explicitly by name in the Holy Quran.",
+    "dogruMu": false,
+    "aciklama": "The only companion named explicitly in the Quran is Zayd ibn Harithah in Surah Al-Ahzab, verse 37.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "After his parents passed away, Prophet Muhammad (peace be upon him) was cared for first by his grandfather Abdul-Muttalib and then by his uncle Abu Talib.",
+    "dogruMu": true,
+    "aciklama": "Abu Talib continued to protect his nephew in Makkah even after prophethood began.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "In the funeral prayer (Janazah), one bowing (ruku) and two prostrations (sujud) are performed in each unit.",
+    "dogruMu": false,
+    "aciklama": "The funeral prayer is a standing supplication prayer with four takbirs and no ruku or sujud.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ja'far ibn Abi Talib (r.a.) served as the spokesperson for the Muslims before King Negus of Abyssinia.",
+    "dogruMu": true,
+    "aciklama": "He recited verses from Surah Maryam to explain Islamic beliefs regarding Jesus and Mary.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Slander (Buhtan) means mentioning a real fault a person actually has behind their back.",
+    "dogruMu": false,
+    "aciklama": "Mentioning a real fault behind someone's back is backbiting (gheebah); falsely accusing them is slander (buhtan).",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The final two chapters of the Quran, Al-Falaq and An-Nas, are known as Al-Mu'awwidhatayn (the two chapters of seeking refuge).",
+    "dogruMu": true,
+    "aciklama": "The Prophet recited them regularly to seek Allah's protection from all forms of harm.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Expedition of Tabuk was fought near Makkah between the Muslims and the Quraysh polytheists.",
+    "dogruMu": false,
+    "aciklama": "The Expedition of Tabuk took place in 9 AH toward the north following reports of Byzantine mobilization.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "In Islamic jurisprudence, in a state of life-threatening necessity (darurah), eating enough prohibited food to survive is permissible.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Baqarah, verse 173 states there is no sin upon one compelled by necessity without excess.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Anas ibn Malik (r.a.) accompanied the Prophet only during the final year of his life.",
+    "dogruMu": false,
+    "aciklama": "Entrusted as a young boy, Anas ibn Malik served the Prophet for ten full years.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Shura (consultation) means seeking the counsel of knowledgeable and experienced people in important decisions.",
+    "dogruMu": true,
+    "aciklama": "Surah Ash-Shura, verse 38 describes believers as conducting their affairs through mutual consultation.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The name of the month of Ramadan is never directly mentioned in any chapter of the Holy Quran.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Baqarah, verse 185 explicitly mentions the month of Ramadan as the month in which the Quran was revealed.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "In his youth, Prophet Muhammad (peace be upon him) joined Hilf al-Fudul, a pact formed in Makkah to protect the oppressed.",
+    "dogruMu": true,
+    "aciklama": "Even after prophethood, he spoke with great praise of that pact of virtue.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Islam only permits fasting during Ramadan, and voluntary (nafilah) fasting outside it is prohibited.",
+    "dogruMu": false,
+    "aciklama": "Voluntary fasts such as Mondays and Thursdays, Ashura, Arafah, and six days of Shawwal are encouraged in authentic Sunnah.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdullah ibn Mas'ud (r.a.) was among the foremost companions in Quran recitation and exegesis (tafsir).",
+    "dogruMu": true,
+    "aciklama": "He was the first companion to recite the Quran openly aloud near the Kaaba before the Quraysh.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Arrogance (Kibr) means wearing clean clothes and maintaining a neat appearance.",
+    "dogruMu": false,
+    "aciklama": "According to authentic hadith, arrogance is rejecting truth and looking down on people, not dressing neatly.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran contains surahs named after living creatures such as An-Nahl (The Bee), Al-Ankabut (The Spider), and An-Naml (The Ant).",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Baqarah (The Cow) and Surah Al-Fil (The Elephant) also carry animal names.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Battle of Mu'tah was personally led on the battlefield by Prophet Muhammad (peace be upon him).",
+    "dogruMu": false,
+    "aciklama": "Mu'tah was an expedition (sariyyah) led by Zayd ibn Harithah, Ja'far ibn Abi Talib, and Abdullah ibn Rawahah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Sadaqah Jariyah refers to ongoing charity and beneficial knowledge whose reward continues after a person's death.",
+    "dogruMu": true,
+    "aciklama": "Authentic hadith mentions ongoing charity, beneficial knowledge, and a righteous child who prays for the deceased.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Salman al-Farisi (r.a.) was a native Arab companion born and raised in Madinah.",
+    "dogruMu": false,
+    "aciklama": "Salman al-Farisi was of Persian origin and embraced Islam in Madinah after a long search for truth.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "According to the Prophet's definition, a true Muslim is one from whose tongue and hand other Muslims are safe.",
+    "dogruMu": true,
+    "aciklama": "This definition is recorded in an authentic hadith in Sahih al-Bukhari and Sahih Muslim.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Prophet Musa (Moses) is the most frequently mentioned prophet by name in the Holy Quran.",
+    "dogruMu": true,
+    "aciklama": "Prophet Musa is mentioned by name 136 times in the Holy Quran.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Prophet Muhammad (peace be upon him) received the mission of prophethood at the age of 25.",
+    "dogruMu": false,
+    "aciklama": "Prophet Muhammad (peace be upon him) became a prophet at age 40; he married Khadijah at age 25.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "When performing ghusl (ritual bath), one must wash the entire body with water leaving no dry spot.",
+    "dogruMu": true,
+    "aciklama": "Washing the entire body is the core obligatory pillar of ghusl agreed upon by all Islamic scholars.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Uthman ibn Affan (r.a.) served as the second of the four Rightly Guided Caliphs.",
+    "dogruMu": false,
+    "aciklama": "Uthman (r.a.) was the third caliph; Umar ibn al-Khattab (r.a.) was the second caliph.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Not saying even 'uff' to one's parents and speaking kindly to them is a Quranic command.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Isra, verse 23 explicitly commands showing kindness and speaking respectfully to parents.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "In the chronological order of revelation, Surah Al-Fatihah was the very first surah revealed.",
+    "dogruMu": false,
+    "aciklama": "Al-Fatihah is first in the Mushaf order, while the earliest revealed verses belong to Surah Al-Alaq.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Year of Sorrow (Am al-Huzn) is named so because Khadijah (r.a.) and the Prophet's uncle Abu Talib passed away in the same year.",
+    "dogruMu": true,
+    "aciklama": "Occurring in the 10th year of prophethood, these losses marked the most difficult phase in Makkah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "For Zakat to become obligatory, wealth must be held for at least two full lunar years.",
+    "dogruMu": false,
+    "aciklama": "Holding wealth at or above the nisab threshold for one full lunar year (hawl) suffices for Zakat.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Hamzah (r.a.) was martyred at the Battle of Uhud and became known as Sayyid ash-Shuhada (Master of the Martyrs).",
+    "dogruMu": true,
+    "aciklama": "He was a courageous companion who was both the uncle and foster brother of the Prophet.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Calling people by offensive nicknames is only forbidden in the Quran during an argument.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Hujurat, verse 11 unconditionally prohibits calling one another by offensive nicknames.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran recounts in detail the miraculous birth of Prophet Isa (Jesus) and the chastity of Maryam (Mary).",
+    "dogruMu": true,
+    "aciklama": "This account is explicitly detailed in Surah Al-Imran and Surah Maryam.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The pre-Islamic name of the city of Madinah was Ta'if.",
+    "dogruMu": false,
+    "aciklama": "The pre-Hijrah name of Madinah was Yathrib.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Friday prayer (Jumu'ah) is performed at the time of Dhuhr and requires a sermon (khutbah) beforehand.",
+    "dogruMu": true,
+    "aciklama": "The sermon delivered before the two obligatory units is an essential condition of Jumu'ah prayer.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Umm Salamah (r.a.) was the first Muslim child born in Madinah after the Hijrah.",
+    "dogruMu": false,
+    "aciklama": "Umm Salamah was one of the Mothers of the Believers; the first Muhajir child born in Madinah was Abdullah ibn az-Zubayr.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Islamic ethics strongly commands protecting the property of orphans and treating them with compassion.",
+    "dogruMu": true,
+    "aciklama": "Surah Ad-Duha, verse 9 and Surah An-Nisa, verse 2 emphasize safeguarding orphans' rights.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Fil narrates the drowning of Pharaoh's army during the time of Prophet Musa.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Fil narrates the fate of Abrahah's army of elephants that marched to destroy the Kaaba.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Upon migrating to Madinah, Prophet Muhammad (peace be upon him) established brotherhood (Mu'akhat) between the Muhajirun and the Ansar.",
+    "dogruMu": true,
+    "aciklama": "This bond of brotherhood formed the foundation of social solidarity in the early Muslim community.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "The obligatory (fard) part of the Maghrib prayer consists of four units (rak'ahs).",
+    "dogruMu": false,
+    "aciklama": "The obligatory part of the Maghrib prayer consists of three units (rak'ahs).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abu Ubaydah ibn al-Jarrah (r.a.) was described by the Prophet as 'the trustworthy one (Amin) of this Ummah.'",
+    "dogruMu": true,
+    "aciklama": "He was a senior companion among the Ten Promised Paradise known for his integrity.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "In Islam, offering the greeting of peace (salam) is an etiquette reserved solely for people one already knows.",
+    "dogruMu": false,
+    "aciklama": "Authentic hadith counts greeting both those you know and those you do not know among the best deeds in Islam.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran was revealed to Prophet Muhammad (peace be upon him) in Arabic through the angel of revelation, Jibril.",
+    "dogruMu": true,
+    "aciklama": "Surah Ash-Shu'ara, verses 193-195 clearly affirm this fact.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "During the first three years of Islam, the call to Islam was conducted completely openly in the streets of Makkah.",
+    "dogruMu": false,
+    "aciklama": "The call to Islam was conducted privately for the first three years before the command to preach openly came.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "A Muslim performing Hajj or Umrah fulfills Tawaf by circling the Kaaba seven times.",
+    "dogruMu": true,
+    "aciklama": "Each circuit is called a shawt, and seven circuits together constitute one Tawaf.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Ammar ibn Yasir (r.a.) passed away before the Battle of Badr and could not participate in any battles.",
+    "dogruMu": false,
+    "aciklama": "Ammar ibn Yasir fought at Badr and many other battles after enduring severe persecution in early Makkah.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Cheating in weights and measures is strictly prohibited in Islam.",
+    "dogruMu": true,
+    "aciklama": "The opening verses of Surah Al-Mutaffifin issue a stern warning against those who give less in measure.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The 'Ulul-Azm' (Messengers of Firm Resolve) mentioned in Islamic tradition consist of only three prophets.",
+    "dogruMu": false,
+    "aciklama": "There are five Ulul-Azm messengers: Nuh, Ibrahim, Musa, Isa, and Muhammad (peace be upon them all).",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "During the Kaaba arbitration, Prophet Muhammad (peace be upon him) placed the Black Stone on a cloak so all tribal chiefs could lift it together.",
+    "dogruMu": true,
+    "aciklama": "This wise solution prevented a major conflict from breaking out among the Makkan tribes.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "The obligatory (fard) part of the Fajr (dawn) prayer consists of three units (rak'ahs).",
+    "dogruMu": false,
+    "aciklama": "The obligatory part of the Fajr prayer consists of two units (rak'ahs).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdur-Rahman ibn Awf (r.a.) was among the Ten Promised Paradise and was renowned for his trade and generosity.",
+    "dogruMu": true,
+    "aciklama": "After migrating to Madinah, he earned his livelihood through trade and spent generously in charity.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "In Islam, avoiding major sins is sufficient, and persisting in minor sins carries no spiritual harm.",
+    "dogruMu": false,
+    "aciklama": "In Islamic ethics, persisting in minor sins hardens the heart, and believers must continually repent.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Ma'idah, verse 3 declares that the religion of Islam has been perfected and Allah's favor completed.",
+    "dogruMu": true,
+    "aciklama": "This verse was revealed at Arafah during the Farewell Pilgrimage.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The very first call to prayer (adhan) in Islamic history was called from the roof of the Kaaba in Makkah.",
+    "dogruMu": false,
+    "aciklama": "The first adhan was called after the Hijrah at Masjid an-Nabawi in Madinah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Walking seven times between the hills of Safa and Marwah is called Sa'y.",
+    "dogruMu": true,
+    "aciklama": "Sa'y commemorates Hajar's search for water for her son Prophet Ismail during Hajj and Umrah.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Mu'adh ibn Jabal (r.a.) was one of the Muhajirun companions who migrated from Makkah to Madinah.",
+    "dogruMu": false,
+    "aciklama": "Mu'adh ibn Jabal was an Ansari companion from Madinah renowned for fiqh and sent to Yemen as a judge and teacher.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Concealing a person's private faults and not exposing their shortcomings is a praised virtue in Islam.",
+    "dogruMu": true,
+    "aciklama": "Authentic hadith promises that Allah will conceal on the Last Day the faults of one who conceals a believer's fault.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Ya-Sin is the very last surah of the Holy Quran.",
+    "dogruMu": false,
+    "aciklama": "Surah Ya-Sin is the 36th surah; the final surah of the Quran is Surah An-Nas (114th).",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Prophet Muhammad (peace be upon him) passed away in Madinah in 632 CE at the age of 63.",
+    "dogruMu": true,
+    "aciklama": "His resting place is located within the Sacred Chamber inside Masjid an-Nabawi.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "A Muslim traveler (musafir) has no concession to shorten four-unit obligatory prayers to two units.",
+    "dogruMu": false,
+    "aciklama": "Based on Surah An-Nisa 101 and authentic Sunnah, shortening four-unit prayers during travel (qasr) is permitted.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sa'd ibn Abi Waqqas (r.a.) was the first companion to shoot an arrow in the path of Islam and commanded the victory at Qadisiyyah.",
+    "dogruMu": true,
+    "aciklama": "He was also one of the Ten Companions Promised Paradise (Al-Asharah Al-Mubashsharah).",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Patience (Sabr) in Islam means only staying silent during calamity and does not include persistence in worship or avoiding sin.",
+    "dogruMu": false,
+    "aciklama": "Patience has three dimensions: enduring hardship, persevering in obedience, and refraining from sin.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Hijr, verse 9 affirms that Allah Himself will guard the Holy Quran from corruption.",
+    "dogruMu": true,
+    "aciklama": "The Quran has been preserved letter for letter since the day it was revealed.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Battle of Hunayn took place before the Battle of Badr.",
+    "dogruMu": false,
+    "aciklama": "The Battle of Hunayn occurred in 8 AH, immediately following the Conquest of Makkah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Deliberately speaking worldly words during Salah invalidates the prayer.",
+    "dogruMu": true,
+    "aciklama": "Salah is intimate communion with Allah; intentional human speech breaks its validity.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Az-Zubayr ibn al-Awwam (r.a.) served as the fifth caliph in Islamic history.",
+    "dogruMu": false,
+    "aciklama": "Az-Zubayr ibn al-Awwam was among the Ten Promised Paradise and known as the Prophet's disciple, but he never served as caliph.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Enjoining what is right and forbidding what is wrong (Amr bil-Ma'ruf wa Nahy anil-Munkar) is a collective duty of the Muslim community.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Imran, verse 104 explicitly establishes this collective responsibility.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Injil (Gospel) is one of the four major revealed scriptures and was revealed to Prophet Ibrahim.",
+    "dogruMu": false,
+    "aciklama": "The Injil was revealed to Prophet Isa, whereas Prophet Ibrahim was given scrolls (Suhuf).",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "During the Hijrah, Prophet Muhammad (peace be upon him) and Abu Bakr stayed in the Cave of Thawr for three days to avoid the Makkan pursuers.",
+    "dogruMu": true,
+    "aciklama": "Meanwhile, Ali (r.a.) slept in the Prophet's bed in Makkah to return entrusted goods to their owners.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Zakat is payable strictly on gold and silver, and does not apply to trade goods or agricultural produce.",
+    "dogruMu": false,
+    "aciklama": "Zakat also applies to trade goods, cash, livestock, and agricultural produce meeting the required thresholds.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Talhah ibn Ubaydullah (r.a.) shielded the Prophet with his own body at the Battle of Uhud and is among the Ten Promised Paradise.",
+    "dogruMu": true,
+    "aciklama": "Despite sustaining severe wounds in battle, he refused to leave the Prophet's side.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "In Islam, the strongest person is defined as the wrestler who throws opponents to the ground.",
+    "dogruMu": false,
+    "aciklama": "Authentic hadith states that the truly strong person is not the best wrestler, but the one who controls himself when angry.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The story of Prophet Nuh's flood and ark is narrated in several chapters of the Quran, notably Surah Hud and Surah Nuh.",
+    "dogruMu": true,
+    "aciklama": "According to Surah Al-Ankabut 14, Prophet Nuh called his people to faith for 950 years.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The first congregational Friday prayer in Islam was performed inside the Kaaba in Makkah.",
+    "dogruMu": false,
+    "aciklama": "The first Friday prayer was performed during the Hijrah in the Ranuna Valley near Madinah.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Intoxicants (alcohol) and gambling are explicitly forbidden in Islam by Quranic revelation.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Ma'idah, verse 90 declares intoxicants and gambling abominations of Satan's handiwork and commands avoiding them.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Sa'id ibn Zayd (r.a.) was among the companions who embraced Islam only after the Conquest of Makkah.",
+    "dogruMu": false,
+    "aciklama": "Sa'id ibn Zayd was among the earliest Muslims and one of the Ten Companions Promised Paradise.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Mocking others and belittling people is explicitly prohibited in the Holy Quran.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Hujurat, verse 11 commands that no group of people should ridicule another.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "Surah Al-Qadr states that the Night of Decree (Laylat al-Qadr) is better than one hundred months.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Qadr, verse 3 states that Laylat al-Qadr is better than one thousand months.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "Prophet Muhammad (peace be upon him) personally carried bricks alongside the companions while building Masjid an-Nabawi.",
+    "dogruMu": true,
+    "aciklama": "This exemplified humility and solidarity in Islamic leadership.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Hajj becomes obligatory every single year upon a Muslim who is financially and physically able.",
+    "dogruMu": false,
+    "aciklama": "Hajj is obligatory only once in a lifetime for those who meet its conditions.",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "Abdullah ibn Abbas (r.a.) was known as Tarjuman al-Quran (Interpreter of the Quran) for his profound knowledge of exegesis.",
+    "dogruMu": true,
+    "aciklama": "The Prophet specifically supplicated for him to be granted deep understanding of the religion and Quranic interpretation.",
+    "kategori": "Companions"
+  },
+  {
+    "ifade": "Reminding others of one's charity to make them feel indebted is acceptable in Islam because it highlights the favor.",
+    "dogruMu": false,
+    "aciklama": "Surah Al-Baqarah, verse 264 commands believers not to invalidate their charity through reminders and injury.",
+    "kategori": "Ethics"
+  },
+  {
+    "ifade": "The Holy Quran mentions that Prophet Sulayman (Solomon) was taught the language of birds and had the wind subjected to his command.",
+    "dogruMu": true,
+    "aciklama": "These miracles are clearly mentioned in Surah An-Naml 16 and Surah Al-Anbiya 81.",
+    "kategori": "Quran"
+  },
+  {
+    "ifade": "The Islamic Hijri Calendar was officially instituted as a formal calendar during the lifetime of Prophet Muhammad (peace be upon him).",
+    "dogruMu": false,
+    "aciklama": "The Hijri Calendar was officially established during the caliphate of Umar (r.a.) after consultation, using the Hijrah year as its start.",
+    "kategori": "Seerah"
+  },
+  {
+    "ifade": "Interest / usury (Riba) is a major sin explicitly forbidden in the Holy Quran.",
+    "dogruMu": true,
+    "aciklama": "Surah Al-Baqarah, verse 275 states that Allah has permitted trade and forbidden interest (riba).",
+    "kategori": "Fiqh"
+  },
+  {
+    "ifade": "In Islam, a person is only responsible for feeding themselves, and sleeping full while one's neighbor goes hungry carries no religious blame.",
+    "dogruMu": false,
+    "aciklama": "Authentic hadith states that one who eats their fill while knowing their neighbor is hungry does not have complete faith.",
+    "kategori": "Ethics"
   }
 ]

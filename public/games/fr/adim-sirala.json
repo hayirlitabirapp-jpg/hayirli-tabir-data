@@ -1155,5 +1155,882 @@
       "Poser à nouveau les mains sur la terre propre et les secouer",
       "Essuyer les bras droit et gauche jusqu'aux coudes"
     ]
+  },
+  {
+    "baslik": "Grands jalons de Badr à la conquête de La Mecque",
+    "aciklama": "Classe ces jalons de la période médinoise par ordre chronologique.",
+    "adimlar": [
+      "Bataille de Badr (2 H)",
+      "Bataille d'Uhud (3 H)",
+      "Bataille du Fossé (5 H)",
+      "Traité d'Houdaybiya (6 H)",
+      "Conquête de La Mecque (8 H)"
+    ]
+  },
+  {
+    "baslik": "Les serments d'Aqaba et l'Hégire",
+    "aciklama": "Classe les événements qui ont préparé l'Hégire vers Médine.",
+    "adimlar": [
+      "Premier serment d'Aqaba (12 personnes)",
+      "Envoi de Mous'ab ibn Oumayr comme enseignant",
+      "Deuxième serment d'Aqaba (75 personnes)",
+      "Émigration (Hégire) vers Médine"
+    ]
+  },
+  {
+    "baslik": "Les débuts de la révélation",
+    "aciklama": "Classe les événements du début de la révélation.",
+    "adimlar": [
+      "Recueillement dans la grotte de Hira",
+      "L'ange Jibril apporte la première révélation : 'Lis !'",
+      "Réconfort et soutien de Khadija (ra)",
+      "Rencontre avec Waraqa ibn Nawfal"
+    ]
+  },
+  {
+    "baslik": "Les premières phases de l'appel à l'Islam",
+    "aciklama": "Classe les étapes des premières années de la prédication.",
+    "adimlar": [
+      "Période de l'appel discret (Dar al-Arqam)",
+      "Ordre d'inviter les proches parents",
+      "Appel public sur le mont Safa",
+      "Première émigration en Abyssinie"
+    ]
+  },
+  {
+    "baslik": "L'année de la tristesse et la suite",
+    "aciklama": "Classe cette période éprouvante de l'ère mecquoise.",
+    "adimlar": [
+      "Fin du boycott de trois ans",
+      "Décès d'Abou Talib et de Khadija (Année de la tristesse)",
+      "Voyage à Taïf et invocation du Prophète",
+      "Miracle d'Al-Isra wal-Mi'raj"
+    ]
+  },
+  {
+    "baslik": "D'Houdaybiya à Khaybar",
+    "aciklama": "Classe les événements des 6e et 7e années de l'Hégire.",
+    "adimlar": [
+      "Arrivée à Houdaybiya pour la Omra",
+      "Serment d'allégeance de Ridwan",
+      "Traité de paix d'Houdaybiya",
+      "Conquête de Khaybar"
+    ]
+  },
+  {
+    "baslik": "Le jour de la conquête de La Mecque",
+    "aciklama": "Classe les étapes de la conquête de La Mecque (8 H).",
+    "adimlar": [
+      "Campement à Marr az-Zahran",
+      "Entrée pacifique par quatre axes",
+      "Purification de la Kaaba des idoles",
+      "Proclamation de l'amnistie générale"
+    ]
+  },
+  {
+    "baslik": "Le pèlerinage d'adieu et les derniers jours",
+    "aciklama": "Classe les événements de la dernière année du Prophète (psl).",
+    "adimlar": [
+      "Départ de Médine pour le pèlerinage d'adieu",
+      "Sermon d'adieu à Arafat",
+      "Retour à Médine et début de la maladie",
+      "Rappel à Dieu (11 H)"
+    ]
+  },
+  {
+    "baslik": "Fraternité et ordre social à Médine",
+    "aciklama": "Classe les premières réalisations à Médine après l'Hégire.",
+    "adimlar": [
+      "Construction de la mosquée de Qouba",
+      "Construction de la mosquée du Prophète",
+      "Fraternisation entre Ansar et Mouhajiroun",
+      "Rédaction de la Charte de Médine"
+    ]
+  },
+  {
+    "baslik": "Déroulement de la bataille d'Uhud",
+    "aciklama": "Classe les événements de la bataille d'Uhud.",
+    "adimlar": [
+      "Placement des archers sur le mont Aynayn",
+      "Avantage initial des musulmans",
+      "Abandon du poste par certains archers",
+      "Regroupement sur le flanc de la montagne"
+    ]
+  },
+  {
+    "baslik": "Histoire du prophète Adam (psl)",
+    "aciklama": "Classe les événements de l'histoire d'Adam (psl).",
+    "adimlar": [
+      "Création à partir d'argile et insufflation de l'âme",
+      "Prosternation des anges devant Adam",
+      "Descente du Paradis vers la Terre",
+      "Acceptation de son repentir"
+    ]
+  },
+  {
+    "baslik": "Histoire du prophète Nouh (psl) et le Déluge",
+    "aciklama": "Classe l'histoire du prophète Nouh (psl).",
+    "adimlar": [
+      "Appel persévérant de son peuple au monothéisme",
+      "Construction de l'Arche sur révélation",
+      "Début du Déluge et embarquement des croyants",
+      "L'Arche se posant sur le mont Joudi"
+    ]
+  },
+  {
+    "baslik": "Histoire du prophète Younous (psl)",
+    "aciklama": "Classe l'épreuve du prophète Younous (psl).",
+    "adimlar": [
+      "Appel du peuple de Ninive à l'unicité",
+      "Embarquement et jet à la mer",
+      "Glorification de Dieu dans le ventre du grand poisson",
+      "Foi et salut de son peuple"
+    ]
+  },
+  {
+    "baslik": "Histoire de la patience d'Ayyoub (psl)",
+    "aciklama": "Classe l'épreuve de patience du prophète Ayyoub (psl).",
+    "adimlar": [
+      "Gratitude au milieu des grands bienfaits",
+      "Épreuve de la maladie et des pertes",
+      "Guérison après son invocation sincère",
+      "Restitution multipliée de ses bienfaits"
+    ]
+  },
+  {
+    "baslik": "Les prophètes Daoud et Soulayman (psl)",
+    "aciklama": "Classe les événements liés à Daoud et Soulayman (psl).",
+    "adimlar": [
+      "Victoire de Daoud sur Jalout",
+      "Révélation du Zabour à Daoud",
+      "Avènement de Soulayman (psl)",
+      "Soumission de la reine de Saba (Bilqis) à la vérité"
+    ]
+  },
+  {
+    "baslik": "Les prophètes Zakariyya et Yahya (psl)",
+    "aciklama": "Classe l'histoire de ces deux prophètes bénis.",
+    "adimlar": [
+      "Zakariyya prenant soin de Maryam",
+      "Invocation dans la vieillesse pour un enfant pieux",
+      "Annonce et naissance de Yahya (psl)",
+      "Don de la sagesse à Yahya dès l'enfance"
+    ]
+  },
+  {
+    "baslik": "Histoire du prophète Issa (psl)",
+    "aciklama": "Classe la vie miraculeuse du prophète Issa (psl).",
+    "adimlar": [
+      "Annonce de l'ange à Maryam",
+      "Naissance miraculeuse du prophète Issa",
+      "Parole au berceau pour défendre sa mère",
+      "Prédication de l'Évangile avec ses apôtres"
+    ]
+  },
+  {
+    "baslik": "Le prophète Ismaïl (psl) et Zamzam",
+    "aciklama": "Classe les événements bénis de la fondation de La Mecque.",
+    "adimlar": [
+      "Ibrahim laissant Hajar et Ismaïl dans la vallée de La Mecque",
+      "Hajar courant entre Safa et Marwa (Sa'y)",
+      "Jaillissement de l'eau de Zamzam",
+      "Le père et le fils élevant les fondations de la Kaaba"
+    ]
+  },
+  {
+    "baslik": "Le prophète Chou'ayb (psl) et Madyan",
+    "aciklama": "Classe les événements autour du prophète Chou'ayb (psl).",
+    "adimlar": [
+      "Fraude dans les poids et mesures à Madyan",
+      "Appel de Chou'ayb à la justice et à l'unicité",
+      "Arrivée de Moussa à Madyan et rencontre",
+      "Service de Moussa à Madyan durant des années"
+    ]
+  },
+  {
+    "baslik": "Le prophète Salih (psl) et les Thamoud",
+    "aciklama": "Classe l'histoire du prophète Salih (psl).",
+    "adimlar": [
+      "Les Thamoud taillant des demeures dans les rochers",
+      "Salih transmettant l'appel au monothéisme",
+      "Apparition miraculeuse de la chamelle",
+      "Châtiment du peuple après avoir tué la chamelle"
+    ]
+  },
+  {
+    "baslik": "Grandes sourates dans l'ordre du Moushaf (2–5)",
+    "aciklama": "Classe ces quatre sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-Baqara (2)",
+      "Al-Imran (3)",
+      "An-Nisa (4)",
+      "Al-Ma'ida (5)"
+    ]
+  },
+  {
+    "baslik": "Sourates 6 à 9 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-An'am (6)",
+      "Al-A'raf (7)",
+      "Al-Anfal (8)",
+      "At-Tawba (9)"
+    ]
+  },
+  {
+    "baslik": "Sourates portant des noms de prophètes (10–14)",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Younous (10)",
+      "Houd (11)",
+      "Youssouf (12)",
+      "Ibrahim (14)"
+    ]
+  },
+  {
+    "baslik": "Sourates 16 à 19 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "An-Nahl (16)",
+      "Al-Isra (17)",
+      "Al-Kahf (18)",
+      "Maryam (19)"
+    ]
+  },
+  {
+    "baslik": "Sourates 23 à 25 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces trois sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-Mou'minoun (23)",
+      "An-Nour (24)",
+      "Al-Fourqan (25)"
+    ]
+  },
+  {
+    "baslik": "Ya-Sin et sourates voisines (36–39)",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Ya-Sin (36)",
+      "As-Saffat (37)",
+      "Sad (38)",
+      "Az-Zoumar (39)"
+    ]
+  },
+  {
+    "baslik": "Sourates 48 à 50 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces trois sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-Fath (48)",
+      "Al-Houjourat (49)",
+      "Qaf (50)"
+    ]
+  },
+  {
+    "baslik": "Ar-Rahman à Al-Hadid (55–57)",
+    "aciklama": "Classe ces trois sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Ar-Rahman (55)",
+      "Al-Waqi'a (56)",
+      "Al-Hadid (57)"
+    ]
+  },
+  {
+    "baslik": "Premières sourates du Juz Tabarak (67–69)",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-Moulk (67)",
+      "Al-Qalam (68)",
+      "Al-Haqqa (69)"
+    ]
+  },
+  {
+    "baslik": "Premières sourates du Juz Amma (78–81)",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "An-Naba (78)",
+      "An-Nazi'at (79)",
+      "Abasa (80)",
+      "At-Takwir (81)"
+    ]
+  },
+  {
+    "baslik": "Courtes sourates 87 à 91 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces courtes sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-A'la (87)",
+      "Al-Ghachiya (88)",
+      "Al-Fajr (89)",
+      "Ach-Chams (91)"
+    ]
+  },
+  {
+    "baslik": "Courtes sourates 93 à 97 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces sourates d'Ad-Douha à Al-Qadr.",
+    "adimlar": [
+      "Ad-Douha (93)",
+      "Ach-Charh (94)",
+      "At-Tin (95)",
+      "Al-Alaq (96)",
+      "Al-Qadr (97)"
+    ]
+  },
+  {
+    "baslik": "Courtes sourates 99 à 102 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Az-Zalzala (99)",
+      "Al-Adiyat (100)",
+      "Al-Qari'a (101)",
+      "At-Takathour (102)"
+    ]
+  },
+  {
+    "baslik": "Courtes sourates 103 à 106 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces quatre sourates selon l'ordre du Coran.",
+    "adimlar": [
+      "Al-Asr (103)",
+      "Al-Houmaza (104)",
+      "Al-Fil (105)",
+      "Qouraych (106)"
+    ]
+  },
+  {
+    "baslik": "Courtes sourates 107 à 111 dans l'ordre du Moushaf",
+    "aciklama": "Classe ces sourates d'Al-Ma'oun à Al-Masad.",
+    "adimlar": [
+      "Al-Ma'oun (107)",
+      "Al-Kawthar (108)",
+      "Al-Kafiroun (109)",
+      "An-Nasr (110)",
+      "Al-Masad (111)"
+    ]
+  },
+  {
+    "baslik": "L'époque du calife Outhman (ra)",
+    "aciklama": "Classe les réalisations sous le califat d'Outhman (ra).",
+    "adimlar": [
+      "Élection comme calife par le conseil de la Choura",
+      "Copie et diffusion des exemplaires du Coran",
+      "Création de la première flotte musulmane",
+      "Conquête de Chypre"
+    ]
+  },
+  {
+    "baslik": "L'époque du calife Ali (ra)",
+    "aciklama": "Classe les événements sous le califat d'Ali (ra).",
+    "adimlar": [
+      "Serment d'allégeance à Médine",
+      "Transfert de la capitale à Koufa",
+      "L'événement de l'arbitrage",
+      "Martyre dans la mosquée de Koufa"
+    ]
+  },
+  {
+    "baslik": "Les quatre grands imams du Fiqh (Naissance)",
+    "aciklama": "Classe les quatre imams par ordre chronologique de naissance.",
+    "adimlar": [
+      "Imam Abou Hanifa (80 H)",
+      "Imam Malik (93 H)",
+      "Imam Ach-Chafi'i (150 H)",
+      "Imam Ahmad ibn Hanbal (164 H)"
+    ]
+  },
+  {
+    "baslik": "Grands savants du Hadith (Décès)",
+    "aciklama": "Classe ces compilateurs du Hadith chronologiquement.",
+    "adimlar": [
+      "Imam al-Boukhari (256 H)",
+      "Imam Mouslim (261 H)",
+      "Abou Daoud (275 H)",
+      "Imam at-Tirmidhi (279 H)"
+    ]
+  },
+  {
+    "baslik": "Mosquées historiques d'Anatolie (Construction)",
+    "aciklama": "Classe ces mosquées historiques chronologiquement.",
+    "adimlar": [
+      "Grande Mosquée de Diyarbakir (Seldjoukide)",
+      "Grande Mosquée de Bursa (Début ottoman)",
+      "Mosquée Süleymaniye (Ottoman classique)",
+      "Mosquée Selimiye (1575)"
+    ]
+  },
+  {
+    "baslik": "Savants de la civilisation islamique (Chronologie)",
+    "aciklama": "Classe ces savants selon leur époque historique.",
+    "adimlar": [
+      "Al-Khwarizmi (IXe siècle)",
+      "Ibn Sina (XIe siècle)",
+      "Imam al-Ghazali (XIe–XIIe siècle)",
+      "Ibn Khaldoun (XIVe siècle)"
+    ]
+  },
+  {
+    "baslik": "Conquête et États en Anatolie",
+    "aciklama": "Classe ces grands jalons de l'histoire anatolienne.",
+    "adimlar": [
+      "Bataille de Manzikert (1071)",
+      "Fondation de l'État seldjoukide d'Anatolie",
+      "Fondation de la principauté ottomane (1299)",
+      "Conquête d'Istanbul (1453)"
+    ]
+  },
+  {
+    "baslik": "Jérusalem dans l'histoire islamique",
+    "aciklama": "Classe ces jalons de Jérusalem chronologiquement.",
+    "adimlar": [
+      "Conquête de Jérusalem sous le calife Omar",
+      "Construction du Dôme du Rocher",
+      "Libération par Saladin (1187)",
+      "Entrée sous autorité ottomane sous Selim Ier"
+    ]
+  },
+  {
+    "baslik": "Capitales de l'État ottoman",
+    "aciklama": "Classe les capitales de l'État ottoman chronologiquement.",
+    "adimlar": [
+      "Söğüt",
+      "Bursa",
+      "Edirne",
+      "Istanbul"
+    ]
+  },
+  {
+    "baslik": "Grandes bibliothèques de la civilisation islamique",
+    "aciklama": "Classe ces centres du savoir historiquement.",
+    "adimlar": [
+      "Maison de la Sagesse à Bagdad",
+      "Al-Azhar au Caire",
+      "Bibliothèques de Cordoue",
+      "Médersas de Fatih à Istanbul"
+    ]
+  },
+  {
+    "baslik": "Les actes obligatoires des ablutions (Al-Ma'ida 6)",
+    "aciklama": "Classe les 4 obligations du Woudou selon le Coran.",
+    "adimlar": [
+      "Se laver le visage",
+      "Se laver les bras jusqu'aux coudes inclus",
+      "Passer la main mouillée sur la tête",
+      "Se laver les pieds jusqu'aux chevilles incluses"
+    ]
+  },
+  {
+    "baslik": "Les piliers internes de la prière",
+    "aciklama": "Classe les piliers internes de la Salat dans l'ordre.",
+    "adimlar": [
+      "Takbir d'ouverture et station debout (Qiyam)",
+      "Récitation du Coran (Qira'a)",
+      "Inclinaison (Roukou)",
+      "Prosternation (Soujoud)",
+      "Assise finale (Qa'da)"
+    ]
+  },
+  {
+    "baslik": "Conditions préalables de la prière",
+    "aciklama": "Classe les conditions préalables avant la Salat.",
+    "adimlar": [
+      "Purification rituelle",
+      "Couverture de la awra",
+      "Orientation vers la Qibla",
+      "Entrée de l'heure de la prière",
+      "Intention (Niyya)"
+    ]
+  },
+  {
+    "baslik": "L'Iqama et le début de la prière obligatoire",
+    "aciklama": "Classe l'enchaînement du début d'une prière obligatoire.",
+    "adimlar": [
+      "Appel de l'Iqama",
+      "Formulation de l'intention",
+      "Takbir d'ouverture (Allahu Akbar)",
+      "Récitation d'ouverture et d'Al-Fatiha"
+    ]
+  },
+  {
+    "baslik": "Déroulement de la prière du vendredi (Joumou'a)",
+    "aciklama": "Classe les étapes de la prière du vendredi.",
+    "adimlar": [
+      "Appel à la prière à l'heure du Dhouhr",
+      "Prière surérogatoire avant le sermon",
+      "Les deux sermons (Khoutba) de l'imam",
+      "Deux rak'at obligatoires en congrégation"
+    ]
+  },
+  {
+    "baslik": "Accomplissement de la prière de l'Aïd",
+    "aciklama": "Classe les étapes de la prière de l'Aïd.",
+    "adimlar": [
+      "Intention et Takbir d'ouverture",
+      "Trois Takbirs supplémentaires et récitation (1re rak'a)",
+      "Récitation, trois Takbirs et Roukou (2e rak'a)",
+      "Écoute du sermon de l'Aïd après la prière"
+    ]
+  },
+  {
+    "baslik": "Étapes de la prière funéraire (Janaza)",
+    "aciklama": "Classe les étapes de la prière mortuaire.",
+    "adimlar": [
+      "Intention, 1er Takbir et louange d'ouverture",
+      "2e Takbir suivi des prières sur le Prophète",
+      "3e Takbir suivi de l'invocation pour le défunt",
+      "4e Takbir suivi des salutations finales"
+    ]
+  },
+  {
+    "baslik": "Prière du Witr (Qounout de la 3e rak'a)",
+    "aciklama": "Classe les étapes du Qounout dans la prière du Witr.",
+    "adimlar": [
+      "Réciter Al-Fatiha et une sourate à la 3e rak'a",
+      "Lever les mains en disant Allahu Akbar",
+      "Réciter l'invocation du Qounout",
+      "Aller en Roukou et Soujoud pour terminer"
+    ]
+  },
+  {
+    "baslik": "Prosternation de distraction (Soujoud as-Sahw)",
+    "aciklama": "Classe les étapes du Soujoud as-Sahw.",
+    "adimlar": [
+      "Réciter le Tachahhoud final et saluer à droite",
+      "Effectuer deux prosternations puis s'asseoir",
+      "Réciter Tachahhoud, Salawat et invocations",
+      "Saluer à droite et à gauche pour conclure"
+    ]
+  },
+  {
+    "baslik": "Règles de l'essuyage sur les chaussons (Khuff)",
+    "aciklama": "Classe les étapes de l'essuyage sur les khuffs.",
+    "adimlar": [
+      "Enfiler les khuffs en état d'ablution complète",
+      "Essuyer le dessus des khuffs lors des ablutions suivantes",
+      "Respecter la durée (24h résident, 72h voyageur)",
+      "Laver les pieds si les khuffs sont retirés"
+    ]
+  },
+  {
+    "baslik": "Tarawih et soirée du Ramadan",
+    "aciklama": "Classe le rythme d'adoration du soir pendant le Ramadan.",
+    "adimlar": [
+      "Rupture du jeûne et prière du Maghrib",
+      "Prière de l'Icha obligatoire et sa Sunna",
+      "Accomplissement de la prière du Tarawih",
+      "Clôture avec la prière du Witr"
+    ]
+  },
+  {
+    "baslik": "L'aumône de rupture du jeûne (Zakat al-Fitr)",
+    "aciklama": "Classe les étapes de Zakat al-Fitr.",
+    "adimlar": [
+      "Calculer le montant selon le nombre de personnes du foyer",
+      "La verser pendant le Ramadan ou avant la prière de l'Aïd",
+      "La remettre aux personnes dans le besoin",
+      "Partager la joie de l'Aïd avec tous"
+    ]
+  },
+  {
+    "baslik": "Bénéficiaires de la Zakat (At-Tawba 60)",
+    "aciklama": "Classe les quatre premières catégories citées dans le Coran.",
+    "adimlar": [
+      "Les pauvres (Fouqara)",
+      "Les indigents (Masakin)",
+      "Les collecteurs de la Zakat",
+      "Ceux dont les cœurs sont à gagner"
+    ]
+  },
+  {
+    "baslik": "Ihram, Mina et Arafat durant le Hajj",
+    "aciklama": "Classe les étapes des 8 et 9 Dhoul-Hijja.",
+    "adimlar": [
+      "Entrer en Ihram au Miqat",
+      "Se rendre à Mina le 8 Dhoul-Hijja",
+      "Station à Arafat le 9 Dhoul-Hijja",
+      "Départ vers Mouzdalifa après le coucher du soleil"
+    ]
+  },
+  {
+    "baslik": "Rites du pèlerin le 10 Dhoul-Hijja",
+    "aciklama": "Classe les rituels accomplis le jour du Sacrifice.",
+    "adimlar": [
+      "Lapidation de Jamrat al-Aqaba à Mina",
+      "Sacrifice de l'offrande",
+      "Rasage ou coupe des cheveux pour quitter l'Ihram",
+      "Accomplissement du Tawaf al-Ifada à La Mecque"
+    ]
+  },
+  {
+    "baslik": "Accomplissement du Sa'y entre Safa et Marwa",
+    "aciklama": "Classe les étapes du Sa'y.",
+    "adimlar": [
+      "Monter sur le mont Safa après le Tawaf",
+      "Se tourner vers la Kaaba, invoquer et commencer la marche",
+      "Effectuer 7 trajets entre Safa et Marwa",
+      "Terminer sur le mont Marwa par une invocation"
+    ]
+  },
+  {
+    "baslik": "Étapes détaillées du Tayammum",
+    "aciklama": "Classe les étapes des ablutions sèches (Tayammum).",
+    "adimlar": [
+      "Formuler l'intention et poser les paumes sur la terre pure",
+      "Secouer la poussière et essuyer le visage",
+      "Poser les mains une seconde fois sur la terre pure",
+      "Essuyer le bras droit puis le gauche jusqu'aux coudes"
+    ]
+  },
+  {
+    "baslik": "Fin de l'appel à la prière (Adhan)",
+    "aciklama": "Classe les phrases finales de l'Adhan.",
+    "adimlar": [
+      "Hayya 'ala-l-falah (2 fois)",
+      "Allahu Akbar (2 fois)",
+      "La ilaha illallah (1 fois)"
+    ]
+  },
+  {
+    "baslik": "Éthique du sacrifice (Qourbani)",
+    "aciklama": "Classe les étapes du sacrifice rituel.",
+    "adimlar": [
+      "Allonger doucement la bête sur le flanc gauche vers la Qibla",
+      "Prononcer le Takbir et 'Bismillahi Allahu Akbar'",
+      "Effectuer le sacrifice rapidement sans cruauté",
+      "Partager la viande en trois parts"
+    ]
+  },
+  {
+    "baslik": "Éthique de la lecture complète du Coran (Khatm)",
+    "aciklama": "Classe les étapes d'une lecture complète du Coran.",
+    "adimlar": [
+      "Faire ses ablutions et s'orienter vers la Qibla",
+      "Commencer par Ta'awwoudh et Basmala",
+      "Lire dans l'ordre d'Al-Fatiha à An-Nas",
+      "Conclure par l'invocation du Khatm"
+    ]
+  },
+  {
+    "baslik": "Éthique prophétique de la salutation",
+    "aciklama": "Classe la priorité du Salam selon le Hadith.",
+    "adimlar": [
+      "Le cavalier salue le marcheur",
+      "Le marcheur salue celui qui est assis",
+      "Le petit groupe salue le grand groupe"
+    ]
+  },
+  {
+    "baslik": "Respect des parents et bonté (Al-Isra 23)",
+    "aciklama": "Classe la hiérarchie de la bienfaisance dans le Coran.",
+    "adimlar": [
+      "Adorer Dieu sans rien Lui associer",
+      "Être bienfaisant envers ses parents",
+      "Aider les proches et les orphelins",
+      "Être bon envers les voisins et les voyageurs"
+    ]
+  },
+  {
+    "baslik": "Éthique de la marche et de l'environnement",
+    "aciklama": "Classe l'éthique islamique dans l'espace public.",
+    "adimlar": [
+      "Marcher avec dignité et humilité",
+      "Saluer les croyants rencontrés",
+      "Retirer tout obstacle nuisible du chemin",
+      "Guider avec bienveillance celui qui en a besoin"
+    ]
+  },
+  {
+    "baslik": "Sunna de l'échange de cadeaux",
+    "aciklama": "Classe l'éthique du cadeau en Islam.",
+    "adimlar": [
+      "Choisir un présent avec une intention sincère",
+      "L'offrir avec le sourire",
+      "L'accepter avec gratitude sans le dénigrer",
+      "Rendre la pareille avec bonté quand c'est possible"
+    ]
+  },
+  {
+    "baslik": "Méditation (Tafakkour) et nature",
+    "aciklama": "Classe les étapes de la contemplation de la création.",
+    "adimlar": [
+      "Observer la création des cieux et de la terre",
+      "Méditer sur l'ordre et la sagesse en toute chose",
+      "Glorifier le Créateur en disant SoubhanAllah",
+      "Préserver l'environnement comme un dépôt sacré"
+    ]
+  },
+  {
+    "baslik": "Sunnas pour le nouveau-né",
+    "aciklama": "Classe les pratiques de la Sunna pour un nouveau-né.",
+    "adimlar": [
+      "Réciter l'Adhan à l'oreille droite et l'Iqama à gauche",
+      "Faire le Tahnik avec une datte",
+      "Donner un beau prénom plein de sens",
+      "Accomplir l'Aqiqa et une aumône le 7e jour"
+    ]
+  },
+  {
+    "baslik": "Éthique du commerce licite",
+    "aciklama": "Classe les principes de l'éthique commerciale islamique.",
+    "adimlar": [
+      "Fonder les échanges sur la sincérité et l'honnêteté",
+      "Déclarer tout défaut de la marchandise",
+      "Donner le juste poids et la juste mesure",
+      "Éviter l'usure, la tromperie et l'accaparement"
+    ]
+  },
+  {
+    "baslik": "Respect des promesses",
+    "aciklama": "Classe les étapes de la fidélité aux engagements.",
+    "adimlar": [
+      "Ne pas promettre sans être capable de tenir parole",
+      "Dire 'InchaAllah' en prenant un engagement",
+      "Tenir sa promesse pleinement le moment venu",
+      "Prévenir à l'avance en cas d'empêchement majeur"
+    ]
+  },
+  {
+    "baslik": "Éthique de l'invocation exaucée (Doua)",
+    "aciklama": "Classe l'éthique de l'invocation selon la Sunna.",
+    "adimlar": [
+      "Préparer son cœur par le licite et le repentir",
+      "Commencer par la louange de Dieu et la Salawat",
+      "Demander avec sincérité et insistance",
+      "Terminer par Amine avec confiance"
+    ]
+  },
+  {
+    "baslik": "Éthique de la quête du savoir",
+    "aciklama": "Classe les étapes classiques de l'apprentissage.",
+    "adimlar": [
+      "Purifier son intention (apprendre pour Dieu)",
+      "Écouter l'enseignant avec respect",
+      "Noter et réviser ce qui est appris",
+      "Mettre en pratique et transmettre le savoir"
+    ]
+  },
+  {
+    "baslik": "Processus de consultation (Choura)",
+    "aciklama": "Classe les étapes de la consultation selon la Sunna.",
+    "adimlar": [
+      "Choisir des conseillers compétents et dignes de confiance",
+      "Exposer le sujet avec clarté et objectivité",
+      "Écouter patiemment les différents avis",
+      "Placer sa confiance en Dieu et agir après décision"
+    ]
+  },
+  {
+    "baslik": "Préserver sa langue de la médisance",
+    "aciklama": "Classe les étapes pour éviter la médisance.",
+    "adimlar": [
+      "Éviter de parler en mal d'une personne absente",
+      "Détourner la conversation ou conseiller avec douceur",
+      "Regarder les qualités plutôt que les défauts",
+      "Se repentir et prier pour la personne en cas d'erreur"
+    ]
+  },
+  {
+    "baslik": "Les dix dernières nuits du Ramadan et l'I'tikaf",
+    "aciklama": "Classe le rythme spirituel des dix dernières nuits.",
+    "adimlar": [
+      "Entrée dans les dix derniers jours du Ramadan",
+      "Réduire les distractions et se consacrer à la mosquée",
+      "Rechercher Laylat al-Qadr durant les nuits impaires",
+      "Prononcer le Takbir à la vue du croissant de l'Aïd"
+    ]
+  },
+  {
+    "baslik": "Éthique de la réconciliation",
+    "aciklama": "Classe les étapes pour réconcilier deux croyants.",
+    "adimlar": [
+      "Agir avec l'intention de paix entre frères",
+      "Écouter chaque partie et transmettre le bien",
+      "Apaiser les cœurs lors d'une rencontre",
+      "Clore le différend par une poignée de main et le Salam"
+    ]
+  },
+  {
+    "baslik": "Éthique d'écoute du sermon du vendredi",
+    "aciklama": "Classe les règles de bienséance durant la Khoutba.",
+    "adimlar": [
+      "Garder le silence dès que l'imam monte sur le minbar",
+      "Écouter avec attention et recueillement",
+      "Dire 'Amine' intérieurement lors des invocations",
+      "Former les rangs à l'Iqama pour la prière"
+    ]
+  },
+  {
+    "baslik": "Quatre mois hégiriens du milieu (5–8)",
+    "aciklama": "Classe ces quatre mois hégiriens dans l'ordre.",
+    "adimlar": [
+      "Joumada al-Oula (5e)",
+      "Joumada al-Akhira (6e)",
+      "Rajab (7e)",
+      "Cha'ban (8e)"
+    ]
+  },
+  {
+    "baslik": "Les quatre mois sacrés",
+    "aciklama": "Classe les quatre mois sacrés dans l'année hégirienne.",
+    "adimlar": [
+      "Mouharram (1er)",
+      "Rajab (7e)",
+      "Dhoul-Qi'da (11e)",
+      "Dhoul-Hijja (12e)"
+    ]
+  },
+  {
+    "baslik": "Histoire de la Qibla",
+    "aciklama": "Classe l'évolution historique de la direction de la prière.",
+    "adimlar": [
+      "Orientation vers Al-Aqsa à La Mecque",
+      "Orientation vers Jérusalem durant les 16–17 premiers mois à Médine",
+      "Changement de la Qibla vers la Kaaba (Al-Baqara 144)"
+    ]
+  },
+  {
+    "baslik": "Grandes ères de la révélation divine",
+    "aciklama": "Classe la chaîne historique de la révélation.",
+    "adimlar": [
+      "Début de la prophétie avec Adam (psl)",
+      "Époque de Nouh et Ibrahim (psl)",
+      "Torah donnée à Moussa et Évangile à Issa (psl)",
+      "Révélation du dernier Livre, le Coran, à Mouhammad (psl)"
+    ]
+  },
+  {
+    "baslik": "Effort et confiance en Dieu (Tawakkoul)",
+    "aciklama": "Classe les étapes de l'effort et du Tawakkoul.",
+    "adimlar": [
+      "Fixer un objectif juste et licite",
+      "Prendre toutes les précautions et faire de son mieux",
+      "Confier le résultat à Dieu par l'invocation (Tawakkoul)",
+      "Accueillir le résultat avec gratitude et sérénité"
+    ]
+  },
+  {
+    "baslik": "Nombre de rak'at obligatoires des prières",
+    "aciklama": "Classe les prières du plus petit au plus grand nombre de rak'at obligatoires.",
+    "adimlar": [
+      "Prière du Fajr (2 rak'at)",
+      "Prière du Maghrib (3 rak'at)",
+      "Prières du Dhouhr, Asr et Icha (4 rak'at chacune)"
+    ]
+  },
+  {
+    "baslik": "Nuits et jours bénis dans l'année",
+    "aciklama": "Classe ces moments bénis à partir du mois de Cha'ban.",
+    "adimlar": [
+      "Nuit du Bara'a (15 Cha'ban)",
+      "Laylat al-Qadr (fin du Ramadan)",
+      "Jour d'Arafat (9 Dhoul-Hijja)",
+      "Jour d'Achoura (10 Mouharram)"
+    ]
+  },
+  {
+    "baslik": "Vigilance envers le licite et l'illicite",
+    "aciklama": "Classe l'attitude du croyant face aux choses douteuses.",
+    "adimlar": [
+      "Vérifier les règles claires dans le Coran et la Sunna",
+      "S'orienter vers ce qui est clairement licite",
+      "Éviter les choses douteuses par piété",
+      "Consulter les savants en cas d'incertitude"
+    ]
   }
 ]
