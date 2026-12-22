@@ -1,0 +1,1053 @@
+{
+  "v": 1,
+  "ay": "2026-12",
+  "gunler": {
+    "2026-12-22": {
+      "tarih": "2026-12-22",
+      "tarihEtiket": "22 Aralık 2026 Salı",
+      "tema": "Berat Kandili (Bağışlanma, Rahmet Kapılarının Açılması ve Temiz Sayfa)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Kalpteki Yük",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Kalpteki Yükü Bırakmak",
+            "metin": "Kendi kalbinde başkasına ait kırgınlıkları taşırken ilahi affa nasıl temiz bir yürekle talip olabilirsin? Yıllardır içinde biriktirdiği dargınlığı gururuna siper eden bir adam, Berat gecesinin yaklaştığı gün derin bir huzursuzluk hissetti."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Adam, Yüce Allah'ın affına sığınmadan önce hangi adımı atmıştır?",
+            "secenekler": [
+              "Yalnızca seccadede uzun süre ağlamıştır",
+              "Kardeşiyle barışıp helallik istemiştir"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Affedilmeyi uman önce affetmeli, kalbindeki kırgınlık yükünü geride bırakmalıdır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün Berat gecesine girmeden önce, dargın veya kırgın olduğun bir yakınına ulaşıp helallik isteyerek kalbindeki yükü hafiflet.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Yıllardır içinde biriktirdiği dargınlığı gururuna siper eden bir adam, Berat gecesinin yaklaştığı gün derin bir huzursuzluk hissetti. Günahlarından arınmak, Yüce Allah’ın engin merhametine sığınmak istiyordu; fakat kalbinde kardeşine karşı beslediği kin, göğsüne ağır bir taş gibi oturmuştu. Kendi kendine düşündü: \"Ben kul olarak kardeşimin hatasını bağışlayamazken, kusurlarla dolu halimle Rabbimin beni bağışlamasını nasıl umabilirim?\" Gururunu bir kenara bıraktı, uzun süredir konuşmadığı kardeşinin kapısını çaldı. Kapı açıldığında yalnızca \"Bu gece Berat, aramızdaki kırgınlık bitsin, hakkını helal et\" diyebildi. İki kardeş gözyaşlarıyla kucaklaştığında, üzerlerindeki yılların ağırlığı bir anda kalktı. Adam o gece seccadesine yöneldiğinde, kalbinin daha önce hiç tatmadığı bir hafiflikle Rabbine yalvardığını fark etti; çünkü affetmeyenin, tam manasıyla affa layık olamayacağını anlamıştı.",
+            "kaynak": "Temsilî Hikâye"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Seherdeki Çağrı",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Seherdeki İlahi Çağrı",
+            "metin": "Gecenin en sakin anında edilen samimi bir tövbenin ilahi rahmetle nasıl buluştuğunu hiç düşündün mü? Peygamber Efendimiz (s.a.v.) seher vakitlerinde kul ile Rabbi arasındaki perdelerin aralandığını müjdeler."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Yüce Rabbimiz her gece, gecenin son üçte biri kaldığında en yakın semaya inerek ",
+            "cumleSonu": " buyurur.",
+            "secenekler": [
+              "Bana dua eden yok mu, ona icabet edeyim",
+              "dünya dünya olalı",
+              "bağışlanma dileyen yok mu"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Seher vakti ilahi rahmetin kapılarının ardına kadar açıldığı en kıymetli anlardandır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bu mübarek gecenin seher vaktinde seccadene oturup samimi bir niyetle günahların için istiğfar getir.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: \"Yüce Rabbimiz her gece, gecenin son üçte biri kaldığında en yakın semaya inerek şöyle buyurur: Bana dua eden yok mu, ona icabet edeyim? Benden isteyen yok mu, ona vereyim? Bağışlanma dileyen yok mu, onu bağışlayayım?\" Bu mübarek hadis, ilahi rahmetin her an kapımızda beklediğini, özellikle gecelerin seher vakitlerinde kul ile Rabbi arasındaki perdelerin aralandığını müjdeler. Berat Kandili gibi bağışlanma kapılarının ardına kadar açıldığı hususi bir vakitte, gecenin sessizliğini fırsat bilip samimiyetle açılan eller asla boş çevrilmez.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Berat'ın Anlamı",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Berat Gecesinin Anlamı",
+            "metin": "Şaban ayının tam ortasında gelen bu mübarek gecenin neden bir \"kurtuluş beratı\" sayıldığını biliyor musun? Berat kelimesi, borçtan ve günahtan kurtulup temizlenmek anlamını taşır."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Berat kelimesi sözlükte hangi anlamı ifade eder?",
+            "secenekler": [
+              "Borçtan, cezadan ve günahtan kurtulup berî olmak",
+              "Dünyevi malları artırıp zenginleşmek"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Berat, kulların günah yüklerinden sıyrılarak ilahi af beratını almaları için büyük bir lütuftur."
+          },
+          "slayt3": {
+            "ozetMesaj": "Cuma namazının veya yatsı namazının ardından niyet ederek iki rekat tevbe namazı kıl ve geçmiş hataların için af dile.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Berat kelimesi; borçtan, cezadan, hastalıktan ve günahtan kurtulup temiz ve berî olmak anlamına gelir. Şaban ayının on dördüncü gününü on beşinci gününe bağlayan bu gece, kulların günah yüklerinden sıyrılarak ilahi af beratını almaları için büyük bir lütuftur. Berat Kandili'nin mübarek cuma gününe denk gelmesi, iki büyük rahmet vaktini bir araya getirerek bu günün ve ardından idrak edilecek gecenin bereketini katlar. Bu hususi vakti ihya ederken ömrünün bir muhasebesini yapmalı, kaza namazları kılmalı, Kur'an-ı Kerim tilavet etmeli ve samimi bir tövbeyle hayatına tertemiz bir sayfa açmalısın.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Tövbe ve Af",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Nefsimize Zulmettik",
+            "metin": "Bütün mazerretleri bir kenara bırakıp Rabbine sığınacak en duru kelimeleri arıyor musun? Bu mübarek günde aczini bilerek ilahi kapıya yönelmenin tam vaktidir."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Ey Rabbimiz bizi bağışla niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Kalbini her türlü kirden arındıran samimi tövbelerin kabul olsun."
+          },
+          "slayt3": {
+            "ozetMesaj": "Yatsı namazının ardından ellerini semaya açıp bu ayet-i kerimeyi okuyarak hem kendin hem ailen ve tüm ümmet için af talep et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Ey Rabbimiz! Biz kendimize zulmettik. Eğer bizi bağışlamaz ve bize acımazsan mutlaka ziyan edenlerden oluruz.\" (A'râf Sûresi, 23) Allah’ım! Bu mübarek cuma gününde ve Berat gecesinde aczimi bilerek Sana yöneldim. İşlediğim açık ve gizli günahları, bilerek veya bilmeyerek düştüğüm hataları affeyle. Kalbimi kinden, kibirden ve riyadan temizle; ömrüme hayırlı bir başlangıç, rızana uygun bir istikamet nasip eyle.",
+            "kaynak": "A'râf Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-23": {
+      "tarih": "2026-12-23",
+      "tarihEtiket": "23 Aralık 2026 Çarşamba",
+      "tema": "Berat Sonrası İstikamet (Az da Olsa Devamlı İbadetin Değeri)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Küçük Ark",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Küçük Arkın Bereketi",
+            "metin": "Berat gecesinin coşkusundan sonra, o samimi hâlini bütün bir yıla nasıl taşıyabileceğini hiç düşündün mü? Köyün kıyısındaki fidanlığı sulamak isteyen genç bir adamın yaptığı hata ve yaşlı bahçıvanın ders niteliğindeki tavsiyesi bize bu konuda rehberlik eder."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Toprağı doyuran ve fidanı meyveye durduran su akışı nasıldır?",
+            "secenekler": [
+              "Sakin ve kesintisiz akan berrak damlalar",
+              "Aniden boşanıp fidanları söken sel"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Harika! Asıl kalıcı olan, şiddetli bir taşkın değil, hayatına usulca işleyen düzenli ve mütevazi amellerdir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Berat gecesinin manevi iklimiyle niyetlendiğin güzel bir ameli (örneğin her gün bir sayfa Kur'an okumayı ya da gündüz vakti iki rekat kuşluk namazı kılmayı) bugün de yerine getirerek kalıcı hâle getirmeye karar ver.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Köyün kıyısındaki fidanlığı sulamak isteyen genç bir adam, baraj kapağını aniden sonuna kadar açtı. Şiddetle boşanıp gelen su, toprağı yardı, taze fidanların köklerini söküp götürdü ve bir anda akıp gitti. Ertesi gün ise toprak yine kupkuru kalmıştı. Durumu gören yaşlı bahçıvan, gencin omzuna dokunarak onu sakinleştirdi ve birlikte tarlanın başına küçük, sakin bir ark açtılar. İncecik akan su, toprağı hırpalamadan, köklerin en derinine sızarak her fidanı yeşertti. İhtiyar adam tebessümle şöyle dedi: 'Sel gelir geçer, geriye sadece yıktığı yerler kalır. Toprağı doyuran ve fidanı meyveye durduran; gürleyen fırtınalar değil, sakin ve kesintisiz akan berrak damlalardır.' Dün gece idrak ettiğin Berat Kandili, senin için taşkın bir sel gibi gelip geçmemeli; hayatına her gün usulca işleyen bereketli bir su arkına dönüşmelidir.",
+            "kaynak": "Temsilî Hikâye"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "En Sevilen Amel",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "En Sevilen Amel",
+            "metin": "Rabbimizin katında en makbul amelin hangisi olduğunu biliyor musun? Kandil gecelerinde aşırı bir heyecanla kendini tüketip sonraki günlerde ibadeti büsbütün bırakmak yerine, istikrarlı bir yol izlemek gerekir."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Amellerin Allah'a en sevgili olanı da az olsa bile",
+            "cumleSonu": "yapılanıdır.",
+            "secenekler": [
+              "gösterişle",
+              "en devamlı",
+              "ara sıra"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Çok doğru! İslam'da ölçü, gücünü tüketmeden, her gün taşıyabileceğin bir ibadeti ömrün sonuna dek sürdürmektir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Günün her anına yayabileceğin ve seni asla yormayacak bir zikri (örneğin her namazın ardına ekleyeceğin bir istiğfarı) bugünden itibaren hayatının değişmez bir parçası kıl.",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: 'Doğru yolu tutunuz, ifrat etmeyiniz. Şunu iyi biliniz ki sizlerden hiçbirinizi kendi ameli cennete girdiremeyecektir. Amellerin Allah'a en sevgili olanı da az olsa bile en devamlı yapılanıdır.' Kandil gecelerinde aşırı bir heyecanla kendini tüketip sonraki günlerde ibadeti büsbütün bırakmak doğru değildir. Asıl kıymet; gücünü tüketmeden, her gün taşıyabileceğin bir ibadeti ömrünün sonuna dek aşkla ve sadakatle sürdürmektir.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Nafile Ölçüsü",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Nafilelerde İtidal Ölçüsü",
+            "metin": "İbadette aşırıya kaçıp ruhunu yormanın dindeki yerini biliyor musun? İslam ibadet hayatında itidal ve istikrar temel esastır; nefsi aşırı zorlayarak farzları aksatmak hoş karşılanmaz."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Allah katında hangisi çok daha hayırlı ve makbuldür?",
+            "secenekler": [
+              "Her gün düzenli kılınan iki rekat nafile namaz",
+              "Bir günde çok sayıda nafile namaz kılıp günlerce bırakmak"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Tebrikler! Amellerde süreklilik, kalbin manevi diriliğini koruyan en sağlam kalkandır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün kendini aşırı zorlayıp ibadetten soğumamak için önce beş vakit farz namazını vaktinde ve huzurla kılmaya odaklan; nafile ibadetlerini ise günlük tempona göre seni yormayacak makul bir ölçüde tut.",
+            "derinlesMetin": "İslam ibadet hayatında itidal ve istikrar temel esastır. Nafile ibadetlerde kişinin nefsini aşırı zorlayarak farzları aksatacak veya ibadetten bıkkınlık getirecek derecede yük altına girmesi dinimizce hoş karşılanmaz. Dinimizin ibadet ölçüsüne göre; bir günde çok sayıda nafile namaz kılıp ardından günlerce seccadeden uzak kalmaktansa, her gün düzenli olarak kılınan iki rekat nafile namaz Allah katında çok daha hayırlı ve makbuldür. Amellerde süreklilik, kalbin manevi diriliğini koruyan en sağlam kalkandır.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Hidayet ve Sebat",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Hidayetten Sonra Sebat",
+            "metin": "Berat gecesi aldığın manevi huzurun ömrün boyunca kalbinde kalması için nasıl niyazda bulunmalısın? Kalplerin halden hale çevrildiği bu demlerde sebat istemek müminin en büyük kalkanıdır."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Rabbimiz kalplerimizi saptırma niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Allah duanı kabul etsin, attığın her adımda seni istikamet üzerre kılsın."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün bir namazının ardından ellerini açarak ayetteki bu duayı gönülden oku ve kalbinin istikameti için samimiyetle yakar.",
+            "derinlesMetin": "'Rabbimiz! Bizi doğru yola eriştirdikten sonra kalplerimizi saptırma, bize tarafından bir rahmet bağışla. Hiç kuşkusuz, lütfu en bol olan yalnız sensin.' (Âl-i İmrân, 3/8) Ey kalpleri hâlden hâle çeviren Allah'ım! Berat gecesinde tattırdığın arınma neşesini ve ibadet şevkini bizden alma. Kalbimizi dinin üzerre sabit kıl, amellerimizi kesintisiz eyle ve bizi Ramazan ayına tertemiz bir istikametle ulaştır.",
+            "kaynak": "Âl-i İmrân, 3/8"
+          }
+        }
+      ]
+    },
+    "2026-12-24": {
+      "tarih": "2026-12-24",
+      "tarihEtiket": "24 Aralık 2026 Perşembe",
+      "tema": "Anne-Baba Duası ve Vefa (Vaktinde Namaz ve Büyüklerin Gönlünü Almak)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Kapıdaki Bekleyiş",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Kapıdaki Bekleyiş",
+            "metin": "Günün koşturmacasında seni dünyaya getirenlerin bir tebessümüne ne kadar vakit ayırabiliyorsun? Genç adam, yoğun iş temposunun ardından akşam evine döndüğünde zihnini meşgul eden yığınla işle boğuşuyordu. Salonda sessizce bekleyen yaşlı babasının yanına uğramak, günün yorgunluğuyla gözünde büyüdü."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Hikâyedeki genç adam babasını gördüğünde ilk olarak ne yapmıştır?",
+            "secenekler": [
+              "Doğrudan odasına geçip dinlenmeyi seçmiştir",
+              "Derin bir nefes alıp yanına varmış ve onu dinlemiştir"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Harika! Bir an durup anne babayı dinlemek ve gönlünü almak dünyanın en değerli amelidir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün anne ve baban hayattaysa onları arayıp ya da yanlarına gidip hiçbir talepte bulunmadan sadece gönüllerini hoş et; vefat etmişlerse kabirlerini ziyaret et veya adlarına samimi bir sadaka ver.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Genç adam, yoğun iş temposunun ardından akşam evine döndüğünde zihnini meşgul eden yığınla işle boğuşuyordu. Salonda sessizce bekleyen yaşlı babasının yanına uğramak, günün yorgunluğuyla gözünde büyüdü. Odasına geçmek üzerreyken babasının ayak sesini duyup salonun kapı eşiğine kadar geldiğini, gözlerinin oğlunun yüzündeki yorgunluğu aradığını fark etti. Bir an durdu, derin bir nefes alıp yanına vardı ve babasının elini tutup birlikte koltuğa oturdu. Sadece gününün nasıl geçtiğini sordu ve hiçbir şey söylemeden dakikalarca onu dinledi. Ayrılırken babasının yüzünde beliren huzurlu tebessüm ve dilinden dökülen samimi bir hayır dua, genç adamın üzerindeki bütün günün ağırlığını hafifletmeye yetti. O an anladı ki dünyalık hiçbir başarı, bir anne babanın kalbinden kopup gelen içten bir rızanın yerini tutamazdı.",
+            "kaynak": "İslam Ahlakı"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "En Sevimli Ameller",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "En Sevimli Ameller",
+            "metin": "Rabbinin katında en değerli amellerin hangi sırayla dizildiğini hiç düşündün mü? Peygamber Efendimiz (s.a.v.), kendisine Allah katında en hangi amelin daha sevimli olduğu sorulduğunda çok çarpıcı cevaplar vermiştir."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Peygamber Efendimiz'e sorulan soruda en sevimli amellerden ilki",
+            "cumleSonu": "olarak belirtilmiştir.",
+            "secenekler": [
+              "Anne babaya iyilik",
+              "Vaktinde kılınan namaz",
+              "Cihad etmek"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Çok iyi! Namazı vaktinde kılmak ve ana babaya iyilik etmek en sevimli amellerdendir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün gün içindeki namazlarından en az birini ezan okunduktan hemen sonra ertelemeden, ilk vaktinde kılmaya gayret et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.), kendisine Allah katında hangi amelin daha sevimli olduğu sorulduğunda şöyle buyurmuştur: \"Vaktinde kılınan namazdır.\" Ardından \"Sonra hangisidir?\" denildiğinde, \"Ana babaya iyilik etmektir.\" cevabını vermiştir. \"Bundan sonra hangisidir?\" diye sorulunca da \"Allah yolunda cihad etmektir.\" buyurmuştur. Hayatında ibadetin merkezine vaktinde eda edilen namazı koyduğun gibi, ahlakının merkezine de anne babana göstereceğin hürmet ve vefayı yerleştirmelisin.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "İyilik ve İtaat",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Anne Babaya İyilik",
+            "metin": "Büyüklerinle konuşurken ses tonuna ve kelimelerine ne kadar dikkat ediyorsun? İslam ahlakında anne babaya iyilik etmek farz hükmünde en temel ahlaki vecibelerden biridir."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Anne babaya karşı İslam'ın öğütlediği tutum nasıldır?",
+            "secenekler": [
+              "Kendi bildiğin gibi mesafeli davranmak",
+              "Öf bile dememek ve meşru isteklerine uymak"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Doğru! Onlara karşı şefkatli ve saygılı olmak dinimizin temel emridir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün aile büyüklerinle veya anne babanla konuşurken ses tonunu onların ses tonundan daha alçak tut ve konuşmalarında itiraz edici bir üsluptan tamamen kaçın.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "İslam ahlakında ve fıkhında anne babaya iyilik etmek, farz hükmünde en temel ahlaki vecibelerden biridir. Yüce dinimiz, Allah'a isyan ve günah içermeyen her türlü meşru konuda anne babanın meşru isteklerini yerine getirmeyi, onlara karşı \"öf\" bile dememeyi ve gönüllerini kıracak sert tavırlardan kaçınmayı emreder. Onların rızasını kazanmak, ibadetlerin kabulüne ve ömrün bereketine vesile olan büyük bir edeptir.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Merhamet Niyazı",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Merhamet Niyazı",
+            "metin": "Seni küçüklüğünde şefkatle büyütenler için Rabbinden en son ne zaman af ve afiyet diledin? Yüce Kitabımız bizlere anne babamız için nasıl dua etmemiz gerektiğini öğretmektedir."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Anne babama merhamet edilmesi niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Allah anne ve babana rahmetiyle muamele eylesin."
+          },
+          "slayt3": {
+            "ozetMesaj": "Günün vakit namazlarından birini son sünnetiyle birlikte tamamladıktan sonra ellerini açıp anne ve babanın ismini zikrederek bu ayetteki duayı kalpten oku.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Onlara merhametle tevazu kanatlarını ger ve şöyle de: 'Rabbim! Onlar beni küçükken nasıl terbiye edip yetiştirdilerse, sen de onlara öyle merhamet et.'\"\n\nAllah'ım! Anne ve babamı her türlü kederden, hastalıktan ve darlıktan muhafaza eyle. Onların üzerimdeki haklarını ödeyebilmeyi bana nasip eyle; ahirete irtihal edenlerine geniş rahmetinle muamele buyur.",
+            "kaynak": "İsrâ Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-25": {
+      "tarih": "2026-12-25",
+      "tarihEtiket": "25 Aralık 2026 Cuma",
+      "tema": "Tevazu ve Kibirden Sakınmak (Alçakgönüllülüğün Yüceliği)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Deve Yularındaki İzzet",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Deve Yularındaki İzzet",
+            "metin": "Gerçek itibarın makam ve süste değil, kalpteki tevazuda saklı olduğunu hiç fark ettin mi? İslam orduları Kudüs’ü kuşattığında şehrin ileri gelenleri anahtarları bizzat Halife Hazreti Ömer’e teslim etmek istemişti."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Hazreti Ömer şehre girerken deveye kim binmişti?",
+            "secenekler": [
+              "Yardımcısı",
+              "Hazreti Ömer"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Hazreti Ömer sırayı yardımcısına vererek adaletten ve kul hakkından ödün vermemiştir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün bir ortama girdiğinde mevkini veya yaşını gözetmeksizin ilk selamı veren sen ol ve muhatabına tebessümle yönel.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "İslam orduları Kudüs’ü kuşattığında şehrin ileri gelenleri anahtarları bizzat Halife Hazreti Ömer’e teslim etmek istedi. Bunun üzerine yola çıkan Hazreti Ömer, yanındaki yardımcısıyla tek bir deveye sırayla biniyordu. Şehre yaklaşırken binme sırası yardımcısına gelmişti. Yardımcısı ne kadar ısrar etse de Hazreti Ömer adaletten ve kul hakkından ödün vermedi; yardımcısını deveye bindirip kendisi yuları tutarak yürümeye başladı. Üzerinde yamalı bir elbise vardı ve ayakları çamurlu suya basıyordu. Şam orduları komutanı Ebu Ubeyde b. Cerrah onu karşıladığında, Bizans ileri gelenlerinin bu manzarayı yadırgayabileceğini ima edince Hazreti Ömer şu unutulmaz cevabı verdi: \"Biz daha önce zelil bir kavimdik; Allah bizi İslam ile aziz kıldı. Şayet izzeti Allah’ın bizi yücelttiği dinden başka bir yerde ararsak, Allah bizi yeniden alçaltır.\" O, tevazunun zillet değil, Allah katında en büyük izzet olduğunu bütün dünyaya gösterdi.",
+            "kaynak": "İslam Tarihi"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Cennet ve Cehennem",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Cennet ve Cehennem Ehli",
+            "metin": "Kalbindeki yumuşaklığın ve tevazunun seni cennet ehline yaklaştırdığını biliyor musun? Peygamber Efendimiz (s.a.v.) mütevazı müminlerin üstünlüğünü ve kibre kapılanların akıbetini haber vermiştir."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Ben size cennet ehlinin kimler olduklarını haber vereyim mi? Zayıf ve",
+            "cumleSonu": "olup Allah'a and verendir.",
+            "secenekler": [
+              "mütevazı",
+              "zengin",
+              "kibirli"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Zayıf ve mütevazı olup Allah'a and veren kimseler cennet ehlindendir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün bir kusurun ya da eksiğin sana hatırlatıldığında öfkelenip kendini savunmak yerine sükûnetle dinle ve teşekkür et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: \"Ben size cennet ehlinin kimler olduklarını haber vereyim mi? Zayıf ve mütevazı olup Allah'a and verse mutlaka Allah'ın, onun yemininin gereğini yerine getirdiği her kimsedir. Size cehennem ehlinin kimler olduklarını da haber vereyim mi? Kaba saba, hayrı engelleyen ve böbürlenip büyüklenen her kimsedir.\" Bu kutlu beyan; insanların dünyevi ölçülerle küçük gördüğü fakat Allah katında duaları kabul olan alçakgönüllü müminlerin değerini ortaya koyar. Kibir ve kabalık insanı haktan uzaklaştırırken, içten bir tevazu kulu Cenab-ı Hakk’ın rızasına ve cennetine yaklaştırır.",
+            "kaynak": "Sahîh-i Buhârî ve Sahîh-i Müslim"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Tevazu Sınırı",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Tevazu ile Zillet Sınırı",
+            "metin": "Alçakgönüllü olmakla haysiyetini çiğnetmek arasındaki ince çizgiyi biliyor musun? İslam, tevazu kisvesi altında kişinin şerefini ayaklar altına almasını asla onaylamaz."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Kibir Peygamber Efendimiz tarafından nasıl tanımlanmıştır?",
+            "secenekler": [
+              "Fakirleri gözetmemektir",
+              "Hakkı inkâr etmek ve insanları küçük görmektir"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Kibir, hakkı inkâr etmek ve insanları küçük görmektir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün bulunduğun ortamda kimsenin üstlenmek istemediği küçük bir temizlik veya toparlama işini kimseye fark ettirmeden sessizce yap.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "İslam ahlakında tevazu; insanın kendisini diğer insanlardan üstün görmemesi, hakkı ve doğruyu kimden gelirse gelsin kabullenmesidir. Kibir ise Peygamber Efendimiz'in ifadesiyle \"hakkı inkâr etmek ve insanları küçük görmektir\". Ancak İslam, tevazu kisvesi altında kişinin şerefini ayaklar altına almasını, zillete düşmesini veya haksızlık karşısında sinmesini asla onaylamaz. Mümin, Allah için kullara karşı mütevazı davranırken dinin vakarını, kendi izzetini ve hakkın hatırını her şeyin üstünde tutar. Dolayısıyla kibir kalbi katılaştıran büyük bir günah; dengeli ve vakur bir tevazu ise imanın en olgun meyvesidir.",
+            "kaynak": "TDV İslâm Ansiklopedisi"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Haddini Bilen Kalp",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Haddini Bilen Kalp",
+            "metin": "Yeryüzünde yürürken kalbini kibir ağırlığından arındırmaya var mısın? Allah katında haddini bilen ve nefsini gururdan koruyan bir kul olabilmek için dua et."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Nefsimi gururun karanlığından arındır niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Kalbini kibirden arındırıp tevazu ile süslesin."
+          },
+          "slayt3": {
+            "ozetMesaj": "Yatağına yatmadan önce bugün kalbine zerre kadar üstünlük veya kibir hissi gelip gelmediğini muhasebe ederek içtenlikle istiğfar et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Yeryüzünde böbürlenerek yürüme; çünkü sen ne yeri yarabilirsin ne de dağlara boy ölçüşebilirsin.\" (İsrâ Sûresi, 37)\n\nAllah’ım! Kalbimi kibir, ucub, gösteriş ve kendini beğenmişlik illetinden muhafaza eyle. Beni hem Senin huzurunda hem de yarattıklarının karşısında haddini bilen, içi dışı bir, alçakgönüllü ve samimi bir kul eyle. Nefsimi gururun karanlığından arındır, ruhumu tevazunun huzuru ve izzetiyle süsle.",
+            "kaynak": "İsrâ Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-26": {
+      "tarih": "2026-12-26",
+      "tarihEtiket": "26 Aralık 2026 Cumartesi",
+      "tema": "Gizli Sadaka ve İnfak (Sağ Elin Verdiğini Sol Elden Gizlemek)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Gece Bırakılan Çuvallar",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Gece Bırakılan Çuvallar",
+            "metin": "Yaptığın bir iyiliği sadece Allah’ın bilmesi kalbine yeter mi? Medine sokaklarında gecenin zifiri karanlığında gizlice un ve hurma çuvalları taşıyan o mübarek insanın kim olduğu ancak vefatınca anlaşıldı."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Zeynelâbidîn Ali'nin sırtındaki derin nasır ve izlerin sebebi neydi?",
+            "secenekler": [
+              "Uzun süre süvari birliklerinde savaşması",
+              "Geceleri fakirlere un çuvalları taşıması"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Evet, o sırtındaki izler geceler boyu Medine’nin fakirlerine taşınan un çuvallarının bıraktığı izlerdi."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün bir ihtiyaç sahibine ya da bir hayır kurumuna, adını hiç belirtmeden ve en yakınlarına bile bahsetmeden gizlice küçük de olsa bir sadaka ulaştır.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Medine sokaklarında gecenin zifiri karanlığında bir gölge dolaşırdı. Kimse onun kim olduğunu bilmez, yüzünü göremezdi. Her gece kapılar çalınmadan eşiklere un, hurma ve yağ çuvalları bırakılır; sabah uyanan yoksullar rızıklarını kapılarında bulurdu. Bu hâl senelerce böyle sürdü. Gün geldi, Peygamber Efendimiz’in (s.a.v.) torunu Hz. Hüseyin’in oğlu Zeynelâbidîn Ali vefat etti. Cenazesi yıkanırken sırtında derin nasırlar ve kararmış izler fark edildi. Yakınları bu izlerin sebebini merak ettiğinde anlaşıldı ki, o sırtındaki izler geceler boyu Medine’nin fakirlerine taşınan un çuvallarının bıraktığı izlerdi. O gece Medine’de yüz ailenin kapısına bir daha erzak gelmedi ve gizli yardım edenin kim olduğu ancak o vefat edince anlaşıldı. O, amelini insanlardan öyle gizlemişti ki, mükâfatını sadece Rabbinden beklediğini her adımında ispat etmişti.",
+            "kaynak": "İslam Tarihi"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Arşın Gölgesi",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Arşın Gölgesindeki Yedi Kişi",
+            "metin": "Kıyametin o dehşetli sıcağında seni serinletecek bir gizli amelin var mı? Sağ elinin verdiğinden sol elinin haberi olmayacak şekilde sadaka verenler o gün ilahi rahmetle gölgelenecek."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Başka hiçbir gölgenin bulunmadığı günde, Allah yedi grup insanı kendi gölgesinde gölgelendirecektir; bunlardan biri de",
+            "cumleSonu": "veren kimsedir.",
+            "secenekler": [
+              "açıktan cömertçe mal",
+              "sağ elinin verdiğinden sol elinin haberi olmayacak şekilde gizlice sadaka",
+              "herkese göstererek büyük bağışlar"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Hadiste buyurulduğu üzerre, sağ elinin verdiğinden sol elinin haberi olmayacak şekilde gizlice sadaka veren kimse arşın gölgelendireceği gruplar arasındadır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Gün içinde yaptığın bir iyiliği birine anlatma isteği kalbine gelirse, hemen nefsine dur de ve bu iyiliğin sırrını yalnızca Allah ile aranda tut.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: 'Başka hiçbir gölgenin bulunmadığı günde, Allah yedi grup insanı kendi gölgesinde gölgelendirecektir: Âdil devlet başkanı, Allah'a ibadet içinde yetişmiş genç, kalbi mescitlere bağlı olan kimse, birbirini Allah için seven, Allah için buluşup Allah için ayrılan iki kimse, güzelliği yanında sosyal bir statüye sahip bir kadın kendisini günah işlemeye davet ettiği zaman 'Ben Allah'tan korkarım' diyerek geri çeviren kişi, sağ elinin verdiğinden sol elinin haberi olmayacak şekilde gizlice sadaka veren kimse ve kimsenin bulunmadığı bir yerde Allah'ı anıp gözlerinden yaşlar akıtan kimse.' Sen de verdiğin sadakayı kendi nefsinden dahi saklayacak bir ihlasa büründürürsen, hiç kimsenin sığınak bulamayacağı o çetin günde ilahi rahmetin serinliğine kavuşursun.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "İhlas ve Gizlilik",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Sadakada İhlas ve Gizlilik Edebi",
+            "metin": "Sadakayı gizli vermekle açık vermek arasındaki ince fıkhi ve ahlaki çizgi nedir? Gizlilik, ameli riyadan korurken yoksulun da onurunu muhafaza eder."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Nafile sadakaların gizli verilmesi niçin esastır?",
+            "secenekler": [
+              "Riya ve gösterişten koruyup yoksulun onurunu gözetmek için",
+              "Verilen miktarın unutulmasını sağlamak için"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Kesinlikle! Gizlilik; riya, gösteriş ve başa kakma gibi manevi tehlikelerin önüne geçer ve yoksulun izzetini korur."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün zekât veya düzenli infak planını gözden geçir; yardımlarını kimseyi incitmeden, mahcup etmeden ve riyaya düşmeden en doğru şekilde ulaştıracağın güvenilir bir yol belirle.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "İslam ahlakında ve fıkhında, nafile olarak verilen sadakaların gizlice yapılması esastır ve çok daha faziletlidir. Çünkü gizlilik; riya, gösteriş ve başa kakma gibi ameli boşa çıkaran manevi tehlikelerin önüne geçer, aynı zamanda yardım edilen yoksulun onurunu ve izzetini korur. Farz olan zekatta ise, başkalarını teşvik etmek ve üzerinde töhmet bırakmamak amacıyla açıkça verilmesi caiz görülmüş; ancak burada bile muhtacı mahcup etmemek ve kırıcı olmamak temel edep sayılmıştır. Nafile iyiliklerinde sağ elinin verdiğini sol eline bile sezdirmemek, kalbini riyadan temizlemenin ve ameli doğrudan Allah’ın rızasına bağlamanın en emin yoludur.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "İnfakın Bereketi",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Gizlenen İyiliğin Bereketi",
+            "metin": "Günahlarına kefaret olacak samimi bir infak için Rabbine nasıl yönelmelisin? Ayet-i kerime gizli sadakanın faziletini müjdelerken, gönül duaları ihlası kuşanır."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Rabbim, gizli infakımla rızanı kazanmayı ve günahlarıma kefaret bulmayı nasip eyle niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Sağ elinin verdiğini sol elinden saklayacak derin bir ihlas gönlüne ve hayatına hakim olsun."
+          },
+          "slayt3": {
+            "ozetMesaj": "Yatsı namazının ardından seccadende otururken, geçmişte gizlice yaptığın bir iyiliği hatırlayıp onun vesilesiyle günahlarının bağışlanması için içtenlikle af dile.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Sadakaları açıktan verirseniz ne güzel! Fakat onları gizleyerek fakirlere verirseniz bu, sizin için daha hayırlıdır ve günahlarınızdan bir kısmına da kefaret olur. Allah, yaptıklarınızdan hakkıyla haberdardır.\" Allah’ım! Bize verdiğin rızıklardan Senin rızan için infak etmeyi, kalbimize gösteriş ve ucub sokmadan yalnız Senin rızanı gözetmeyi nasip eyle. Sağ elimizin verdiğini sol elimizden saklayacak derin bir ihlası gönlümüze yerleştir; infakımızı günahlarımıza kefaret, ahiretimize azık eyle.",
+            "kaynak": "Bakara Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-27": {
+      "tarih": "2026-12-27",
+      "tarihEtiket": "27 Aralık 2026 Pazar",
+      "tema": "Kur'an ile Hemhâl Olmak (Kur'an'ı Öğrenmek ve Öğretmek)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Medine'yi Yeşerten Sadâ",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Medine’yi Yeşerten Sadâ",
+            "metin": "Bir kalbe Kur’an harflerini fısıldamanın koca bir şehri nasıl değiştirebileceğini hiç düşündün mü? Hicretten önce Medine kargaşa içindeyken, Peygamberimiz genç sahabi Mus‘ab bin Umeyr’i oraya muallim gönderdi."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Mus‘ab bin Umeyr Medine’ye hangi amaçla gitmiştir?",
+            "secenekler": [
+              "Kur’an öğretmek ve muallimlik yapmak",
+              "Ticaret yapmak"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Mus‘ab bin Umeyr, Medine’ye İslam’ı anlatmak ve Kur’an öğretmek üzerre muallim olarak gitmiştir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün güzel sesli bir hafızdan sevdiğin bir sûreyi dinleyip kalbini Kur’an’ın ahengine aç ve ardından dinlediğin ayetlerin mealini incele.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Hicretten önce Medine henüz kargaşa ve yalnızlık içindeyken, Peygamberimiz (s.a.v.) genç bir sahabi olan Mus‘ab bin Umeyr’i oraya muallim olarak gönderdi. Mus‘ab, varlıklı ve konforlu hayatını Mekke’de geride bırakmış; Medineli müminlerin evlerine misafir olup onlara ayet ayet Kur’an okumaya ve öğretmeye başlamıştı. Ne bir sertliği vardı ne de kibri; sadece samimiyetle kalplere dokunuyordu. Öyle ki hiddetle yanına gelip mızrağını doğrultan şehir reisleri bile onun okuduğu ilahi kelamın ahengine ve nezaketine teslim oluyor, o meclisten Kur’an talebesi olarak kalkıyordu. Mus‘ab’ın sabırla, harf harf öğrettiği ayetler kısa sürede Medine’nin her sokağına yayıldı ve şehir, bizzat Kur’an’ın ahlakıyla fethedilerek kutlu hicrete hazır hâle geldi.",
+            "kaynak": "Siyer"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Hayırlı Olmanın Ölçüsü",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Hayırlı Olmanın Ölçüsü",
+            "metin": "İnsanlar arasında en hayırlı makama ulaşmanın yolunu nerede arıyorsun? Peygamber Efendimiz, Kur’an ile kurduğun bağı hayatının merkezine koymanı öğütler."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Sizin en hayırlınız",
+            "cumleSonu": "öğrenen ve öğretendir.",
+            "secenekler": [
+              "namaz kılınan",
+              "Kur'an'ı",
+              "zengin olan"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Peygamber Efendimiz, en hayırlı olmanın ölçüsünün Kur'an'ı öğrenmek ve öğretmek olduğunu bildirmiştir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün ailenden veya çevrenden birine Kur’an’dan bildiğin bir ayetin anlamını ya da kısa bir sûrenin doğru telaffuzunu güzellikle öğret.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: \"Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir.\" Bu nebevî müjde, Kur’an ile kurduğun bağı hayatının merkezine koymanı öğütler. Kur’an’ı öğrenmek sadece harflerini telaffuz etmekle kalmaz; onun hakikatini, ahkâmını ve güzel ahlakını da hayatına katmayı içerir. Sen öğrendiğin her ayeti samimiyetle yaşadığında ve bir başkasının da kalbine ulaştırdığında, Allah katındaki en hayırlı halkaya dahil olursun.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Tertil Üzerre Okumak",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Tertil Üzerre Okumanın Âdâbı",
+            "metin": "Kur’an okurken sayfaları hızla tüketmek mi, yoksa ayetlerle derin bir bağ kurmak mı esastır? Mushaf’ı ele alırken ve tilavet ederken gözetilmesi gereken mühim edepler vardır."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Kur’an-ı Kerim’i tilavet ederken gözetilmesi gereken en temel edep hangisidir?",
+            "secenekler": [
+              "Sayfaları en hızlı şekilde bitirmek",
+              "Tertil üzerre, manasını düşünerek okumak"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Kur'an'ı acele etmeden, harflerin hakkını vererek ve tertil üzerre okumak en temel edeptir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Okuyacağın Kur’an tilavetinde acele etmeyi bırak; her bir ayetin sonunda duraklayarak ve derin bir sükûnet içinde en az beş dakika tefekkürle oku.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Kur’an-ı Kerim’i tilavet ederken gözetilmesi gereken en temel edep, onu \"tertil\" üzerre, yani acele etmeden, harflerin hakkını vererek ve manasını düşünerek okumaktır. Mushaf’ı abdestli olarak eline almak farz; temiz bir mekânda kıbleye yönelerek oturmak, okumaya eûzü-besmele ile başlamak ise tilavetin sünnet ve edeplerindendir. Tilavet esnasında zihnini dünyevi meşguliyetlerden arındırıp Allah’ın seninle konuştuğu bilincini diri tutman gerekir. Rahmet ayetleri geldiğinde ümit etmek, azap ayetleri geldiğinde ise Allah’a sığınmak, tilavetin feyzini ve bereketini artıran mühim bir edeptir.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Faydalı İlim Niyazı",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Faydalı İlim Niyazı",
+            "metin": "Zihninin ve gönlünün ilahi nurla aydınlanması için bugün Rabbine nasıl yöneldin? Kelam-ı ilahîyi hakkıyla anlamak ve hayatına rehber kılmak için dua vaktidir."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Rabbim ilmimi artır niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Allah zihnini ve kalbini Kur’an’ın nuruyla aydınutsun, ilmini ve amelini artırsın."
+          },
+          "slayt3": {
+            "ozetMesaj": "Namazın ardından seccadeden kalkmadan önce ellerini açıp bu ayet-i kerimeyi derin bir huşuyla üç defa tekrar ederek samimiyetle dua et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"...Rabbim! İlmimi artır.\" (Tâhâ, 20/114) Ey Yüce Rabbim! Gönlümü Kur’an’ın nuruyla aydınlat, zihnimi ayetlerinin hikmetiyle dirilt. Bana kelamını hakkıyla öğrenmeyi, onunla amel etmeyi ve ahlakını sevdiklerime ulaştırmayı nasip eyle. Beni Kur’an’ı hayatına rehber kılan ve kıyamet gününde onun şefaatine nail olan hayırlı kullarından eyle.",
+            "kaynak": "Tâhâ Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-28": {
+      "tarih": "2026-12-28",
+      "tarihEtiket": "28 Aralık 2026 Pazartesi",
+      "tema": "Zorlukta Ümitvar Olmak (Rabbine Hüsnüzan Beslemek ve Ümit Kesmemek)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Çıkmaz Sokak",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Çıkmaz Sokakta Açılan Kapı",
+            "metin": "Bütün kapılar yüzüne kapandığında, kapıları yaratan Rabbinin sana açacağı hayırlı bir kapı olduğuna inanabiliyor musun? Geçimini marangozlukla sağlayan bir usta, atölyesinde çıkan yangınla elindeki tüm sermayesini bir gecede kaybetti."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Ustayı enkaz karşısında dimdik tutan ve yeniden işe koyulmasını sağlayan temel duygu nedir?",
+            "secenekler": [
+              "Çevresinden aldığı maddi destekler",
+              "Rabbine duyduğu hüsnüzan ve ümit"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Elindeki her şeyi kaybetse de Rabbine güzel zan besleyen kul, ümidini koruyarak yeniden ayağa kalkar."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün hayatında seni en çok bunaltan meseleni hatırla; karamsar düşünceleri bırakıp \"Rabbim benim için mutlaka bir çıkış yolu yaratacaktır\" diyerek hüsnüzanla niyet et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Geçimini marangozlukla sağlayan bir usta, atölyesinde çıkan yangınla elindeki tüm sermayesini bir gecede kaybetti. Sabah küllerin arasında dolaşırken tanıdıkları yanına gelip teselli arıyor, bazıları ise çaresizce her şeyin bittiğini fısıldıyordu. Usta ise ellerini açıp derin bir nefes aldı ve yüzündeki sükûneti bozmadan şöyle dedi: \"Rabbim malı aldıysa, beni canımla ve aklımla ayakta tuttu. O, kulunu darda bırakıp kapısını yüzüne kapatmaz. Ben O'na güzel zan beslerim; bu enkazın ardından bana bambaşka bir hayır kapısı aralayacaktır.\" Ümitsizliğe düşmek yerine elindeki sağlam kalan tek keseriyle ertesi gün yeniden işe koyuldu. Rabbinin lütfuna duyduğu sarsılmaz güven, ona sabır ve çalışma azmi verdi. Çok geçmeden çevresindeki insanların güvenini kazanarak eskisinden çok daha bereketli ve huzurlu bir tezgâh kurmayı başardı.",
+            "kaynak": "Temsilî Hikâye"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Güzel Zan",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Rabbine Güzel Zan Beslemek",
+            "metin": "Sen Rabbine doğru yürüyerek adım attığında, O'nun sana rahmetiyle çok daha yakından karşılık vereceğini biliyor musun? Peygamber Efendimiz (s.a.v.) bir kutsi hadiste Yüce Allah'ın kulunun zannı üzerre olduğunu bildirir."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Kulum bana bir karış yaklaşırsa, ben ona bir arşın yaklaşırım. O bana yürüyerek gelirse, ben ona",
+            "cumleSonu": "gelirim.",
+            "secenekler": [
+              "yavaşça",
+              "koşarak",
+              "uzaktan"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Allah Teâlâ, kendisine yönelen kuluna rahmetiyle çok daha hızlı ve lütufla mukabele eder."
+          },
+          "slayt3": {
+            "ozetMesaj": "Gün içinde yalnız kaldığın bir vakitte, zihnini meşgul eden telaşları bırakıp içinden samimiyetle \"Lâ havle ve lâ kuvvete illâ billâh\" diyerek aczini kabul et ve O'na sığın.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) bir kutsi hadiste Yüce Allah'ın şöyle buyurduğunu bildirir: \"Ben kulumun beni zannı üzerreyim. Kulum beni andığı zaman muhakkak onunla beraber bulunurum. O beni gönlünde gizlice zikrederse ben de onu zâtımda zikrederim. Eğer o beni bir cemaat içinde zikrederse, ben de onu bu cemaat fertlerinden daha hayırlı bir topluluk içinde anarım. Kulum bana bir karış yaklaşırsa, ben ona bir arşın yaklaşırım. Kulum bana bir arşın yaklaşırsa, ben ona bir kulaç yaklaşırım. O bana yürüyerek gelirse, ben ona koşarak gelirim.\" Bu mübarek müjde, içine düştüğün hiçbir sıkıntıda Allah'tan ümit kesmemen gerektiğini fısıldar. Sen O'na rahmetiyle muamele edeceğine inanarak yöneldiğinde, katından gelen yardım ve ferahlık tahmin ettiğinden çok daha hızlı yetişir.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Hüsnüzan ve Ye's",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Ümitsizliğin Hükmü ve Rabbine Hüsnüzan",
+            "metin": "Zorluk anında Allah'ın rahmetinden ümidini kesmenin dindeki hükmünü hiç düşündün mü? İslam inancında kulun her daim korku ile ümit arasında dengeli bir kalple yaşaması esastır."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Başa gelen ağır imtihanlar karşısında Allah'ın merhametinden tamamen ümit kesmek (ye's) dinimizde nasıl değerlendirilmiştir?",
+            "secenekler": [
+              "Kesin biçimde yasaklanmış ve büyük günahlardan sayılmıştır",
+              "Zor zamanlarda mazur görülen geçici bir duygudur"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Kulun her şartta Allah'ın rahmetine güvenmesi gerekir; ümitsizliğe düşmek büyük günahlardandır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Karşılaştığın bir zorluk karşısında şikâyet cümlesi kurmak yerine, dilini muhafaza ederek \"Bu imtihanın ardından bir kolaylık gelecektir\" cümlesini kendine hatırlat.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "İslam inancında kulun her daim korku ile ümit arasında dengeli bir kalple yaşaması esastır. Başa gelen musibetler, günahlar ya da çetin imtihanlar ne kadar ağır olursa olsun, Allah'ın merhametinden ve yardımından tamamen ümit kesmek (ye's) dinimizce kesin biçimde yasaklanmış ve büyük günahlardan sayılmıştır. Kulun, Yüce Mevlâ hakkında hayır düşünmesi, dualarının kabul olacağına ve içine düştüğü darlıktan çıkarılacağına inanması anlamına gelen \"hüsnüzan\", imanın olgunluğunun bir göstergesidir. İmtihan anında sabır gösterip Rabbine hüsnüzan beslemek kalbe ferahlık getirirken, kötü zanna kapılıp ümitsizliğe düşmek insanı manevi bir çöküntüye sürükler.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Güven ve Tevekkül",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Yalnızca O'na Güvenmek",
+            "metin": "Çaresiz kaldığın anlarda kalbini bütün ağırlıklardan kurtaracak en sağlam dayanağa yönelmeye hazır mısın? \"Eğer yüz çevirirlerse de ki: 'Bana Allah yeter. O’ndan başka hiçbir ilah yoktur. Ben yalnızca O’na tevekkül ettim ve O, yüce Arş’ın Rabbidir.'\""
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Rabbine hüsnüzan besleyip yalnızca O'na tevekkül etme niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Allah Teâlâ daralan kalbine ferahlık ve inayetini ihsan eylesin."
+          },
+          "slayt3": {
+            "ozetMesaj": "Akşam vaktinde seccadene oturup ellerini semaya açarak bu âyet-i kerimeyi derin bir teslimiyetle oku ve gönlündeki sıkıntıyı bizzat Rabbine arz et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Eğer yüz çevirirlerse de ki: 'Bana Allah yeter. O’ndan başka hiçbir ilah yoktur. Ben yalnızca O’na tevekkül ettim ve O, yüce Arş’ın Rabbidir.'\"\n\nEy kalpleri evirip çeviren, darda kalanların imdadına yetişen Yüce Rabbim! Gönlüm daraldığında, işlerim güçleştiğinde beni rahmetinden ve inayetinden bir an olsun ümitsizliğe düşürme. Başıma gelen her imtihanda Sana olan hüsnüzannımı kuvvetli kıl. Beni yalnız Sana güvenen, yalnız Senden medet uman ve lütfunla feraha kavuşan kullarından eyle.",
+            "kaynak": "Tevbe Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-29": {
+      "tarih": "2026-12-29",
+      "tarihEtiket": "29 Aralık 2026 Salı",
+      "tema": "Cuma Günü ve İyilikte Yarışmak (Her Güzel Söz ve Yardım Sadakadır)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Küçük Adımlar",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Küçük Adımların Büyük Bereketi",
+            "metin": "Sadaka vermeyi yalnızca cebindeki parayla sınırlı zannedip elin boş kaldığını düşündün mü hiç? Sabah erken saatte kapısının önünü süpüren marangozun tebessümü, yoldan geçen gence umut oldu."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Hikâyedeki delikanlının cebinde para olmamasına rağmen hissettiği zenginlik neyden kaynaklanıyordu?",
+            "secenekler": [
+              "Maddi kazanç elde etmek",
+              "Başkalarının derdine el uzatmak"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Gerçek zenginlik, etrafına hayat vermenin ve iyilikle dolup taşan bir yüreğe sahip olmanın huzurudur."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün gün boyunca karşılaştığın bir insana içten bir selâm ver ve ihtiyacı olan birine elinle küçük bir kolaylık sağla.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Sabahın erken saatinde dükkânını açan yaşlı bir marangoz, kapısının önünü süpürürken yoldan geçen genç komşusuna tebessümle selâm verdi. Genç adamın yüzündeki yorgunluk ve kaygı, o samimi selâmla birden dağıldı. Az ileride pazar arabasını kaldırıma çıkarmakta zorlanan yaşlı bir teyzenin filesine el atan delikanlı, az önce aldığı tebessümün sıcaklığını ona aktardı. Cuma namazına doğru yürürken yolun ortasında duran kırık bir tahta parçasını kenara çeken delikanlı, içindeki huzurun adım adım büyüdüğünü hissetti. O gün cebinde fazladan bir parası yoktu ama yüreği, başkalarının derdine el uzatmanın ve etrafına hayat vermenin zenginliğiyle dolup taşmıştı.",
+            "kaynak": "Temsilî Hikâye"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Her İyilik Sadaka",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Her İyilik Bir Sadakadır",
+            "metin": "Günün her ânını bir hayır yarışına ve sadaka sevabına dönüştürmek ister misin? Peygamber Efendimiz (s.a.v.), parmak boğumlarından güzel söze kadar her iyiliğin sadaka olduğunu müjdeler."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Güzel söz sadakadır, namaz kılmak üzerre mescide giderken atılan her adım sadakadır ve gelip geçenlere eziyet veren bir engeli yoldan kaldırmak da",
+            "cumleSonu": "değerlidir.",
+            "secenekler": [
+              "zorluktur",
+              "sadakadır",
+              "günah"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Peygamberimizin müjdesiyle, yoldaki engeli kaldırmak bile Allah katında değerli bir sadakadır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Cuma namazına giderken adımlarını tefekkürle at ve yolda insanların ayağına takılabilecek bir taşı veya çöpü kenara kaldır.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: Bir kimsenin parmaklarındaki boğumların her birinin, üzerine güneşin doğduğu her gün için bir sadakası vardır. İki kişinin arasını bulup aralarında adaletle hükmetmek bir sadakadır. Bir kimsenin biniti üzerine binmesine veya eşyalarını yüklemesine yardımcı olmak sadakadır. Güzel söz sadakadır, namaz kılmak üzerre mescide giderken atılan her adım sadakadır ve gelip geçenlere eziyet veren bir engeli yoldan kaldırmak da sadakadır. Bu müjdeyle anlıyorsun ki, Cuma gününün aydınlığında attığın her samimi adım, söylediğin her yapıcı söz ve insanlara sunduğun her küçük kolaylık, Allah katında bereketli bir sadaka yerine geçer.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Cuma Edebi",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Cuma Gününün Sadaka Edebi",
+            "metin": "Cuma gününü diğer günlerden ayıran o muazzam hayır iklimini hayatına nasıl taşıyabilirsin? Erken hazırlık, gusül ve güzel koku bu mübarek günün sünnetlerindendir."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Cuma gününde sadaka ibadeti yalnızca maddi yardımlarla mı sınırlıdır?",
+            "secenekler": [
+              "Evet, sadece maddi olarak yapılır",
+              "Hayır, küsleri barıştırmak ve güzel söz de sadakadır"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Sadaka; küsleri barıştırmak, yoldan eziyeti kaldırmak ve mescide atılan adımlarla da yerine getirilir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Cuma günü için erkenden hazırlanıp gusül abdesti al, temiz elbiselerini giy ve namaz vaktinden önce camide ya da bulunduğun yerde salavat ve zikirle meşgul ol.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Cuma günü, Müslümanların haftalık bayramı ve hayırda yarışma günüdür. İslam edebi ve fıkhı, bu mübarek günde erkenden hazırlık yapmayı, gusül abdesti alıp temiz elbiseler giymeyi, güzel koku sürünerek camiye erken vakitte gitmeyi sünnet ve müstehap sayar. Bununla birlikte sadaka ibadeti yalnızca maddi yardımlarla sınırlı değildir; küsleri barıştırmak, bir kardeşinin derdini dinlemek, yoldan eziyeti kaldırmak ve mescide doğru atılan adımlar da sadaka sevabına dâhildir. Ramazan ayına sayılı günler kala, Şaban ayının bu kıymetli Cuma vaktinde niyetini tazeleyerek hem bedenini hem de ahlakını iyilik yolunda seferber etmelisin.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Dünya ve Ahiret",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Dünyada ve Ahirette İyilik Niyazı",
+            "metin": "İki cihanın da hayrını kuşatan o kutlu ayetle Rabbine yönelmeye hazır mısın? Cuma gününün bereketini ömrüne nakşeyle."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Rabbim beni hayırda yarışan kullarından eyle niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Cuma gününün hürmetine yaptığın dualar kabul, kalbin huzurla dolsun."
+          },
+          "slayt3": {
+            "ozetMesaj": "Cuma gününün duaların kabul olduğu icabet vaktinde bu ayeti diline vird edinerek hem ailen hem de bütün ümmet için afiyet dile.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Ey Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi cehennem azabından koru.\" Allah'ım! Bu mübarek Cuma gününde kalbime merhamet, dilime güzel söz, adımlarıma doğruluk ihsan eyle. Beni hayırda yarışan, insanların derdine derman olan ve rızana ulaştıran ameller işleyen kullarından eyle. Şaban ayının bereketini ömrüme nakşeyle ve beni esenlikle Ramazan'a ulaştır.",
+            "kaynak": "Bakara Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-30": {
+      "tarih": "2026-12-30",
+      "tarihEtiket": "30 Aralık 2026 Çarşamba",
+      "tema": "Haya ve Edep (İnsanı Koruyan İçsel Terbiye)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Görünmeyen Göz",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Görünmeyen Gözün Huzurunda",
+            "metin": "Kimsenin seni görmediği, kınayacak tek bir insanın bile bulunmadığı bir yerde seni günahtan alıkoyan asıl güç nedir? Bir ustanın talebesine verdiği gizli üzüm yeme vazifesi, gerçek hayânın ne olduğunu ve insanın içindeki vicdanı gözler önüne seriyor."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Talebenin üzümü yiyemeden geri getirmesinin temel sebebi nedir?",
+            "secenekler": [
+              "Ustasından korkması ve çekinmesi",
+              "Allah'ın her an kendisini gördüğünü bilmesi"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Harika! Gerçek hayâ, dışarıdaki gözlerden değil, Yaratıcı'nın her an bizimle olduğu bilincinden doğar."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün tek başına kaldığın bir anda, aklına çirkin bir davranış geldiğinde 'Allah beni görüyor' diyerek o düşünceden derhal vazgeç.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Bir usta, ahlak eğitimi verdiği genç talebesine eline bir salkım üzüm verip bunu hiç kimsenin görmeyeceği tenha bir yerde yemesini söyledi. Akşam çöktüğünde talebe üzümü yiyemeden geri getirdi ve 'Nereye saklandıysam Yüce Allah’ın beni gördüğünü bildim' dedi. Usta tebessüm ederek, 'İşte haya budur evladım. İnsanların bakışından değil, seni yaratanın her an seninle oluşundan utanmaktır' karşılığını verdi. Hayâ, insanın iç dünyasına yerleşen manevi bir kalkandır; insanı dışarıdan bir zabıta değil, içerideki bu diri vicdan korur.",
+            "kaynak": "İslam Ahlakı"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Hayânın Gücü",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Hayırdan Başka Bir Şey Getirmeyen Haslet",
+            "metin": "Günümüzde bazen zayıflık gibi görülen hayâ duygusunun, aslında insanı her türlü kötülükten koruyan en sağlam kale olduğunu biliyor musun? Peygamber Efendimiz bu eşsiz hasletin hayatımıza katacağı değeri nebevî ölçüyle bildiriyor."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: Hayâ,",
+            "cumleSonu": "başka bir şey getirmez.",
+            "secenekler": [
+              "zayıflık",
+              "hayırdan",
+              "çekingenlik"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Doğru! Hayâ, insanı küçülten değil, her daim hayra ve güzelliğe ulaştıran asil bir erdemdir."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün gün boyu konuşmalarına dikkat et; seni mahcup edecek, edebe sığmayan tek bir kelimeyi dahi dilinden çıkarmamaya niyet et.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: 'Hayâ, hayırdan başka bir şey getirmez.' Bu nebevî ölçü, hayânın pasif bir çekingenlik olmadığını gösterir. Gerçek hayâ; insanı küçülten, bayağılaştıran ve mahcup eden her türlü çirkin söz ve fiirden alıkoyan asil bir duruştur. İnsan hayâ ettikçe dili yalandan, gözü haramdan, kalbi kötülükten temizlenir. Bu içsel terbiye, hem Rabbine hem de yaratılmışlara karşı sınırlarını bilmeni sağlar ve sana sadece iyilik, vakar ve güzellik kazandırır.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Hayânın Basamakları",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Hayânın Üç Aşaması",
+            "metin": "Sadece insanlardan çekinmek sence tam bir edep için yeterli midir? İslam ahlakında hayânın kalpten başlayıp topluma yayılan üç temel basamağı bulunur."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "İslam ahlakına göre hayânın en yüce basamağı hangisidir?",
+            "secenekler": [
+              "İnsanlara karşı olan hayâ",
+              "Allah’a karşı olan hayâ"
+            ],
+            "dogruIndex": 1,
+            "geriBildirim": "Tebrikler! Kulun her an ilahî denetim altında olduğunu bilmesi, hayânın en temel ve yüce basamağıdır."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün dijital ortamlarda gezinirken karşına çıkabilecek edebe aykırı bir görüntüyü Allah rızası ve nefis hayâsı için derhal kapat.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "İslam ahlakında hayâ üç temel basamakta yaşanır. Birincisi ve en yücesi, Allah’a karşı hayâdır; kulun, her an ilahî denetim altında olduğunu bilerek günahlardan kaçınmasıdır. İkincisi, insanlara karşı hayâdır; başkalarının haklarına saygı duymak, kaba ve incitici tavırlardan sakınmaktır. Üçüncüsü ise insanın kendi nefsine karşı hayâsıdır; tek başınayken bile kendi insanî onurunu lekeleyecek hallere düşmemesidir. Bu üç hayâ bilinci bir araya geldiğinde kul istikamet sahibi, güvenilir bir mümin olur.",
+            "kaynak": "İslam Ahlakı"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Takva Elbisesi",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Takva Elbisesine Bürünmek",
+            "metin": "Bedenini örttüğün gibi ruhunu ve ahlakını da kötülüklere karşı koruyucu bir libasla donatmak istemez misin? Kur'an-ı Kerim'in işaret ettiği takva elbisesi, ruhun en güzel örtüsüdür."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Ruhumu hayâ ve edep libasıyla süsle niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Allah kalbine her an O'nun huzurunda olduğunu hisseden derin bir haya ve takva bilinci versin."
+          },
+          "slayt3": {
+            "ozetMesaj": "Akşam namazının ardından iki dakikanı ayırıp bu ayeti ve duayı tefekkür ederek içtenlikle Rabbine hayâ ve edep niyazında bulun.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "\"Ey Âdemoğulları! Size mahrem yerlerinizi örtecek giysi ve süslenecek elbise indirdik. Takva elbisesi var ya, işte o daha hayırlıdır. Bunlar Allah’ın âyetlerindendir; umulur ki düşünüp öğüt alırlar.\" (A'râf Sûresi, 26)\n\nAllah’ım! Zahirimi güzel elbiselerle donattığın gibi batınımı ve ahlakımı da hayâ ve edep libasıyla süsle. Kalbime Seni her an görüyormuşçasına derin bir ürperti ve saygı nasip eyle. Dilimi çirkin sözden, gözümü haram bakıştan, kalbimi riyadan muhafaza buyur. Beni hem insanların arasında hem de yalnızken Senin rızana uygun yaşayan, edebiyle güzelleşen kullarından eyle.",
+            "kaynak": "A'râf Sûresi"
+          }
+        }
+      ]
+    },
+    "2026-12-31": {
+      "tarih": "2026-12-31",
+      "tarihEtiket": "31 Aralık 2026 Perşembe",
+      "tema": "Ramazan'a Günler Kala (Kalbi, Dili ve Sofrayı Oruca Hazırlamak)",
+      "balonlar": [
+        {
+          "tur": "hikaye",
+          "kisaAltBaslik": "Eksik Hazırlık",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HİKÂYESİ",
+            "baslik": "Eksik Kalan Hazırlık",
+            "metin": "Ramazan kapıya dayanmışken evini pırıl pırıl temizleyip kalbindeki kırgınlıkları unuttuğun oldu mu hiç? Salih Usta da evini temizleyip sofrasını hazırlamıştı ancak asıl eksikliğin kalbindeki kırgınlık olduğunu fark etti."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "Salih Usta sofraya oturmadan önce hangi önemli eksikliği fark etmiştir?",
+            "secenekler": [
+              "Kardeşiyle helalleşmemiş olması",
+              "Eksik alışveriş yapılmış olması"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Asıl arınmanın kalpteki kırgınlıkları bitirmekle mümkün olduğunu anladı."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün kalbinde kırgınlık veya soğukluk taşıdığın bir yakınını telefonla ara ya da yanına git; Ramazan gelmeden önce aranızdaki buzları eritip helallik iste.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Ramazan ayına sayılı günler kala mahallede tatlı bir telaş başlamıştı. Evlerde kilerler elden geçiriliyor, unlar eleniyor, camlar siliniyor ve büyük bir heyecanla hilalin yolu gözleniyordu. Salih Usta da dükkânını erkenden kapatıp evine yöneldi. Eşi günlerdir evi baştan aşağı temizlemiş, Ramazan sofraları için hazırlık yapmıştı. Salih Usta sofraya oturmadan önce derin bir iç çekti. Eşine dönerek, \"Kilerimiz doldu, soframız hazır, evimiz tertemiz oldu hamdolsun. Fakat günlerdir içimi kemiren bir eksik var. Ben aylardır dargın olduğum kardeşimle helalleşmedim. Dilimden acı sözü, kalbimden kırgınlığı söküp atmadan midemi aç bırakırsam bu kutlu misafiri nasıl ağırlarım?\" dedi. O akşam evdeki hazırlıkları bir kenara bırakıp kardeşinin kapısını çaldı; boynuna sarılıp af diledi. Evin temizliği ancak iki kardeşin kalbi arındığında tamamlanmış oldu.",
+            "kaynak": "Temsilî Hikâye"
+          }
+        },
+        {
+          "tur": "hadis",
+          "kisaAltBaslik": "Rahmet Kapıları",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN HADİSİ",
+            "baslik": "Açılan Rahmet Kapıları",
+            "metin": "Önünde bütün rahmet kapıları ardına kadar açılmak üzerreyken sen kendi gönül kapını ne kadar açabiliyorsun? Peygamber Efendimiz (s.a.v.) Ramazan ayının gelişiyle birlikte göklerin kapılarının açıldığını müjdelemiştir."
+          },
+          "slayt2": {
+            "tip": "bosluk_doldur",
+            "cumleBasi": "Ramazan ayı girince göklerin kapıları açılır, cehennemin kapıları kapatılır ve...",
+            "cumleSonu": "zincirlere vurulur.",
+            "secenekler": [
+              "şeytanlar",
+              "insanlar",
+              "melekler"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Ramazan ikliminde kötülük yolları daralır ve şeytanlar zincirlere vurulur."
+          },
+          "slayt3": {
+            "ozetMesaj": "Şeytana ve nefsine fırsat vermemek adına, gün boyunca seni boş tartışmalara veya günaha sürükleyen bir sosyal medya alışkanlığına ya da gereksiz ortama bilinçli olarak ara ver.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Peygamber Efendimiz (s.a.v.) şöyle buyurur: \"Ramazan ayı girince göklerin kapıları açılır, cehennemin kapıları kapatılır ve şeytanlar zincirlere vurulur.\" Bu müjde, sayılı günlerin kaldığı Ramazan ikliminin manevi bereketini haber verir. İyilik yapmanın kolaylaştığı, kötülük yollarının daraldığı bu mübarek mevsime girmeden önce sen de kalbini günah bağlarından çözmeli ve açılan o rahmet kapısından içeri girmeye hazırlanmalısın.",
+            "kaynak": "Buhârî"
+          }
+        },
+        {
+          "tur": "bilgi",
+          "kisaAltBaslik": "Dil ve Sofranın Edebi",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN BİLGİSİ",
+            "baslik": "Sofranın ve Dilin İffeti",
+            "metin": "Orucu sadece mideyi aç bırakmak zannedip dilin ve sofranın edebini ihmal ediyor olabilir misin? Oruca hazırlık sadece mutfakta değil, önce dilde ve niyetlerde başlar."
+          },
+          "slayt2": {
+            "tip": "ikili_secim",
+            "soru": "İslam ahlakına göre oruca hazırlık ilk olarak neleri arındırmakla başlar?",
+            "secenekler": [
+              "Dili yalandan ve gıybetten",
+              "Sadece mutfak kilerini"
+            ],
+            "dogruIndex": 0,
+            "geriBildirim": "Orucun manevi lezzeti dili ve sofrayı korumakla katbekat artar."
+          },
+          "slayt3": {
+            "ozetMesaj": "Bugün akşam yemeğini ve yaklaşan Ramazan sofralarını planlarken menüyü bilerek sade tut; artırdığın bütçeyi ya da erzakı Ramazan girmeden bir ihtiyaç sahibine ulaştırmak üzerre kenara ayır.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Ramazan ayına hazırlanmak, sadece mutfak alışverişi yapmak veya kileri doldurmak demek değildir. İslam ahlakına göre oruca hazırlık; önce dili yalandan, gıybetten ve kırıcı sözlerden arındırmakla başlar. İkinci adım ise sofrayı israftan ve gösterişten uzak tutmaya niyet etmektir. Ramazan sofrası ne kadar sade ve mütevazı olursa, orucun manevi lezzeti o kadar artar. Şaban ayının son günlerinde lüzumsuz tüketim planlarını bırakıp sofranı ihtiyaç sahipleriyle nasıl paylaşacağını planlamak, ibadetin ruhuna en uygun hazırlıktır.",
+            "kaynak": "İslam İlmihali"
+          }
+        },
+        {
+          "tur": "dua",
+          "kisaAltBaslik": "Ramazan'a Niyaz",
+          "slayt1": {
+            "ustEtiket": "GÜNÜN DUASI",
+            "baslik": "Ramazan'a Sağ Salim Erişme Niyazı",
+            "metin": "Bu kutlu mevsime tertemiz bir vicdan ve dirilmiş bir ruhla girmek için Rabbine nasıl yalvarıyorsun? Yüce Mevla'dan afiyet ve imanla bu aya erişmeyi dile."
+          },
+          "slayt2": {
+            "tip": "basili_tut",
+            "yonerge": "Ramazan'a arınmış bir ruhla kavuşma niyetiyle basılı tut",
+            "sureMs": 1500,
+            "geriBildirim": "Âmin! Rabbimiz dualarını kabul buyursun ve seni Ramazan'a ulaştırsın."
+          },
+          "slayt3": {
+            "ozetMesaj": "Yatsı namazının ardından seccadenden hemen kalkma; ellerini açıp Ramazan ayına günahlarından arınmış, diri bir şuurla ve huzurla kavuşabilmek için içtenlikle yakar.",
+            "derinlesBaslik": "Biraz daha derinleş",
+            "derinlesMetin": "Ey kalpleri halden hale çeviren Yüce Rabbim! Şaban ayının sonuna yaklaştığımız şu günlerde bizi nefsimizin ağırlıklarından, günahlarımızın pasından arındır. Bizi Ramazan ayına sıhhat, afiyet ve tertemiz bir imanla kavuştur. Dilimizi kem sözden, gözümüzü haramdan, kalbimizi haset ve kinden muhafaza eyle. Kapımıza gelen kutlu misafiri hakkıyla ağırlamayı, gündüzlerini oruçla, gecelerini ibadetle süslemeyi ve bayrama affedilmiş kulların olarak çıkmayı bizlere nasip eyle.",
+            "kaynak": "Gönül Duası"
+          }
+        }
+      ]
+    }
+  }
+}
